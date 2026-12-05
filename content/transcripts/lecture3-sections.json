@@ -1,0 +1,502 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "From compartmental models to predictions",
+    "start_seconds": 36,
+    "paragraphs": [
+      "In this lecture, we will build a simple model of calcium concentration in a cell and use it to answer two questions. What concentration will the cell approach, and how quickly will it get there?",
+      "We will connect three descriptions of the same process. A compartment diagram tells us what enters and leaves. A differential equation turns that accounting into a rate of change. A phase diagram lets us predict the direction of change without first finding a formula for the solution.",
+      "The figures along the bottom preview that connection. On the left, the vertical axis is the rate of change of concentration. On the right, concentration is plotted against time. Understanding the difference between those two graphs is one of our main goals.",
+      "We will then use the model to interpret an experiment, and finish by working through exponential growth, decay, half-life, and time constants. Throughout, we will use physical dimensions to check whether our equations make sense."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Compartments in pharmacokinetics",
+    "start_seconds": 92,
+    "paragraphs": [
+      "A compartment can represent a fluid volume, a tissue, or a physiological region. It is a part of a system that we choose to describe using a small number of variables.",
+      "In this pharmacokinetic diagram, one compartment represents drug in the blood, another represents drug stored in tissue, and a third represents a metabolite in the blood. Drug enters the blood, exchanges with tissue, is converted to metabolite, and leaves through elimination pathways.",
+      "For each compartment, the accounting has the same structure: rate of accumulation equals inputs minus outputs. A transfer out of one compartment is an influx into another. A chemical conversion removes the original drug and produces a different species, so we must specify which species we are counting.",
+      "The diagram tells us which processes are included. To obtain a model we must also specify rate laws and choose whether the variables represent amounts or concentrations. Those choices will determine the differential equations."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Compartments in brain vasculature",
+    "start_seconds": 153,
+    "paragraphs": [
+      "Here the compartments represent parts of the brain's fluid and vascular system. The colored boxes distinguish arteries, capillaries, veins, the venous sinus, and cerebrospinal fluid. The arrows indicate exchanges or flows between the modeled regions.",
+      "This example makes an important point about scale. A compartmental model groups vascular detail into aggregate variables.",
+      "If we are tracking fluid volume, the balance concerns volume flow. If we are tracking a dissolved molecule, the balance concerns the amount of that molecule carried by the fluid. These are related accounting problems, but their variables and physical dimensions differ.",
+      "Notice instead the repeated structure: identify the compartments, identify the exchanges, and write consistent balances for the quantities of interest."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Compartments can represent population states",
+    "start_seconds": 201,
+    "paragraphs": [
+      "Compartmental modeling also applies when the compartments are categories rather than physical regions. This host-vector diagram groups individuals according to infection status.",
+      "On the left are host states, including susceptible, exposed, infectious, and recovered. On the right are vector states, with a sequence of exposed stages leading to an infectious state. A transition arrow means that an individual changes category.",
+      "The dashed links indicate that infection in one population influences infection in the other. The dotted arrows represent interactions between the host and vector populations.",
+      "Again, the essential step is accounting. We choose variables for the numbers or densities of individuals in each category, then specify the rates at which they enter and leave those categories. The same mathematical framework can describe drugs, fluids, molecules, or populations, provided we keep the meanings of the variables and arrows straight."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Compartments in neuronal electrical models",
+    "start_seconds": 256,
+    "paragraphs": [
+      "In a neuron, different compartments may represent different portions of the membrane. The upper drawing separates a soma from a dendritic segment. Current can cross the membrane through channels and synapses, and axial current can flow between adjacent regions.",
+      "The circuit drawing represents a membrane segment using capacitance and several ionic conductance pathways. Later we will write a current balance for such a segment. The quantity accumulating will be electrical charge, and membrane voltage will be related to that charge through capacitance.",
+      "The traces at the bottom remind us why spatial compartments can matter.",
+      "For today's calcium model, we will begin with just one well-mixed compartment and one state variable. That simplicity is a modeling choice. It lets us establish the connection between biological assumptions, a differential equation, and the dynamics it predicts before adding spatial structure or more variables."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Material balance in numbers of molecules",
+    "start_seconds": 310,
+    "paragraphs": [
+      "Let n be the number of molecules of a chemical species inside a cell. Its time derivative, d n by d t, is the rate at which that number changes.",
+      "For the open cell on the left, molecules enter at the rate capital J in and leave at the rate capital J out. The balance is d n by d t equals capital J in minus capital J out.",
+      "The middle cell is closed to membrane transport of this species, but chemical reactions can produce or consume it. Its balance is production minus degradation.",
+      "For the cell on the right, include all four processes: production minus degradation, plus influx minus efflux. Each rate has units of molecules per unit time, or an equivalent measure of amount per unit time.",
+      "This balance is an accounting statement. Rate laws specify how each rate depends on the quantities in the model."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Number and concentration formulations",
+    "start_seconds": 363,
+    "paragraphs": [
+      "Concentration is amount divided by volume. With the notation on this slide, n equals V times c, where V is the compartment volume and c is concentration.",
+      "If V is constant, differentiating gives d n by d t equals V times d c by d t. Now start with the number balance on the left and divide every term by V. We obtain d c by d t equals lowercase j in minus lowercase j out.",
+      "The lowercase rates are the corresponding uppercase rates divided by volume. Capital J has dimensions of amount per time. Lowercase j has dimensions of concentration per time. The two formulations describe the same balance expressed using different dependent variables.",
+      "The constant-volume assumption matters. If volume changes, differentiating n equals V c gives two terms: V times d c by d t, plus c times d V by d t. Concentration can then change through dilution or concentration of the compartment even when the number of molecules does not change.",
+      "Also, the rates called influx and efflux here are compartment-level flow rates. A membrane flux expressed per unit membrane area would have different dimensions and would need an area factor before entering an amount balance."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Calcium is distributed across compartments",
+    "start_seconds": 437,
+    "paragraphs": [
+      "The cell contains several calcium compartments. In this schematic, extracellular calcium is about two millimolar, cytosolic calcium is about one hundred nanomolar, and calcium in the endoplasmic reticulum is about five hundred micromolar.",
+      "The important feature is the large concentration difference. Two millimolar is two million nanomolar, so the extracellular value shown is about twenty thousand times the cytosolic value. The endoplasmic reticulum also contains a concentrated calcium store.",
+      "The diagram includes a mitochondrial compartment as well. Our state variable will be the cytosolic calcium concentration, averaged over a single well-mixed compartment."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Calcium movement and the choice of model boundary",
+    "start_seconds": 477,
+    "paragraphs": [
+      "This version of the diagram adds transport pathways. Calcium can cross the plasma membrane and can also move between the cytosol and the endoplasmic reticulum.",
+      "When a calcium channel opens in the plasma membrane, calcium can enter the cytosol. Calcium pumps provide routes for moving calcium in the opposite direction. The endoplasmic reticulum has its own uptake and release pathways, which can change cytosolic calcium without moving calcium across the outer cell boundary.",
+      "For a cytosolic balance, all of those processes may matter. For the first model we will represent calcium influx and efflux with simple rates."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Channels and pumps motivate influx and efflux",
+    "start_seconds": 513,
+    "paragraphs": [
+      "The influx arrow is associated here with voltage-gated calcium channels. The slide uses L-type channels as an example. Depolarization can activate these high-voltage-activated channels and increase calcium entry.",
+      "The output arrow is associated with plasma membrane calcium ATPases, often abbreviated PMCA. These pumps use chemical energy to help move calcium out of the cytosol.",
+      "Channel-mediated influx depends on membrane voltage, channel gating, and electrochemical driving force. Pump-mediated removal has its own concentration dependence and capacity.",
+      "Our first approximation will treat influx as constant over the interval being modeled and efflux as proportional to cytosolic concentration. Later in the lecture, the disease experiment will concern N-type channels; L-type and N-type are distinct channel classes."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "A channel is a molecular mechanism behind a rate",
+    "start_seconds": 562,
+    "paragraphs": [
+      "This schematic shows the subunit organization of an L-type calcium channel. The large alpha-one subunit contains the calcium-conducting pore. The other labeled subunits are associated components of the channel complex.",
+      "The arrows show calcium crossing the membrane through the pore. The slide also lists three classes of L-type calcium-channel blockers: dihydropyridines, phenylalkylamines, and benzothiazepines.",
+      "A drug that changes channel-mediated calcium entry can change the influx in a cytosolic calcium balance.",
+      "The L in L-type refers to the historically described long-lasting current."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "A pump is a molecular mechanism behind clearance",
+    "start_seconds": 600,
+    "paragraphs": [
+      "The plasma membrane calcium ATPase provides a different mechanism: active transport. The upper schematic shows its membrane-spanning segments and cytosolic regions, including the ATP-binding and calmodulin-binding regions.",
+      "The lower sequence represents a transport cycle. Calcium binds on the cytosolic side, ATP-dependent steps change the pump's state, and calcium is released on the extracellular side before the pump returns to a state that can bind calcium again.",
+      "For our model, the main point is that the output rate can depend on the amount of calcium available in the cytosol. We will approximate that dependence by a straight line through the origin: output equals a positive rate constant times concentration."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "The first model and its candidate solution",
+    "start_seconds": 644,
+    "paragraphs": [
+      "Here are the assumptions of our first model: an open, well-mixed compartment of constant volume, constant calcium influx, and efflux proportional to intracellular calcium concentration.",
+      "Substituting those rate laws into the concentration balance gives d c by d t equals j minus k c, with c at time zero equal to c zero. We take j to be nonnegative and k to be positive. The subscript out in the diagram labels the same efflux rate constant written simply as k in the equation.",
+      "The candidate solution on the right is c of t equals c zero minus c sub s s, multiplied by e to the minus k t, plus c sub s s. Here c sub s s equals j divided by k.",
+      "We can check it directly. Its derivative is minus k times c zero minus c sub s s, times e to the minus k t. Substituting the candidate into j minus k c gives that same expression, because j minus k c sub s s is zero. At time zero, the exponential is one, so the candidate evaluates to c zero.",
+      "It satisfies both requirements: the differential equation and the initial condition. The curves show different initial concentrations approaching the same limiting value."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "Predicting dynamics without solving the equation",
+    "start_seconds": 721,
+    "paragraphs": [
+      "Suppose we had not been given the solution formula. Could we still predict what the concentration would do?",
+      "The equation itself gives the answer locally. At any concentration c, calculate j minus k c. A positive result means concentration is increasing. A negative result means it is decreasing. A zero result identifies a concentration that can remain constant.",
+      "The initial condition selects the starting concentration. The initial condition selects a point on the same phase diagram when j and k are fixed.",
+      "This is the idea behind a phase diagram. Instead of beginning with a graph of concentration against time, we graph the rate of change against concentration. We then use the sign of the rate to infer how a solution moves through the possible states.",
+      "For this one-variable autonomous equation, the rate depends on c without an explicit dependence on time. That is why a single graph of the right-hand side can describe the direction of motion from every initial condition."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Reading the first phase diagram",
+    "start_seconds": 780,
+    "paragraphs": [
+      "The horizontal axis is concentration, c. The vertical axis is its rate of change, d c by d t. The blue line is the right-hand side of the differential equation, j minus k c.",
+      "Its vertical intercept is j and its slope is minus k. Since k is positive, the line slopes downward. To find the horizontal intercept, set j minus k c equal to zero. This gives c sub s s equals j divided by k.",
+      "Below that concentration, the blue line lies above the horizontal axis. The rate is positive, so the state moves toward larger c, as shown by the rightward arrows. Above c sub s s, the rate is negative, so the state moves toward smaller c.",
+      "Both sets of arrows point toward the steady state. This is why it is stable: a nearby displacement is followed by motion back toward the same concentration.",
+      "The gray region represents negative concentrations. The physical concentration domain is c greater than or equal to zero. The concentration is the state variable; time remains the independent variable in the differential equation. The axes of a phase diagram are concentration and its rate of change."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Connecting a phase line to time courses",
+    "start_seconds": 849,
+    "paragraphs": [
+      "The left panel repeats the phase diagram. The arrows along its horizontal axis summarize the direction of motion and form a phase line.",
+      "In the middle, that phase line is rotated so that concentration increases vertically. This lets us compare its arrows with the time courses on the right.",
+      "An initial concentration above the steady state produces a decreasing time course. An initial concentration below it produces an increasing time course. Starting exactly at the steady state gives a constant solution.",
+      "With the parameters fixed, all of these solutions approach the same value. The distance from the steady state shrinks exponentially.",
+      "The phase line establishes the direction of change and the stability of the steady state. The explicit solution adds quantitative information about how concentration depends on time. Together, these descriptions let us connect algebra, a geometric picture, and a family of possible experimental time courses."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "What decays during exponential relaxation?",
+    "start_seconds": 906,
+    "paragraphs": [
+      "An exponentially relaxing concentration can increase. So what, exactly, is decaying?",
+      "Write the solution as x of t equals x zero minus x infinity, times e to the minus t over tau, plus x infinity. Subtracting x infinity from both sides shows that the exponentially decaying quantity is the deviation from the limiting value.",
+      "In the left panel, the initial value is above the limit. The deviation is positive and becomes smaller. In the right panel, the initial value is below the limit. The deviation is negative and approaches zero from below. Its magnitude decreases even though x itself increases.",
+      "After one time constant, the signed deviation is its initial value divided by e. Equivalently, the absolute distance from the limit is about thirty-seven percent of its initial distance. The trajectory has completed about sixty-three percent of the change toward its limiting value.",
+      "This distinction matters when fitting experimental traces. We measure the relaxation of the deviation from the baseline or asymptote. For our calcium model, the limit is c sub s s and tau is one divided by k."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "Initial value, limiting value, and time constant",
+    "start_seconds": 974,
+    "paragraphs": [
+      "The two panels separate three features of exponential relaxation.",
+      "On the left, the initial value changes while the limiting value and time constant remain fixed. Each trajectory starts at a different height, but the same fraction of its initial deviation remains after a given number of time constants.",
+      "On the right, the initial and limiting values are fixed while tau changes. A larger tau means slower relaxation. At the same elapsed time, a trajectory with larger tau remains farther from its limiting value, whether it is approaching from above or below.",
+      "The question at the bottom asks what happens if the limiting value changes. If the initial deviation is held fixed, changing the limiting value shifts the entire curve vertically. If instead the absolute initial value is held fixed, changing the limit also changes the initial deviation and therefore the total size of the response."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Two ways to parameterize the same model",
+    "start_seconds": 1025,
+    "paragraphs": [
+      "We can describe this model using the influx and efflux parameters, j and k, or using the steady state and time constant.",
+      "Begin with d c by d t equals j minus k c. Factor out k to obtain k times the quantity j divided by k minus c. Now identify j divided by k as c sub s s, and one divided by k as tau.",
+      "The equation becomes d c by d t equals c sub s s minus c, all divided by tau. The last line writes the same expression as minus the deviation c minus c sub s s, divided by tau.",
+      "This form makes the restoring tendency explicit. A positive deviation produces a negative rate, and a negative deviation produces a positive rate. The larger tau is, the smaller the rate produced by a given deviation.",
+      "There are still two parameters. If we know c sub s s and tau, then k equals one over tau and j equals c sub s s over tau. The two descriptions are equivalent for positive k. Also notice their different dimensions: k is inverse time, j is concentration per time, c sub s s is concentration, and tau is time."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Black separator - explicit silent hold",
+    "start_seconds": 1098,
+    "paragraphs": []
+  },
+  {
+    "page": 21,
+    "title": "From assumptions to an experimental prediction",
+    "start_seconds": 1099,
+    "paragraphs": [
+      "Before looking at data, connect the pieces of the model again. The assumptions specify the rates. The balance equation gives the differential equation. Its phase diagram identifies a stable steady state, and its solutions describe exponential approach to that state.",
+      "Two measurable features suggest two different kinds of information. The limiting concentration gives the ratio j over k. The relaxation time gives one over k. In the idealized model, knowing both lets us recover both parameters.",
+      "A short pulse can displace concentration above its resting steady state. The subsequent recovery describes the dynamics after the pulse, once calcium influx has returned to baseline.",
+      "That distinction will be central in the experiment. We will separate the size of the pulse-evoked concentration increase from the fractional rate of recovery."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "The G93A calcium experiment",
+    "start_seconds": 1151,
+    "paragraphs": [
+      "This study by Pieri and colleagues examines calcium channels and calcium signals in cortical neurons from a transgenic mouse model used in amyotrophic lateral sclerosis research.",
+      "The G93A designation refers to a glycine-to-alanine substitution in the SOD1 protein. SOD1 is a copper-zinc superoxide dismutase.",
+      "The experimental question is whether neurons from the G93A mice handle calcium differently from control neurons. Depolarization activates voltage-gated calcium channels, increasing calcium entry. After the stimulus, the measured cytosolic concentration relaxes toward its resting level.",
+      "We can ask whether the groups differ in the size of that increase, in the recovery time constant, or in both. Our simple model provides a framework for interpreting those features. The paper also uses additional experiments to investigate which channel class contributes to the difference."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Reading the control calcium trace",
+    "start_seconds": 1208,
+    "paragraphs": [
+      "The vertical axis is intracellular calcium concentration in nanomolar. Time runs horizontally, and the scale bar corresponds to five seconds. The inset shows the voltage protocol, including a one-point-five-second depolarization to zero millivolts.",
+      "The control trace begins near its resting calcium concentration. The stimulus produces a rapid increase, followed by a much slower return toward baseline. The fitted recovery in this representative trace has a time constant of eight-point-three seconds.",
+      "Notice what that time constant describes. It is the recovery of the excess concentration above baseline after stimulation.",
+      "The annotations connect influx to voltage-gated channels and removal to the calcium pump. Those are useful biological anchors for our simple diagram. For now, we summarize recovery using an effective first-order clearance rate and ask how the traces compare under the same protocol."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "A brief influx pulse becomes an initial condition",
+    "start_seconds": 1263,
+    "paragraphs": [
+      "This slide shows how the experiment is related to our constant-parameter model. The rapid influx is represented as an increase in calcium concentration above its resting level.",
+      "For the recovery phase, we choose time zero after the brief influx and call the elevated concentration c zero. We then use the baseline influx and efflux parameters to describe the return toward c sub s s.",
+      "The formula is c of t equals c zero minus c sub s s, times e to the minus k t, plus c sub s s. It describes the recovery segment.",
+      "The stimulus lasts one-point-five seconds, and the recovery time constant is about eight seconds.",
+      "For the comparison ahead, we will keep pulse size and subsequent relaxation conceptually separate."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Hypothetical case: faster fractional recovery",
+    "start_seconds": 1311,
+    "paragraphs": [
+      "The next four slides are hypothetical comparison cases for interpreting traces.",
+      "Here the blue experimental curve and green control curve rise to approximately the same peak above a common baseline, but the blue curve returns toward baseline more rapidly.",
+      "If we describe each recovery with a single exponential, this pattern suggests a smaller tau for the blue curve. Since k equals one divided by tau, it corresponds to a larger effective clearance rate constant.",
+      "The recovery time constant describes how long it takes each trace to lose a specified fraction of its initial deviation above baseline."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "Hypothetical case: slower fractional recovery",
+    "start_seconds": 1347,
+    "paragraphs": [
+      "Now the traces again begin their recovery from approximately the same peak displacement, but the blue experimental curve remains elevated longer than the green control curve.",
+      "In a single-exponential description, slower fractional recovery means a larger tau and therefore a smaller k. This is the opposite of the previous hypothetical case.",
+      "For any fixed positive deviation above baseline, d c by d t equals minus k times that deviation. Reducing k makes the rate less negative, so the concentration decreases more slowly.",
+      "If we also assume exactly the same resting concentration in the two groups, then the model imposes an additional relation: baseline j equals k times c sub s s. Keeping c sub s s fixed while changing k requires a corresponding change in the baseline influx j.",
+      "A visibly slower relaxation corresponds to a larger time constant."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Hypothetical case: a smaller peak",
+    "start_seconds": 1401,
+    "paragraphs": [
+      "In this comparison, the blue experimental trace has a smaller peak increase than the green control trace. Both recover toward a similar baseline.",
+      "A smaller peak is consistent with a smaller calcium load during the stimulus. That smaller calcium load gives a smaller initial displacement for the recovery.",
+      "Two exponentials with the same tau but different amplitudes have different absolute slopes and different absolute heights throughout their recovery.",
+      "To compare fractional clearance, subtract each baseline and divide each recovery by its own peak displacement. If the normalized time courses coincide, a common time constant is consistent with the traces. If their normalized shapes differ, amplitude scaling alone is insufficient.",
+      "The key distinction is between how much the concentration changed and how quickly the deviation relaxes as a fraction of its starting size."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Hypothetical case: a larger peak",
+    "start_seconds": 1451,
+    "paragraphs": [
+      "Here the blue experimental trace has a larger peak increase than the green control trace. This is consistent with a larger stimulus-evoked calcium load.",
+      "A larger signal can remain visibly above baseline longer even when its fractional decay time constant is unchanged. It can also have a steeper initial downward slope. In our model, the initial recovery slope is minus k times the initial deviation. A larger deviation therefore produces a larger absolute rate of decrease at the same k.",
+      "If a larger peak occurs with similar recovery time constants under the same stimulus, increased calcium entry is one explanation to investigate. That is the pattern we will now examine in the actual experiment."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "The actual data: peak size and recovery time",
+    "start_seconds": 1496,
+    "paragraphs": [
+      "These are the representative control and G93A traces from the study. The G93A trace has the larger calcium increase. The fitted recovery time constants printed on the examples are eight-point-three seconds for control and eight-point-two seconds for G93A.",
+      "The study also compares groups of cells. Its group analysis finds a larger stimulus-evoked calcium increase and larger area under the transient in G93A neurons, while the fitted recovery time constants are not significantly different.",
+      "Within the one-compartment model, similar recovery time constants support similar effective k values. A larger calcium increase with similar fractional recovery is consistent with a larger calcium load during depolarization.",
+      "The shaded areas have dimensions of concentration times time. For an ideal exponential recovery above baseline, that area is the initial deviation multiplied by tau. A larger amplitude therefore produces a larger area for the same tau.",
+      "The traces support a useful distinction between response size and recovery time."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Connecting the model inference to mechanism",
+    "start_seconds": 1559,
+    "paragraphs": [
+      "The paper's broader conclusion draws on several kinds of evidence. Electrophysiological recordings and pharmacological separation of current components implicate a larger N-type calcium-channel contribution in G93A neurons. Protein and immunolabeling measurements provide evidence for increased N-type channel expression.",
+      "The larger evoked calcium signal occurs without a statistically significant difference in fitted recovery time.",
+      "Also distinguish N-type channels in this study from the L-type example shown earlier."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "What the simple model has taught us",
+    "start_seconds": 1591,
+    "paragraphs": [
+      "Return to the model summary. Constant calcium influx and concentration-proportional efflux produce a linear differential equation with a stable steady state and exponential relaxation.",
+      "The steady state is j over k. The time constant is one over k. The initial condition determines where a particular trajectory begins. The phase diagram tells us which way that trajectory moves, and the solution formula tells us its time course.",
+      "In the experiment, we used the amplitude of the post-stimulus displacement and its relaxation time as separate pieces of information.",
+      "We have made a model, derived its predictions, and compared them with the measurements.",
+      "We will now examine the exponential mathematics more directly. This will give us tools for checking solutions, interpreting rate constants, and moving between a decay rate, a half-life, and an exponential time constant."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Black separator - explicit silent hold",
+    "start_seconds": 1641,
+    "paragraphs": []
+  },
+  {
+    "page": 33,
+    "title": "Exponential growth and decay",
+    "start_seconds": 1642,
+    "paragraphs": [
+      "Let capital M of t be a nonnegative quantity that changes with time. It could represent a concentration or another quantity for which the proposed rate law is appropriate.",
+      "Assume that its rate of change is proportional to its current value. The differential equation is d M by d t equals alpha times M. Associate the initial condition M at time zero equals M zero.",
+      "The solution is M of t equals M zero times the exponential of alpha t. The sign of alpha determines whether a positive initial value grows, remains constant, or decays.",
+      "This is a proportionality of the rate to the current amount. During equal time intervals, the solution changes by the same multiplicative factor, rather than by the same additive increment. In fact, the ratio of M at t plus a fixed interval to M at t is the exponential of alpha times that interval, whenever M is nonzero.",
+      "This equation differs from our calcium equation by the absence of a constant source term. The calcium concentration relaxes toward j over k; a decaying solution of this equation approaches zero. Subtracting the calcium steady state converts its deviation into precisely this kind of exponential decay."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "Checking physical dimensions",
+    "start_seconds": 1714,
+    "paragraphs": [
+      "This slide uses mass density as an example. The symbol m represents mass per volume, so its physical dimensions are mass divided by length cubed.",
+      "The derivative d m by d t has those dimensions divided by time. On the right-hand side, alpha times m must have the same dimensions. Therefore alpha has dimensions of inverse time.",
+      "The particular units might be grams per liter for density and hours for time. Then alpha would have units of inverse hours. Changing to seconds changes its numerical value and units together, while its physical dimension remains inverse time.",
+      "The same reasoning applies if the dependent variable measures concentration, number, or some other quantity. In d m by d t equals alpha m, the dimensions of the dependent variable cancel when we solve for the dimensions of alpha.",
+      "Read the notation between the expressions on the slide as has physical dimensions of. Dimensional consistency is a necessary check on a proposed equation."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "Solving by separation of variables",
+    "start_seconds": 1775,
+    "paragraphs": [
+      "We can derive the exponential solution by separating variables. First suppose the initial value M zero is positive, so division by M is legitimate along the positive solution.",
+      "Start with d M by d t equals alpha M. Move M to the denominator on the left and multiply by d t. This gives d M divided by M equals alpha d t.",
+      "Integrate the left side from M zero to M of t, and the right side from time zero to t. A dummy integration variable keeps the integration variable distinct from the upper limit.",
+      "The result is the natural logarithm of the ratio M of t to M zero equals alpha t. Writing the logarithm as a ratio also makes its argument dimensionless. Exponentiating both sides gives M of t divided by M zero equals e to the alpha t. Multiplying by M zero yields the solution on the slide.",
+      "We excluded M zero equal to zero when dividing by M. Check that case separately: the constant zero function solves the differential equation and initial condition, and the final formula includes it."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "Checking the differential equation and initial condition",
+    "start_seconds": 1838,
+    "paragraphs": [
+      "Check the formula by substitution into the differential equation and initial condition. A solution of an initial value problem must satisfy both the differential equation and the initial condition.",
+      "Take the proposed function M zero times the exponential of alpha t. M zero is constant, so it remains outside the derivative. By the chain rule, differentiating the exponential gives the same exponential multiplied by alpha.",
+      "The derivative is therefore alpha times M zero times the exponential of alpha t. The last two factors are M itself, so d M by d t equals alpha M. That checks the differential equation for every time in the domain.",
+      "Next substitute time zero. The exponential of zero is one, so the formula evaluates to M zero. That checks the initial condition.",
+      "Both checks are needed. A different multiplicative constant would still satisfy the differential equation, but it would generally fail the prescribed initial condition. Conversely, a function might have the right value at time zero and fail the differential equation at other times.",
+      "We used the same two-part check earlier for the calcium model. It is often easier to verify a proposed solution than to discover it from scratch."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "The sign of alpha determines the dynamics",
+    "start_seconds": 1910,
+    "paragraphs": [
+      "Assume the initial value m zero is positive. If alpha is positive, the exponential factor increases and the solution exhibits exponential growth. Larger positive alpha gives faster growth from the same starting value.",
+      "If alpha is zero, the derivative is zero and the solution remains constant. If alpha is negative, the solution decreases toward zero without becoming negative.",
+      "The horizontal scale marked by one over the absolute value of alpha suggests a time scale. A larger magnitude of alpha means a more rapid fractional change. This reciprocal is meaningful as a finite positive time scale when alpha is nonzero. At alpha equal to zero, there is no change and no finite decay or growth time of that form.",
+      "For positive alpha, exponential growth is a consequence of the assumption that the per-capita or fractional growth rate stays constant. Applied to a biological population, that assumption will generally fail once resources or other constraints matter.",
+      "For negative alpha, the same mathematical family gives exponential decay. The sign convention we choose for a parameter should make clear which of these behaviors we intend to model."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "A positive decay constant and an explicit minus sign",
+    "start_seconds": 1981,
+    "paragraphs": [
+      "For decay, it is convenient to write d x by d t equals minus k x, with k explicitly assumed positive. The solution is x of t equals x zero times e to the minus k t.",
+      "This is the same equation as the previous proportional-growth equation with alpha equal to minus k. We have simply chosen a parameter convention that makes the intended sign easy to see.",
+      "For a positive initial value, the rate is negative and x decreases. The rate becomes smaller in magnitude as x gets smaller. In any finite time interval, the ideal exponential remains positive; it approaches zero asymptotically rather than reaching zero at a finite time.",
+      "A larger positive k means faster fractional decay. Its physical dimensions are inverse time, so we can compare it with an inverse second or inverse minute, depending on the units used.",
+      "For recovery toward a nonzero calcium baseline, apply this decay equation to the deviation from baseline. The concentration itself obeys the shifted equation. Keeping that distinction explicit prevents us from treating a nonzero resting calcium concentration as though it should decay all the way to zero."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "What half-life means",
+    "start_seconds": 2051,
+    "paragraphs": [
+      "The half-life is the time required for a positive exponentially decaying quantity to become one-half of its initial value. It is denoted here by tau with a subscript one-half.",
+      "On the graph, begin at x zero on the vertical axis, move down to x zero over two, and find the corresponding time on the horizontal axis. That time is the half-life.",
+      "For a single exponential with constant k, the same fractional reduction occurs during every interval of that length. After one half-life, one-half remains. After two, one-quarter remains. After three, one-eighth remains. The amount removed in each interval decreases, while the fraction removed stays the same.",
+      "For a signal relaxing to a nonzero baseline, the corresponding statement applies to its deviation from that baseline. Halving the deviation is generally different from halving the raw concentration.",
+      "The formula shown is the natural logarithm of two divided by k. The next slide derives it from the definition. The half-life depends on the fractional rate constant."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "Deriving the half-life",
+    "start_seconds": 2113,
+    "paragraphs": [
+      "Begin with the defining condition: x at the half-life equals x zero divided by two. Substitute the exponential solution to obtain x zero times e to the minus k times the half-life, equals x zero over two.",
+      "For a positive initial value, divide both sides by x zero. The exponential factor must therefore equal one-half.",
+      "Take the natural logarithm of both sides. The left side becomes minus k times the half-life. The right side is the natural logarithm of one-half, which is minus the natural logarithm of two.",
+      "Cancel the minus signs and divide by k. The half-life equals the natural logarithm of two divided by k, approximately zero-point-six-nine-three divided by k.",
+      "Check the dimensions. The logarithm of two is dimensionless. Dividing by an inverse-time rate constant gives time, as required.",
+      "The useful half-life definition concerns a nonzero decaying signal, or a nonzero deviation from a baseline. Also, the log symbol on this slide means the natural logarithm."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "Exponential time constant and half-life",
+    "start_seconds": 2174,
+    "paragraphs": [
+      "The exponential time constant, tau, is the time required for a decaying quantity to decrease by a factor of e. After that time, the remaining value is x zero divided by e, approximately thirty-seven percent of x zero.",
+      "Compare e to the minus k t with e to the minus t over tau. Matching the exponents gives tau equals one divided by k.",
+      "The half-life is the natural logarithm of two times tau, so it is about sixty-nine percent of one time constant. It is shorter because reducing a signal to one-half requires less decay than reducing it to one over e.",
+      "The point labeled one-third lies a little later than tau. One over e is approximately zero-point-three-six-eight, while one-third is approximately zero-point-three-three-three. An e-fold decrease leaves approximately zero-point-three-six-eight of the initial deviation.",
+      "After several time constants the remaining deviation becomes small. After three tau, about five percent remains. After five tau, less than one percent remains. Neither is exact arrival at the asymptote; each is a practical statement about how close the trajectory has come."
+    ]
+  },
+  {
+    "page": 42,
+    "title": "Characteristic time for exponential decay",
+    "start_seconds": 2238,
+    "paragraphs": [
+      "The book defines characteristic time using the size of the signal's range divided by its maximum absolute rate of change, over the domain being considered.",
+      "For a positive exponential decay starting at time zero and followed over all later times, the upper value is x zero and the infimum is zero. The total range is therefore x zero. Zero is approached as a limit, even though the curve does not reach it at finite time.",
+      "The derivative is minus x zero over tau, multiplied by e to the minus t over tau. Its absolute value is greatest at the start, where it equals x zero over tau. Dividing the range by that maximum rate gives tau. Thus the characteristic time equals the exponential time constant for this signal and domain.",
+      "The straight tangent on the graph provides the same geometric calculation. If the initial rate continued unchanged, it would traverse the full range in time tau. The actual curve slows, so the tangent reaches zero while the exponential is still positive.",
+      "Its value depends on the signal, the domain, and the definition being used."
+    ]
+  },
+  {
+    "page": 43,
+    "title": "Writing the equation in terms of tau",
+    "start_seconds": 2306,
+    "paragraphs": [
+      "We can write the decay model directly in terms of its time constant: d x by d t equals minus x over tau, with tau positive. Its solution is x zero times e to the minus t over tau.",
+      "The exponent must be dimensionless, so tau has the same physical dimensions as time. In the left graph, changing x zero changes amplitude while leaving the fractional decay time unchanged. In the right graph, increasing tau slows the decay while keeping the initial value fixed.",
+      "These observations bring us back to the calcium model. There, the same exponential describes the deviation from a nonzero steady state. The steady state is set by the balance of influx and efflux, the time constant sets the fractional speed of relaxation, and the initial condition selects the starting point.",
+      "You should now be able to move between a compartment diagram, a material balance, a phase diagram, and a predicted time course. You should also be able to check a candidate solution and distinguish a response's amplitude from its half-life or time constant. Those distinctions will be useful whenever we interpret a measured signal using a differential-equation model."
+    ]
+  },
+  {
+    "page": 44,
+    "title": "Black end slide - explicit silent hold",
+    "start_seconds": 2373,
+    "paragraphs": []
+  }
+]

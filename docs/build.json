@@ -1,0 +1,24 @@
+{
+  "html_routes": [
+    "/2026/12/05/lecture-videos-and-transcripts/",
+    "/",
+    "/course/",
+    "/readings/",
+    "/models/",
+    "/units/1/",
+    "/units/2/",
+    "/units/3/",
+    "/videos/",
+    "/lectures/compartment-modeling/",
+    "/search/",
+    "/404.html"
+  ],
+  "searchable_items": 32,
+  "lecture_videos": 24,
+  "complete_study_pages": [
+    "3"
+  ],
+  "transcript_sections": 45,
+  "build_requires": "Python >=3.11 and requirements.txt",
+  "public_reading_pdfs": 0
+}

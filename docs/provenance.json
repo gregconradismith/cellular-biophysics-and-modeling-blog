@@ -1,0 +1,112 @@
+{
+  "source_course_commit": "dfe157fdae76dc82ef9d32df9329acf08e6d8379",
+  "assets": [
+    {
+      "file": "theme/assets/080339c55b9a96481b.woff2",
+      "sha256": "b85c84c655bcbba3bd628b2c1fea0fbdb5b158a9022281a2f910e82fd6da5098",
+      "source": "science-and-authority-blog/theme/assets/080339c55b9a96481b.woff2"
+    },
+    {
+      "file": "theme/assets/155de4bf3e5569436e.woff2",
+      "sha256": "5c3360f8439a1a3f48e8b58fcb6f3a3cbaaa76488a1b846acfe1e3b623c0562f",
+      "source": "science-and-authority-blog/theme/assets/155de4bf3e5569436e.woff2"
+    },
+    {
+      "file": "theme/assets/194c482dfd762300c7.woff2",
+      "sha256": "ae1f0cb889737109badd1ad17e1acf8bb0cbdb80e2fc3c9577ac6fd769335939",
+      "source": "science-and-authority-blog/theme/assets/194c482dfd762300c7.woff2"
+    },
+    {
+      "file": "theme/assets/22dd635e6e08b286a4.ttf",
+      "sha256": "7cd8dcb9820d7558bcb35bde35d9923a77c8eb9d2a274366261ad55948dfed31",
+      "source": "science-and-authority-blog/theme/assets/22dd635e6e08b286a4.ttf"
+    },
+    {
+      "file": "theme/assets/26db4d9db98816ef19.woff2",
+      "sha256": "5730d3e0b43947bf35e7816fdbc1564a3017ba4f9f3e185e91f4095ed6af8838",
+      "source": "science-and-authority-blog/theme/assets/26db4d9db98816ef19.woff2"
+    },
+    {
+      "file": "theme/assets/2a9cf01218a2963e0c.woff2",
+      "sha256": "78e850d569834892d3f4bdfd2084c7a7c0dc64ae4226f3231af30dae706400e2",
+      "source": "science-and-authority-blog/theme/assets/2a9cf01218a2963e0c.woff2"
+    },
+    {
+      "file": "theme/assets/4e55ac6a370042d32b.woff2",
+      "sha256": "10f1a0ef3f3497901c1c3e9987d0cb97d092a6ce1ff45669a1aed503cf67e6ef",
+      "source": "science-and-authority-blog/theme/assets/4e55ac6a370042d32b.woff2"
+    },
+    {
+      "file": "theme/assets/5df65705dac7712a5f.woff2",
+      "sha256": "948d8c34cc2a93e4cd25055841f629296c83378da5352b3653e0bc4a45382c86",
+      "source": "science-and-authority-blog/theme/assets/5df65705dac7712a5f.woff2"
+    },
+    {
+      "file": "theme/assets/62958b55b13980ce6a.woff2",
+      "sha256": "d4ae5188a65370ecfe28f42293bbee8297cfd5712c6aadfdb270d48f2bcd88b0",
+      "source": "science-and-authority-blog/theme/assets/62958b55b13980ce6a.woff2"
+    },
+    {
+      "file": "theme/assets/7872ecf4a09bd2f753.svg",
+      "sha256": "306eb5338cdfb6df6b243aa37a8236bd291ec546c57bd8a439c0fc7aedc00534",
+      "source": "science-and-authority-blog/theme/assets/7872ecf4a09bd2f753.svg"
+    },
+    {
+      "file": "theme/assets/8bf501369a5c99c72b.css",
+      "sha256": "bd3f70d70357acbc3e8f1a12f22bdeb350c7bab37a5fcf0d998e8d85bb691aef",
+      "source": "science-and-authority-blog/theme/assets/8bf501369a5c99c72b.css"
+    },
+    {
+      "file": "theme/assets/a611c2fe40f7cf7aed.css",
+      "sha256": "a9d6a46335f28d6b448854b12e6b586a4dd3c3e07558df89d9e6d0798b824f93",
+      "source": "science-and-authority-blog/theme/assets/a611c2fe40f7cf7aed.css"
+    },
+    {
+      "file": "theme/assets/b47e694864294106ee.woff2",
+      "sha256": "efd187f5d8edf6519c273933dc638bbf16ded674f26c295376c9d6f09685babc",
+      "source": "science-and-authority-blog/theme/assets/b47e694864294106ee.woff2"
+    },
+    {
+      "file": "theme/assets/b6ca9c4674794b486a.woff2",
+      "sha256": "4b833d8ce706a334bf1349ac9e8a424d2754604bdc412ee1ea0ae75e1379ea92",
+      "source": "science-and-authority-blog/theme/assets/b6ca9c4674794b486a.woff2"
+    },
+    {
+      "file": "theme/assets/c7d1a98b0da0889be9.woff2",
+      "sha256": "faa2f0453abc8d16a6a13856d79be9c426ca0e1e492e1edc735d135f2772b2e2",
+      "source": "science-and-authority-blog/theme/assets/c7d1a98b0da0889be9.woff2"
+    },
+    {
+      "file": "theme/assets/e149d189005cbc4fae.eot",
+      "sha256": "6cd1fc70a66ff6474cbe538f29cad38d9f1d04680f884d594ad8420fc590de2f",
+      "source": "science-and-authority-blog/theme/assets/e149d189005cbc4fae.eot"
+    },
+    {
+      "file": "theme/assets/e3219ff04ddfba891d.woff2",
+      "sha256": "97aac100e723d66bf1ec1a2fefa395777d005d047823ee432a258de1c14d127c",
+      "source": "science-and-authority-blog/theme/assets/e3219ff04ddfba891d.woff2"
+    },
+    {
+      "file": "theme/assets/e95351cc4bb04d8874.woff2",
+      "sha256": "7a7ce1a34f3e9944fe88fc61abbc93b6db383afa2b90815fd7ccea456fbce4e5",
+      "source": "science-and-authority-blog/theme/assets/e95351cc4bb04d8874.woff2"
+    },
+    {
+      "file": "theme/assets/course-banner.jpeg",
+      "sha256": "733224799fb6f8dd6da5d28506b476088600b3dcbb8a8a672b8988e799df332f",
+      "source": "Existing public CBM course/book artwork"
+    },
+    {
+      "file": "theme/assets/textbook-cover.png",
+      "sha256": "293e3713fde1e835f903d9a67bed4794cada5a0a8967141c2249b7b3f5842dbc",
+      "source": "Existing public CBM course/book artwork"
+    },
+    {
+      "file": "content/transcripts/lecture3.txt",
+      "sha256": "6303f28418d51ac4411b4b02b2340a254597f7cc027fe70c6a246c0946feecfc",
+      "source": "Approved canonical with-opening narration; Lecture3 current publication, 5 December 2026"
+    }
+  ],
+  "unit_mapping": "Current authoring catalog, cross-checked against Blackboard Lecture14, Lecture15 and Lecture19B on 5 December 2026.",
+  "public_export": "Only selected canonical narration, public metadata, course artwork and theme assets. No PDF readings, assessments, roster data, voice inputs or production caches."
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "1",
+    "title": "Cellular Biophysics and Dynamic Phenomena",
+    "unit": 1,
+    "youtube_id": "gdstD_Tdlak",
+    "duration_seconds": 951.64,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3603087_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "2",
+    "title": "Postsynaptic Potentials, Qualitative Analysis, and Characteristic Times",
+    "unit": 1,
+    "youtube_id": "5GM0eosTHCo",
+    "duration_seconds": 1178.47,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604681_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "3",
+    "title": "Compartmental Models, Phase Diagrams, and Exponential Relaxation",
+    "unit": 1,
+    "youtube_id": "9v7uxhSs0u0",
+    "duration_seconds": 2375.9,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604814_1?view=content&state=view",
+    "study_route": "/lectures/compartment-modeling/"
+  },
+  {
+    "id": "4",
+    "title": "Nernst Equilibrium Potentials and the GHK Voltage Equation",
+    "unit": 1,
+    "youtube_id": "vCNDhvnOa7E",
+    "duration_seconds": 1506.25,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604816_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "5",
+    "title": "Current Balance and Passive Membrane Responses",
+    "unit": 1,
+    "youtube_id": "0-hjDUQBEZs",
+    "duration_seconds": 1212.45,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604897_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "6",
+    "title": "GHK Currents and Membrane Rectification",
+    "unit": 1,
+    "youtube_id": "LgXpUUvdWFM",
+    "duration_seconds": 990.88,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604902_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "7",
+    "title": "Voltage-Dependent Currents and Membrane Bistability",
+    "unit": 1,
+    "youtube_id": "GkyicVhleNI",
+    "duration_seconds": 1356.3,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604904_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "8",
+    "title": "Bifurcation Diagrams: Folds, Pitchforks, and Transcritical Bifurcations",
+    "unit": 1,
+    "youtube_id": "x8J8RCEFHx0",
+    "duration_seconds": 998.84,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604906_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "9",
+    "title": "Voltage Clamp and the Hodgkin–Huxley Model",
+    "unit": 2,
+    "youtube_id": "PjhO3fi4BXY",
+    "duration_seconds": 1989.13,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604908_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "10",
+    "title": "The Morris–Lecar Model: Excitability and Oscillations",
+    "unit": 2,
+    "youtube_id": "QBhxUbt7sJg",
+    "duration_seconds": 1300.48,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605003_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "11",
+    "title": "Phase-Plane Analysis and Linear Stability",
+    "unit": 2,
+    "youtube_id": "puvap3a9P2U",
+    "duration_seconds": 1131.16,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605040_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "12",
+    "title": "The FitzHugh–Nagumo Model",
+    "unit": 2,
+    "youtube_id": "RlHAtlVvgCI",
+    "duration_seconds": 979.75,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605116_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "13",
+    "title": "Type I and Type II Excitability in Morris–Lecar",
+    "unit": 2,
+    "youtube_id": "gheETrHiDlA",
+    "duration_seconds": 1740.79,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605142_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "14",
+    "title": "Square-Wave Bursting and Homoclinic Bifurcations",
+    "unit": 2,
+    "youtube_id": "XlS2O-MZHmQ",
+    "duration_seconds": 1319.94,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605167_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "15",
+    "title": "Elliptic and Parabolic Bursting and Post-Inhibitory Rebound",
+    "unit": 2,
+    "youtube_id": "SM0yiFNpztY",
+    "duration_seconds": 1653.29,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605185_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "16",
+    "title": "Central Pattern Generators and Half-Center Oscillators",
+    "unit": 2,
+    "youtube_id": "JRzL3ndNVho",
+    "duration_seconds": 1296.92,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605259_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "17A",
+    "title": "Synaptic Currents, Electrical Coupling, and Synchronization",
+    "unit": 3,
+    "youtube_id": "sPH5XuqIGAE",
+    "duration_seconds": 777.63,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3707285_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "17B",
+    "title": "Thalamocortical Networks and Spindle Oscillations",
+    "unit": 3,
+    "youtube_id": "a9xgxge0z4Q",
+    "duration_seconds": 860.03,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605261_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "18",
+    "title": "EEG, Local Field Potentials, and Cortical Rhythms",
+    "unit": 3,
+    "youtube_id": "CZ2cmm7sgRg",
+    "duration_seconds": 1299.05,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605266_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "19A",
+    "title": "Local Field Potentials and Thalamic Sensory Gating",
+    "unit": 3,
+    "youtube_id": "zYIzr0DWSTk",
+    "duration_seconds": 902.79,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605387_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "19B",
+    "title": "Drivers, Modulators, Receptive Fields, and Hippocampal Coding",
+    "unit": 3,
+    "youtube_id": "RgRZQuZcghY",
+    "duration_seconds": 1087.73,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3725594_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "20A",
+    "title": "Receptive Fields and Parallel Visual Pathways",
+    "unit": 3,
+    "youtube_id": "-45aHBKR0Q8",
+    "duration_seconds": 1246.39,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605405_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "20B",
+    "title": "Comparative Vision, Color Vision, and Brain Evolution (Corrected)",
+    "unit": 3,
+    "youtube_id": "74kNwdDJRhM",
+    "duration_seconds": 1517.48,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605405_1?view=content&state=view",
+    "study_route": null
+  },
+  {
+    "id": "21",
+    "title": "Cortical Interneurons, Oscillations, and Synchrony (Revised)",
+    "unit": 3,
+    "youtube_id": "Pb6x82MhI1Y",
+    "duration_seconds": 1406.0,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605424_1?view=content&state=view",
+    "study_route": null
+  }
+]

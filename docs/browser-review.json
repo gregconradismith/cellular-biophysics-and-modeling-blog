@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "browser": "Chrome native UI",
+  "local_origin": "http://127.0.0.1:8766",
+  "observed": {
+    "desktop_home_and_lecture3": "reviewed; main column and sidebar readable",
+    "lecture3_embedded_playback": "time advanced; textbook-cover opening displayed",
+    "search_efflux": "one result links to Lecture 3 study page",
+    "mobile_width_css_pixels": 390,
+    "mobile_readings_layout": "readable; footer fixed-width overflow corrected",
+    "mobile_menu": "expanded links visible; Videos opened library",
+    "video_library": "three unit headings and Lecture 21 visible"
+  },
+  "scope": "Representative browser checks, alongside scripts/check_site.py. Live deployment verification follows."
+}
