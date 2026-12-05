@@ -1,0 +1,233 @@
+{
+  "verified_on": "2026-12-05",
+  "url": "https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/",
+  "source_commit": "6ddb167fada1645a29fb991d3a7bfd40631d9ca8",
+  "workflow_run": 47584691455,
+  "build": "success",
+  "deployment": "success",
+  "published_files": 43,
+  "all_files_match_local_build": true,
+  "files": [
+    {
+      "path": "feed.xml",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "search-index.json",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": ".nojekyll",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "course/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "models/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "search/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "videos/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/CREDITS.md",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "readings/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture3-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/compartment-modeling/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/7872ecf4a09bd2f753.svg",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/textbook-cover.png",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/080339c55b9a96481b.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/155de4bf3e5569436e.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e3219ff04ddfba891d.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/8bf501369a5c99c72b.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/26db4d9db98816ef19.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/22dd635e6e08b286a4.ttf",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/194c482dfd762300c7.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/5df65705dac7712a5f.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course.js",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/a611c2fe40f7cf7aed.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/c7d1a98b0da0889be9.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/62958b55b13980ce6a.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/b6ca9c4674794b486a.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/b47e694864294106ee.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e95351cc4bb04d8874.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/4e55ac6a370042d32b.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/2a9cf01218a2963e0c.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course-banner.jpeg",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e149d189005cbc4fae.eot",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/licenses/Lato-OFL.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/licenses/Raleway-OFL.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/1/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/3/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/2/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "2026/12/05/lecture-videos-and-transcripts/index.html",
+      "status": 200,
+      "exact": true
+    }
+  ],
+  "browser_observations": [
+    "Live homepage rendered with course artwork and complete navigation",
+    "Home Study Lecture 3 link opened live page and embedded player controls loaded",
+    "Transcript 0:36 anchor changed URL to #section-1",
+    "Live search for efflux returned one result linking to Lecture 3"
+  ]
+}

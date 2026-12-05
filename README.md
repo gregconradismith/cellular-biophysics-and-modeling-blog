@@ -2,6 +2,8 @@
 
 Public course-blog pilot for **NSCI/APSC 351**, Greg Conradi Smith, William & Mary.
 
+[Open the published course blog](https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/).
+
 The pilot provides a homepage and dated course update; current course/resource navigation; three unit directories; all 24 updated lecture video links; the existing Lecture 19C assigned-talks link; a complete Lecture 3 page with the approved video, 45 timestamped transcript sections and exact canonical TXT download; readings, models/games, local search, RSS, sitemap and 404 page. The existing evergreen course site and Blackboard remain unchanged.
 
 ## Editing

@@ -21,4 +21,4 @@ No reading/slide PDFs, private production media, voice inputs, student records o
 Target: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
 Repository: https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog
 
-Publication is being configured; verify a successful Pages workflow and live bytes before reporting the pilot as live.
+Published and verified: initial source commit 6ddb167fada1645a29fb991d3a7bfd40631d9ca8, Actions run 47584691455. Both build and deploy succeeded. All 43 deployed files returned HTTP 200 and matched the checked local build byte for byte. Live browser checks confirmed the homepage, Lecture 3 route, embedded player controls, transcript section anchor and efflux search result. Details are in docs/live-verification.json. Subsequent handoff/evidence-only commits do not change the deployed site bytes; verify their workflow before completion.
