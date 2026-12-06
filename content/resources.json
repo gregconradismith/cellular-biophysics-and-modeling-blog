@@ -496,8 +496,9 @@
     ],
     "recommended_readings": [
       {
-        "citation": "Edelstein-Keshet & Segel. Phase plane analysis.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf"
+        "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis.",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf",
+        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch7"
       },
       {
         "citation": "Edelstein-Keshet. Phase plane methods and qualitative solutions.",
@@ -533,8 +534,9 @@
         "doi_url": "https://doi.org/10.1016/s0006-3495(61)86902-6"
       },
       {
-        "citation": "Edelstein-Keshet & Segel. A Primer on Mathematical Models in Biology, Sections 11.1–11.4: Excitable Systems and the FitzHugh–Nagumo Equations.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/TheFitzhughNagumoEquationEdelstein-KeshetAndSegel.pdf"
+        "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 11: Excitable systems and the FitzHugh–Nagumo equations. Sections 11.1–11.4.",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/TheFitzhughNagumoEquationEdelstein-KeshetAndSegel.pdf",
+        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch11"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."

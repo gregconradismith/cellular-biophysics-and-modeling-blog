@@ -64,3 +64,5 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
  .transcript-body>p:first-child{break-after:avoid-page;page-break-after:avoid}
  .transcript-body p{orphans:3;widows:3}
 }
+
+.search-recovery{display:inline-flex;align-items:center;min-height:44px;padding:6px 0;font-weight:700}

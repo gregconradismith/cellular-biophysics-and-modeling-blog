@@ -35,4 +35,10 @@ for(const [a,b] of [['hodgkin-huxley','hodgkin–huxley'],['morris-lecar','morri
 }
 assert(find('calcium','2').every(row=>row.unit===2));checks++;
 assert.equal(index.filter(row=>row.kind==='transcript'&&row.lecture_id).length,998);checks++;
+// Recovery must preserve the filter until the reader explicitly broadens it.
+for(const [query,unit,offer] of [['lecture9','1',true],['lecture 9 calcium','1',true],['lecture9','2',false],['lecture9','',false],['lecture99','1',false],['no-such-course-topic-xyz','1',false]]){
+ const guidance=context.emptySearchGuidance(index,query,unit);
+ assert.equal(guidance.offerAllUnits,offer,query+' / '+unit);
+ assert.equal(guidance.message,unit?'No results in Unit '+unit+'.':'0 results');checks++;
+}
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));

@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-06",
+  "batch": 6,
+  "status": "passed",
+  "scope": "Approved changes implemented and locally reviewed; final deployment proof follows in the instructor archive.",
+  "authorization": "Greg answered Yes to the chapter citation corrections, keyboard menu recovery and actionable unit-filtered empty searches.",
+  "changes": [
+    "Complete two Segel/Edelstein-Keshet chapter citations with correct author order, 2013 year, chapter details and DOI links.",
+    "Return desktop Escape focus to the parent menu link; retain mobile closure and focus on the visible menu toggle.",
+    "Explain when a unit has no matches and offer Search all units only when matching results exist elsewhere."
+  ],
+  "citation_corrections": [
+    {
+      "lecture": "11",
+      "before": "Edelstein-Keshet & Segel. Phase plane analysis.",
+      "after": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis.",
+      "doi": "https://doi.org/10.1137/1.9781611972504.ch7",
+      "pdf_url_preserved": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf"
+    },
+    {
+      "lecture": "12",
+      "before": "Edelstein-Keshet & Segel. A Primer on Mathematical Models in Biology, Sections 11.1–11.4: Excitable Systems and the FitzHugh–Nagumo Equations.",
+      "after": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 11: Excitable systems and the FitzHugh–Nagumo equations. Sections 11.1–11.4.",
+      "doi": "https://doi.org/10.1137/1.9781611972504.ch11",
+      "pdf_url_preserved": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/TheFitzhughNagumoEquationEdelstein-KeshetAndSegel.pdf"
+    }
+  ],
+  "primary_registration_metadata": [
+    {
+      "source": "https://api.crossref.org/works/10.1137%2F1.9781611972504.ch7",
+      "DOI": "10.1137/1.9781611972504.ch7",
+      "title": [
+        "Chapter 7: Phase plane analysis"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            3,
+            19
+          ]
+        ]
+      },
+      "page": "115-144",
+      "publisher": "Society for Industrial and Applied Mathematics",
+      "container-title": [
+        "A Primer on Mathematical Models in Biology"
+      ]
+    },
+    {
+      "source": "https://api.crossref.org/works/10.1137%2F1.9781611972504.ch11",
+      "DOI": "10.1137/1.9781611972504.ch11",
+      "title": [
+        "Chapter 11: Excitable systems and the FitzHugh–Nagumo equations"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            3,
+            19
+          ]
+        ]
+      },
+      "page": "227-250",
+      "publisher": "Society for Industrial and Applied Mathematics",
+      "container-title": [
+        "A Primer on Mathematical Models in Biology"
+      ]
+    }
+  ],
+  "author_order_verification": {
+    "source_chapter_7": "https://epubs.siam.org/doi/abs/10.1137/1.9781611972504.ch7",
+    "source_chapter_11": "https://epubs.siam.org/doi/abs/10.1137/1.9781611972504.ch11",
+    "publisher_author_order": [
+      "Lee A. Segel",
+      "Leah Edelstein-Keshet"
+    ],
+    "note": "The chapter Crossref records omit authors; author order was checked directly in the SIAM chapter records."
+  },
+  "preservation": {
+    "all_other_existing_reading_fields_and_routes_exact": true,
+    "both_original_PDF_urls_preserved": true,
+    "assigned_sections_11_1_through_11_4_preserved": true,
+    "required_optional_categories_unchanged": true,
+    "canonical_transcripts_captions_and_media_unchanged": true,
+    "Swem_routes_unchanged": true
+  },
+  "local_checks": {
+    "site_validation": "36 routes, 4297 local references, 998 canonical passages and exact TXT/SRT downloads passed",
+    "search_regressions": 72,
+    "new_search_guidance_cases": 6,
+    "javascript_syntax": "passed",
+    "citation_and_PDF_links_in_lecture_pages_and_readings_index": "passed"
+  },
+  "native_chrome": {
+    "desktop_escape": "Lecture 1 submenu link -> Escape -> Unit 1 parent link focused. Previously focus remained on hidden Lecture 1 link.",
+    "desktop_filtered_search": "lecture9 + Unit 1: No results in Unit 1, with Search all units link.",
+    "broadening": "Clicking Search all units retained lecture9, removed unit from URL, selected All units, showed 30 of 49 results and focused the query input.",
+    "no_global_matches": "lecture99 + Unit 1: no Search all units link.",
+    "citations": "Both revised citations and chapter DOI links displayed in their respective reading sections.",
+    "mobile_width": 390,
+    "mobile_search_guidance": "Readable layout and 44px minimum recovery-link height reviewed.",
+    "mobile_escape": "Opened menu and Unit 1 submenu, tabbed to Lecture 1; Escape closed the menu and focused its visible toggle.",
+    "preview_tab_closed": true,
+    "device_emulation_and_DevTools_closed": true,
+    "preview_server_stopped": true,
+    "keynote_used": false
+  }
+}

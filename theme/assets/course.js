@@ -10,7 +10,16 @@ for(const item of navigation.querySelectorAll('.menu-item-has-children')){
  item.addEventListener('focusout',event=>{if(!item.contains(event.relatedTarget))item.classList.remove('focus');});
  link.addEventListener('click',event=>{if(matchMedia('(max-width:800px)').matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}});
 }
-navigation.addEventListener('keydown',event=>{if(event.key==='Escape'){navigation.classList.remove('toggled');menuButton.setAttribute('aria-expanded','false');navigation.querySelectorAll('.focus,.touch-open').forEach(item=>item.classList.remove('focus','touch-open'));menuButton.focus();}});
+navigation.addEventListener('keydown',event=>{
+ if(event.key!=='Escape')return;
+ event.preventDefault();
+ const parent=document.activeElement.closest('.menu-item-has-children');
+ const target=matchMedia('(max-width:800px)').matches?menuButton:parent?.querySelector(':scope > a');
+ // Focus first: focusin opens ancestors, so clear their classes afterward.
+ target?.focus();
+ navigation.classList.remove('toggled');menuButton.setAttribute('aria-expanded','false');
+ navigation.querySelectorAll('.focus,.touch-open').forEach(item=>item.classList.remove('focus','touch-open'));
+});
 // Pure search helpers: keep lecture identity separate from numbers in prose/timestamps.
 const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
 function parseSearchQuery(query){
@@ -32,6 +41,12 @@ function findSearchResults(index,query,selectedUnit=''){
   if(lectureId){const studyFirst=Number(a.kind==='transcript')-Number(b.kind==='transcript');if(studyFirst)return studyFirst;}
   return Number(words.some(word=>normalize(b.title).includes(word)))-Number(words.some(word=>normalize(a.title).includes(word)));
  });
+}
+function emptySearchGuidance(index,query,selectedUnit=''){
+ return {
+  message:selectedUnit?'No results in Unit '+selectedUnit+'.':'0 results',
+  offerAllUnits:Boolean(selectedUnit)&&findSearchResults(index,query,selectedUnit).length===0&&findSearchResults(index,query).length>0,
+ };
 }
 const form=document.getElementById('site-search');
 if(form){
@@ -103,6 +118,16 @@ if(form){
     if(moveFocus&&next.length)next[0].querySelector('a').focus();
    }
    more.onclick=()=>showNext(true);showNext();
+   if(!found.length){
+    const guidance=emptySearchGuidance(index,query,selectedUnit);
+    count.textContent=guidance.message;
+    if(guidance.offerAllUnits){
+     const all=document.createElement('a');all.className='search-recovery';
+     all.href=location.pathname+'?'+new URLSearchParams({q:query});all.textContent='Search all units';
+     all.addEventListener('click',event=>{event.preventDefault();unit.value='';runSearch();field.focus();});
+     results.append(all);
+    }
+   }
   }catch(error){if(version===searchVersion){more.hidden=true;results.textContent='Search could not load. You can still browse the course menu and video library.';}}
  }
  function runSearch(){
