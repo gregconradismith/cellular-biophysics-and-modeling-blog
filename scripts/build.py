@@ -259,7 +259,7 @@ for position, lecture in enumerate(LECTURES):
     # Study-page results cover the video/downloads; citations have dedicated results.
     search_body = body.replace(quick_links, '')
     body += '<section id="lecture-readings" tabindex="-1">' + reading_sections(identifier) + '</section>'
-    body += '<h2 id="lecture-transcript" tabindex="-1">Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
+    body += '<h2 id="lecture-transcript" tabindex="-1">Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text and use its timestamp to watch that part of the lecture.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
     for section in sections:
         body += f'<li><a href="#section-{section["page"]}">{duration(section["start_seconds"])} · {escape(section["title"])}</a></li>'
     body += '</ul></nav><div class="transcript-controls" hidden><button type="button" data-transcript-action="expand" aria-controls="transcript-sections">Expand all</button><button type="button" data-transcript-action="collapse" aria-controls="transcript-sections">Collapse all</button></div><div id="transcript-sections">'
