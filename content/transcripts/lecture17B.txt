@@ -1,0 +1,116 @@
+NSCI/APSC 351 — Lecture 17B
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Thalamic network properties ===
+Lecture 17B connects thalamocortical relay cells and inhibitory reticular cells into a network. We will follow the reciprocal loop that supports spindle oscillations, compare experimental recordings with model mechanisms, and examine how changing inhibition produces a slower rhythm in isolated thalamic tissue. The cellular link is the low-threshold calcium current and the recovery of its availability during hyperpolarization.
+
+=== PAGE 02 | The thalamus and neocortex ===
+The image locates the thalamus beneath the neocortex. Major visual, auditory, and somatosensory pathways pass through thalamic nuclei on their way to cortex. The slide identifies olfaction as the exception to this initial sensory relay pattern. We will focus on how the cellular and network state of the thalamus changes the response transmitted through these pathways.
+
+=== PAGE 03 | Different cortical targets ===
+The cortical map marks primary somatosensory cortex as S one, primary auditory cortex as A one, and primary visual cortex as V one. Motor and association regions occupy other parts of the map. Locate these three sensory targets before matching them to the thalamic nuclei on the next slide. The anatomical connections organize which signals reach which cortical areas.
+
+=== PAGE 04 | Thalamic nuclei and their projections ===
+Follow the projection arrows from the labeled nuclei. The lateral geniculate projects to V one, the medial geniculate to A one, and the ventral posterior nuclei to somatosensory cortex. Other labeled regions project toward motor, prefrontal, and posterior association areas. The diagram connects the organization of thalamic nuclei with the functional divisions in the preceding cortical map.
+
+=== PAGE 05 | The thalamic reticular nucleus ===
+The transparent outer structure represents the thalamic reticular nucleus. The labeled relay nuclei have distinct cortical connections, while the reticular nucleus participates in inhibitory regulation of relay activity. Follow the visual and auditory pathways near the lateral and medial geniculate nuclei, then locate the reticular structure around the relay regions. The next circuit diagram makes the feedback connections explicit.
+
+=== PAGE 06 | Relay cells, reticular cells, and interneurons ===
+Thalamocortical relay cells are excitatory glutamatergic neurons. Reticular nucleus cells and local interneurons are inhibitory GABAergic neurons. Relay axons project to cortex and provide collaterals to the reticular nucleus, which sends inhibition back to relay cells. Cortical feedback is itself excitatory and can recruit both relay cells and inhibitory reticular circuitry. Follow the direct and indirect routes before deciding their combined effect on a relay cell.
+
+=== PAGE 07 | Starting state and low-threshold responses ===
+Compare the two response examples. At the chosen starting voltage, the reticular cell at the left has available T current and bursts after depolarization. The relay cell at the right first receives a hyperpolarizing pulse and bursts on release. The lower diagrams relate these responses to voltage and availability nullclines. T-current availability depends on voltage history and time; follow how hyperpolarization changes h before the later depolarizing event.
+
+=== PAGE 08 | The excitatory-inhibitory loop ===
+The relay cell excites the reticular cell through AMPA receptors. The reticular cell inhibits the relay cell through GABA-A and GABA-B receptors and also participates in inhibitory connections among reticular cells. The two phase planes at the right represent the different resting states and T-current availability of the modeled cell types. Combine the synaptic loop with the low-threshold responses from the preceding slide.
+
+=== PAGE 09 | One presynaptic burst, different relay responses ===
+The three paired-recording examples compare the effect of a reticular burst on a relay cell. At minus seventy-two millivolts, inhibition is followed by a rebound burst. Depolarizing the relay cell to minus sixty-nine removes that rebound response in the illustrated pair. With further depolarization into tonic firing, the inhibitory input produces a pause in the spike train. Explain the difference using T-current availability and the relay cell’s starting state.
+
+=== PAGE 10 | Bursting recruits a different functional response ===
+The perigeniculate nucleus is the visual part of the reticular thalamic system and provides inhibition to geniculate relay neurons. In the middle example, a lower-frequency presynaptic train evokes inhibitory postsynaptic potentials. In the right example, a high-frequency presynaptic burst produces inhibition followed by a low-threshold calcium event in the relay cell. Compare the six spikes spread over time with the six spikes concentrated in a burst.
+
+=== PAGE 11 | The two directions of synaptic influence ===
+The left diagram follows inhibition from a perigeniculate cell to a relay cell. The right diagram follows excitation from a relay cell back to the perigeniculate cell. The tonic firing records below show relatively small postsynaptic responses to individual presynaptic spikes. Keep the direction and sign of each connection clear before comparing the burst-mediated responses on the following slides.
+
+=== PAGE 12 | Presynaptic and postsynaptic firing modes ===
+In the left column, compare a tonic reticular train with a reticular burst and the inhibitory response they evoke in the relay cell. In the right column, compare tonic relay-cell firing with a rebound burst and the excitatory response in the reticular cell. The number and timing of spikes within a presynaptic event change the postsynaptic response, while the postsynaptic membrane state determines whether a low-threshold event is recruited.
+
+=== PAGE 13 | A complete round trip through the loop ===
+The left pair shows inhibition from the reticular neuron followed by a relay-cell rebound burst. The right pair follows the return direction: a relay burst evokes a barrage of excitatory postsynaptic potentials in the reticular cell, which can burst and send back inhibition. Trace the labeled EPSPs and the return IPSP. Low-threshold current availability and firing mode are part of the explanation of the full circuit response.
+
+=== PAGE 14 | Modulation suppresses a spontaneous model rhythm ===
+Before the marked change, the two-cell model produces rhythmic reticular and relay bursts. At the arrow, reticular potassium leak conductance increases, hyperpolarizing that cell, while relay potassium leak conductance decreases, depolarizing the relay cell. The spontaneous bursting rhythm is suppressed in the displayed traces. The example connects arousal-like changes in membrane conductance to a change in the network’s spontaneous activity.
+
+=== PAGE 15 | Spindle activity across recording sites ===
+The left diagram places multiple recording electrodes along the geniculate slice. The traces at the right show spindle sequences at these different sites. Compare when each sequence begins, when its amplitude becomes largest, and when it ends. A spindle contains repeated population bursts with an envelope that grows and declines. The delays across sites provide information about how the activity travels through the tissue.
+
+=== PAGE 16 | Companion spindle-propagation recording ===
+The companion recording shows propagating spindle oscillations in isolated visual-thalamus tissue. Follow the activity at spatially separated recording sites and identify which site leads. Then compare that sequence with the electrode arrangement on the preceding slide. The source’s question asks how the wave spreads across the preparation.
+
+=== PAGE 17 | Companion relay-cell recording ===
+The companion intracellular recording follows a geniculate relay cell during a spindle sequence. Identify the hyperpolarizing synaptic events and the low-threshold rebound events that recruit bursts of fast spikes. Relate the cell’s voltage trajectory to the T-current recovery and release mechanism studied earlier. Compare the individual cellular response with the repeated population events.
+
+=== PAGE 18 | Companion perigeniculate-cell recording ===
+The next companion recording follows a GABAergic perigeniculate neuron during spindle activity. Look for excitatory input from relay cells and the reticular burst that can send inhibition back to them. Use this recording together with the preceding relay-cell example to explain successive passages around the excitatory-inhibitory feedback loop.
+
+=== PAGE 19 | Experimental evidence for propagation ===
+The figure shows a sagittal ferret geniculate slice and simultaneous multiunit recordings from spatially separated sites. The source notes describe a spindle beginning dorsally and spreading ventrally. Compare the timing of the burst envelopes across traces rather than assuming that every site starts together. Relate those delays to the electrode positions and the travel arrow on the tissue diagram.
+
+=== PAGE 20 | A spatial model of the network ===
+The central inset arranges reticular cells and relay cells along a one-dimensional network with localized synaptic projections. The upper plot represents reticular membrane potential across position, and the lower plot represents relay potential across position. This is the initial frame of the companion simulation. As you use that simulation, follow how local reciprocal interactions recruit neighboring positions and generate a traveling pattern.
+
+=== PAGE 21 | Space-time plots of the modeled wave ===
+The two color plots summarize the model over both space and time. Position runs horizontally, and time runs downward as marked at the left. The reticular population is shown in the left panel and the relay population in the right. The sloping bands show successive recruitment of neighboring positions. Compare their slopes and repeated bands with the delayed experimental spindle sequences.
+
+=== PAGE 22 | Companion absence-seizure examples ===
+The linked companion videos introduce absence seizures and their associated electrical recordings. Observe the brief interruption of ongoing behavior and compare it with the EEG pattern. The next slides identify the features emphasized in this lecture, then return to the thalamic circuit to examine a slower network rhythm produced experimentally by changing inhibition.
+
+=== PAGE 23 | Absence episodes and spike-wave activity ===
+The diagram highlights a brief interruption of awareness, staring or blinking, and possible small automatic movements. The lower EEG marks the beginning and end of a generalized spike-wave episode. The slide identifies the characteristic rhythm near three cycles per second. Compare the time of the behavioral interruption with the organized electrical activity during the marked interval.
+
+=== PAGE 24 | Hyperventilation in the defined absence-epilepsy setting ===
+The slide describes untreated childhood absence epilepsy: effective hyperventilation commonly provokes generalized spike-wave activity and an absence episode. Within that specified setting, no generalized spike-wave after effective three-minute hyperventilation argues strongly against childhood absence epilepsy. Compare the multichannel EEG at the left with the waveform examples at the right, distinguishing spikes, sharp waves, and spike-wave complexes. Read the shared time scale before comparing their durations.
+
+=== PAGE 25 | Returning to the cellular circuit ===
+Return to the relay-reticular loop. Reticular inhibition acts through both GABA-A and GABA-B receptors, while relay-cell excitation recruits reticular cells through AMPA receptors. The accompanying phase planes connect this circuit to T-current availability. We will now change the inhibitory pathways experimentally and ask how the time course of relay-cell inhibition changes the rhythm generated by the network.
+
+=== PAGE 26 | Normal spindle and bicuculline-induced rhythms ===
+The upper circuit and traces illustrate a spindle rhythm supported by reticular inhibition and relay-cell rebound. The lower example applies bicuculline, blocking GABA-A receptors. The source diagram emphasizes the resulting slower oscillation and the contribution of GABA-B-mediated inhibition. Compare both the larger groups of spikes within a burst and the longer interval separating population events.
+
+=== PAGE 27 | The mechanism in isolated ferret thalamus ===
+The source preparation is isolated ferret visual thalamus. Reducing GABA-A inhibition increases reticular bursting and recruits prolonged GABA-B-mediated inhibitory responses in relay cells. That longer inhibition permits T current to recover and supports a slower, more synchronized rebound rhythm. Follow the successive steps from the receptor manipulation to the changed inhibitory waveform, then to the altered network cycle.
+
+=== PAGE 28 | A longer inhibitory interval lengthens the cycle ===
+The relay-cell records compare control spindle activity with the slower rhythm after bicuculline. The slide gives approximately six to ten hertz for the spindle example and two to four hertz for the slower oscillation. The expanded records below compare the shorter control IPSPs with the prolonged inhibitory events after GABA-A block. Relate the longer recovery interval to T-current availability and the rebound burst that follows.
+
+=== PAGE 29 | Disinhibited reticular cells and GABA-B recruitment ===
+The reticular-cell recordings compare control, bicuculline, and bicuculline plus saclofen. GABA-A block increases the number of spikes in reticular bursts. Those stronger bursts recruit the slow GABA-B-mediated inhibition of relay cells. Adding the GABA-B antagonist stops the slow network rhythm. The lower stimulation example tests the reticular cell’s capacity to fire when stimulated. Use these comparisons to follow the pathway from reticular discharge to the relay-cell rebound cycle.
+
+=== PAGE 30 | Separating two inhibitory reversal potentials ===
+The left set of recordings blocks GABA-B receptors to isolate the GABA-A component. The middle set blocks GABA-A receptors to isolate GABA-B. Each set compares responses at different membrane voltages. The lower-right plot summarizes response amplitude as a function of voltage. The two components reverse at different potentials: the chloride-associated GABA-A response and the potassium-associated GABA-B response. This connects the network pharmacology to the synaptic driving-force analysis in Lecture 17A.
+
+=== PAGE 31 | Thalamic bursts in a selected patient cohort ===
+The final scientific figure displays thalamic recordings from selected surgical patients with several treatment-resistant conditions. The source notes identify the Jeanmonod study and describe a proposed shared physiological interpretation of the bursting. Compare the recording locations and burst patterns across the labeled examples. The source’s discussion question asks what additional controls or evidence would distinguish a shared causal mechanism from a shared physiological correlate.
+
+=== PAGE 32 | Source blank page ===
+
+
+=== PAGE 33 | Source blank page ===
+
+
+=== PAGE 34 | Source blank page ===
+
+
+=== PAGE 35 | Source blank page ===
+

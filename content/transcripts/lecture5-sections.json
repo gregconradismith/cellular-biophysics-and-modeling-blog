@@ -1,0 +1,425 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "The passive membrane equation",
+    "start_seconds": 36,
+    "duration_seconds": 36.06,
+    "narrated": true,
+    "paragraphs": [
+      "Lecture 5 derives an equation for membrane voltage from conservation of charge and simple electrical properties. The membrane stores separated charge, ions flow through channels, and an electrode can inject current. Combining those processes gives capacitance times the voltage derivative equals applied current minus ionic current. For one passive potassium conductance, ionic current is g K times V minus E K. We will connect that equation to an equivalent circuit, a phase diagram, exponential relaxation, and measurements of input resistance and membrane time constant."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Extensive and intensive quantities",
+    "start_seconds": 73,
+    "duration_seconds": 36.37,
+    "narrated": true,
+    "paragraphs": [
+      "The number of molecules and the volume of a uniform system both double when two identical systems are combined. They are extensive quantities. Concentration is their ratio, so it remains the same and is intensive. This distinction will matter for membranes. Total capacitance and total conductance generally increase with membrane area when their densities are fixed. Capacitance per area and conductance per area can remain unchanged. Ratios can therefore have different size dependence from their components. We will use that reasoning to explain why differently sized cells can have different input resistances but similar membrane time constants."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Depolarization and hyperpolarization",
+    "start_seconds": 110,
+    "duration_seconds": 32.7,
+    "narrated": true,
+    "paragraphs": [
+      "Membrane voltage is inside minus outside electrical potential. Starting from a negative resting value, depolarization means an increase in voltage, making the inside less negative. Hyperpolarization means a decrease, making it more negative. Positive charge entering the cell and negative charge leaving it both tend to depolarize. Positive charge leaving and negative charge entering tend to hyperpolarize. Describe charge movement as well as ion movement, because an inward flux of an anion has the opposite electrical effect from an inward flux of a cation."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Two current sign conventions",
+    "start_seconds": 144,
+    "duration_seconds": 29.74,
+    "narrated": true,
+    "paragraphs": [
+      "For ionic membrane current, the convention is positive outward and negative inward. A positive outward ionic current tends to lower membrane voltage. Applied current uses the opposite directional convention: positive applied current is inward and tends to raise voltage. The two columns show those cases. Ask which current is being plotted. In the charge-balance equation, applied current enters with a plus sign and outward-positive ionic current with a minus sign. Those signs encode the physical directions chosen in the diagrams."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Charge carriers and current direction",
+    "start_seconds": 174,
+    "duration_seconds": 21.59,
+    "narrated": true,
+    "paragraphs": [
+      "The upper table follows cations: outward flux is outward positive current, while inward flux is inward negative current. The lower table follows anions, for which the electrical current direction is opposite the material flux. Thus chloride entering a cell carries an outward-positive conventional current. The arrows define the positive current directions."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "The goal is a voltage ODE",
+    "start_seconds": 197,
+    "duration_seconds": 26.1,
+    "narrated": true,
+    "paragraphs": [
+      "We want a rule for how V changes with time. To obtain it, specify the model's boundary and the processes that move or store charge. A single-compartment model assumes one membrane voltage represents the cell, omitting spatial differences along dendrites and axons. Our first model also assumes constant passive conductances and fixed reversal potentials. These assumptions will produce a tractable equation whose predictions we can understand completely."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Current balance",
+    "start_seconds": 224,
+    "duration_seconds": 29.74,
+    "narrated": true,
+    "paragraphs": [
+      "Charge conservation gives applied current equal to ionic, or resistive, current plus capacitive current. The capacitive contribution represents a change in charge separation across the membrane. The resistive contribution represents charge carried across through channels. Once we specify a relation between ionic current and voltage, and between stored charge and voltage, the conservation statement becomes a differential equation. The rest of the derivation is choosing and combining those constitutive relations."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "An equivalent circuit",
+    "start_seconds": 255,
+    "duration_seconds": 27.22,
+    "narrated": true,
+    "paragraphs": [
+      "The circuit has a capacitor in parallel with a resistor and battery in series. The capacitor represents the membrane's charge-storage property. The resistor represents an available ionic pathway, and the battery represents the reversal potential associated with the ionic gradient. In the absence of applied current, the steady voltage equals the battery's reversal potential in this single-current model. An equivalent circuit is a compact mathematical representation of electrical behavior."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Adding an electrode",
+    "start_seconds": 283,
+    "duration_seconds": 35.66,
+    "narrated": true,
+    "paragraphs": [
+      "The current source represents an electrode imposing applied current. It is drawn in parallel with the membrane pathways, with positive current directed into the cell. The diagram labels the intracellular and extracellular electrical nodes; the original slide's lower label should be read as intracellular potential. A resistor and its reversal-potential battery form the ionic branch, and the capacitor forms the storage branch. Because these branches connect the same two electrical nodes, they share the same total membrane voltage. Their currents must satisfy the balance imposed by charge conservation."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "The battery's relation",
+    "start_seconds": 320,
+    "duration_seconds": 31.38,
+    "narrated": true,
+    "paragraphs": [
+      "The battery sets a potential difference. With the sign convention in this drawing, E K equals the intracellular potential minus the potential at the intermediate node between battery and resistor. For a negative potassium reversal potential, that difference is negative. Circuit symbols can be visually confusing, so rely on the explicit equation and labeled nodes. The battery captures the electromotive effect of a maintained ionic gradient. The current in the branch still depends on the resistor and on how membrane voltage differs from the reversal potential."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "The resistor's relation",
+    "start_seconds": 352,
+    "duration_seconds": 27.38,
+    "narrated": true,
+    "paragraphs": [
+      "Ohm's law relates the voltage across the resistor to the current through it: voltage equals current times resistance. Equivalently, current equals conductance times voltage, where conductance is one over resistance. Here the resistor's voltage is the intermediate-node potential minus the extracellular potential. Keeping the node potentials explicit prevents us from mistakenly writing ionic current as g times V when the correct driving force must include a reversal potential."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Read the axes before the slope",
+    "start_seconds": 380,
+    "duration_seconds": 35.18,
+    "narrated": true,
+    "paragraphs": [
+      "With voltage on the vertical axis and current on the horizontal axis, the slope is resistance. Exchange the axes and plot current versus voltage, and the slope is conductance. These quantities are reciprocals, but the units must be handled consistently. Millivolts divided by nanoamps give megaohms, while nanoamps divided by millivolts give microsiemens. A steeper voltage-versus-current line means a larger resistance. A steeper current-versus-voltage line means a larger conductance. Always identify the axes before interpreting a steep or shallow physiological plot."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Resistor and battery together",
+    "start_seconds": 417,
+    "duration_seconds": 32.18,
+    "narrated": true,
+    "paragraphs": [
+      "Add the potential differences across the series elements. Membrane voltage is the battery potential E K plus the resistor voltage. Therefore the resistor voltage is V minus E K. Multiply by g K to obtain the ionic current: I K equals g K times V minus E K. The term V minus E K is the electrical driving force. Current is zero when V equals E K, positive when V is above E K, and negative when V is below E K. The formula combines an available pathway with the electrochemical condition driving flow through it."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "The passive current-voltage line",
+    "start_seconds": 450,
+    "duration_seconds": 25.46,
+    "narrated": true,
+    "paragraphs": [
+      "The current-voltage relation is a straight line with slope g K. Its horizontal-axis intercept is E K, where the current reverses. For voltages above E K the potassium current is outward positive; below E K it is inward negative. The vertical-axis intercept is minus g K times E K, which is positive when E K is negative. A constant positive slope is the defining feature of this Ohmic model."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "The capacitor's relation",
+    "start_seconds": 476,
+    "duration_seconds": 35.62,
+    "narrated": true,
+    "paragraphs": [
+      "For a constant capacitance, the separated charge Q is C times V, using a consistent signed convention. Differentiating gives capacitive current equal to C times d V by d t. Capacitance has units of charge per voltage, or farads. It describes how much charge must be separated to produce a given voltage difference. A larger capacitance requires more charge to achieve the same voltage change. Consequently, for a given net charging current, a larger capacitance produces a smaller voltage derivative. Stored charge causes voltage to respond gradually in the circuit."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Combining the relations",
+    "start_seconds": 513,
+    "duration_seconds": 33.62,
+    "narrated": true,
+    "paragraphs": [
+      "Start with applied current equal to ionic current plus capacitive current. Substitute g K times V minus E K for ionic current and C times d V by d t for capacitive current. Rearranging gives C times d V by d t equals I applied minus g K times V minus E K. This is our passive membrane equation. If inward applied current exceeds the outward ionic current, voltage rises. If outward ionic current exceeds the applied current, voltage falls. At steady state, applied current equals the potassium current."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "Identifying the relaxation time",
+    "start_seconds": 548,
+    "duration_seconds": 28.14,
+    "narrated": true,
+    "paragraphs": [
+      "Divide the equation by C and expand the ionic term. The result is I applied plus g K E K, all divided by C, minus g K over C times V. This has the same linear mathematical form as the first compartment model. The coefficient of V is inverse time. Thus the membrane time constant is C divided by g K, assuming both parameters are positive and constant. Since resistance is one over conductance, the same time constant can be written R C."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "The voltage phase diagram",
+    "start_seconds": 577,
+    "duration_seconds": 31.02,
+    "narrated": true,
+    "paragraphs": [
+      "Plot d V by d t against V. The graph is a line with slope minus g K over C. Where it crosses zero is the steady voltage. To the left of that crossing, the derivative is positive, so voltage moves rightward toward it. To the right, the derivative is negative, so voltage moves leftward toward it. The arrows point inward from both sides, establishing stability. The horizontal axis is voltage and the vertical axis is its rate of change. Its negative slope tells us how deviations from the steady voltage are corrected."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Solving for the steady voltage",
+    "start_seconds": 609,
+    "duration_seconds": 26.5,
+    "narrated": true,
+    "paragraphs": [
+      "Set the derivative to zero. Applied current must equal g K times V steady minus E K. Divide by the conductance and rearrange: V steady equals E K plus I applied divided by g K. With no applied current, the steady voltage is E K. Positive applied current moves it above E K, and negative applied current moves it below E K. This result assumes a constant passive conductance and fixed reversal potential."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Changing applied current",
+    "start_seconds": 636,
+    "duration_seconds": 24.74,
+    "narrated": true,
+    "paragraphs": [
+      "Increasing applied current shifts the rate-versus-voltage line upward without changing its slope. The zero crossing moves to a more depolarized voltage. Decreasing applied current shifts it downward and moves the zero crossing to a more hyperpolarized voltage. The membrane time constant remains C over g K as applied current changes. The steady value and the speed of approach are therefore controlled by related but distinct parameter combinations."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "The complete voltage time course",
+    "start_seconds": 662,
+    "duration_seconds": 35.3,
+    "narrated": true,
+    "paragraphs": [
+      "For a constant applied current, the voltage is the steady value plus the initial deviation times exponential minus t over tau. Substituting tau equals C over g K and V steady equals E K plus I applied over g K verifies the differential equation. At time zero the expression returns V zero. At long times it approaches V steady. If the initial voltage is below that steady value, voltage rises; if it is above, voltage falls. The signed deviation decays in both cases. After each time constant, its magnitude is reduced by a factor of e."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Responding to current steps",
+    "start_seconds": 698,
+    "duration_seconds": 29.34,
+    "narrated": true,
+    "paragraphs": [
+      "The current steps last fifty milliseconds. During each constant-current segment, voltage relaxes toward the corresponding steady value. When current returns to zero, it relaxes toward the original resting value. The displayed positive step is five nanoamps and the steady voltage shift is about fifteen millivolts, from minus sixty-five toward minus fifty. Using those displayed values gives an input resistance near three megaohms. The exact estimate depends on reaching the plateau."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Comparing input resistance",
+    "start_seconds": 729,
+    "duration_seconds": 17.99,
+    "narrated": true,
+    "paragraphs": [
+      "The two cells receive comparable families of current steps, but their voltage responses have different amplitudes. Pause and decide which cell has the greater input resistance. Use the steady voltage deflection divided by the current change. Larger voltage deflection for the same current implies larger resistance."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Resistance and conductance are reciprocals",
+    "start_seconds": 748,
+    "duration_seconds": 14.19,
+    "narrated": true,
+    "paragraphs": [
+      "The upper cell has the larger voltage responses and therefore the greater input resistance. Its effective input conductance is smaller. The lower cell shows smaller responses to comparable currents, indicating a smaller resistance and larger conductance."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Cortical cell comparisons",
+    "start_seconds": 763,
+    "duration_seconds": 20.11,
+    "narrated": true,
+    "paragraphs": [
+      "These panels compare pyramidal neurons from primary visual cortex and prefrontal cortex. The original question conceals the small passive-response panels, encouraging us to consider what information would be needed to compare input resistance. Compare matched small current steps and their subthreshold voltage deflections."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "Revealing the passive responses",
+    "start_seconds": 784,
+    "duration_seconds": 17.03,
+    "narrated": true,
+    "paragraphs": [
+      "The revealed panels identify larger passive voltage deflections in the visual-cortex example and smaller ones in the prefrontal example, consistent with greater input resistance in the former under the illustrated conditions. The firing curves and reconstructions provide additional context."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Geniculate X and Y cells",
+    "start_seconds": 802,
+    "duration_seconds": 26.1,
+    "narrated": true,
+    "paragraphs": [
+      "The study of cat lateral geniculate neurons provides another comparison between physiological properties and morphology. The slide shows X- and Y-cell reconstructions and a visual response whose timing depends on the stimulus. The anatomical and response examples establish that these are experimentally distinguished populations. The following figures let us ask whether their input resistances and membrane time constants differ in the same way."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Locating the lateral geniculate nucleus",
+    "start_seconds": 829,
+    "duration_seconds": 18.35,
+    "narrated": true,
+    "paragraphs": [
+      "The schematic places the lateral geniculate nucleus between retinal pathways and visual cortex, with the visual structures highlighted. This situates the cellular comparison within a sensory circuit. An input-resistance measurement in a geniculate neuron concerns its electrical response to current at the recording site."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "A distribution of input resistances",
+    "start_seconds": 848,
+    "duration_seconds": 20.75,
+    "narrated": true,
+    "paragraphs": [
+      "The histograms compare cell counts across input-resistance ranges. In this sample, Y cells tend to have lower resistance than X cells. Since conductance is reciprocal resistance, the Y-cell group tends toward greater input conductance. The next traces connect that population comparison to the size of current-evoked voltage responses."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Predicting the comparison from traces",
+    "start_seconds": 870,
+    "duration_seconds": 27.42,
+    "narrated": true,
+    "paragraphs": [
+      "Again compare matched current-step families and the resulting voltage deflections. The upper traces have larger steady changes, suggesting higher input resistance, while the lower traces suggest lower resistance. Predict how the same data would appear if current rather than voltage were placed on the vertical axis. The larger-resistance cell would have a shallower current-versus-voltage relation because its conductance is smaller. This exercise connects two representations of the same measurement."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Assigning the X and Y examples",
+    "start_seconds": 898,
+    "duration_seconds": 18.59,
+    "narrated": true,
+    "paragraphs": [
+      "The labels now identify the larger-response example as an X cell and the smaller-response example as a Y cell. This agrees with the resistance distributions. We can now state the relationship consistently: higher input resistance means lower input conductance, while lower resistance means higher conductance."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "The same relation with exchanged axes",
+    "start_seconds": 918,
+    "duration_seconds": 16.31,
+    "narrated": true,
+    "paragraphs": [
+      "The left panel plots voltage change against applied current; its slope is resistance. The right presents the relation with current against voltage; its slope is conductance. In the voltage-versus-current view, X cells have the steeper relation. In the current-versus-voltage view, they have the shallower relation."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Comparing the time constants",
+    "start_seconds": 935,
+    "duration_seconds": 27.3,
+    "narrated": true,
+    "paragraphs": [
+      "Despite different voltage amplitudes, the responses can have similar exponential approach times. The annotations indicate time constants near ten milliseconds in both examples. To compare tau, measure the fractional completion of each response or use the initial tangent relative to its own total amplitude. In the simple model, tau equals C divided by g. Similar tau with different conductance corresponds to a compensating difference in capacitance."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "Time-constant distributions",
+    "start_seconds": 964,
+    "duration_seconds": 26.58,
+    "narrated": true,
+    "paragraphs": [
+      "The histograms show broadly similar membrane time constants for X and Y cells, with values clustered around roughly ten milliseconds in this sample. Compare that with the clear displacement of their input-resistance distributions. The two measurements constrain different parameter combinations: resistance is inverse conductance, while tau is capacitance divided by conductance. Combining them lets us estimate capacitance as tau divided by resistance."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "Cell size and scaling",
+    "start_seconds": 991,
+    "duration_seconds": 24.94,
+    "narrated": true,
+    "paragraphs": [
+      "A simple size argument explains how greater conductance can coexist with a similar time constant. If membrane area increases while capacitance density and conductance density remain fixed, total C and total g both increase in proportion to area. Their ratio stays constant, so tau is unchanged, while total resistance, one over g, decreases. The slide relates this to larger membrane area in Y cells."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "The physical dimensions",
+    "start_seconds": 1017,
+    "duration_seconds": 30.98,
+    "narrated": true,
+    "paragraphs": [
+      "Current is charge per time, capacitance is charge per voltage, resistance is voltage per current, and conductance is current per voltage. Their SI units are ampere, farad, ohm, and siemens, respectively. These definitions let us audit each term in a membrane equation. For example, capacitance times voltage derivative is charge per voltage times voltage per time, giving current. Conductance times a voltage difference also gives current. Writing a model with inconsistent dimensions is a physical error."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "Conductance units",
+    "start_seconds": 1049,
+    "duration_seconds": 23.7,
+    "narrated": true,
+    "paragraphs": [
+      "Conductance is reciprocal resistance, so one siemens is one over an ohm. The unit of conductance is the siemens. In cellular recordings we often use microsiemens or nanosiemens rather than siemens. A megaohm corresponds to one microsiemens when inverted. Always invert the scale as well as the number. For example, two megaohms corresponds to zero-point-five microsiemens."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "Combining passive currents",
+    "start_seconds": 1074,
+    "duration_seconds": 35.33,
+    "narrated": true,
+    "paragraphs": [
+      "Add the potassium current g K times V minus E K and the sodium current g N a times V minus E N a. Collecting terms gives total current equal to the sum of conductances times V, minus the conductance-weighted sum of reversal potentials. Define g leak as g K plus g N a, and E leak as that weighted sum divided by g leak. The total is then g leak times V minus E leak. Both component currents are added using the same outward-positive convention. The effective reversal lies between the two component reversals when both conductances are positive."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "Auditing the equation's units",
+    "start_seconds": 1110,
+    "duration_seconds": 25.34,
+    "narrated": true,
+    "paragraphs": [
+      "Each term in C times d V by d t equals I applied minus g K times V minus E K must have units of current. On the left, charge per voltage multiplied by voltage per time becomes charge per time. On the right, the driving force is a voltage difference, so multiplying it by conductance also gives current. Subtracting V and E K requires that both use the same voltage convention and units."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "Whole-cell and per-area formulations",
+    "start_seconds": 1137,
+    "duration_seconds": 36.74,
+    "narrated": true,
+    "paragraphs": [
+      "The upper unit combination uses total capacitance, total conductance, and total current: nanofarads times millivolts per millisecond give nanoamps, as do microsiemens times millivolts. Dividing the entire equation by membrane area gives a density formulation using microfarads per square centimeter, millisiemens per square centimeter, and microamps per square centimeter. Use current density with capacitance and conductance per unit area. When the same area divides both capacitance and conductance, the ratio defining tau is unchanged. This is the electrical version of the extensive-intensive distinction introduced earlier."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "A representative parameter set",
+    "start_seconds": 1174,
+    "duration_seconds": 37.66,
+    "narrated": true,
+    "paragraphs": [
+      "With a capacitance density of one microfarad per square centimeter and conductance density of zero-point-one millisiemens per square centimeter, their ratio is ten milliseconds. For this illustrative potassium-only model, E K is minus ninety millivolts. Applied current density shifts the steady voltage by current density divided by conductance density, while the time constant stays fixed. We now have a complete chain from charge conservation to a circuit, a differential equation, a phase diagram, and measurable response properties. The next lecture examines currents whose voltage dependence departs from a straight Ohmic line."
+    ]
+  }
+]

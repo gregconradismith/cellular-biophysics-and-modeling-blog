@@ -1,0 +1,219 @@
+NSCI/APSC 351 — Lecture 7
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Voltage-gated currents and bistability ===
+
+Lecture 7 asks how voltage-dependent ionic currents can create qualitatively new membrane behavior. We will build current-voltage curves from conductance and driving force, distinguish regenerative from restorative current responses, and explain how two stable membrane voltages can coexist in a simple model. Experimental examples include thalamic neurons, motoneurons, and cortical and striatal recordings. 
+
+=== PAGE 02 | Conductance times driving force ===
+
+A useful model of a voltage-dependent current is g of V times V minus E. The conductance can change sharply over a voltage range, while the driving force changes linearly with voltage and reverses at E. The same activation pattern can produce very different currents depending on where E lies relative to the activation range. In particular, opening a channel during depolarization can produce either a larger inward current or a larger outward current.
+
+=== PAGE 03 | Two directions of voltage dependence ===
+
+The upper sigmoid increases with voltage, representing a conductance activated by depolarization. The lower sigmoid decreases with voltage, representing channels or permeation pathways made more available by hyperpolarization. The maximum conductance sets the vertical scale. The midpoint voltage sets where the conductance is half its maximum, and the voltage-scale parameter controls the steepness of the transition. These curves describe steady voltage dependence in the approximation being used.
+
+=== PAGE 04 | Building a calcium current ===
+
+Multiply the depolarization-activated calcium conductance by V minus E calcium. Well below activation, conductance and current are small. As voltage rises through the activation range while remaining below calcium reversal, more channels are available and the current becomes increasingly inward. At sufficiently positive voltages, activation is nearly saturated and the driving force brings current back toward zero at E calcium. The correct reversal in the calcium driving force is E calcium. The inward-current minimum follows from the interaction of activation and driving force.
+
+=== PAGE 05 | Building a voltage-gated potassium current ===
+
+For a depolarization-activated potassium conductance, the reversal potential lies below the activation range in this example. By the time conductance becomes appreciable, V minus E potassium is positive. Increasing activation then increases outward current, opposing further depolarization. The curve is outward rectifying, but its mechanism differs from the fixed-permeability GHK potassium example shown for comparison. One arises from voltage-dependent channel availability; the other from the electrodiffusion law under a concentration asymmetry.
+
+=== PAGE 06 | Depolarization-dependent block ===
+
+Suppose instead that depolarization blocks a potassium pathway. The effective conductance is large at negative voltages and becomes small as voltage increases. The curve can be modeled with a decreasing sigmoid, while the annotations distinguish blocked from unblocked states. For an inward rectifier, voltage-dependent pore block can be the relevant mechanism. 
+
+=== PAGE 07 | Building the inward-rectifier current ===
+
+Multiply the decreasing potassium conductance by V minus E potassium. Below E potassium, the driving force is negative and the available conductance supports inward current. Above E potassium, the current is initially outward, but it can decline as depolarization reduces conductance. That declining outward branch has negative differential slope and can contribute to regenerative behavior in the appropriate voltage interval. The current changes sign at its reversal, and its local response to voltage depends on which branch is being considered.
+
+=== PAGE 08 | A hyperpolarization-activated cation current ===
+
+Keep a conductance that is more available at negative voltages but move the reversal potential toward zero. The available current is then inward over much of the negative physiological voltage range. Hyperpolarization recruits a depolarizing influence, tending to oppose the original perturbation. This is the logic of a restorative sag current in the illustrated approximation.
+
+=== PAGE 09 | Inward and outward describe current sign ===
+
+The highlighted physiological ranges show why familiar currents are often called inward or outward. The calcium and sag currents are inward over the marked ranges, while the voltage-gated potassium current is outward. The inward-rectifier potassium current can carry either sign depending on voltage relative to E potassium. These names are shorthand tied to an operating range. A reversal potential separates inward and outward flow, and moving beyond that range can change the sign. Always return to the actual current-voltage curve when the shorthand is ambiguous.
+
+=== PAGE 10 | Regenerative and restorative describe feedback ===
+
+A current is locally regenerative when its response to a voltage perturbation reinforces that perturbation through current balance. For an instantaneous current, a negative differential slope is the signature: depolarization makes outward-positive current more negative, favoring further depolarization. A positive slope is restorative. Different branches of the same current can have different roles. Negative differential conductance refers to a negatively sloped region of the current-voltage relation. Total membrane stability also depends on the slopes of all other currents, including leak.
+
+=== PAGE 11 | The product-rule explanation ===
+
+Differentiate I equals g of V times V minus E. The differential slope is g of V plus g prime of V times V minus E. The first term is nonnegative for an ordinary conducting pathway. The second can be negative and large enough in magnitude to make the total slope negative. For depolarization-activated inward current, g prime is positive while the driving force is negative, providing regenerative feedback. For a blocked outward current, g prime can be negative while the driving force is positive, producing another negative-slope region. The product rule explains the changing current slope in both examples.
+
+=== PAGE 12 | What bistability means ===
+
+Bistability means that two stable long-term states coexist under the same fixed conditions. Which one is reached depends on initial state or prior stimulation. In a scalar voltage model, two stable equilibria are separated by an unstable equilibrium that forms a threshold between their basins of attraction. A transient current pulse can move voltage across that boundary, after which the cell remains in a different state even when the pulse ends. This is different from a passive membrane merely relaxing toward one equilibrium after every disturbance.
+
+=== PAGE 13 | A thalamic example ===
+
+Our first example is a thalamocortical relay neuron. We will connect a recording with two sustained voltage levels to a model containing an inward window calcium current and an outward leak. 
+
+=== PAGE 14 | Locating the thalamus ===
+
+The thalamus lies between major sensory pathways and cortex and participates in reciprocal circuits. A cellular recording from a thalamic relay neuron can reveal membrane properties that matter for how inputs are transmitted, suppressed, or converted into different firing patterns.
+
+=== PAGE 15 | The somatosensory relay ===
+
+The pathway illustration places the recording in the ventral posteromedial thalamic relay associated with facial somatosensation. Signals pass through a sequence of brainstem and thalamic stations toward cortex, with additional feedback and local interactions omitted from the simplified route. It lets us ask a focused cellular question: under the stated conditions, can a brief current perturbation switch the membrane between persistent voltage levels?
+
+=== PAGE 16 | Two voltages at the same baseline current ===
+
+The voltage trace switches between a level near minus sixty millivolts and a more hyperpolarized level after brief current pulses. When the pulse ends, voltage remains near the newly selected level. Asking for the resting membrane potential therefore requires attention to history and conditions. The recording suggests two persistent states at the same baseline applied current.
+
+=== PAGE 17 | The T-type window current ===
+
+The displayed article discusses a window component of T-type calcium current. A window current can remain available over a voltage range where activation and inactivation overlap, supporting a small sustained inward current. Combined with outward leak, such a current can produce multiple zero-total-current voltages. 
+
+=== PAGE 18 | Calcium and leak currents ===
+
+The upper-right graph plots the absolute magnitude of the inward window current alongside outward leak. Intersections therefore mark equal magnitudes with opposite current signs, so total signed current is zero. A larger leak can leave one intersection, while a smaller leak permits three in the schematic. The lower panel shows the resulting signed net-current relations. The recording is shown with the hyperpolarization-activated current blocked by Z D seven two eight eight, which is an important experimental condition when interpreting the switching mechanism.
+
+=== PAGE 19 | Reflecting the net current ===
+
+Add the signed calcium window current and leak to obtain total ionic current. For voltage dynamics, reflect that curve vertically and divide by capacitance, then add I applied over C. With zero applied current, the three zero crossings can become two stable equilibria separated by an unstable one. Increasing applied current shifts the phase diagram upward, while negative applied current shifts it downward. The geometry predicts which equilibria survive during a pulse and which basin voltage occupies afterward. The shape of the total ionic current determines the equilibria.
+
+=== PAGE 20 | A pulse selects a basin ===
+
+The cartoon follows the system through five epochs: baseline, a depolarizing pulse, baseline again, a hyperpolarizing pulse, and baseline again. The baseline phase line has two attracting equilibria and an intervening repeller. During a strong enough depolarizing pulse, voltage moves into the upper state's basin. When the pulse ends, the original phase line returns but the state is now attracted upward. A sufficiently strong and long hyperpolarizing pulse reverses the switch. Voltage remains continuous across an ideal current step; what changes instantaneously is the vector field governing its derivative.
+
+=== PAGE 21 | A motoneuron example ===
+
+The second example concerns spinal alpha motoneurons and sustained firing associated with plateau potentials. A plateau is a maintained depolarized membrane state that can support continued spikes after a brief stimulus. The following slides connect the persistent depolarized voltage with a bistable current-balance model.
+
+=== PAGE 22 | The spinal motor circuit ===
+
+The schematic places alpha motoneurons at the output of spinal circuitry, connecting central inputs to skeletal muscle. Sensory afferents and interneurons provide some of their inputs, while descending pathways add others. The recording that follows is from the soma.
+
+=== PAGE 23 | Sustained firing after a brief pulse ===
+
+The depolarizing current pulse is short, but the firing continues after it ends. A later hyperpolarizing pulse terminates the sustained activity. Compare the two traces: the upper is voltage, the lower the imposed current. Their different durations are the evidence for persistence beyond the input. The caption attributes the sustained discharge to an underlying plateau potential.
+
+=== PAGE 24 | The same input can follow different histories ===
+
+Before the trigger, the illustrated neuron fires only occasionally; during the sustained episode its rate is much higher, marked around forty spikes per second. After the terminating pulse it again fires rarely. The baseline applied stimulus is the same before and during much of the episode, but the state differs because of history. The broader principle is that a static input-output curve can miss history dependence when a system has more than one stable long-term behavior under the same input conditions.
+
+=== PAGE 25 | Plateau evidence when spikes are suppressed ===
+
+The displayed paper and caption describe sustained shifts in excitability under particular cat preparations. The TTX recording reveals a serotonin-induced plateau that can be initiated and terminated by current pulses. That separation supports the idea that the sustained depolarizing state and the individual spikes are distinct mechanisms. 
+
+=== PAGE 26 | Repeating the switching sequence ===
+
+The repeated trials show depolarizing pulses initiating self-sustained firing and hyperpolarizing pulses ending it. Repetition makes the relationship between intervention and response easier to assess than a single spontaneous transition. The model we build next tests a possible balance between a voltage-dependent inward calcium current and an outward leak. It predicts a stable low voltage, a stable high voltage, and a threshold between their basins.
+
+=== PAGE 27 | Two currents can balance at three voltages ===
+
+The calcium current is inward over a broad voltage range, while leak is an increasing outward-positive line. To find zero total current, look for points where the calcium current equals minus leak. The dashed negative-leak line therefore intersects the calcium curve at the candidate equilibria. There can be three intersections. Equivalently, add the two signed currents and find three crossings of zero. This graphical construction avoids trying to solve a complicated sigmoid equation explicitly.
+
+=== PAGE 28 | Stability and the threshold equilibrium ===
+
+The phase line has arrows toward the low and high equilibria and away from the middle one. Initial voltages below the middle threshold approach the low state; initial voltages above it approach the high state. A trajectory exactly at the unstable equilibrium remains there in the ideal deterministic equation, but a small displacement selects one basin or the other. Their direction is fixed by the sign of the voltage derivative. This is the geometric meaning of the two stable basins shown here.
+
+=== PAGE 29 | Plateau threshold and spike threshold differ ===
+
+The arrows and filled circles describe the reduced model's slow voltage states, while the dashed horizontal level marks an action-potential threshold in the experimental trace. A brief depolarizing pulse can select the upper plateau, and a hyperpolarizing pulse can return the cell to its lower state. The threshold screencast compares a graded peak response with a sharper transition from no spike to a nearly full-sized spike as pulse amplitude changes. In the sharper case, latency can change substantially even while peak height changes little.
+
+=== PAGE 30 | A cortical and striatal example ===
+
+Our third example concerns up and down activity in cortex and striatum. These recordings bring network input into the picture more strongly. A neuron can alternate between voltage levels because of changing synaptic drive, intrinsic nonlinearities, or both. We will examine a minimal inward-rectifier-plus-leak model and ask what features it explains.
+
+=== PAGE 31 | Cortex and striatum in context ===
+
+The brain schematic locates neocortex and corpus striatum. Cortical projections provide major input to striatal neurons, whose activity influences larger basal ganglia circuits.
+
+=== PAGE 32 | Striatum and motor pathways ===
+
+The highlighted route connects cortical activity to striatal and downstream motor-related circuitry. Our cellular question remains how striatal membrane properties shape the response to a given synaptic input within this broader circuit.
+
+=== PAGE 33 | A recurrent basal ganglia loop ===
+
+The drawing traces a loop from cortex to striatum, to thalamus, and back to cortex. A feedback loop can influence the timing and pattern of inputs received by its cells, while each cell's voltage dependence influences how those inputs are transformed.
+
+=== PAGE 34 | Cortical and striatal recordings ===
+
+The next examples compare cortical and striatal voltage recordings. Their relative timing and distributions describe an activity pattern involving connected systems. Look first at the voltage levels, fluctuations, and spikes.
+
+=== PAGE 35 | Two-state activity ===
+
+The traces spend appreciable time near a more hyperpolarized down level and a more depolarized up level. Their histograms have two prominent regions, and spikes occur more readily during some up episodes. This is evidence for two-state activity under the recording conditions.
+
+=== PAGE 36 | An inward rectifier plus leak ===
+
+The black inward-rectifier current has a peak in its outward branch and then declines toward small values as depolarization limits conductance. Adding the gray leak line can produce the blue total-current curve with three zero crossings. In this model the low stable state is on the high-conductance branch, where the inward rectifier is available. The upper stable state lies closer to the leak reversal, where that conductance is reduced. The middle crossing has negative differential total-current slope and is unstable in the scalar current-balance model. This arrangement differs quantitatively from calcium-plus-leak bistability.
+
+=== PAGE 37 | Comparing responses in up and down states ===
+
+The current-pulse responses differ depending on which state the cell starts in and which direction the pulse moves voltage. To infer input resistance, compare the voltage response to a known small current perturbation within the same local regime. For the same small applied current, a larger voltage deflection corresponds to higher input resistance. The arrows emphasize the different amplitudes of hyperpolarizing responses from the two levels.
+
+=== PAGE 38 | Rectification within a state ===
+
+Starting in the down state, the illustrated response to hyperpolarizing input is smaller than the response to a sufficiently depolarizing input. This is consistent with inward rectification: the hyperpolarized side has greater effective conductance, while depolarization can reduce that conductance and permit a larger voltage shift.
+
+=== PAGE 39 | Model conductance and synaptic fluctuations ===
+
+The inward-rectifier-plus-leak model predicts relatively low resistance in its down state and higher resistance in its up state. For comparable small imposed current fluctuations, the higher-resistance state produces larger voltage fluctuations.
+
+=== PAGE 40 | Reading gain from the phase diagram ===
+
+On a stable branch, a small change in applied current shifts the equilibrium voltage by approximately that current change divided by the differential ionic-current slope. The corresponding phase-diagram slope is negative and proportional to minus that conductance. In the inward-rectifier model, the upper branch is shallower in magnitude and thus more sensitive to small current changes. The lower branch is steeper and less sensitive.
+
+=== PAGE 41 | Responses in the up state ===
+
+The same vertical shift of the phase diagram creates a small horizontal displacement of the low equilibrium and a larger displacement of the high equilibrium. That geometry predicts larger voltage responses in the up state for equal small current perturbations in this model. The trace sketch illustrates the idea.
+
+=== PAGE 42 | Silent separator ===
+
+=== PAGE 43 | Similar bistability, different electrical signatures ===
+
+Both current combinations can produce an N-shaped total current-voltage relation and two stable voltages separated by an unstable one. Their operating voltages and branch slopes differ. In calcium-plus-leak bistability, the depolarized state has substantial available calcium conductance. In inward-rectifier-plus-leak bistability, the depolarized state can have less available inward-rectifier conductance. The two models have different responses to small inputs. Quantitative slope measurements provide additional information that a simple count of steady states would miss.
+
+=== PAGE 44 | Calcium-plus-leak sensitivity ===
+
+For the calcium-plus-leak model shown here, the lower stable branch has smaller differential conductance than the upper stable branch. Comparable small current fluctuations therefore cause larger voltage shifts in the down state than in the up state. The accompanying traces are illustrative of that prediction. The relevant conductance is the local slope of the total current-voltage curve.
+
+=== PAGE 45 | Inward-rectifier sensitivity ===
+
+The inward-rectifier-plus-leak model reverses that branch comparison. The low state has a stronger inward-rectifier contribution and a larger differential conductance, while the high state is dominated more by leak. The same small change in applied current then produces a larger voltage shift near the upper state.
+
+=== PAGE 46 | Silent separator ===
+
+=== PAGE 47 | Constructing the calcium-plus-leak model ===
+
+Return to the calcium and leak currents. Their signed sum is zero at three candidate steady voltages. V theta marks the calcium activation midpoint, and V threshold marks the unstable equilibrium between basins. The arrows indicate equal and opposite current contributions at equilibrium. A low state near the leak reversal can coexist with a high state below the calcium reversal when the current strengths and activation range allow it.
+
+=== PAGE 48 | The three-equilibrium phase diagram ===
+
+Reflect the total current-voltage curve and divide by capacitance. The low and high zero crossings have negative phase-diagram slopes and attract nearby solutions. The middle crossing has positive slope and repels them. At exactly the unstable equilibrium, the deterministic model remains there, but any small perturbation grows toward one of the stable states. This gives a sharp basin boundary for the autonomous scalar model.
+
+=== PAGE 49 | Local relaxation times ===
+
+The time courses approach the high state faster than the low state in this example. Near a stable equilibrium, linearize the voltage equation. If the total ionic-current slope there is g differential, the perturbation obeys approximately d delta V by d t equals minus g differential over C times delta V. The local time constant is C over g differential. Initial values close to the unstable threshold can also linger because the voltage derivative is initially small.
+
+=== PAGE 50 | Strong and weak pulses ===
+
+The blue and gray traces receive pulses with the same timing but different amplitudes. The stronger depolarizing pulse switches the blue trajectory into the high state's basin; the weaker one does not, and its trajectory returns low. A later strong hyperpolarizing pulse brings the blue trajectory back. The example illustrates basin selection and history dependence. Pulse duration matters as well as amplitude because a finite pulse must move the state far enough before the original vector field returns.
+
+=== PAGE 51 | Applied current can remove equilibria ===
+
+Shifting the phase diagram upward or downward can cause a stable and unstable equilibrium to approach, merge, and disappear. Beyond that critical applied current, only one attractor remains in the illustrated range. This is a fold bifurcation. Compare the evolving voltage with the basin boundary after the pulse ends.
+
+=== PAGE 52 | The bifurcation diagram ===
+
+The horizontal axis is applied current density and the vertical axis is steady voltage. Solid branches are stable and the dashed middle branch is unstable. The diagram shows two stable states at zero applied current, so the interval of bistability must include zero. The right fold lies at positive current, about plus one microampere per square centimeter. The left fold is near minus six-point-four. The branch slope describes voltage sensitivity to applied current density, with units of resistance times area, and differs from an ordinary current-voltage slope.
+
+=== PAGE 53 | Connecting time courses and the diagram ===
+
+Follow the labeled epochs on both plots. A current step moves horizontally on the bifurcation diagram because the imposed current changes while capacitor voltage stays continuous. During the pulse, voltage evolves vertically at that fixed current. When the current returns to baseline, the point moves horizontally back and then relaxes within the basin selected by its current voltage. This links a phase diagram, a steady-state bifurcation diagram, and a measured time course. The next lecture develops folds, pitchforks, and transcritical bifurcations more systematically.

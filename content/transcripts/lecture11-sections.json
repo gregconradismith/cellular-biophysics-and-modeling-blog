@@ -1,0 +1,325 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Phase-plane analysis of nonlinear systems",
+    "start_seconds": 36,
+    "duration_seconds": 31.26,
+    "narrated": true,
+    "paragraphs": [
+      "Lecture 11 develops phase-plane analysis for two-dimensional nonlinear systems. The curves and arrows on the title slide illustrate the central idea: the equations assign a direction of motion to every state in a plane. Nullclines organize those directions, their intersections identify equilibria, and nearby trajectories reveal how solutions approach or leave those equilibria. We will combine graphical calculations, numerical examples, and a systematic stability test based on the Jacobian matrix."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Nullclines and their intersections",
+    "start_seconds": 68,
+    "duration_seconds": 36.33,
+    "narrated": true,
+    "paragraphs": [
+      "Write the system as d x over d t equals f of x and y, and d y over d t equals g of x and y. The x nullcline is the set of points where f is zero, so x is momentarily stationary. A trajectory crossing that nullcline moves vertically. The y nullcline is the set where g is zero, so a crossing trajectory moves horizontally. The sketch shows horizontal motion across a y nullcline. Where an x nullcline and a y nullcline intersect, both derivatives vanish. That intersection is an equilibrium, also called a steady state or fixed point. These constraints make nullclines useful guides when sketching trajectories."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "A numerical example",
+    "start_seconds": 105,
+    "duration_seconds": 32.7,
+    "narrated": true,
+    "paragraphs": [
+      "Our first example has d x over d t equals minus y, and d y over d t equals x squared minus y plus u. The parameter u shifts the second equation. The first equation is linear, while the x-squared term makes the coupled system nonlinear. We will use the displayed PPLANE example to see its nullclines, direction field, and trajectories, then derive those features analytically. The horizontal coordinate in the phase plane is x and the vertical coordinate is y; time parameterizes a trajectory through that plane."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Entering the equations and parameter",
+    "start_seconds": 139,
+    "duration_seconds": 32.86,
+    "narrated": true,
+    "paragraphs": [
+      "The input window contains the two right-hand-side functions, minus y and x squared minus y plus u. The parameter field sets u to minus two, and the display bounds choose the portion of the phase plane to view. These are separate choices: the equations and parameter determine the dynamics, while the bounds determine what is visible. When checking a numerical phase portrait, first compare the entered equations and parameter with the mathematical system you intended to study. Here the next graph corresponds to this particular choice, u equals minus two."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Nullclines and direction field",
+    "start_seconds": 173,
+    "duration_seconds": 35.57,
+    "narrated": true,
+    "paragraphs": [
+      "The red horizontal line is the x nullcline: zero equals minus y gives y equals zero. The yellow parabola is the y nullcline: zero equals x squared minus y plus u gives y equals x squared plus u. With u equal to minus two, the parabola intersects the horizontal axis at plus and minus the square root of two. Those are the two equilibria. The green arrows show the direction field. On the red line, arrows are vertical because x is stationary. On the yellow curve, arrows are horizontal because y is stationary. Elsewhere, both components combine to set the direction of motion."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Adding trajectories",
+    "start_seconds": 209,
+    "duration_seconds": 30.34,
+    "narrated": true,
+    "paragraphs": [
+      "The blue curves are numerical solutions from different initial conditions. Each follows the local direction field. On the right, nearby trajectories spiral toward the equilibrium, suggesting a stable spiral. On the left, some directions lead toward the equilibrium while others lead away, giving the characteristic pattern of a saddle. Trajectories passing near the saddle can leave in very different directions. The portrait already gives a qualitative classification; our analytical calculations will explain how the equations produce it."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Stable and unstable saddle manifolds",
+    "start_seconds": 241,
+    "duration_seconds": 31.18,
+    "narrated": true,
+    "paragraphs": [
+      "The specially drawn curves through the saddle are its stable and unstable manifolds. Along the stable manifold, forward-time motion approaches the saddle. Along the unstable manifold, forward-time motion leaves it. In this example, one departing branch winds toward the stable spiral, while another moves away through a different part of the plane. These curves organize the surrounding trajectories. Trace the arrow direction when deciding whether a branch is stable or unstable: the distinction is approach versus departure as time increases."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Deriving the equilibria analytically",
+    "start_seconds": 273,
+    "duration_seconds": 37.21,
+    "narrated": true,
+    "paragraphs": [
+      "Now derive the same geometry by hand. Setting d x over d t to zero gives y equals zero. Setting d y over d t to zero gives y equals x squared plus u. At an equilibrium, both equations hold, so zero equals x squared plus u, or x squared equals minus u. For negative u, there are two equilibria, x equals plus or minus the square root of minus u, with y equal to zero. At u equal to zero, the two intersections meet at the origin. For positive u, there are no intersections. With u equal to minus two, the two points are plus and minus the square root of two on the horizontal axis."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Signs of the flow",
+    "start_seconds": 311,
+    "duration_seconds": 36.02,
+    "narrated": true,
+    "paragraphs": [
+      "The hand-drawn portrait uses u equal to minus two. Above the horizontal x nullcline, y is positive, so d x over d t equals minus y is negative and motion has a leftward component. Below it, x increases and motion has a rightward component. Below the parabola, x squared minus y minus two is positive, so y increases. Above the parabola, y decreases. Combining a horizontal sign with a vertical sign gives the direction in each region. The two marked intersections are the equilibria. This is the same information displayed by the numerical direction field."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Extending the one-dimensional stability test",
+    "start_seconds": 348,
+    "duration_seconds": 32.14,
+    "narrated": true,
+    "paragraphs": [
+      "For a scalar equation, the derivative of the right-hand side at a steady state determines the nearby tendency to approach or depart. With two variables, four partial derivatives enter the local dynamics. We collect them in the Jacobian matrix and evaluate that matrix at each equilibrium. Its eigenvalues determine the behavior of the associated linear system. For a two-by-two matrix, the trace and determinant organize the main cases. We can therefore classify the nearby flow by placing those two numbers in the trace-determinant plane."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Constructing the Jacobian",
+    "start_seconds": 381,
+    "duration_seconds": 34.74,
+    "narrated": true,
+    "paragraphs": [
+      "The first row contains the partial derivatives of f with respect to x and y. The second row contains the partial derivatives of g with respect to x and y. Before evaluation, these entries can depend on the position in the phase plane. Substituting the equilibrium coordinates gives a constant matrix. We label its entries a, b, c, and d. Different equilibria of the same nonlinear system can give different constant matrices and therefore different local behavior. Calculating the Jacobian is the step that connects the original nonlinear equations to their local linear approximation."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "The associated linear system",
+    "start_seconds": 417,
+    "duration_seconds": 33.54,
+    "narrated": true,
+    "paragraphs": [
+      "In coordinates measured relative to the equilibrium, the local linear system is d x over d t equals a x plus b y, and d y over d t equals c x plus d y. The matrix form on the left is a compact way to write those two equations. Its trace, beta, is a plus d. Its determinant, gamma, is a d minus b c. These two combinations distinguish nodes, spirals, and saddles in the classification shown below. We will use the signs of the trace and determinant first, then connect them to the eigenvalue formula."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Stability of the first two equilibria",
+    "start_seconds": 451,
+    "duration_seconds": 37.25,
+    "narrated": true,
+    "paragraphs": [
+      "For our example, the Jacobian has first row zero, minus one, and second row two x, minus one. At the positive-square-root-of-two equilibrium, the trace is minus one and the determinant is two times the square root of two. Negative trace and positive determinant give an attracting equilibrium, consistent with the stable spiral in the numerical portrait. At the negative-square-root-of-two equilibrium, the trace remains minus one but the determinant becomes negative two times the square root of two. A negative determinant identifies a saddle. Thus the two intersections of the same nullclines have different stability and different surrounding flow."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "Eigenvalues and exponential solutions",
+    "start_seconds": 490,
+    "duration_seconds": 43.05,
+    "narrated": true,
+    "paragraphs": [
+      "To understand the classification, seek a linear-system solution consisting of a constant vector multiplied by e to the lambda t. Differentiating brings down lambda. Substituting into the differential equation gives A times the vector equals lambda times the vector. The nonzero vector is an eigenvector and lambda is its eigenvalue. The characteristic equation is lambda squared minus beta lambda plus gamma equals zero. Consequently, lambda equals beta plus or minus the square root of beta squared minus four gamma, all divided by two. The leading term is positive beta, as in the instructor's posted correction and the current slide. The signs and real or complex nature of those roots determine the patterns on the following slides."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Stable and unstable nodes",
+    "start_seconds": 534,
+    "duration_seconds": 30.42,
+    "narrated": true,
+    "paragraphs": [
+      "The left portrait is a stable node, or sink. Both eigenvalues are real and negative, so the exponential components decay and trajectories approach the equilibrium. The right portrait is an unstable node, or source. Both eigenvalues are positive, so trajectories move away. The eigenvectors identify special straight-line directions preserved by the linear flow. Other trajectories combine the two exponential modes. Compare the arrows in the two portraits: both have a node structure, but their forward-time directions are opposite."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Stable and unstable spirals",
+    "start_seconds": 565,
+    "duration_seconds": 36.3,
+    "narrated": true,
+    "paragraphs": [
+      "When the eigenvalues are a complex conjugate pair, the solutions include oscillatory factors. Their common real part determines whether the oscillation grows or decays. In the left portrait, the real part is negative and trajectories spiral inward toward a stable focus. In the right portrait, the real part is positive and trajectories spiral outward from an unstable focus. The imaginary parts determine the oscillatory component. Thus the distinction between inward and outward spiraling follows from the same exponential growth-or-decay idea that classified the real-eigenvalue cases."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "A saddle has opposing eigenvalue signs",
+    "start_seconds": 602,
+    "duration_seconds": 34.7,
+    "narrated": true,
+    "paragraphs": [
+      "A saddle has one positive real eigenvalue and one negative real eigenvalue. Along the eigenvector associated with the negative eigenvalue, trajectories approach the equilibrium. Along the eigenvector associated with the positive eigenvalue, trajectories depart. The slide labels the departing direction v one as the unstable manifold and the approaching direction v two as the stable manifold. The surface illustration provides a geometric picture of these competing tendencies. A saddle is unstable because departures occur in a nearby direction even though trajectories on its stable manifold approach it."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "The collection of linear phase portraits",
+    "start_seconds": 638,
+    "duration_seconds": 35.98,
+    "narrated": true,
+    "paragraphs": [
+      "The upper row collects the real-eigenvalue cases. Two negative eigenvalues give a stable node; two positive eigenvalues give an unstable node; opposite signs give a saddle. In the lower row, a complex conjugate pair with negative real part gives a stable spiral, and positive real part gives an unstable spiral. The middle portrait has purely imaginary eigenvalues and is a center, with closed trajectories around the equilibrium. Compare both the shape of a trajectory and the direction of its arrows. The eigenvalues encode growth or decay as well as oscillation."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "The trace-determinant plane",
+    "start_seconds": 675,
+    "duration_seconds": 37.94,
+    "narrated": true,
+    "paragraphs": [
+      "The horizontal coordinate is beta, the trace, and the vertical coordinate is gamma, the determinant. Below the horizontal axis, gamma is negative and the equilibrium is a saddle. Above the axis, negative beta gives the attracting cases and positive beta the repelling cases. The parabola gamma equals beta squared over four separates real eigenvalues below it from complex eigenvalues above it. On the left, this gives stable nodes below the parabola and stable spirals above it. On the right, the corresponding cases are unstable. The displayed matrix-entry app illustrates how changing the coefficients moves the classification."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Connecting classification to the eigenvalues",
+    "start_seconds": 714,
+    "duration_seconds": 35.66,
+    "narrated": true,
+    "paragraphs": [
+      "The left diagram labels the phase-portrait categories. The right diagram shows the eigenvalues in a complex plane at the corresponding locations. Nodes and saddles have two eigenvalues on the real axis. Spirals have a complex conjugate pair with equal real parts and opposite imaginary parts. Moving from the left side of the trace-determinant plane to the right changes the common real part from negative to positive. On the positive determinant axis with zero trace, the pair is purely imaginary, giving the center of the linear system. This comparison makes the eigenvalue formula into a picture of the local flow."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "A second nonlinear example",
+    "start_seconds": 751,
+    "duration_seconds": 26.26,
+    "narrated": true,
+    "paragraphs": [
+      "The next example has d x over d t equals x minus x y, and d y over d t equals minus y plus x y. Write the first right-hand side as x times one minus y and the second as y times x minus one. Factoring makes the nullclines easy to find. Each derivative vanishes on two straight lines. We will use those lines to identify the equilibria, infer directions in the surrounding regions, and then calculate the Jacobian."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Factored nullclines",
+    "start_seconds": 778,
+    "duration_seconds": 31.1,
+    "narrated": true,
+    "paragraphs": [
+      "For the x nullcline, zero equals x times one minus y. Therefore x equals zero or y equals one. For the y nullcline, zero equals y times x minus one. Therefore y equals zero or x equals one. The blue lines mark the x nullcline and the red lines the y nullcline. The two kinds of nullcline intersect at the origin and at the point one, one. Those are the two steady states. Keep the unions of lines intact when finding intersections: each derivative vanishes on either of its two component lines."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Determining the regional arrows",
+    "start_seconds": 810,
+    "duration_seconds": 35.06,
+    "narrated": true,
+    "paragraphs": [
+      "Use the factored equations to determine signs. In the region with x negative and y positive, x times one minus y is negative when y is below one and positive when y is above one. Meanwhile y times x minus one is negative throughout that region because x minus one is negative. Similar sign checks fill the other regions bounded by the nullclines. At an x-nullcline crossing, use the remaining y derivative to choose up or down. At a y-nullcline crossing, use the x derivative to choose left or right. The hand-drawn arrows summarize these component signs."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Checking the direction field numerically",
+    "start_seconds": 846,
+    "duration_seconds": 33.06,
+    "narrated": true,
+    "paragraphs": [
+      "The numerical direction field confirms the straight nullclines and the regions of differently directed flow. The x nullcline includes the vertical axis and the horizontal line at y equal to one. The y nullcline includes the horizontal axis and the vertical line at x equal to one. Compare arrows immediately across each line: crossing an x nullcline changes the horizontal component's sign, while crossing a y nullcline changes the vertical component's sign. Near the origin, the flow has the approach-and-departure structure of a saddle. Near one, one, the arrows turn around the intersection."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Trajectories in the second example",
+    "start_seconds": 880,
+    "duration_seconds": 26.3,
+    "narrated": true,
+    "paragraphs": [
+      "The blue solution curves show how those local directions fit together into trajectories. In the positive quadrant, the curves form closed orbits around one, one. Near the origin, the horizontal and vertical axes organize the saddle-like flow. A single trajectory must follow both component equations throughout its path. The numerical portrait is therefore a useful check on the signs we assigned by hand and on the equilibrium classification we calculate next."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "Jacobian calculations for the second example",
+    "start_seconds": 907,
+    "duration_seconds": 41.73,
+    "narrated": true,
+    "paragraphs": [
+      "The Jacobian has first row one minus y, minus x, and second row y, x minus one. At the origin, it is diagonal with entries one and minus one. Its trace is zero and determinant minus one, so the origin is a saddle. At one, one, the matrix has rows zero, minus one, and one, zero. Its trace is zero and determinant one. The eigenvalues are plus and minus i, so the linearized system has a center. The closed trajectories in the preceding numerical portrait show the associated circulating pattern around one, one. Evaluate the matrix separately at each equilibrium rather than assigning one classification to the whole nonlinear system."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "A one-equilibrium saddle example",
+    "start_seconds": 950,
+    "duration_seconds": 37.22,
+    "narrated": true,
+    "paragraphs": [
+      "Here d x over d t equals y and d y over d t equals x times one plus y, minus one. The x nullcline is y equals zero. On that line, the second derivative vanishes only when x equals one. There is therefore one equilibrium, one, zero. The Jacobian has rows zero, one, and one plus y, x. At the equilibrium it becomes zero, one, and one, one. Its determinant is minus one, which immediately identifies the equilibrium as a saddle. The trace is one. The opposite signs of the eigenvalues explain why approach and departure directions coexist."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "A parabola and a diagonal nullcline",
+    "start_seconds": 988,
+    "duration_seconds": 32.14,
+    "narrated": true,
+    "paragraphs": [
+      "This example returns to d x over d t equals x squared minus y, with d y over d t equals x minus y. The x nullcline is the red parabola y equals x squared. The y nullcline is the yellow diagonal y equals x. They intersect at zero, zero and one, one. Along the parabola, the horizontal derivative vanishes and arrows are vertical. Along the diagonal, the vertical derivative vanishes and arrows are horizontal. The direction field combines those constraints with the signs in the regions between the curves."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Stable spiral and saddle in the parabola example",
+    "start_seconds": 1022,
+    "duration_seconds": 31.54,
+    "narrated": true,
+    "paragraphs": [
+      "The trajectories spiral toward the origin and move through the saddle structure near one, one. The Jacobian is two x, minus one in its first row and one, minus one in its second row. At the origin, the trace is minus one and determinant one. The discriminant is minus three, giving a stable spiral. At one, one, the trace is one and determinant minus one, giving a saddle. This calculation agrees with the numerical solutions and demonstrates the same analytical procedure on another pair of nullclines."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Returning to the one-equilibrium portrait",
+    "start_seconds": 1054,
+    "duration_seconds": 36.46,
+    "narrated": true,
+    "paragraphs": [
+      "The final labeled portrait returns to the system with d x over d t equals y and d y over d t equals x times one plus y, minus one. Its x nullcline is the horizontal line y equals zero. Its y nullcline satisfies x times one plus y equals one. Their intersection is the saddle at one, zero. The highlighted stable manifold approaches the saddle, while the unstable manifold leaves it. Follow the green direction arrows along each highlighted branch to distinguish approach from departure. These are the same stable and unstable manifold concepts introduced in the first numerical example."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Practicing the complete workflow",
+    "start_seconds": 1092,
+    "duration_seconds": 39.1,
+    "narrated": true,
+    "paragraphs": [
+      "The last input window provides another polynomial system to explore: d x over d t equals minus x cubed plus three x plus y, and d y over d t equals minus x cubed plus two x minus y plus two. Use the same workflow. Set each derivative to zero and plot the nullclines. Find their intersections. Assign signs to the two derivatives in the intervening regions. Calculate the Jacobian, evaluate it at each equilibrium, and use its trace, determinant, and eigenvalues to classify the nearby flow. Then compare representative trajectories with the graphical and analytical predictions."
+    ]
+  }
+]

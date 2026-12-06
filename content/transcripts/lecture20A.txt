@@ -1,0 +1,172 @@
+NSCI/APSC 351 — Lecture 20A
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | What would it mean to understand vision? ===
+Our focus today will be a deeper dive into visual neuroscience, beginning with a review of center-surround receptive fields and orientation selectivity, but culminating in a description of a technique and scientific program referred to as "spatial frequency analysis" of the visual system.  We will end with intriguing points about parallel pathways in the central visual pathway of Primates (an order of mammals that includes monkeys and humans) and Carnivora (an order of mammals that includes cats).  We will conclude with a glimpse of comparative neuroscience of the early visual system.
+
+=== PAGE 02 | A pathway is the beginning of an explanation ===
+We'll start with a familiar story about receptive field properties of retinal ganglion cells.
+
+You already know the main route in this diagram.  The central visual pathway of mammals includes the retina, the lateral geniculate nucleus of the thalamus, and primary visual cortex (also called striate cortex). This is essential anatomical knowledge - anatomy and physiology are always two sides of a coin - but naming the major structures of the central visual pathway is only the beginning of the fascinating discipline of visual neuroscience.
+
+=== PAGE 03 | Center-surround responses in membrane voltage ===
+Let's begin again with a classic measurement from visual neuroscience. These are intracellular recordings from a cat retinal ganglion cell, reproduced from Wiesel's work in 1959.
+Note that the recordings show membrane voltage as well as the times of action potentials.
+
+In A, a small light spot falls on the center. The cell depolarizes and its firing increases. In B, the center is spared while an annulus illuminates the surround. The membrane hyperpolarizes and firing is suppressed during illumination. In C, a larger spot covers both regions. The response is smaller than for the well-placed center spot.  This smaller response occurs because the center and surround act with opposing signs; adding illuminated area has the effect in this case of reducing the response. More light over a larger area need not mean more spikes.
+
+=== PAGE 04 | How retina creates center-surround responses ===
+This figure summarizes the center-surround organization of retinal ganglion cell receptive fields that you know well. These receptive fields arise from interactions among retinal neurons. The center response is carried through the pathway from photoreceptors to bipolar cells to ganglion cells. For an ON-center example, light hyperpolarizes the central photoreceptors and reduces their glutamate release. ON bipolar cells reverse that signal: they depolarize and increase their excitatory drive to the ganglion cell.
+
+The opposing surround depends on lateral connections. Horizontal cells pool signals from many photoreceptors and feed back onto photoreceptor terminals, helping establish an antagonistic surround already at the bipolar-cell stage. Amacrine cells provide additional inhibition within the inner retina, acting on bipolar terminals and ganglion cells. The relative contributions of these circuits vary among ganglion-cell types.
+
+Together, these pathways make the ganglion cell sensitive to differences in illumination between a local region and its surroundings. Broad, uniform illumination recruits opposing signals, whereas a localized spot or an edge can produce a stronger response. The retina therefore begins extracting spatial contrast before its signals ever reach the brain.
+
+=== PAGE 05 | How spike-triggered averaging measures a receptive field ===
+How would you map a receptive field without deciding in advance the illumination pattern that is used as a visual stimulus?
+
+One method is to present a visual stimulus whose bright and dark elements vary randomly, and record the spike times. For each spike, take the piece of stimulus history that came just before it. Align those histories to the spike and average them. This experimental and data analysis approach is referred to as "spike-triggered averaging."
+
+The logic is that stimulus components unrelated to spiking tend to cancel across many samples. A consistent pattern associated with the spikes remains. We are averaging the preceding stimulus, not averaging a picture of the firing rate.
+
+Notice the time dimension in the drawings. The relevant stimulus is a short movie. A bright element at one location might matter at one delay and have a different effect at another delay. The receptive field therefore assigns weights across space and the recent past.
+
+With suitably uncorrelated stimulation and an appropriate response model, this average allows one to estimate a linear filter that corresponds to the recorded neuron's spatiotemporal receptive field.
+
+=== PAGE 06 | Reading a spatiotemporal receptive field ===
+Let's read the plot carefully. Horizontal position is delay relative to a spike. Zero is at the right, and the values to the left describe earlier stimulation. Vertical position is a spatial coordinate through the receptive field.
+
+The colored patches represent the average stimulus contrast preceding spikes. Positive and negative contrast correspond to brighter and darker stimulation relative to the mean.
+
+Near the central spatial location, shortly before the spike, the average is dark blue. That is the feature that supports calling this an OFF-center example: a recent decrement in central illumination is associated with spiking. But note that a hundred milliseconds earlier at that same location, the average has the opposite sign (dark red). The temporal slice underneath makes that reversal easier to see.
+
+So the receptive field is doing more than reporting how much light falls inside a circle. It is sensitive to the recent sequence of illumination. The spatial slice on the right and temporal slice below are two views through the same space-time measurement. A purely spatial center-surround cartoon leaves out that temporal structure.
+
+=== PAGE 07 | Orientation selectivity and a testable construction ===
+In these classic Hubel and Wiesel examples, the response of neurons in primary visual cortex depends strongly on the orientation of a bar. The traces on the left show the difference, and the tuning curve on the right summarizes firing rate as a function of orientation.
+
+Zero on that curve denotes the preferred orientation chosen for this plot. It doesn't mean that every neuron prefers a physically upright bar. In fact, for the examples shown on the left, it is the oblique bar that gives maximal response.
+
+The schematic in the upper left - which I imagine you have seen many times - proposes a way to build an elongated receptive field by combining appropriately arranged inputs in the map from the lateral geniculate nucleus to primary visual cortex (the geniculostriate map). With the appropriate mapping, center-surround signals from the retina, passed along by the LGN to cortex,  could contribute to alternating light-preferring and dark-preferring regions of an oriented cortical filter.
+
+=== PAGE 08 | Linear filters, rectification and phase invariance ===
+The process we have been describing is illustrated in the pathway at the upper left. Retinal ganglion cells and thalamocortical relay neurons of the lateral geniculate nucleus have center-surround receptive fields. Their spatial filters produce signed outputs, but a firing rate cannot be negative. The increasing functions illustrate a nonlinear conversion from filter output to a nonnegative response. This is analogous to the current-frequency relations we have drawn in prior lectures.
+
+The next stage pools appropriately arranged inputs through the map from the lateral geniculate nucleus to primary visual cortex. This can build an elongated, orientation-selective receptive field. The simple-cell model then applies half-wave squaring: positive filter outputs are squared, while negative outputs are set to zero. A bright bar in an excitatory region can drive the cell; shifting the bar into a suppressive region can reduce its firing. That dependence on the bar's placement is spatial phase dependence.
+
+The complex-cell construction at the lower left combines filters with the same preferred orientation but different spatial phases. It squares their outputs and adds them. Pooling across those phase-shifted filters is essential: squaring one filter by itself would not remove phase dependence. With appropriately matched filters, the pooled response can depend much less on phase while retaining orientation selectivity. This is a useful model of complex-cell behavior, not a claim that every cortical neuron implements the idealized construction exactly.
+
+The Cat-cam example at the lower right asks a separate question: can a model predict responses to a natural movie? The images came from a camera carried by a cat. The gray trace shows measured lateral geniculate responses, the dashed red curve a fixed linear model, and the black curve a model with dynamic luminance and contrast gain control. The fixed filter captures much of the timing but misses response amplitudes. Allowing gain and integration time to adapt improves those predictions. So a receptive-field map is a starting point, but nonlinearities and adaptation matter when we move from simple test stimuli to natural vision.
+
+=== PAGE 09 | Defining a sinusoidal grating ===
+Another common stimulus used in visual neuroscience is the sinusoidal grating. This slide shows four different examples that differ in two parameters: spatial frequency and contrast.
+
+One spatial cycle of a grating includes a complete light-and-dark repetition. Spatial frequency counts those cycles per degree of visual angle. Narrower stripes mean higher spatial frequency. Because the unit is angular, the viewing distance matters: the same printed pattern occupies fewer degrees when you move farther away.
+
+Contrast describes the modulation around the mean luminance. Moving from the upper examples to the lower ones reduces that modulation. At zero contrast, the pattern becomes a uniform field at the mean luminance.
+
+There is also spatial phase: where the light and dark parts fall relative to a reference location. Sliding the pattern sideways changes phase without changing its spatial frequency. Orientation gives another independent parameter.
+
+These distinctions will let us ask a precise question: does a neuron respond to stripe spacing, to the placement of the stripes, or to some nonlinear combination of their local signals? "Spatial frequency analysis" of the visual system refers to the process of stimulating visual pathways in this way and then interpreting neuron responses in terms of the grating's orientation, spatial frequency, contrast, and phase.
+
+=== PAGE 10 | A prediction from the contrast-sensitivity illustration ===
+Take a moment to look at this pattern. Spatial frequency increases from left to right. At which spatial frequencies can you still distinguish the stripes farthest toward the top?
+
+You may be surprised to learn that the physical contrast changes in the same way up each column. If the visible pattern seems to you to have a curved upper boundary, the shape of that curve tells you something about your visual sensitivity. At some frequencies you can still see a weaker modulation of contrast than at others.
+
+=== PAGE 11 | Contrast, threshold and sensitivity ===
+For a sinusoidal grating, a common contrast definition is maximum luminance minus minimum luminance, divided by their sum. Equivalently, it is the modulation amplitude divided by the mean luminance. For example, a maximum of one hundred and fifty and a minimum of fifty give a contrast of one half.
+
+To measure a detection threshold, reduce contrast and use a specified performance criterion under controlled viewing conditions. If there are two intervals and the grating appears in only one, guessing gives fifty percent correct. A threshold criterion must distinguish reliable detection from chance.
+
+Contrast sensitivity is the reciprocal of that contrast threshold. A smaller threshold means greater sensitivity. The curve overlaid on the pattern summarizes how sensitivity varies with spatial frequency.
+
+=== PAGE 12 | Measuring a neuron's response to gratings ===
+In spatial frequency analysis of visually responsive neurons, the grating is placed within a defined region of the visual field, the response is recorded, and spatial frequency and contrast are systematically varied.
+
+For a drifting grating, the stimulus also varies in time. A common choice is to have the grating drift at 4 Hz, meaning it takes 250 ms for the grating to translate one spatial period.
+
+=== PAGE 13 | Why a center-surround cell can prefer an intermediate frequency ===
+These recorded contrast sensitivities show a preference for an intermediate range of spatial frequencies, analogous to the visual demonstration of a few slides earlier. Note that both axes are logarithmic.
+
+How might a center-surround filter produce that shape?
+
+=== PAGE 14 | A difference-of-Gaussians explanation ===
+The model represents the center and surround using Gaussian weighting functions with different widths and opposite signs. Their difference gives the net spatial weighting.
+
+The drawings on the right show the basic experiment in mathematical form. Lay a sinusoidal pattern across those weights, multiply the stimulus by the weights, and add over space. Changing stripe spacing changes how much cancellation occurs in that sum. The graph on the left shows the resulting dependence on spatial frequency.
+
+This is why the spatial receptive field and the spatial-frequency response are related descriptions of the same linear stage. Under the model's assumptions, knowing the weighting function lets us calculate its response to a grating.
+
+=== PAGE 15 | From spatial weights to spatial-frequency tuning ===
+Here is the calculation behind that argument. We'll use a one-dimensional spatial filter, which is sufficient for describing how weights are combined across the stripes of a grating.
+
+Start with a Gaussian whose total integral is one. Its standard deviation, sigma, sets its spatial width. Multiply the center Gaussian by capital A sub c, and subtract a wider surround Gaussian multiplied by capital A sub s. Because the Gaussians are normalized, those two A values are integrated weights. They are not the heights of the Gaussian peaks.
+
+To calculate the response to a spatial frequency, take the Fourier transform of the weighting function. Linearity lets us transform the center and surround separately and subtract the results. The transform of a normalized Gaussian is another Gaussian: its exponent contains minus two pi squared, times sigma squared, times spatial frequency squared. A wider spatial Gaussian therefore has a narrower frequency response.
+
+The expression for H of f follows directly by substituting the two widths and weights. For a linear spatial stage, H describes how a sinusoidal input is scaled; the final conversion to firing rate comes afterward.
+
+Now set frequency to zero. Both exponentials become one, leaving A sub c minus A sub s. Complete cancellation at zero frequency requires equal integrated weights. In our next example, the weights are one and zero point seven, so the low-frequency response approaches zero point three. That's an explicit assumption we can check in the plot.
+
+=== PAGE 16 | Predictions when receptive-field width changes ===
+These synthetic model curves show the relationship between spatial frequency tuning and center and surround sizes.
+
+In the left panel, the center width increases from zero point three to zero point four five degrees. Predict the high-frequency effect before comparing the curves. A wider center averages across more stripes, so its frequency response declines at a lower frequency. The high-frequency cutoff shifts downward.
+
+In the right panel, the surround width increases from zero point nine to one point three degrees. Its Fourier response becomes narrower. At nonzero low frequencies, that broader spatial surround subtracts less from the center response.
+
+All the curves approach the same value at zero frequency because the integrated weights have not changed. Both axes are logarithmic, and zero frequency itself lies outside the graph. The low-frequency flattening follows from the unequal weights.
+
+=== PAGE 17 | An on-off grating experiment ===
+This slide shows another way in which sinusoidal gratings are used in visual neuroscience experiments.  Present the grating, replace it with the uniform mean field, and present it again. The trace underneath indicates when the patterned stimulus is on or off.
+
+=== PAGE 18 | X and Y cells: the null-phase test ===
+This type of visual stimulus was used in these classic recordings from cat retinal ganglion cells.
+
+Start with the rightmost column, which shows receptive field centers and a representation of the luminance of the sinusoidal grating. As we move from top to bottom, the spatial frequency is unchanged, but the spatial phase of the grating advances in ninety-degree steps relative to the receptive-field center. These are separate placements, rather than continuous drift within a trial.
+
+For the X cell, shown in the first column, there are phases at which switching the pattern on and off produces very little response. When the sinusoidal grating is at a null phase, the weighted bright contributions cancel the weighted dark contributions. Under a linear spatial model, multiplying the contrast scales both opposing contributions together, preserving that cancellation within the model's operating regime. This is the response expected from the linear response model of the retina we have been discussing.
+
+Now compare the Y cell, shown in the second column. In this case, the patterned visual stimulation still evokes a response at placements that produce a null in the X-cell example. No comparable null placement appears in these traces. That challenges a description based on one signed spatial sum followed only by a final output nonlinearity.  Models of Y-cell responses involve linear and nonlinear aspects that are combined - there is no need to go into detail here - but note that the retinal ganglion cells of the Y-type are less dependent on spatial phase than the X-type cells, much like complex cells of the visual cortex are less dependent on spatial phase than simple cells. This is an analogy between response properties, not an identification of retinal Y cells with cortical complex cells.
+
+=== PAGE 19 | Physiology and morphology provide complementary evidence ===
+We've discussed how retinal ganglion cells can be classified by comparing their responses to sinusoidal gratings. Interestingly, these physiological differences correspond to neuron morphology.  For example, in the case of cat retinal ganglion cells, morphological classes referred to as beta and alpha have been associated with X and Y responses, respectively.
+
+Notice that the morphological distinction involves comparing branching patterns and the spread of the dendritic fields, so it is important to account for retinal eccentricity. Because field size increases with eccentricity, cell morphologies must be compared at matched retinal eccentricities.
+
+The next slide does precisely that.
+
+=== PAGE 20 | Controlling retinal eccentricity ===
+On this plot, the horizontal axis is distance from the cat's area centralis, in millimeters. The vertical axis is dendritic-field diameter, in micrometers.
+
+Two patterns stand out. Both groups tend to have larger dendritic fields at greater eccentricity. At comparable eccentricities, the Y-associated fields are generally larger than the X-associated fields in this sample.
+
+=== PAGE 21 | Following channels into the thalamus ===
+This slide shows example morphologies of thalamic relay neurons.  We have mentioned that the retinal receptive field gives an important starting point for understanding thalamic responses, though the animal's state of arousal and the stimulus conditions also matter.
+
+Nevertheless, thalamocortical relay neurons of the lateral geniculate nucleus seem to inherit the center-surround receptive field properties of the retinal ganglion cells that drive them. That is, there are X and Y-type thalamocortical relay neuron responses.  And these response types correlate with different morphologies of relay neurons associated with the X and Y pathways. The bushier, more oriented dendritic arrangement of X cells and the more radiating arrangement of Y cells accompany other differences in the pathways. Anatomical studies also describe different arrangements of retinal inputs and local inhibitory elements in the two parallel pathways.
+
+So there is evidence for parallel organization of the central visual system of mammals at several levels: stimulus-response properties, retinal cell morphology, axons and thalamic circuitry.
+
+=== PAGE 22 | Comparing mammalian lateral geniculate nuclei ===
+This figure broadens the discussion of parallel pathways in the central visual system in several
+ways.  First, there is a third pathway in cats, referred to as W, that we are not going to cover in this lecture.  Secondly, this figure shows these parallel pathways are organized somewhat differently in various mammals: macaque, galago, cat, ferret, tree shrew, and squirrel.
+These are all mammals, but they belong to different lineages.
+
+The rows combine several organizational distinctions. Ipsilateral and contralateral labels identify the eye of origin. Other labels distinguish physiological or anatomical pathways and the laminar arrangements in the lateral geniculate nucleus.
+
+The names magnocellular, parvocellular, and koniocellular come from the classification tradition in primates, which is in some ways similar to cat X, Y, and W pathways. The comparison is informative, but we shouldn't treat similarly placed labels as a guaranteed one-to-one correspondence across every species or response property.
+
+The striking point is that parallel organization recurs while the details of its anatomical arrangement vary. That invites a comparative question: which computations are conserved, which have changed, and which experiments would help us understand differences in visual processing among these species.
+
+The next part of this lecture pushes that question further by moving outside mammals and considering an animal with very different visual behavior -- the frog.

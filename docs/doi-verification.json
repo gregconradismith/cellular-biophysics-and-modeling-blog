@@ -1,0 +1,121 @@
+{
+  "method": "Original PDF title-page DOI or exact publisher/PubMed title record; mismatched Crossref results were rejected.",
+  "pdf_title_page_records": [
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/09/Up-and-down-states-Scholarpedia-MarkUp3.pdf",
+      "doi_url": "https://doi.org/10.4249/scholarpedia.1410"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/2007-B-Satin-Metabolic_and_electrical_oscillations_partners_in_controlling_pulsatile_insulin_secretion_MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1152/ajpendo.00359.2007"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/2010-Hudson-et-al-Identifiable_Cells_in_the_Crustacean_Stomatogastric_Ganglion.pdf",
+      "doi_url": "https://doi.org/10.1152/physiol.00019.2010"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/2012-B-Koch-The_origin_of_extracellular_fields_and_currents_%E2%80%94_EEG_ECoG_LFP_and_spikes-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1038/nrn3241"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/GhodratiEtal2017LGNReview.pdf",
+      "doi_url": "https://doi.org/10.1016/j.pneurobio.2017.06.002"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Local-field-potential-Scholarpedia-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.4249/scholarpedia.10713"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Sherman-2007-The-thalam-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/KimEtalEnhancingMemoryConsolidation.pdf",
+      "doi_url": "https://doi.org/10.1523/JNEUROSCI.2512-17.2017"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/CarandiniEtal2005.pdf",
+      "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/pusch.pdf",
+      "doi_url": "https://doi.org/10.1007/s10071-022-01711-8"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/knudsen.pdf",
+      "doi_url": "https://doi.org/10.1002/cne.24871"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Wang2010-Neurophysiological_and_Computational_Principles_of_Cortical_Rhythms_in_Cognition-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1152/physrev.00035.2008"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/BeiereleinEtal2003-Connors-Two_dynamically_distinct_inhibitory_networks_in_layer_4_of_the_neocortex-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1152/jn.00283.2003"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/GrillnerEtal2005-Microcircuits_in_action-from_CPGs_to_neocortex-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1016/j.tins.2005.08.003"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/doupe.pdf",
+      "doi_url": "https://doi.org/10.1016/j.tins.2005.05.005"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/olveczky.pdf",
+      "doi_url": "https://doi.org/10.1371/journal.pbio.0030153"
+    }
+  ],
+  "publisher_pubmed_records": [
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Fitzhugh61.pdf",
+      "doi_url": "https://doi.org/10.1016/s0006-3495(61)86902-6",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/19431309/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Wang-1991-LTS-Markup.pdf",
+      "doi_url": "https://doi.org/10.1152/jn.1991.66.3.839",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/1661326/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/1998-L-McCormick-H-current_properties_of_a_neuronal_and_network_pacemaker-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1016/s0896-6273(00)80509-7",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/9697847/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/von-Krosigk-1993-Cellular-m.pdf",
+      "doi_url": "https://doi.org/10.1126/science.8392750",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/8392750/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Steriade-1993-Thalamocor.pdf",
+      "doi_url": "https://doi.org/10.1126/science.8235588",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/8235588/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/MarozziJeffery2012-Place_space_and_memory_cells.pdf",
+      "doi_url": "https://doi.org/10.1016/j.cub.2012.10.022",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/23174291/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Braddick81-SpatialFreqencyAnalysis.pdf",
+      "doi_url": "https://doi.org/10.1038/291009a0",
+      "verification_url": "https://www.nature.com/articles/291009a0"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/BadenEtal2020-UnderstandingTheRetinalBasisOfVisionAcrossSpecies.pdf",
+      "doi_url": "https://doi.org/10.1038/s41583-019-0242-1",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/31780820/"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/NeitzEtal2001-Color_Vision_Almost_Reason_Enough_for_Having_Eyes.pdf",
+      "doi_url": "https://doi.org/10.1364/OPN.12.1.000026",
+      "verification_url": "https://opg.optica.org/opn/abstract.cfm?uri=opn-12-1-26"
+    },
+    {
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/ShinEtal2007-Gamma-band_deficiency_and_abnormal_thalamocortical_activity_in_PQ-type_channel_mutant_mice-MarkUp.pdf",
+      "doi_url": "https://doi.org/10.1073/pnas.0707945104",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/17968008/"
+    }
+  ]
+}

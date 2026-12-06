@@ -1,0 +1,14 @@
+{
+  "private_repository": "gregconradismith/cellular-biophysics-and-modeling-private",
+  "commit": "20cbf5ee52477b5ea1fb066b99099381fa4d94c7",
+  "remote_tree": "20cbf5ee52477b5ea1fb066b99099381fa4d94c7",
+  "new_pdf_count": 65,
+  "new_pdf_bytes": 311601741,
+  "new_pdf_git_objects_match_remote": true,
+  "new_pdf_sha256_matches_manifest": true,
+  "individual_pdf_link_targets_verified": 120,
+  "all_link_paths_present": true,
+  "source_main_equals_live_main": true,
+  "visibility": "private",
+  "method": "Compare local PDF bytes with manifest SHA-256 and remote Git blob SHA/size; verify every public PDF link target in the authenticated private remote tree."
+}

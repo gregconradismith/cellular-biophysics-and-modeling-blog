@@ -1,0 +1,125 @@
+NSCI/APSC 351 — Lecture 18
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | From synaptic currents to population measurements ===
+Lecture 18 connects the cellular currents we have modeled with electrical measurements of populations. We will distinguish scalp EEG, local field potentials, intracellular voltage, and extracellular spike recordings. First, the opening review figures bring together synaptic driving force, low-threshold calcium current, and thalamic network rhythms. Then we will examine frequency spectra and the relationship between individual spike times and an oscillating population signal.
+
+=== PAGE 02 | Review: paired recordings and reversal potential ===
+Start with the left pair. A spike in the layer-one interneuron produces a downward postsynaptic potential at minus forty-eight millivolts, but an upward potential at minus ninety-three. The postsynaptic voltage has crossed the synaptic reversal potential, changing the direction of current through the activated conductance. The inhibitory connection is consistent with a chloride-permeable GABA-A conductance. Now compare the right pair, where a pyramidal neuron excites the interneuron. The upward potential in current clamp and downward current in voltage clamp agree: an inward excitatory current depolarizes the freely responding membrane. Connect both observations to g syn times V minus E syn.
+
+=== PAGE 03 | Review: the relay-reticular loop ===
+The relay cell excites the reticular cell through AMPA receptors, and the reticular cell returns GABA-A and GABA-B inhibition. The phase planes at the right show how synaptic action shifts the voltage nullcline of each modeled cell. During relay-cell inhibition, hyperpolarization allows the T-current availability variable h to recover. On release, the available inward calcium current can support a rebound burst. Trace one round trip through the excitatory-inhibitory loop, including the inhibitory connections among reticular cells.
+
+=== PAGE 04 | Review: a changed inhibitory network rhythm ===
+Compare the upper spindle-wave example with the lower bicuculline-induced slow oscillation. In the normal reciprocal loop, reticular bursts inhibit relay cells, and relay rebound bursts re-excite the reticular population. Reticular neurons also inhibit one another through GABA-A receptors. Blocking those receptors changes both reticular discharge and the inhibition received by relay neurons. The lower records show larger bursts separated by a longer interval. The next two figures identify the cellular steps behind that slower rhythm in the isolated preparation.
+
+=== PAGE 05 | Review: prolonged relay-cell inhibition ===
+In panel A, the control relay cell participates in spindle activity. Panel B shows the slower rhythm after bicuculline, and panel C shows the response after depolarizing the recorded relay cell. Compare the expanded control and bicuculline records in D and E. The source describes inhibitory events lasting about one hundred milliseconds in control and about three hundred milliseconds after GABA-A block. The longer inhibition lets T-current availability recover and lengthens the rebound cycle. The example changes from roughly six to ten hertz to about three hertz, with slow GABA-B-mediated inhibition supporting the altered rhythm.
+
+=== PAGE 06 | Review: recruiting the slow inhibitory pathway ===
+The upper row shows control reticular discharge and its expanded bursts. After bicuculline, the reticular bursts contain many more spikes. In this preparation, those stronger bursts recruit prolonged GABA-B-mediated inhibition of relay cells. The bottom row adds saclofen, a GABA-B antagonist, and the slow network oscillation stops. The stimulation record at the lower right shows that the reticular cell can still fire when driven. Follow the experimental chain: GABA-A block, stronger reticular bursts, recruitment of slow relay-cell inhibition, and a slower rebound rhythm.
+
+=== PAGE 07 | Review: two inhibitory reversal potentials ===
+The left recordings block GABA-B receptors, leaving the GABA-A component. The middle recordings block GABA-A, leaving GABA-B. Each set varies the relay cell’s membrane voltage by current injection. Follow how the postsynaptic voltage response changes sign as the starting voltage crosses the relevant reversal potential. The lower-right amplitude plot summarizes two different crossings: the chloride-associated GABA-A response and the potassium-associated GABA-B response. These are current-clamp voltage records, and the rebound spikes must be distinguished from the preceding synaptic potential.
+
+=== PAGE 08 | Review: thalamic bursts in the assigned study ===
+This figure places example thalamic recordings around a map of the recording locations. The examples come from the Jeanmonod study of selected surgical patients with several treatment-resistant conditions. Each inset expands the spike pattern within a burst, while the longer traces show the spacing of events. Relate these patterns to low-threshold calcium spikes and the voltage-dependent availability of T current. The figure carries forward the preceding lecture’s question about the physiological interpretation of bursting across these patient groups.
+
+=== PAGE 09 | EEG and local field potentials ===
+We now turn from the review to the main Lecture 18 recording. Compare the three signals on the title slide. The upper and middle traces are extracellular field measurements at different cortical depths. The lower trace is intracellular voltage, with clearly visible action potentials. A central question for this lecture is how membrane currents distributed across many cells contribute to the slower field signals, and how those signals relate in time to individual neurons’ spikes.
+
+=== PAGE 10 | Scalp EEG ===
+EEG records voltage differences using electrodes placed along the scalp. The caps illustrate how many recording sites can be sampled simultaneously. The resulting signals change with behavioral state and contain activity over several frequency ranges. We will analyze those changes by moving between a voltage trace in time and its frequency spectrum. The lecture uses sleep, sensory stimulation, and attention to connect these measurements with the cellular and network mechanisms studied earlier.
+
+=== PAGE 11 | From time to frequency ===
+Read the left column from top to bottom. As the oscillations become faster, the corresponding peak in the right column moves toward higher frequency. The final time trace combines several oscillations, and its spectrum contains several peaks. Fourier analysis provides a way to represent a time-dependent signal by its frequency components. This is especially useful when a complicated electrical recording has no obvious repeating waveform: we can still ask which frequencies contribute strongly to it.
+
+=== PAGE 12 | The power spectrum ===
+The upper plot is a signal as a function of time. The lower plot distributes its power over frequency. The formula at the lower right first takes a Fourier transform, then uses its squared magnitude to obtain the power spectrum. Although the transform uses complex numbers, the squared magnitude is real. A high part of the spectrum identifies frequencies contributing strongly to the signal. In the lecture’s scale comparison, millisecond events require much faster temporal resolution than rhythms with periods of a second or more. Match the frequency range you examine to the events you want to resolve.
+
+=== PAGE 13 | Named EEG frequency bands ===
+The frequency axis runs from slow delta activity through theta, alpha, beta, and gamma. Read the small time traces together with their positions on that axis. The alpha band is highlighted near ten hertz, while gamma occupies the faster end of this display. These band names are conventional labels for useful frequency ranges. The figure’s boundaries tell you which convention is being used here. A power spectrum lets us compare how strongly each range contributes to a particular recording.
+
+=== PAGE 14 | Comparing behavioral states ===
+Compare the relaxed, excited, and deep-sleep examples using the common one-second scale. The relaxed example has a prominent alpha rhythm. The excited example contains faster, less regular fluctuations, labeled beta here. The deep-sleep example has larger, slower delta waves. Then connect those time-domain differences to the spectrum below: a dominant alpha rhythm produces a peak in the highlighted alpha band. The changes in waveform and spectrum describe different aspects of the same electrical signal.
+
+=== PAGE 15 | Alpha blocking ===
+The highlighted alpha peak lies in the eight-to-twelve-hertz range. Compare the eyes-closed and eyes-open spectra: opening the eyes reduces that peak. This weakening of the alpha rhythm is called alpha blocking. It is a prominent example of a behavioral change that can be observed in scalp EEG. Keep track of both axes: the horizontal position identifies the frequency, and the height tells you how much power is present there.
+
+=== PAGE 16 | The alpha-blocking demonstration ===
+The course demonstration follows eyes closed, eyes open, and eyes closed again. During the central eyes-open interval, the rhythmic swings become smaller; after the eyes close, the more prominent alpha rhythm returns. Use the control that shows only the ten-hertz component to focus on that change. Then relate the demonstration back to the preceding power spectrum: reducing the rhythmic component reduces its spectral peak. The next population-phase diagram will help explain how the alignment of many contributing signals affects the measured amplitude.
+
+=== PAGE 17 | Frequency, anatomy, and function ===
+Read across each row of this review table. A frequency band is associated with activity in particular anatomical structures and with several behavioral or physiological functions. Theta is linked here with the hippocampus, memory, and plasticity; other rows connect alpha and beta with attention and control. The gamma row includes perception and attention, which motivate the next examples. As the recorded lecture emphasizes, these recurring associations provide questions about mechanisms. We will examine the actual measurements behind several of them.
+
+=== PAGE 18 | A visual stimulus changes the LFP spectrum ===
+Panel A records the local field potential before and during presentation of a drifting grating. Compare the slower prestimulus fluctuations with the faster oscillations during stimulation. Panel B gives the resting spectrum, dominated by lower frequencies. Panel C compares two grating orientations and shows a pronounced increase around forty to sixty hertz, with a different size for each orientation. Follow the gamma-band bump in the spectrum, then locate the corresponding faster fluctuations in the time trace. The figure identifies this measurement as an LFP.
+
+=== PAGE 19 | LFP and multiunit activity ===
+These records come from cat primary visual cortex during presentation of an optimally oriented light bar. The upper pair shows the local field potential and nearby multiunit activity on a longer time scale. The lower pair expands a short interval. The LFP oscillates near forty hertz, and the multiunit record shows recurring periods of greater spike activity. Compare the timing of those population discharges with the oscillating field. Here the repeated groups of spikes describe population timing; the preceding cellular lectures explain a separate mechanism by which one neuron can generate a low-threshold burst.
+
+=== PAGE 20 | Auditory steady-state responses ===
+Compare the control and patient spectra in the top row during forty-hertz click stimulation. The control group has a prominent peak at the stimulation frequency; that peak is smaller in the group of patients with schizophrenia. In the lower row, the thirty-hertz responses are more similar. The scalp diagram identifies the electrode location. This is a comparison of stimulus-locked electrical responses between the two groups. In the recorded lecture, I also distinguished positive and negative symptoms: the height of this spectral peak does not by itself identify either symptom category.
+
+=== PAGE 21 | Stimulus-triggered gamma power ===
+The upper and middle color plots align the EEG analysis to presentation of a Gestalt image at time zero. Time runs horizontally and frequency vertically. Warm colors show increased relative power, while cooler colors show lower relative power. The lower graph follows the sixty-to-one-hundred-twenty-hertz range over time. Compare the larger black control response after stimulus onset with the smaller red response for the patient group. The head maps at the right show the spatial distribution. Follow both when the response appears and where it is strongest.
+
+=== PAGE 22 | Topography of phase synchrony ===
+We can compare the phase relationships between signals at different electrodes within a specified frequency range. These four head maps follow successive one-hundred-millisecond intervals after the stimulus. For these particular maps, the source caption specifies twenty to thirty hertz. Red lines mark electrode pairs with less phase synchrony in the patient group than in controls; green marks greater synchrony. The largest collection of red connections appears in the two-hundred-to-three-hundred-millisecond interval. This adds a measure of relationships between recording sites to the power changes on the preceding slide.
+
+=== PAGE 23 | Reading the synchrony source caption ===
+The source caption separates the measurements in this example. It describes reduced phase synchrony between two hundred and three hundred milliseconds, and a gamma-band desynchronization in the thirty-to-fifty-five-hertz range during part of that interval. It then identifies the head-map comparison as twenty-to-thirty-hertz phase synchrony. Keep these frequency ranges linked to their own panels. Read the red and green electrode connections as group differences in synchrony, and use the time labels to follow how their distribution changes after presentation of the face stimulus.
+
+=== PAGE 24 | Integrating faces and voices ===
+The recordings compare auditory cortex with the superior temporal sulcus while monkeys see a moving face, hear its vocalization, or receive both signals. In the left panel, the combined face-and-voice condition in red produces the largest normalized cross-spectral power peak around eighty hertz. Compare it with voice alone in green and face alone in blue. The right panel follows cross-spectral power over time and frequency during the combined condition. It shows a transient low-frequency response together with higher-frequency gamma activity. These measurements connect the lecture’s question about coordinated cortical activity with integration of visual and auditory information.
+
+=== PAGE 25 | Source black separator ===
+
+
+=== PAGE 26 | Sleep, arousal, and sensory gating ===
+The next section brings the EEG examples back to sleep, arousal, and sensory gating by the thalamus. We have already studied a cellular mechanism for spindle activity involving relay and reticular neurons. Now locate spindles among the patterns used to describe sleep, compare synchronized and desynchronized population signals, and examine the synaptic currents that contribute to the field recordings.
+
+=== PAGE 27 | Following sleep across the night ===
+The diagram follows repeated changes in sleep state over the course of the night. Use the EEG examples and the table to compare faster, smaller-amplitude patterns with the slower, larger waves of deep sleep. The lower-right plot shows repeated returns toward lighter sleep and episodes labeled REM. Stage two is associated here with sleep spindles and K-complexes. These named electrical events will give us a bridge from the scalp recording to the thalamic circuit and the cortical current measurements.
+
+=== PAGE 28 | Spindles, K-complexes, and slow waves ===
+Read the traces from relaxed wakefulness down through the sleep examples. Stage one contains theta activity. In stage two, the bracket marks a sleep spindle at eleven to fifteen hertz, and the larger isolated event is a K-complex. The lowest trace contains slower waves around half a cycle to two cycles per second. Recall how reciprocal relay-reticular interactions can generate a spindle rhythm. The annotation on this slide asks us to interpret EEG amplitude through population organization; the next diagram explains how differently phased contributions add.
+
+=== PAGE 29 | How phases affect the population sum ===
+Each dot represents a phase on a circle. At the left, phases spread around the circle, so their contributions largely cancel and the resultant vector is small. At the right, phases cluster, so the contributions reinforce and the resultant is larger. The traces below illustrate the corresponding difference in the summed signal. This is the same phase-vector idea used in our synchronization examples. Use it to explain how coordinated timing can produce a prominent population rhythm, while more dispersed timing produces a smaller summed oscillation.
+
+=== PAGE 30 | Synaptic currents and current loops ===
+The lecture now asks which membrane currents contribute strongly to EEG. In the left drawing, excitation on a pyramidal-cell dendrite produces an inward synaptic current: positive charge leaves the extracellular space and enters the cell at that location. Intracellular flow and return currents elsewhere complete the current loop. In the right drawing, the illustrated inhibitory input produces an outward current near the cell body, with return flow through other membrane regions. Follow the arrows around each loop. This extends the primer’s current-balance reasoning from a single membrane compartment to current flow through cells and surrounding tissue.
+
+=== PAGE 31 | Recording at different cortical depths ===
+The electrode diagram distinguishes a superficial field recording, a deeper field recording, and an intracellular measurement. Follow the vertical guides through the three traces. During the illustrated intracellular hyperpolarizations, the deeper field trace deflects upward, while the superficial trace has an opposite-going component. The slide relates the positive deeper field to outward membrane current in the illustrated arrangement. The intracellular electrode measures the cell’s membrane voltage; the field electrodes measure extracellular voltage at their respective locations. Compare the timing and polarity across all three rather than treating them as the same signal.
+
+=== PAGE 32 | The K-complex and a cortical down-state ===
+The upper EEG trace identifies the sleep spindle and the K-complex. The lower-right panel combines depth-resolved current-source measurements with population firing. At the K-complex, the diagram shows a superficial current sink and a source in the upper-to-middle cortical layers, together with a pronounced decrease in population firing. The assigned Cash study interprets these events as isolated cortical down-states. Follow the vertical time alignment from the electrical event to the source-sink pattern and the firing reduction. This relates a large scalp event to a change in activity and current flow within cortical layers.
+
+=== PAGE 33 | Attention and recordings in area V4 ===
+The monkey fixates while two visual stimuli are presented, one inside and one outside the recorded neuron’s receptive field in area V four. The green outline marks that receptive field for the diagram; it was not shown to the monkey. The task directs attention either toward the stimulus inside the receptive field or toward the other stimulus. Compare the blue and red LFP records and their accompanying spike marks. The experiment asks how the relationship between spikes and the field changes when attention shifts, while the visual stimuli remain available.
+
+=== PAGE 34 | Spike-triggered averages and their spectra ===
+The upper records pair local field potentials with simultaneously recorded spikes. Panels c and d align the field signal to spike times and average it, producing spike-triggered averages. Panel e then compares their spectra. When attention is directed inside the receptive field, the spike-triggered field has a stronger component near fifty hertz and a smaller component around ten hertz. Follow the change from blue to red in the spectrum and relate it to the more prominent fast oscillation in the spike-triggered average. This links attention with the timing of spikes relative to an ongoing field rhythm.
+
+=== PAGE 35 | Combining several recording configurations ===
+The diagram shows how several electrical measurements can be made in the same thalamocortical system. Locate the cortical surface electrode, the deeper cortical field electrode, the extracellular electrode near a reticular neuron, and the intracellular electrode in a relay cell. The next figure displays all four simultaneously. Keep the location and configuration of each electrode clear: they determine whether you are reading a population field, the membrane voltage of one cell, or nearby spike activity.
+
+=== PAGE 36 | Simultaneous cortical and thalamic records ===
+From top to bottom, the figure shows surface EEG, depth EEG from motor cortex, intracellular voltage from a ventral-lateral relay cell, and extracellular discharge from a reticular cell. The source caption identifies ketamine and xylazine anesthesia. The numbered bars mark epochs that are expanded in the following figures. Compare strong reticular discharge with inhibition of the relay cell, then identify relay bursts after hyperpolarization and tonic firing during the more depolarized interval. Relate those cellular events to the cortical signals above them, using the known inhibitory and excitatory connections to formulate an explanation.
+
+=== PAGE 37 | Expanding a reticular burst ===
+This expansion places the relay-cell voltage above the extracellular reticular record. The lower inset enlarges one reticular discharge on a twenty-millisecond scale, revealing several spikes within the burst. Compare the reticular event with the relay-cell hyperpolarization and the later relay response. These alignments connect the simultaneous-recording experiment with the inhibitory reticular-to-relay pathway and the relay cell’s capacity for post-inhibitory rebound.
+
+=== PAGE 38 | Spike timing relative to the field phase ===
+The upper records expand the remaining epochs, with the cortical field filtered between thirty and fifty hertz. The lower-left expansion aligns the depth-field oscillation with intracellular relay-cell spikes. Notice how the spikes recur near a particular phase of the field cycle. The lower-right cross-correlograms summarize this temporal relationship. The recorded lecture asks how reciprocal thalamocortical interactions could contribute: relay spikes can produce cortical synaptic currents, and cortical activity can influence thalamic spike timing. Carry that question forward: how might the timing of a spike relative to a population rhythm participate in representing information?

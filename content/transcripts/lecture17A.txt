@@ -1,0 +1,89 @@
+NSCI/APSC 351 — Lecture 17A
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Intercellular communication and synchronization ===
+Lecture 17A develops the currents that couple neurons to one another. We begin with electrical coupling through gap junctions, then follow chemical transmission from transmitter release to a postsynaptic conductance. We will connect synaptic reversal potential, receptor kinetics, and current balance to the timing of activity in coupled neurons.
+
+=== PAGE 02 | Metronomes: a coupling demonstration ===
+The companion metronome demonstration illustrates how interacting oscillators can establish a coordinated phase relationship. Compare the timing of individual pendulums and the collective motion. Carry that question into the neuronal examples: how does coupling change the phase of an oscillator, and what pattern do the coupled units eventually produce?
+
+=== PAGE 03 | Two forms of intercellular communication ===
+The circuit at the right includes electrical synapses, drawn with the zigzag symbol, and inhibitory chemical synapses, drawn with a line ending in a filled circle. Identify examples of each in the stomatogastric network. We will model their currents differently: gap junctions couple intracellular voltages directly, while chemical transmission changes postsynaptic conductance through receptor activation.
+
+=== PAGE 04 | Current through a gap junction ===
+The displayed gap-junction current is proportional to V two minus V one. It enters the two membrane equations with opposite effects. To solve the exercise, subtract the second voltage equation from the first and define W as V one minus V two. The common leak reversal terms cancel, leaving C d W over d t equal to minus the quantity g L plus twice g C, multiplied by W. Thus W decays exponentially with time constant C divided by g L plus twice g C. Increasing coupling makes these passive-cell voltages equalize faster.
+
+=== PAGE 05 | Electrical coupling and phase locking ===
+Both panels begin with uncoupled Morris–Lecar oscillators whose spikes are out of phase. Coupling starts at the vertical line at one hundred milliseconds. In the upper panel, the larger gap-junction conductance brings the red and green spikes into phase. In the lower panel, weaker coupling establishes an alternating phase relationship. Compare the timing after coupling with the timing before it. The same form of electrical connection supports different patterns in these model examples.
+
+=== PAGE 06 | Chemical synaptic currents ===
+Chemical transmission acts through postsynaptic receptors and the conductances they regulate. The receptor type and its permeant ions help determine the current’s reversal potential. At a given voltage, the effect also depends on the driving force. A synaptic gating variable describes how receptor activation changes conductance over time, linking the transmitter signal to the postsynaptic membrane equation.
+
+=== PAGE 07 | From a presynaptic spike to current ===
+Follow the sequence from top to bottom. A presynaptic action potential opens voltage-gated calcium channels. Calcium influx promotes vesicle release into the synaptic cleft. Transmitter binds postsynaptic receptors, changing the postsynaptic conductance. The resulting current equals conductance g of t multiplied by the driving force, V minus E syn. Both factors matter: the same activated conductance produces different currents at different membrane voltages.
+
+=== PAGE 08 | The sequence at a chemical synapse ===
+The three drawings separate the stages. At the left, an action potential causes calcium entry into the terminal. In the middle, calcium promotes vesicle fusion and transmitter release. At the right, transmitter opens postsynaptic channels; in the example shown, sodium enters the postsynaptic cell. The drawing also shows recycling of vesicle components. Keep the presynaptic calcium entry distinct from the postsynaptic ionic current.
+
+=== PAGE 09 | Ionotropic and metabotropic actions ===
+AMPA and GABA-A are ionotropic receptors: transmitter binding opens the receptor’s own ion channel. GABA-B is metabotropic: it acts through G-protein signaling that changes other ion channels. Postsynaptic GABA-B signaling can activate GIRK potassium channels. Presynaptic GABA-B signaling can reduce calcium entry and transmitter release. Follow which membrane contains the receptor and which channel ultimately changes its conductance.
+
+=== PAGE 10 | Ions, reversal potential, and time scale ===
+Compare the three columns. AMPA receptors respond to glutamate and commonly conduct sodium and potassium, with reversal near zero millivolts. GABA-A receptors conduct chloride and bicarbonate, so their reversal depends on the ionic gradients. GABA-B signaling can activate a potassium conductance whose reversal is near E K. The slide also compares their characteristic response times, from a few milliseconds to hundreds of milliseconds or seconds.
+
+=== PAGE 11 | Comparing fast and slow conductance waveforms ===
+The two plots display the same three normalized conductance waveforms over different time windows. In the fast view, AMPA rises and decays quickly, GABA-A lasts longer, and GABA-B is still building. The full view reveals the much slower GABA-B response. Each curve has been normalized to the same peak, so use these plots to compare time course. The rise and decay constants printed below specify the illustrated waveforms.
+
+=== PAGE 12 | AMPA and NMDA receptor activation ===
+Both AMPA and NMDA are ionotropic glutamate receptors. Conventional NMDA receptor activation also requires a coagonist, glycine or D-serine. AMPA commonly conducts sodium and potassium; NMDA also conducts calcium. At negative voltage, extracellular magnesium strongly blocks NMDA current, and depolarization relieves that block. AMPA-mediated depolarization can therefore help recruit NMDA current. The slide connects NMDA calcium entry with signaling that changes synaptic strength.
+
+=== PAGE 13 | A longer NMDA conductance response ===
+Compare the blue AMPA curve with the red NMDA curve. The left panel expands the first twenty milliseconds, showing the fast AMPA transient and the slower NMDA buildup. The right panel follows the full response over three hundred milliseconds. The NMDA tail broadens the time window over which successive inputs can interact. These normalized conductance curves compare receptor time courses; voltage-dependent magnesium block is a separate part of NMDA current regulation.
+
+=== PAGE 14 | Driving force determines current direction ===
+The three current-voltage lines use the same conductance, one nanosiemens, with different reversal potentials. At minus sixty-five millivolts, AMPA with reversal at zero gives minus sixty-five picoamperes. GABA-A with reversal at minus seventy-five gives plus ten picoamperes. The potassium example with reversal at minus ninety-five gives plus thirty picoamperes. Each line crosses zero at its reversal potential. Outward current is positive and is subtracted in the membrane current balance.
+
+=== PAGE 15 | Postsynaptic current and postsynaptic potential ===
+The left panel holds voltage fixed and records the postsynaptic current. The right panel lets voltage respond under current clamp and records the postsynaptic potential. The same conductance change participates in both examples. In current clamp, capacitance and leak also shape the voltage response through the displayed membrane equation. Compare the brief current transient with the slower voltage return. A postsynaptic current and a postsynaptic potential are different measurements of the response.
+
+=== PAGE 16 | Chloride gradients set a reversal potential ===
+For chloride, the negative valence gives the minus sign in the displayed Nernst equation. The numerical example fixes extracellular chloride at one hundred thirty millimolar and uses thirty-seven degrees Celsius. Raising intracellular chloride from eight to sixteen millimolar shifts the calculated chloride reversal from about minus seventy-four point five to minus fifty-six millivolts. That is a depolarizing shift of about eighteen point five millivolts. The slide also notes bicarbonate permeability of GABA-A receptors and the effect of recording solutions on intracellular chloride.
+
+=== PAGE 17 | Transmitter identity and postsynaptic receptors ===
+The table lists several transmitters and their receptor subtypes. The plus and minus entries emphasize that a transmitter’s action depends on the receptors and channels expressed by the postsynaptic cell. In the neuron drawing, excitatory and inhibitory inputs converge on the same target. Connect each input to its conductance change, ionic driving force, and contribution to current balance before deciding how it affects firing.
+
+=== PAGE 18 | A receptor-binding model ===
+The handwritten scheme represents closed and open receptor states. Transmitter promotes opening at a rate proportional to its concentration, while beta describes closing. If r is the open fraction, the opening term is alpha times transmitter concentration times one minus r, and the closing term is beta times r. The synaptic current is maximal conductance times r times V minus E syn. Receptor state therefore links transmitter concentration to an ionic current.
+
+=== PAGE 19 | Coupling pre- and postsynaptic equations ===
+The red box describes presynaptic voltage and the synaptic gate s. The increasing sigmoid S of presynaptic voltage controls gate activation. The green box uses that gate in the postsynaptic current, with the postsynaptic voltage supplying the driving force. The gate equation opens available channels at rate alpha S and closes open channels at rate beta. Follow the connection from presynaptic voltage to s, then from s to postsynaptic current balance.
+
+=== PAGE 20 | Activation and decay time constants ===
+For fixed presynaptic drive S zero, collect the gate equation into a constant opening term minus alpha S zero plus beta times s. The steady gate value is alpha S zero divided by alpha S zero plus beta. Its approach has time constant one divided by that same sum. When the drive ends, S zero becomes zero and the gate decays with time constant one over beta. In the printed example, activation takes one millisecond and decay takes five milliseconds. Match these two phases to the plotted gate response.
+
+=== PAGE 21 | Four voltage-clamp current records ===
+Compare the four receptor-mediated current traces. The AMPA and NMDA examples are inward under the displayed recording conditions, while the GABA-A and GABA-B examples are outward. Read the time scale beside each: the NMDA and GABA-B responses last much longer. The annotations identify the permeant ions and reversal potentials. Interpret the current sign using the postsynaptic holding voltage relative to reversal, as in the earlier current-voltage plot.
+
+=== PAGE 22 | Fast and slow reciprocal excitation ===
+The left model pair uses fast excitation and shows in-phase firing. The right pair uses slower excitation and shows anti-phase locking. The lower plots track the interspike intervals as each pattern develops. Compare both the voltage records and their timing trajectories. In these examples, changing synaptic kinetics changes the phase relationship established by the same excitatory coupling sign.
+
+=== PAGE 23 | Fast and slow reciprocal inhibition ===
+The voltage records now compare inhibitory coupling. Fast inhibition produces the illustrated anti-phase pattern, while slower inhibition produces in-phase synchrony for these model parameters. Compare the timing of peaks in the two traces. Together with the preceding excitation examples, this shows why the cellular dynamics and the time course of synaptic action belong in an explanation of network synchronization.
+
+=== PAGE 24 | Exploring a FitzHugh–Nagumo network ===
+The linked course simulator lets you compare excitation and inhibition in a network of FitzHugh–Nagumo-like cells. The central panel displays the voltage nullclines and the recovery nullcline. The right panel identifies which neurons are active, and the lower panel shows their voltage traces. Change the connection type and coupling strength, then relate each timing pattern to the nullcline shifts and the activity of the presynaptic neurons.
+
+=== PAGE 25 | A population measure of phase alignment ===
+Place each oscillator’s phase on the unit circle and average the corresponding unit vectors. The magnitude of that average is r. In the left diagram, phases spread around the circle and their contributions largely cancel, giving a small r. In the right diagram, phases cluster and their vectors reinforce, giving a larger r. The traces below illustrate the accompanying difference in a summed population signal.
+
+=== PAGE 26 | From cellular timing to a population rhythm ===
+The final linked simulator displays a population of oscillators, their phase distribution, a timing raster, and an averaged signal with its power spectrum. Compare independent neurons with the lock-together condition. Then change coupling or the spread of natural frequencies and follow how the phase distribution and average signal respond. This connects the timing relationships studied in small coupled networks with the population-level signals in the next lectures.

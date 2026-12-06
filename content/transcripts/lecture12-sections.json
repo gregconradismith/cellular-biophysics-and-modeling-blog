@@ -1,0 +1,803 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "From a nonlinear system to its linearization",
+    "start_seconds": 36,
+    "duration_seconds": 36.1,
+    "narrated": true,
+    "paragraphs": [
+      "Lecture 12 begins by connecting the phase-plane calculations to linear stability analysis. The green box contains the nonlinear system, d x over d t equals f of x and y, and d y over d t equals g of x and y. Evaluate its Jacobian at a steady state to obtain a constant two-by-two matrix. The equations at the lower left and the matrix-vector expression at the right are two ways of writing the associated linear system. The compact expression at the bottom is x dot equals A x, with x interpreted as a two-component vector. These linear equations describe deviations from the equilibrium."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Stability of the linear system",
+    "start_seconds": 73,
+    "duration_seconds": 30.14,
+    "narrated": true,
+    "paragraphs": [
+      "The origin is always a steady state of this homogeneous linear system: multiplying the matrix by the zero vector gives the zero vector. The two pictures contrast approach to the origin with departure from it. For an attracting equilibrium, both eigenvalues have negative real parts. In the trace-determinant plane, the stable cases have negative trace and positive determinant. We will apply those two inequalities to the Jacobian of a nonlinear membrane model, evaluated at its resting state."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "The trace-determinant Mathlet",
+    "start_seconds": 104,
+    "duration_seconds": 26.06,
+    "narrated": true,
+    "paragraphs": [
+      "The Mathlet displays several connected views of one linear system. The matrix entries determine the equations. The small trace-determinant panel locates the corresponding classification. The eigenvalue panel shows the roots associated with that matrix. The larger phase-plane panel displays trajectories. Changing a coefficient changes all of these views together. Use the linked resource to connect the algebraic stability criteria with the directions and shapes of actual solutions."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "The FitzHugh-Nagumo phase portrait",
+    "start_seconds": 131,
+    "duration_seconds": 29.94,
+    "narrated": true,
+    "paragraphs": [
+      "The FitzHugh-Nagumo model provides a minimal two-variable description of excitability and oscillations. Its state plane has a cubic nullcline and a straight nullcline. The resting state lies near the lower left intersection. The black trajectories show small responses as well as large excursions around the plane. The labels identify regenerative and recovery portions of that excursion. Our goal is to explain these paths using the two equations, their nullclines, and the different rates of change of the variables."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Voltage-like and recovery variables",
+    "start_seconds": 162,
+    "duration_seconds": 27.02,
+    "narrated": true,
+    "paragraphs": [
+      "In this model, x plays the role of a voltage-like variable and y is a recovery variable. A sufficiently strong depolarizing perturbation carries the state into a large excursion before it returns to rest. During recovery, the state moves through the portion of the portrait labeled refractory. Chapter 17 of the primer develops the same connection between phase-plane geometry, graded excitation, recovery, and repetitive oscillations."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Equations and nullclines",
+    "start_seconds": 190,
+    "duration_seconds": 42.41,
+    "narrated": true,
+    "paragraphs": [
+      "The displayed equations use d x over d t equals c times the quantity x minus x cubed over three minus y plus j. The second equation is d y over d t equals one over c times x plus a minus b y. The parameters a, b, and c are positive. Setting the first derivative to zero gives the blue cubic, y equals x minus x cubed over three plus j. Setting the second derivative to zero gives the red straight line, y equals x over b plus a over b. Its slope is one over b. The yellow point is their intersection. Here j is zero, and the caption specifies a equal to zero point seven, b equal to zero point eight, and c equal to ten."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Component directions around the nullclines",
+    "start_seconds": 233,
+    "duration_seconds": 27.54,
+    "narrated": true,
+    "paragraphs": [
+      "The added arrows show the component directions. Below the blue cubic, x minus x cubed over three minus y plus j is positive, so x increases. Above the cubic, x decreases. Below the red line, x plus a minus b y is positive, so y increases. Above the red line, y decreases. At the intersection, both derivatives vanish. Combine the horizontal and vertical components to infer the motion in each part of the plane."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "An attracting resting state",
+    "start_seconds": 262,
+    "duration_seconds": 17.99,
+    "narrated": true,
+    "paragraphs": [
+      "The directions near the intersection suggest an attracting resting state on the left branch of the cubic. A small displacement produces a flow back toward that intersection. The slide proposes checking this graphically with phase-plane software. We can also test it analytically by evaluating the Jacobian and inspecting its trace and determinant."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Jacobian and resting-state stability",
+    "start_seconds": 281,
+    "duration_seconds": 34.46,
+    "narrated": true,
+    "paragraphs": [
+      "Differentiate the two right-hand sides. The first row of the Jacobian is c times one minus x squared, followed by minus c. The second row is one over c, followed by minus b over c. The trace is c times one minus x squared, minus b over c. The determinant is one minus b times one minus x squared. At the resting intersection shown here, x squared is greater than one. Because b and c are positive, the trace is negative and the determinant is positive. The resting steady state is therefore stable. This calculation confirms the graphical prediction on the previous page."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Graded excursions after depolarization",
+    "start_seconds": 316,
+    "duration_seconds": 28.22,
+    "narrated": true,
+    "paragraphs": [
+      "The trajectories show responses to brief depolarizing stimuli of different strengths. A small perturbation produces a small return toward rest. Larger perturbations produce progressively larger excursions. Follow a large trajectory as x rises, the path turns on the right, and the state returns toward the resting intersection. The model has graded action-potential amplitude: the peak depends on the perturbation. The inset displays the corresponding time courses."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Comparing the response family",
+    "start_seconds": 345,
+    "duration_seconds": 23.5,
+    "narrated": true,
+    "paragraphs": [
+      "Compare the upper portions of the trajectories. The larger responses pass close together during their return, while the smaller responses turn back earlier. The initial stimulus selects which excursion the state makes. Each trajectory is a solution of the same two-variable equations. Reading both the phase portrait and the time courses helps connect the geometric excursion with a voltage-like response."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Explaining the excursion using two time scales",
+    "start_seconds": 370,
+    "duration_seconds": 21.14,
+    "narrated": true,
+    "paragraphs": [
+      "We now explain the large excursion by treating x as fast and y as slow. The state moves quickly in the horizontal direction when the fast equation is far from balance. Near an outer branch of the cubic, x is nearly balanced while the recovery variable continues to change. The following drawings separate these rapid jumps from the slower movement along a branch."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Fast horizontal motion",
+    "start_seconds": 392,
+    "duration_seconds": 28.5,
+    "narrated": true,
+    "paragraphs": [
+      "The horizontal arrows illustrate the fast x dynamics at several nearly fixed values of y. Below the cubic, the arrows point right; above it, they point left. The outer branches attract nearby horizontal motion. The middle branch separates directions of fast departure. The red straight line remains the y nullcline. Its position determines whether the slower recovery variable increases or decreases once the state has approached a branch."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "A depolarizing pulse raises the cubic",
+    "start_seconds": 422,
+    "duration_seconds": 23.94,
+    "narrated": true,
+    "paragraphs": [
+      "A positive j shifts the blue x nullcline upward. The dotted curve marks its original position at j equal to zero. The solid curve marks its position during the depolarizing pulse. The red y nullcline stays fixed. The frog marks the state, initially at the resting intersection. Changing j moves the nullcline immediately, while the state then evolves according to the newly changed derivatives."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Silent transition",
+    "start_seconds": 446,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 16,
+    "title": "Rest before the positive pulse",
+    "start_seconds": 447,
+    "duration_seconds": 7.11,
+    "narrated": true,
+    "paragraphs": [
+      "Before the pulse, the frog sits at the resting intersection on the dotted zero-current cubic. Both derivatives vanish there."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "The positive pulse changes the fast flow",
+    "start_seconds": 456,
+    "duration_seconds": 9.03,
+    "narrated": true,
+    "paragraphs": [
+      "The cubic has moved upward during the positive pulse. The frog is still near its initial position, now below the raised cubic, so the fast x derivative is positive."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "Rapid rightward excursion",
+    "start_seconds": 466,
+    "duration_seconds": 7.03,
+    "narrated": true,
+    "paragraphs": [
+      "The frog has jumped to the right branch. During this rapid increase in x, the slow variable y changes comparatively little."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Recovery increases on the right branch",
+    "start_seconds": 474,
+    "duration_seconds": 8.95,
+    "narrated": true,
+    "paragraphs": [
+      "On the right branch, the frog moves upward as the recovery variable increases. The motion follows the cubic while x adjusts rapidly toward fast balance."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Approaching the upper knee",
+    "start_seconds": 484,
+    "duration_seconds": 6.59,
+    "narrated": true,
+    "paragraphs": [
+      "The frog continues toward the upper knee of the cubic. This is the slow portion of the depolarized excursion."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "The right branch reaches its turning point",
+    "start_seconds": 491,
+    "duration_seconds": 5.47,
+    "narrated": true,
+    "paragraphs": [
+      "At the upper knee, the right branch turns. The state reaches the end of this slow portion of the path."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Rapid return to the left branch",
+    "start_seconds": 498,
+    "duration_seconds": 6.83,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps left. The fast variable decreases rapidly while y remains approximately fixed during the jump."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Slow recovery on the left branch",
+    "start_seconds": 505,
+    "duration_seconds": 7.07,
+    "narrated": true,
+    "paragraphs": [
+      "The frog now descends the left branch. The recovery variable decreases, and x follows the attracting outer branch."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Relaxation toward the pulse-shifted resting state",
+    "start_seconds": 514,
+    "duration_seconds": 8.19,
+    "narrated": true,
+    "paragraphs": [
+      "The frog returns toward the left intersection of the red line and the raised cubic. This completes the large excursion elicited by the positive pulse."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Silent transition",
+    "start_seconds": 523,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 26,
+    "title": "A second route to an excursion",
+    "start_seconds": 524,
+    "duration_seconds": 12.39,
+    "narrated": true,
+    "paragraphs": [
+      "A large excursion can also occur after a hyperpolarizing pulse ends. The next sequence follows that post-inhibitory response. Again, we track the state while the applied-current parameter shifts the cubic nullcline."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Fast and slow directions during inhibition",
+    "start_seconds": 537,
+    "duration_seconds": 11.59,
+    "narrated": true,
+    "paragraphs": [
+      "The same horizontal fast-flow directions apply. A negative j lowers the cubic and changes the intersection with the recovery nullcline. The recovery variable can move downward during the inhibited interval."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "A hyperpolarizing pulse lowers the cubic",
+    "start_seconds": 550,
+    "duration_seconds": 14.35,
+    "narrated": true,
+    "paragraphs": [
+      "The dotted cubic is the original zero-current nullcline. The solid cubic has shifted downward for negative j. The frog initially remains at the old resting location. Relative to the lowered cubic, the fast flow now drives x to the left."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Silent transition",
+    "start_seconds": 565,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 30,
+    "title": "Initial resting state before inhibition",
+    "start_seconds": 566,
+    "duration_seconds": 7.59,
+    "narrated": true,
+    "paragraphs": [
+      "The frog begins at the zero-current resting intersection. This gives the starting state for the hyperpolarizing-pulse sequence."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Fast hyperpolarization",
+    "start_seconds": 575,
+    "duration_seconds": 6.59,
+    "narrated": true,
+    "paragraphs": [
+      "With the cubic lowered, the frog moves left. The fast variable falls before the slower recovery variable has changed much."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Recovery moves downward during the pulse",
+    "start_seconds": 582,
+    "duration_seconds": 6.67,
+    "narrated": true,
+    "paragraphs": [
+      "The frog moves downward along the left branch of the lowered cubic. Both x and y approach the inhibited resting state."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "The inhibited state",
+    "start_seconds": 590,
+    "duration_seconds": 7.59,
+    "narrated": true,
+    "paragraphs": [
+      "The frog is near the new intersection during the negative pulse. The recovery variable is now lower than it was at the original resting state."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "Ending the hyperpolarizing pulse",
+    "start_seconds": 599,
+    "duration_seconds": 11.31,
+    "narrated": true,
+    "paragraphs": [
+      "The pulse ends and j returns to zero. The cubic moves back to its dotted position. The frog remains momentarily at the recovered low-y state, where the restored fast flow drives x rightward."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "Post-inhibitory rightward jump",
+    "start_seconds": 611,
+    "duration_seconds": 9.07,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps to the right branch after release from inhibition. The large response occurs at the end of the negative pulse: this is anodal break excitation."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "The recovery variable rises",
+    "start_seconds": 621,
+    "duration_seconds": 9.95,
+    "narrated": true,
+    "paragraphs": [
+      "On the right branch, y increases. The post-inhibitory excursion now follows the same slow depolarized recovery path as the earlier directly evoked response."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "Approaching the knee after release",
+    "start_seconds": 632,
+    "duration_seconds": 7.99,
+    "narrated": true,
+    "paragraphs": [
+      "The frog continues upward along the right branch toward its knee. The zero-current cubic stays fixed throughout this part of the response."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "Turning at the upper knee",
+    "start_seconds": 641,
+    "duration_seconds": 7.27,
+    "narrated": true,
+    "paragraphs": [
+      "At the upper knee, the slow rise reaches the turning region of the cubic. The state is ready for the rapid leftward return."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "Rapid repolarizing jump",
+    "start_seconds": 649,
+    "duration_seconds": 6.91,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps to the left branch. The fast decrease in x is the repolarizing portion of this voltage-like excursion."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "Recovery toward rest",
+    "start_seconds": 657,
+    "duration_seconds": 7.91,
+    "narrated": true,
+    "paragraphs": [
+      "The frog descends the left branch as y decreases. This slow recovery carries the state back toward its original resting intersection."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "The post-inhibitory response ends",
+    "start_seconds": 666,
+    "duration_seconds": 9.43,
+    "narrated": true,
+    "paragraphs": [
+      "The frog returns to the zero-current resting state. The sequence links inhibition, recovery of y, release from inhibition, and one large excursion."
+    ]
+  },
+  {
+    "page": 42,
+    "title": "Silent transition",
+    "start_seconds": 676,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 43,
+    "title": "From a single excursion to repeated oscillations",
+    "start_seconds": 677,
+    "duration_seconds": 14.95,
+    "narrated": true,
+    "paragraphs": [
+      "The final sequence uses a larger maintained positive current. The cubic is raised enough that its intersection with the red line lies on the middle branch. The state repeatedly follows the outer branches and jumps between them. This is a relaxation oscillation."
+    ]
+  },
+  {
+    "page": 44,
+    "title": "The fast-slow organization of a cycle",
+    "start_seconds": 693,
+    "duration_seconds": 13.59,
+    "narrated": true,
+    "paragraphs": [
+      "Keep the fast and slow directions in mind. The outer cubic branches organize slow motion, and the knees lead to fast jumps. When the state completes this route and returns to its starting part of the curve, another cycle can begin."
+    ]
+  },
+  {
+    "page": 45,
+    "title": "Silent transition",
+    "start_seconds": 708,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 46,
+    "title": "Beginning on the left branch — cycle 1",
+    "start_seconds": 709,
+    "duration_seconds": 7.43,
+    "narrated": true,
+    "paragraphs": [
+      "The frog begins high on the left branch of the raised cubic. The maintained positive current keeps the nullclines in this configuration."
+    ]
+  },
+  {
+    "page": 47,
+    "title": "Descending the left branch — cycle 1",
+    "start_seconds": 717,
+    "duration_seconds": 6.75,
+    "narrated": true,
+    "paragraphs": [
+      "The frog descends the left branch. Recovery y decreases slowly while the fast variable stays close to the cubic."
+    ]
+  },
+  {
+    "page": 48,
+    "title": "Nearing the lower knee — cycle 1",
+    "start_seconds": 725,
+    "duration_seconds": 6.63,
+    "narrated": true,
+    "paragraphs": [
+      "The frog moves closer to the lower knee. This slow left-branch segment is the recovery portion of the cycle."
+    ]
+  },
+  {
+    "page": 49,
+    "title": "Reaching the lower knee — cycle 1",
+    "start_seconds": 733,
+    "duration_seconds": 3.99,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the lower knee, where this attracting outer branch turns."
+    ]
+  },
+  {
+    "page": 50,
+    "title": "Leaving the lower knee — cycle 1",
+    "start_seconds": 738,
+    "duration_seconds": 5.55,
+    "narrated": true,
+    "paragraphs": [
+      "The frog passes through the turning region. The fast flow will carry x toward the right branch."
+    ]
+  },
+  {
+    "page": 51,
+    "title": "Rapid jump to the right — cycle 1",
+    "start_seconds": 744,
+    "duration_seconds": 6.87,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps right at nearly constant y. This rapid increase in x begins the depolarized part of the cycle."
+    ]
+  },
+  {
+    "page": 52,
+    "title": "Ascending the right branch — cycle 1",
+    "start_seconds": 752,
+    "duration_seconds": 6.23,
+    "narrated": true,
+    "paragraphs": [
+      "The frog ascends the right branch as y increases. Fast x adjustment keeps the state near that branch."
+    ]
+  },
+  {
+    "page": 53,
+    "title": "Continuing depolarized recovery — cycle 1",
+    "start_seconds": 759,
+    "duration_seconds": 7.03,
+    "narrated": true,
+    "paragraphs": [
+      "The frog continues upward along the right branch. The recovery variable changes more slowly than the fast jumps."
+    ]
+  },
+  {
+    "page": 54,
+    "title": "Approaching the upper turning region — cycle 1",
+    "start_seconds": 767,
+    "duration_seconds": 5.43,
+    "narrated": true,
+    "paragraphs": [
+      "The frog approaches the upper knee. This brings the slow depolarized segment toward its end."
+    ]
+  },
+  {
+    "page": 55,
+    "title": "Reaching the upper knee — cycle 1",
+    "start_seconds": 774,
+    "duration_seconds": 5.51,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the upper knee of the raised cubic. The right-branch slow motion ends here."
+    ]
+  },
+  {
+    "page": 56,
+    "title": "Rapid jump back to the left — cycle 1",
+    "start_seconds": 780,
+    "duration_seconds": 6.79,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps left at nearly constant y. It returns to the upper left branch, completing one relaxation cycle."
+    ]
+  },
+  {
+    "page": 57,
+    "title": "Beginning on the left branch — cycle 2",
+    "start_seconds": 788,
+    "duration_seconds": 7.27,
+    "narrated": true,
+    "paragraphs": [
+      "The frog begins high on the left branch of the raised cubic. The maintained positive current keeps the nullclines in this configuration."
+    ]
+  },
+  {
+    "page": 58,
+    "title": "Descending the left branch — cycle 2",
+    "start_seconds": 796,
+    "duration_seconds": 7.11,
+    "narrated": true,
+    "paragraphs": [
+      "The frog descends the left branch. Recovery y decreases slowly while the fast variable stays close to the cubic."
+    ]
+  },
+  {
+    "page": 59,
+    "title": "Nearing the lower knee — cycle 2",
+    "start_seconds": 804,
+    "duration_seconds": 5.99,
+    "narrated": true,
+    "paragraphs": [
+      "The frog moves closer to the lower knee. This slow left-branch segment is the recovery portion of the cycle."
+    ]
+  },
+  {
+    "page": 60,
+    "title": "Reaching the lower knee — cycle 2",
+    "start_seconds": 811,
+    "duration_seconds": 4.27,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the lower knee, where this attracting outer branch turns."
+    ]
+  },
+  {
+    "page": 61,
+    "title": "Leaving the lower knee — cycle 2",
+    "start_seconds": 817,
+    "duration_seconds": 5.27,
+    "narrated": true,
+    "paragraphs": [
+      "The frog passes through the turning region. The fast flow will carry x toward the right branch."
+    ]
+  },
+  {
+    "page": 62,
+    "title": "Rapid jump to the right — cycle 2",
+    "start_seconds": 823,
+    "duration_seconds": 7.87,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps right at nearly constant y. This rapid increase in x begins another depolarized part of the cycle."
+    ]
+  },
+  {
+    "page": 63,
+    "title": "Ascending the right branch — cycle 2",
+    "start_seconds": 832,
+    "duration_seconds": 6.79,
+    "narrated": true,
+    "paragraphs": [
+      "The frog ascends the right branch as y increases. Fast x adjustment keeps the state near that branch."
+    ]
+  },
+  {
+    "page": 64,
+    "title": "Continuing depolarized recovery — cycle 2",
+    "start_seconds": 840,
+    "duration_seconds": 6.67,
+    "narrated": true,
+    "paragraphs": [
+      "The frog continues upward along the right branch. The recovery variable changes more slowly than the fast jumps."
+    ]
+  },
+  {
+    "page": 65,
+    "title": "Approaching the upper turning region — cycle 2",
+    "start_seconds": 847,
+    "duration_seconds": 5.55,
+    "narrated": true,
+    "paragraphs": [
+      "The frog approaches the upper knee. This brings the slow depolarized segment toward its end."
+    ]
+  },
+  {
+    "page": 66,
+    "title": "Reaching the upper knee — cycle 2",
+    "start_seconds": 854,
+    "duration_seconds": 6.35,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the upper knee of the raised cubic. The right-branch slow motion ends here."
+    ]
+  },
+  {
+    "page": 67,
+    "title": "Rapid jump back to the left — cycle 2",
+    "start_seconds": 861,
+    "duration_seconds": 6.83,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps left at nearly constant y. It returns to the upper left branch, completing one relaxation cycle."
+    ]
+  },
+  {
+    "page": 68,
+    "title": "Beginning on the left branch — cycle 3",
+    "start_seconds": 869,
+    "duration_seconds": 8.87,
+    "narrated": true,
+    "paragraphs": [
+      "The frog begins high on the left branch of the raised cubic. The maintained positive current keeps the nullclines in this configuration."
+    ]
+  },
+  {
+    "page": 69,
+    "title": "Descending the left branch — cycle 3",
+    "start_seconds": 879,
+    "duration_seconds": 6.39,
+    "narrated": true,
+    "paragraphs": [
+      "The frog descends the left branch. Recovery y decreases slowly while the fast variable stays close to the cubic."
+    ]
+  },
+  {
+    "page": 70,
+    "title": "Nearing the lower knee — cycle 3",
+    "start_seconds": 886,
+    "duration_seconds": 6.55,
+    "narrated": true,
+    "paragraphs": [
+      "The frog moves closer to the lower knee. This slow left-branch segment is the recovery portion of the cycle."
+    ]
+  },
+  {
+    "page": 71,
+    "title": "Reaching the lower knee — cycle 3",
+    "start_seconds": 894,
+    "duration_seconds": 4.15,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the lower knee, where this attracting outer branch turns."
+    ]
+  },
+  {
+    "page": 72,
+    "title": "Leaving the lower knee — cycle 3",
+    "start_seconds": 899,
+    "duration_seconds": 5.47,
+    "narrated": true,
+    "paragraphs": [
+      "The frog passes through the turning region. The fast flow will carry x toward the right branch."
+    ]
+  },
+  {
+    "page": 73,
+    "title": "Rapid jump to the right — cycle 3",
+    "start_seconds": 905,
+    "duration_seconds": 8.11,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps right at nearly constant y. This rapid increase in x begins another depolarized part of the cycle."
+    ]
+  },
+  {
+    "page": 74,
+    "title": "Ascending the right branch — cycle 3",
+    "start_seconds": 915,
+    "duration_seconds": 6.11,
+    "narrated": true,
+    "paragraphs": [
+      "The frog ascends the right branch as y increases. Fast x adjustment keeps the state near that branch."
+    ]
+  },
+  {
+    "page": 75,
+    "title": "Continuing depolarized recovery — cycle 3",
+    "start_seconds": 922,
+    "duration_seconds": 6.59,
+    "narrated": true,
+    "paragraphs": [
+      "The frog continues upward along the right branch. The recovery variable changes more slowly than the fast jumps."
+    ]
+  },
+  {
+    "page": 76,
+    "title": "Approaching the upper turning region — cycle 3",
+    "start_seconds": 929,
+    "duration_seconds": 5.03,
+    "narrated": true,
+    "paragraphs": [
+      "The frog approaches the upper knee. This brings the slow depolarized segment toward its end."
+    ]
+  },
+  {
+    "page": 77,
+    "title": "Reaching the upper knee — cycle 3",
+    "start_seconds": 935,
+    "duration_seconds": 5.67,
+    "narrated": true,
+    "paragraphs": [
+      "The frog reaches the upper knee of the raised cubic. The right-branch slow motion ends here."
+    ]
+  },
+  {
+    "page": 78,
+    "title": "Rapid jump back to the left — cycle 3",
+    "start_seconds": 942,
+    "duration_seconds": 6.79,
+    "narrated": true,
+    "paragraphs": [
+      "The frog jumps left at nearly constant y. It returns to the upper left branch, completing one relaxation cycle."
+    ]
+  },
+  {
+    "page": 79,
+    "title": "Silent transition",
+    "start_seconds": 950,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 80,
+    "title": "Returning the current parameter to zero",
+    "start_seconds": 951,
+    "duration_seconds": 28.46,
+    "narrated": true,
+    "paragraphs": [
+      "The last drawing returns to the dotted cubic for j equal to zero. Compare its left-branch intersection with the middle-branch intersection during the maintained positive current. The same model has shown a stable resting state, a graded response to depolarization, anodal break excitation, and relaxation oscillations. Nullcline shifts describe the effect of current, the fast-slow geometry explains the trajectory, and the Jacobian gives a systematic local stability test."
+    ]
+  }
+]

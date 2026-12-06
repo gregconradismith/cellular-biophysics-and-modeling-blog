@@ -1,0 +1,303 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Title Slide",
+    "start_seconds": 36,
+    "duration_seconds": 9.44,
+    "narrated": true,
+    "paragraphs": [
+      "We will continue our discussion of receptive fields and parallel visual pathways, but now with an emphasis on comparative aspects of visual neuroscience, color vision, and brain evolution."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Parallel feature-selective signals from the frog retina",
+    "start_seconds": 46,
+    "duration_seconds": 73.4,
+    "narrated": true,
+    "paragraphs": [
+      "In 1959, Jerry Lettvin and his colleagues published a classic neuroscience article titled \"What the frog's eye tells the frog's brain.\"",
+      "Lettvin and colleagues recorded single optic-nerve fibers and described four broad response classes with different visual selectivities. The retinal output already distinguished features of the pattern and its changes.",
+      "The famous bug-detector language refers to responses that made sense in relation to small prey-like objects. It's a useful way to remember the experimental question, but the name is not evidence that a neuron recognizes an insect as a semantic category. We need the actual stimulus-response tests: change the object's size, motion and relationship to the background, and see which properties account for firing.",
+      "This complicates the familiar story in which the retina supplies only a simple spatial filter and interesting feature selectivity begins in cortex. Feature-selective retinal circuits occur in mammals too. The comparison is not a division between complicated amphibian retinas and uniformly simple mammalian retinas.",
+      "It tells us to investigate retinal diversity directly, in each species and cell type. Before turning to a later controlled experiment, let's consider the behavioral observation that motivated this approach."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "What matters visually to a frog?",
+    "start_seconds": 120,
+    "duration_seconds": 60.32,
+    "narrated": true,
+    "paragraphs": [
+      "The quotation on this slide captures the authors' behavioral starting point. A visually hunting frog can respond strongly to a small moving prey-like object while showing little interest in a detailed stationary photograph of its environment.",
+      "That motivates a different way to choose stimuli. Instead of beginning with a convenient laboratory pattern, ask which visual distinctions matter to the animal's behavior. Then test the signals that leave the retina.",
+      "This approach is often called neuroethology: connecting nervous-system function with biologically relevant behavior in an evolutionary and comparative setting. The goal isn't to assume that every response has an obvious adaptive explanation. It is to use the animal's tasks to generate concrete experimental questions.",
+      "For example, how should a detector respond when an object moves but the background stays still? What if the whole image moves together? What size, contrast or boundary makes a difference? Those questions lead directly to measurements that a single static center-surround description might fail to predict."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Separating object motion from background motion",
+    "start_seconds": 182,
+    "duration_seconds": 72.96,
+    "narrated": true,
+    "paragraphs": [
+      "This is a later experiment in isolated tiger salamander retina, not another panel from the 1959 frog study. The traces show an example object-motion-sensitive ganglion cell, with firing rates averaged over ten stimulus repeats.",
+      "Panel A defines an object region and a surrounding background. In the global condition, object and background move together. In the differential condition, their motion differs. In the local condition, the object moves without the moving background pattern.",
+      "Here is the crucial control: the object's trajectory is the same across those conditions. Before looking at the response, ask whether a detector driven only by that local trajectory should distinguish them.",
+      "The cell fires weakly during global motion and much more during differential or local motion. The surrounding motion changes the response to the same object movement.",
+      "That is strong evidence for a context-dependent computation. It supports an interpretation related to detecting movement of an object relative to its surroundings. These panels alone don't uniquely locate the suppressive circuit or prove a particular inhibitory connection. But they give us exactly the kind of controlled comparison that a circuit model must explain."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "A shared circuit plan with varied implementations",
+    "start_seconds": 256,
+    "duration_seconds": 62.72,
+    "narrated": true,
+    "paragraphs": [
+      "Across these vertebrate retinas, we can recognize a common circuit plan. Photoreceptors provide the input. Bipolar and horizontal cells contribute to processing in the outer retina. Bipolar outputs and amacrine-cell interactions shape signals in the inner retina, and ganglion cells send spikes toward the brain.",
+      "The outer and inner plexiform layers mark major synaptic zones in these sections. Follow the same broad processing stages across the labeled species, while respecting the source scale bars.",
+      "Shared cell classes don't imply identical circuits. Species differ in receptor complements, cell numbers, proportions, local connections and the spatial distribution of cell types. Even within one cell type, anatomy and response properties can vary with retinal location.",
+      "Baden, Euler and Berens emphasize this comparative perspective. To understand a retinal signal, we need to know where it was measured, which animal supplied it and which stimuli and behaviors are relevant.",
+      "Let's make that spatial allocation visible by looking at whole-retina maps rather than treating every patch of retina as equivalent."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Retinal topography and the animal's visual world",
+    "start_seconds": 319,
+    "duration_seconds": 72.23,
+    "narrated": true,
+    "paragraphs": [
+      "The upper images suggest different visual environments. The maps underneath compare where ganglion-cell density is elevated within each retina.",
+      "Notice the different patterns: a localized region of high density, more than one specialized region, or an extended visual streak. These arrangements can support different sampling demands, such as resolving a small part of the scene or monitoring a broad horizon. That is an interpretation to examine in relation to the animal's ecology and behavior, rather than an automatic explanation of every contour.",
+      "Be careful about the coordinates. The optics invert the visual field: dorsal retina samples the lower field, and ventral retina samples the upper field. A retinal map has to be translated before we describe what region of the world receives the denser sampling.",
+      "The white circles mark the optic-nerve heads. The shading represents approximate elevations relative to each retina's mean ganglion-cell density, not one common absolute density scale for all species. The maps are comparative reconstructions from published measurements.",
+      "So a sample from one retinal patch is informative about that patch. Generalizing it to the whole retina, or to another animal, requires evidence about this spatial variation."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Comparing ganglion-cell numbers at a fixed retinal area",
+    "start_seconds": 393,
+    "duration_seconds": 69.24,
+    "narrated": true,
+    "paragraphs": [
+      "The horizontal axis is retinal area, and the vertical axis is the number of ganglion cells. Both are logarithmic. Each point represents a species in this literature-based comparison.",
+      "The dashed lines indicate constant mean ganglion-cell density. If N is cell number, A is area and rho is mean density, then N equals rho times A. Taking logarithms gives log N equal to log rho plus log A. A constant-density line therefore has slope one on these axes.",
+      "Now fix retinal area and move vertically. A higher point has more ganglion cells within the same area, so its mean ganglion-cell density is greater. Moving along one dashed line changes total area and cell number together while preserving the mean density.",
+      "The considerable spread at similar retinal areas tells us that eye size alone doesn't specify the number of retinal output channels. But this is a non-exhaustive sample of one hundred and five species selected from available quantitative reports. The plot doesn't directly measure acuity, intelligence or the performance of every cell type. Its measured quantities are area and cell number; behavioral conclusions need additional information."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Photoreceptor diversity across vertebrate lineages",
+    "start_seconds": 463,
+    "duration_seconds": 74.56,
+    "narrated": true,
+    "paragraphs": [
+      "The comparison also extends to the inputs. This diagram summarizes photoreceptor complements across vertebrate lineages: rods, several spectral classes of cones, amphibian blue rods and double cones.",
+      "Read the icons as receptor types that are typically or maximally present in a lineage. They do not show the proportions of rods and cones in an individual retina. Nor does counting the icons immediately tell us the number of color dimensions an animal can discriminate behaviorally.",
+      "There are several evolutionary questions here. Which opsin genes are related? Which pigments have different spectral sensitivities? Which receptor-cell specializations evolved? And which comparisons does the downstream circuitry make? Those questions are connected, but a diagram of present-day receptor complements cannot collapse them into one simple chronology.",
+      "Likewise, the nocturnal history of mammalian ancestors is a useful context for thinking about losses and specializations. It doesn't mean that rod origins, rod dominance and mammalian nocturnality are the same evolutionary event.",
+      "The details get interesting quickly. Even the claim that primates have three cone classes needs qualifications about lineage and genotype, which the next slide makes explicit."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Why primate trichromacy needs a lineage and genotype",
+    "start_seconds": 538,
+    "duration_seconds": 74.79,
+    "narrated": true,
+    "paragraphs": [
+      "The usual arrangement in humans, other apes and Old World monkeys includes separate M and L opsin genes, in addition to the S pigment. That supports routine trichromacy in both sexes, while allowing for inherited color-vision deficiencies in particular individuals.",
+      "Many New World monkey lineages have a different arrangement: a single polymorphic X-linked M-or-L opsin locus. A male typically carries one allele there, giving one of those pigment classes plus the S pigment. A female with suitably different alleles on her two X chromosomes can have distinct cone populations through random X-chromosome inactivation, giving three spectral classes. That doesn't make every female trichromatic.",
+      "Howler monkeys provide another case, with a separate M-and-L arrangement supporting routine trichromacy in both sexes and an independent duplication history.",
+      "There is also a distinction between a spectral label and a gene family. Human M and L pigments are both products of the LWS family; a medium-wave label in another vertebrate lineage need not identify that same evolutionary origin.",
+      "So receptor complement gives a mechanistic basis for a prediction about color discrimination. To demonstrate the animal's actual performance, we still need a controlled behavioral test."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Why one receptor class cannot separate wavelength from intensity",
+    "start_seconds": 614,
+    "duration_seconds": 68.28,
+    "narrated": true,
+    "paragraphs": [
+      "Here's the basic ambiguity. For monochromatic light, the expected number of photons absorbed by a receptor is incident photon number multiplied by that receptor's spectral sensitivity at the wavelength being used. That's the expression on the slide.",
+      "A receptor's response therefore depends on both wavelength and intensity. Fewer photons at a more effective wavelength can give the same absorption as more photons at a less effective wavelength. The receptor's output alone cannot tell us which combination occurred.",
+      "Comparing receptor classes with different spectral sensitivities can resolve some of that ambiguity. In the simple monochromatic case, a ratio of their signals can remove a common intensity factor. Natural spectra require integrating over wavelength, and different spectra can still produce matching receptor signals.",
+      "This matters for dim-light claims. Human vision becomes increasingly rod dominated as illumination falls, and ordinary cone-based color discrimination declines. That does not establish a universal moonlight boundary for color vision in every animal.",
+      "We need a task that separates color information from brightness cues, and we need to specify the species and illumination."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Brain size and the variable we hold fixed",
+    "start_seconds": 683,
+    "duration_seconds": 71.56,
+    "narrated": true,
+    "paragraphs": [
+      "The same comparative care applies when we leave the retina and consider whole brains. An elephant or whale can have a larger brain than a human. Raw brain mass alone doesn't isolate the neural resources relevant to a particular behavior.",
+      "Here brain weight is plotted against body weight on logarithmic axes. The colored envelopes and labeled examples summarize broad comparative patterns. To compare brain weights at a fixed body weight, hold the horizontal coordinate constant and move vertically.",
+      "An allometric relation can be written as brain mass equal to a constant times body mass raised to an exponent. On log axes, that becomes a straight-line relation whose slope is the exponent. If that exponent differs from one, a raw brain-to-body ratio itself changes systematically with body size.",
+      "So a careful comparison asks relative to which scaling relationship, within which group and for which biological question? This figure motivates those questions. It doesn't supply an intelligence ranking or establish a causal explanation for the position of any particular species.",
+      "Let's now compare organization and connectivity, where we can make more specific predictions about visual processing."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Multiple visual routes in a mammalian plan",
+    "start_seconds": 756,
+    "duration_seconds": 64.4,
+    "narrated": true,
+    "paragraphs": [
+      "This is the generalized mammalian diagram from Nauta and Feirtag that we've used to organize sensory pathways. It is schematic, so treat it as a guide to routes and relationships rather than the shape of one literal brain.",
+      "Find the retinal input and follow the optic pathway. One major route reaches the lateral geniculate nucleus and then visual cortex. Other retinal projections reach midbrain structures, including the superior colliculus, and participate in additional routes and orienting circuits.",
+      "The familiar retina-to-thalamus-to-cortex sequence is therefore part of a branching system. Sensory input is distributed to circuits that interact with one another and contribute to different aspects of behavior.",
+      "The earlier receptive-field models help us ask what signals are carried along a route. The anatomy lets us ask where those signals go and which other signals can influence them.",
+      "To compare mammals with birds, we'll first make two selected ascending routes explicit in a primate example. That gives us defined structures and relays to compare, instead of relying on the broad appearance of the forebrain."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Two selected routes into the primate pallium",
+    "start_seconds": 821,
+    "duration_seconds": 86.76,
+    "narrated": true,
+    "paragraphs": [
+      "Pallium refers to a broad territory of the telencephalon, the forebrain region that forms the cerebral hemispheres. In mammals it includes neocortex, hippocampal and olfactory cortical regions, and pallial nuclei. Here we are following selected routes into its cortical parts.",
+      "The upper route is geniculostriate: retina to lateral geniculate nucleus, then V1, then extrastriate cortex. The lower route is tectopulvinar: retina to superior colliculus, then pulvinar, then extrastriate cortex. Area MT is one demonstrated cortical target of that second route.",
+      "Both illustrated routes pass through a thalamic relay before reaching cortex. The superior colliculus is the mammalian optic tectum, a midbrain structure. It is not another name for the lateral geniculate nucleus.",
+      "The lower connection is more than a convenient arrow in a diagram. Berman and Wurtz physiologically identified macaque pulvinar neurons receiving superior-colliculus input and projecting to MT. That supplies evidence for a particular relay path, with a particular species and target.",
+      "These are selected ascending routes. The diagram omits extensive feedback, other retinal targets and additional routes that can bypass V1. Uniform arrow sizes here don't measure projection strengths.",
+      "Now compare the organizational problem in a bird: how do retinal signals reach pallial circuits, and which relays carry them?"
+    ]
+  },
+  {
+    "page": 14,
+    "title": "Two routes into the avian pallium",
+    "start_seconds": 909,
+    "duration_seconds": 64.24,
+    "narrated": true,
+    "paragraphs": [
+      "This pigeon example again shows a direct retinal route to a thalamic relay and a route through the optic tectum.",
+      "Follow the thalamofugal route first: retina, dorsal lateral geniculate complex, then visual Wulst in the hyperpallium. The diagram abbreviates the thalamic relay as G L d.",
+      "Now follow the tectofugal route: retina, optic tectum, nucleus rotundus and entopallium. The tectum is in the midbrain; rotundus is the thalamic relay; entopallium is a pallial target. That last destination is a forebrain region, rather than a general projection to the rest of the body.",
+      "Both routes contribute to a larger network. Their participation in visual analysis and behavior has to be studied through recordings, connections and perturbations. A similar route arrangement across groups invites comparative hypotheses, but the drawing alone doesn't establish a one-to-one evolutionary match between every avian nucleus and a mammalian region.",
+      "We can now look across vertebrate groups while keeping those limits in mind."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Shared organizational problems, different pathway emphases",
+    "start_seconds": 974,
+    "duration_seconds": 74.04,
+    "narrated": true,
+    "paragraphs": [
+      "The upper schematic places visual analysis and stimulus selection in an interacting forebrain-midbrain system. The lower panels compare the relative emphasis of selected retinal routes in different groups.",
+      "In many fish and amphibian examples, retinal projections to the tectum are especially prominent. The pigeon comparison emphasizes a substantial tectofugal route alongside the route to the Wulst. In primates, the geniculostriate route is especially important for detailed visual processing, while collicular and associated circuits continue to contribute to selection and orienting.",
+      "The source uses arrow widths schematically to represent relative retinal projection proportions. We shouldn't convert the drawing into new numerical estimates or treat one example as a complete description of every species in its group.",
+      "Analyzing what is present and selecting a location or object for priority are interacting computations. A simple assignment of one entire route to perception and another entirely to movement would miss that interaction.",
+      "This comparison also raises a broader anatomical question. Birds can perform sophisticated visual tasks, yet much of their forebrain looks different from mammalian neocortex. How should we interpret that difference?"
+    ]
+  },
+  {
+    "page": 16,
+    "title": "What MacLean's historical model proposed",
+    "start_seconds": 1049,
+    "duration_seconds": 70.44,
+    "narrated": true,
+    "paragraphs": [
+      "You may have heard someone explain a behavior by invoking a reptilian brain, an emotional mammalian brain and a newer rational cortex. That popular story is associated with MacLean's triune-brain account.",
+      "The historical model proposed successive reptilian, early mammalian and later mammalian formations. In MacLean's account, the R-complex was associated primarily with basal ganglia; it was not simply the brainstem or cerebellum. His proposed limbic and neomammalian formations were also more complicated than a cartoon that assigns all emotion to one box and all reasoning to another. He described interactions among the formations.",
+      "We should represent a historical theory fairly before evaluating it. The important question is whether whole anatomical systems are adequately understood as successive evolutionary additions with those broad functional identities.",
+      "Here's one of the questions that makes the story difficult. Where would the bird fit? A modern bird is neither a preserved human ancestor nor an intermediate stage on a ladder toward us. Its brain has its own evolutionary history. We need comparative evidence that can account for both shared ancestry and lineage-specific change."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "What the brain's surface can and cannot tell us",
+    "start_seconds": 1121,
+    "duration_seconds": 59.16,
+    "narrated": true,
+    "paragraphs": [
+      "The photographs compare a zebra finch and a human. The main views use different scales; the source also includes a small finch inset at the scale of the human brain. We cannot read a volume ratio from the widths of the two large photographs.",
+      "The human cerebral surface is highly folded, while the exposed songbird surface appears much smoother. That is a real anatomical contrast. But it doesn't tell us which underlying territories are pallial or what computations their circuits support.",
+      "For that, we need to examine internal organization, development, cell properties and connections. Much of the avian pallium has a nuclear arrangement rather than the mammalian six-layered neocortex. Some avian territories also have laminar or columnar organization. A smooth surface therefore cannot be used as a shortcut for concluding that the animal has little pallium or only enlarged basal ganglia.",
+      "The next comparison shows how the interpretation of the same avian forebrain changed when that additional evidence was brought to bear."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "Reclassifying the avian forebrain",
+    "start_seconds": 1181,
+    "duration_seconds": 74.48,
+    "narrated": true,
+    "paragraphs": [
+      "The two pigeon panels show different classifications of the forebrain, not an evolutionary transformation of the pictured tissue. The macaque panel supplies a mammalian comparison. Equal display widths are not a common anatomical scale.",
+      "Historically, the nuclear appearance of much of the avian forebrain encouraged its classification as enlarged basal ganglia. That interpretation influenced the names given to its regions. If a name contains striatum, it's easy to carry a basal-ganglia assumption into the next experiment.",
+      "Developmental, molecular, neurochemical and connectional evidence instead supports a large avian pallium with distinct subpallial basal-ganglia territories. Nuclear organization can occur within pallium.",
+      "That changes the questions we ask. We can investigate how a pallial circuit with a different arrangement implements sensory processing, learning or behavioral control. We don't have to force every structure into a hierarchy based on how much it resembles the outer mammalian cortical sheet.",
+      "But shared pallial identity is still a broad anatomical claim. It doesn't automatically specify which particular mammalian cortical area corresponds to each avian nucleus. We need evidence at the level of the comparison we want to make."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Evidence that supports the revised classification",
+    "start_seconds": 1257,
+    "duration_seconds": 76.88,
+    "narrated": true,
+    "paragraphs": [
+      "Here are two kinds of evidence behind the revised interpretation. On the left, the adult pigeon section shows dense tyrosine-hydroxylase-positive innervation in striatum. This marker highlights a particular chemical organization; it doesn't label all basal-ganglia components equally.",
+      "On the right, the developing chicken section comes from embryonic day ten. Dlx2 expression identifies developing subpallial territory, and Wnt7b contributes evidence about the pallial-subpallial boundary in the source panel. These are developmental measurements that help interpret territories whose adult cell arrangements may look unfamiliar.",
+      "The panels use different species, stages and scale bars: two millimeters on the left and half a millimeter on the right. We should compare the biological organization they reveal, not the apparent sizes of the displayed images.",
+      "The terminology reflects that evidence. Neostriatum became nidopallium, and hyperstriatum ventrale became mesopallium. Those changes remove a misleading implication that the named pallial regions are simply striatum.",
+      "The distinction between pallial and pallidal also matters: pallidal refers to pallidum, a basal-ganglia component. Broad developmental identity, adult regional correspondence and similar computational function are related questions that require different tests."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Testing an evolutionary hierarchy with different evidence",
+    "start_seconds": 1334,
+    "duration_seconds": 79.48,
+    "narrated": true,
+    "paragraphs": [
+      "The three rows address different parts of the evolutionary and functional story.",
+      "Developmental comparisons in chick and mouse support shared pallial and subpallial territories. That challenges a simple account in which entire forebrain systems appear as separate successive additions. It doesn't establish a one-to-one correspondence between every adult nucleus and cortical area.",
+      "Comparative single-cell studies in reptiles reveal both conservation and diversification of cell-type programs relevant to mammalian cortical evolution. Living reptiles are comparison lineages, not unchanged snapshots of our ancestors. Shared programs can coexist with genuine innovations.",
+      "The human decision-making study addresses a functional claim. Damage to amygdala and damage to ventromedial prefrontal cortex both impaired performance in a common task, with distinct physiological consequences. That supports interacting contributions to decision-making rather than an anatomical wall between emotion and cognition. It doesn't make the structures interchangeable.",
+      "No one row settles every detail of MacLean's writings. Together, these comparisons support an account in which inherited systems continue to change, specialize and interact across lineages. We can recognize new features without turning living animals into successive rungs of a human-centered ladder."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "Comparative vision: three lessons",
+    "start_seconds": 1415,
+    "duration_seconds": 102.1,
+    "narrated": true,
+    "paragraphs": [
+      "Let's bring together three lessons from this comparative tour of vision and brain evolution.",
+      "First, the retina does more than transmit an image. The frog experiments and the salamander object-motion experiment show feature-selective signals in retinal output. A useful model must explain which stimulus distinctions a cell preserves, and which it suppresses.",
+      "Second, a shared retinal plan can support different visual capacities. Receptor complements, retinal sampling and neural comparisons all matter. The principle of univariance explains why a single receptor class cannot distinguish wavelength from intensity; color discrimination requires comparing signals from receptor classes with different spectral sensitivities. Claims about visual ability need a species, a retinal location and a tested set of conditions.",
+      "Third, brain evolution involves shared ancestry and lineage-specific change. Comparing visual pathways and the avian pallium shows why a mammalian-looking outer cortical sheet is a poor stand-in for anatomical identity or computational capacity. Developmental, molecular and connectional evidence helps us test those comparisons without arranging living species on a ladder toward humans.",
+      "Across both parts of Lecture twenty, our method has been the same: describe a response quantitatively, propose a mechanism, and choose an experiment that distinguishes it from alternatives. Then ask how far the conclusion extends across cells, circuits and species.",
+      "As you read the next neuroscience paper, try to identify the observation, the proposed explanation and the comparison that could reveal where that explanation fails. Those questions turn an interesting response into a testable account of how a nervous system works. Thank you for listening."
+    ]
+  }
+]

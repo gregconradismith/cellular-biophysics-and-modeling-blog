@@ -1,0 +1,645 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Bursting mechanisms and thalamic rebound",
+    "start_seconds": 36,
+    "duration_seconds": 26.58,
+    "narrated": true,
+    "paragraphs": [
+      "Lecture 15 compares elliptic and parabolic bursting, then develops the low-threshold calcium spike in thalamocortical relay neurons. The left figures anticipate a bursting mechanism organized by a subcritical Hopf and a fold of periodic orbits. The right figure anticipates post-inhibitory rebound. We will connect the experimental voltage traces to current gating, slow feedback, and the geometry of the fast subsystem."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Reviewing square-wave bursting",
+    "start_seconds": 63,
+    "duration_seconds": 20.39,
+    "narrated": true,
+    "paragraphs": [
+      "Begin by recalling square-wave bursting. A slow variable moves a fast subsystem between a stable resting state and repetitive firing. A fold initiates the active phase, and a saddle homoclinic orbit terminates it. The next examples review the voltage and calcium signatures before we compare other combinations of onset and termination bifurcations."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Voltage, calcium, and the saddle loop",
+    "start_seconds": 84,
+    "duration_seconds": 25.94,
+    "narrated": true,
+    "paragraphs": [
+      "The upper left panel overlays fast voltage spikes with a slower calcium waveform. The lower left panel follows the burst trajectory relative to the fast-subsystem branches. At the right, the three portraits show a periodic orbit approaching and then losing its saddle-loop connection. Slow activation of calcium-dependent potassium current provides the negative feedback in this example: calcium accumulates during firing and declines during the silent phase."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Square-wave signatures in Tritonia",
+    "start_seconds": 111,
+    "duration_seconds": 25.9,
+    "narrated": true,
+    "paragraphs": [
+      "The Tritonia recording highlights the two square-wave signatures discussed last time. Spike frequency decreases during the burst, consistent with approach toward the saddle homoclinic endpoint. The voltage minima between spikes remain above the more hyperpolarized silent-phase voltage. The annotation at burst onset identifies the saddle-node transition. Follow the arrows from the beginning of an active phase to its final, more widely spaced spikes."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Square-wave signatures in motoneurons",
+    "start_seconds": 138,
+    "duration_seconds": 24.86,
+    "narrated": true,
+    "paragraphs": [
+      "The upper trace shows bursts in trigeminal motoneurons. The shaded region compares the silent-phase voltage with the minimum voltage during spiking. The lower panel plots instantaneous firing frequency, which declines within each burst. These two observations reproduce the square-wave signatures in a different preparation. Compare the time scale here with the faster spikes hidden within the dense upper voltage record."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Slow calcium feedback around the diagram",
+    "start_seconds": 164,
+    "duration_seconds": 25.34,
+    "narrated": true,
+    "paragraphs": [
+      "The hand-drawn diagram places calcium-dependent slow feedback beside the fast-subsystem branches. During the depolarized active phase, calcium increases and the state moves rightward. During the hyperpolarized silent phase, calcium decreases and the state moves leftward. The green slow nullcline separates these directions. The resulting path repeatedly carries the fast subsystem through the transitions between firing and rest."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "A calcium waveform consistent with slow feedback",
+    "start_seconds": 191,
+    "duration_seconds": 22.15,
+    "narrated": true,
+    "paragraphs": [
+      "The upper somatotroph trace records membrane voltage, and the lower trace records cytosolic calcium. Calcium rises through the active phase and falls between bursts. This is the timing expected when calcium-dependent potassium activation acts as a slow negative-feedback variable. Compare the calcium envelope with the much faster spikes using the ten-second scale bar."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "A contrasting gonadotroph calcium response",
+    "start_seconds": 214,
+    "duration_seconds": 22.82,
+    "narrated": true,
+    "paragraphs": [
+      "The gonadotroph record changes from tonic spiking to larger voltage and calcium events after G N R H. Calcium now rises and falls sharply with the individual events. The slide asks why this differs from the preceding slow potassium-feedback example. Compare the temporal relation between the electrical event and calcium, rather than classifying the mechanism from the word bursting alone."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Multiple time scales in pancreatic islets",
+    "start_seconds": 237,
+    "duration_seconds": 27.38,
+    "narrated": true,
+    "paragraphs": [
+      "The three pancreatic islet records show slow oscillations at the top, faster oscillations in the middle, and a compound pattern at the bottom. The insets expand the faster activity within the larger events. Read the scale bars before comparing them: minutes organize the slow pattern, while seconds resolve the faster components. These examples motivate looking for more than one slow physiological process when the burst envelope contains nested structure."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Bursting in substantia nigra dopamine neurons",
+    "start_seconds": 266,
+    "duration_seconds": 23.1,
+    "narrated": true,
+    "paragraphs": [
+      "This example shows membrane-potential bursts in dopamine neurons of the substantia nigra pars compacta. Each group of spikes is separated by a more hyperpolarized interval. Use the four-second scale to compare the recurrent burst rhythm with the spikes inside a group. The slide places this record among the square-wave examples, alongside the pacemaker and motoneuron recordings."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Looking beyond square-wave bursting",
+    "start_seconds": 290,
+    "duration_seconds": 22.11,
+    "narrated": true,
+    "paragraphs": [
+      "We now ask what other bursting mechanisms the fast-subsystem geometry permits. Keep the same questions in mind: which state is stable during the silent phase, which periodic solution supports the active phase, and which bifurcations connect them? Changing the onset or termination mechanism changes the structure and often the appearance of the resulting burst."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Elliptic bursting",
+    "start_seconds": 313,
+    "duration_seconds": 20.43,
+    "narrated": true,
+    "paragraphs": [
+      "The next mechanism is elliptic bursting. As with square-wave bursting, slow feedback can move a bistable fast subsystem between rest and repetitive firing. Here the active phase begins at a subcritical Hopf bifurcation and ends at a fold of limit cycles. We will compare the resulting geometry and voltage signatures with the fold-homoclinic case."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "The elliptic burst and its fast subsystem",
+    "start_seconds": 335,
+    "duration_seconds": 24.38,
+    "narrated": true,
+    "paragraphs": [
+      "In the upper panel, the oscillation amplitude grows and then declines during the burst, superimposed on the slow calcium waveform. The lower panel places the voltage trajectory beside the fast-subsystem branches. The resting equilibrium and a stable periodic orbit coexist over part of the slow-variable range. The unstable periodic orbit between their basins is central to this bistability."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "Subcritical Hopf and fold-cycle transitions",
+    "start_seconds": 360,
+    "duration_seconds": 24.7,
+    "narrated": true,
+    "paragraphs": [
+      "The upper left geometry shows loss of resting stability through a subcritical Hopf. The state then approaches the surrounding stable periodic orbit. At the right, a stable and unstable periodic orbit meet in a fold of limit cycles, ending the active phase. The lower sequence follows these transitions through the changing phase portraits and the voltage trace. The names identify the two ends of the burst."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Where the slow nullcline crosses the oscillations",
+    "start_seconds": 386,
+    "duration_seconds": 25.18,
+    "narrated": true,
+    "paragraphs": [
+      "The green slow nullcline has been drawn across the periodic-solution range. The brown lines indicate different possible average voltages during spiking. Whether the slow variable continues toward burst termination depends on the average slow feedback over the spike cycle. Compare those averages with the nullcline. Entering the spiking state is one step; the direction of slow motion during that state determines whether the system completes a burst."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Elliptic bursting in trigeminal sensory neurons",
+    "start_seconds": 412,
+    "duration_seconds": 26.06,
+    "narrated": true,
+    "paragraphs": [
+      "These mesencephalic trigeminal sensory-neuron recordings illustrate elliptic bursting. The upper record contains bursts and smaller oscillations between them. The inset expands the transition into a burst. The lower record shows longer active episodes from a different voltage level. Compare both records with the subcritical-Hopf and fold-cycle geometry, focusing on the onset and offset rather than only the presence of grouped spikes."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "The annotated elliptic signatures",
+    "start_seconds": 439,
+    "duration_seconds": 24.62,
+    "narrated": true,
+    "paragraphs": [
+      "The annotations emphasize that spike minima can lie below the silent-phase voltage, contrasting with the square-wave examples. The expanded inset shows passage toward oscillation onset, while the arrows at burst offset identify the fold of limit cycles. The slide also emphasizes that spike-frequency changes at the ends of these bursts have no single rule. Follow the amplitude envelope and the identified transitions."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "Bursting without a bistable fast subsystem",
+    "start_seconds": 464,
+    "duration_seconds": 22.14,
+    "narrated": true,
+    "paragraphs": [
+      "Can bursting occur without the bistability and hysteresis loop used so far? The sketch introduces a type 1 fast subsystem with a SNIC threshold. The green slow nullcline meets a stable resting branch, and the small trace below shows a quiet response. We will explore how adding a second slow influence can move the system into and out of the oscillatory region."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Crossing into sustained spiking",
+    "start_seconds": 488,
+    "duration_seconds": 21.46,
+    "narrated": true,
+    "paragraphs": [
+      "The next sketch adds a periodic orbit above the resting branch. The voltage record at the bottom shows repetitive spiking. This gives an active state, but the slow feedback must also provide a route back out of the oscillatory region to create distinct bursts. Compare the periodic-orbit envelope with the position of the green nullcline and the direction of slow motion."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "A moving spiking threshold",
+    "start_seconds": 510,
+    "duration_seconds": 23.94,
+    "narrated": true,
+    "paragraphs": [
+      "The vertical mark identifies the critical value of z for the SNIC transition. In this sketch, z represents the slow hyperpolarizing influence. Activating an additional inward current allows repetitive firing to persist against a larger value of that outward influence. The critical z therefore shifts rightward. The threshold itself can now move because it depends on another physiological state variable."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "Two slow variables organize the burst",
+    "start_seconds": 535,
+    "duration_seconds": 29.42,
+    "narrated": true,
+    "paragraphs": [
+      "The vertical axis is s, the activation variable of an additional slow inward current. The horizontal axis is z. The purple line separates oscillatory and nonoscillatory fast-subsystem states, and its position depends on s. The green path crosses this boundary twice, entering and leaving the oscillatory region. Two slow influences can therefore organize alternating active and silent phases without the earlier bistable hysteresis loop."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Parabolic bursting",
+    "start_seconds": 565,
+    "duration_seconds": 23.9,
+    "narrated": true,
+    "paragraphs": [
+      "The voltage and calcium record illustrates parabolic bursting. Spike frequency first increases and then decreases within an active phase, giving the frequency profile its parabolic appearance. The lower plot follows the two slow variables around their cycle. Onset and termination pass through SNIC transitions as the slow state crosses the boundary of the oscillatory region in opposite directions."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "A broader classification",
+    "start_seconds": 590,
+    "duration_seconds": 23.66,
+    "narrated": true,
+    "paragraphs": [
+      "This classification organizes bursting by the bifurcation that begins the active phase and the bifurcation that ends it. The matrix at the lower right lists combinations, while the left panels illustrate their geometry. The slide asks for the organizing principle rather than memorization of every entry. For a new example, identify the onset and termination mechanisms and then compare its slow feedback with the relevant geometry."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Three mechanisms to compare",
+    "start_seconds": 615,
+    "duration_seconds": 23.02,
+    "narrated": true,
+    "paragraphs": [
+      "Our three main examples combine different transitions. Square-wave bursting is fold-homoclinic: a saddle-node begins spiking and a saddle homoclinic orbit ends it. Elliptic bursting is subcritical Hopf followed by a fold of limit cycles. Parabolic bursting is circle-circle: a SNIC begins and a SNIC ends the active phase. Use both endpoints when assigning one of these names."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Thalamocortical relay neurons",
+    "start_seconds": 639,
+    "duration_seconds": 20.15,
+    "narrated": true,
+    "paragraphs": [
+      "We now turn to the low-threshold calcium current in thalamocortical relay neurons. Three related behaviors will be important: the low-threshold calcium spike itself, a transient post-inhibitory rebound burst after inhibition ends, and rhythmic bursting under maintained conditions. Current gating and fast-slow analysis will connect the three."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "A low-threshold event can recruit sodium spikes",
+    "start_seconds": 660,
+    "duration_seconds": 24.82,
+    "narrated": true,
+    "paragraphs": [
+      "Compare the three current-clamp responses to the indicated current steps. The broad low-threshold event marked L T S differs from the narrow conventional sodium spikes. Depending on the cell state, a depolarizing step can reveal the broad calcium event, produce a smaller response, or recruit a train of fast spikes. The low-threshold event can supply the depolarizing envelope on which sodium action potentials occur."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Tonic firing and rebound in the model",
+    "start_seconds": 686,
+    "duration_seconds": 25.14,
+    "narrated": true,
+    "paragraphs": [
+      "The upper trace shows tonic action potentials during positive applied current. A smaller depolarizing current gives the subthreshold response in the middle. At the bottom, negative current first hyperpolarizes the membrane. When that pulse ends, a rebound burst occurs. The current-step diagram places these three protocols on the same baseline. The history of inhibition changes which currents are available during the return toward rest."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Separating calcium and sodium components",
+    "start_seconds": 712,
+    "duration_seconds": 26.9,
+    "narrated": true,
+    "paragraphs": [
+      "Read the experimental panels by rows. The control records include the conventional fast spikes and the broader low-threshold response. Removing sodium or applying tetrodotoxin suppresses the fast sodium spikes while leaving a broad calcium-mediated event. Compare the rebound after hyperpolarization in each condition. This separates the current supporting the low-threshold envelope from the sodium current supporting the narrow action potentials."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Transient rebound and rhythmic bursting",
+    "start_seconds": 740,
+    "duration_seconds": 26.54,
+    "narrated": true,
+    "paragraphs": [
+      "The upper response is a post-inhibitory rebound burst: a finite hyperpolarizing pulse prepares the channels, and release evokes one burst. The middle trace shows repeated bursts under a maintained hyperpolarizing condition, labeled delta oscillations. The bottom trace illustrates the broad low-threshold oscillations after sodium current is blocked by tetrodotoxin. Compare the transient protocol with the sustained rhythmic response."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Recovery depends on inhibition duration",
+    "start_seconds": 768,
+    "duration_seconds": 25.94,
+    "narrated": true,
+    "paragraphs": [
+      "The superimposed records compare hyperpolarizing pulses of different duration. A longer pulse allows more recovery from T-current inactivation before release and produces a stronger rebound response. The summary at the right rises toward a plateau as pulse duration increases. Compare the tens-of-milliseconds pulse protocol with the roughly two-hundred-millisecond range of the summary. De-inactivation takes time as well as sufficiently negative voltage."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "T-current activation and availability",
+    "start_seconds": 794,
+    "duration_seconds": 26.58,
+    "narrated": true,
+    "paragraphs": [
+      "The upper row gives sodium-current gating functions, and the lower row gives T-current functions. The T-current activation and inactivation curves are shifted toward more negative voltages. Activation increases with depolarization, while h measures the available fraction and decreases with depolarization. At negative voltages, h can recover. The right panels compare the voltage dependence of the inactivation time constants."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Voltage clamp reveals resting inactivation",
+    "start_seconds": 822,
+    "duration_seconds": 26.98,
+    "narrated": true,
+    "paragraphs": [
+      "The voltage protocol at the bottom steps to minus ten millivolts from different holding potentials. From minus seventy, h begins near zero point zero eight and little inward T current appears. From minus one hundred, h begins near one and the transient inward current is much larger. Activation rises after the step, then availability falls as the channels inactivate. The transient current reflects both processes."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Inhibition depth changes rebound spike count",
+    "start_seconds": 850,
+    "duration_seconds": 26.98,
+    "narrated": true,
+    "paragraphs": [
+      "The left column compares the membrane and availability responses to different depths of inhibition. The right column expands the rebound bursts. Deeper hyperpolarization produces more de-inactivation, a larger h at release, and more recruited action potentials in these examples. The question compares h equal to zero point nine three with zero point five six. The smaller value means more inactivation, because h counts channels that remain available."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "Two firing modes: companion demonstration",
+    "start_seconds": 878,
+    "duration_seconds": 18.07,
+    "narrated": true,
+    "paragraphs": [
+      "The companion demonstration is titled Thalamocortical Neurons Have Two Firing Modes. Use it to compare tonic firing with burst firing. In the following figures, watch how membrane polarization changes T-channel availability and how that availability changes the response to a current perturbation."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "Two firing modes in thalamic relay neurons",
+    "start_seconds": 897,
+    "duration_seconds": 20.63,
+    "narrated": true,
+    "paragraphs": [
+      "This second companion demonstration makes the same experimental comparison in thalamic relay neurons. Identify the sustained sequence of individual sodium spikes and the clustered response riding on a broader low-threshold event. We will use the current-ramp recording and the model bifurcation diagram to explain how the cell switches between these modes."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "Switching modes during a current ramp",
+    "start_seconds": 919,
+    "duration_seconds": 23.34,
+    "narrated": true,
+    "paragraphs": [
+      "The lower trace shows applied current increasing and then decreasing. In the voltage record above, oscillatory burst firing gives way to tonic single-spike firing as the membrane is depolarized. On the return ramp, the bursting mode reappears. The different firing patterns therefore depend on the maintained polarization and the availability of the currents that support the slow depolarizing envelope."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "Firing regimes over the applied-current range",
+    "start_seconds": 943,
+    "duration_seconds": 27.02,
+    "narrated": true,
+    "paragraphs": [
+      "The upper diagram shows tonic spiking between the marked positive-current thresholds, near sixteen and ninety-seven microamperes per square centimeter in this model. The lower expansion shows a separate rhythmic-bursting region between about minus one point five and minus zero point eight. More negative current beyond that region returns the model to a stable hyperpolarized state. Stronger sustained hyperpolarization therefore does not always promote rhythmic bursting."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "The low-threshold spike envelope",
+    "start_seconds": 971,
+    "duration_seconds": 25.54,
+    "narrated": true,
+    "paragraphs": [
+      "The upper trace shows repeated groups of fast spikes. The expanded waveform below reveals the broad, triangular low-threshold calcium spike underlying one group. Sodium spikes occur on the depolarized part of this slower event. Compare the spike time scale with the one-hundred-millisecond scale for the envelope. A burst can contain fast action potentials while its overall duration is set by slower calcium-current availability."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "T current and the hyperpolarization-activated current",
+    "start_seconds": 998,
+    "duration_seconds": 27.86,
+    "narrated": true,
+    "paragraphs": [
+      "The slide identifies two subthreshold currents that contribute to rhythmic bursting: the T-type calcium current and the hyperpolarization-activated inward current, I h, also called the sag current. During the negative phase, T channels recover from inactivation and I h activates. Inward current then helps the membrane depolarize toward the next low-threshold spike. The faster sodium and potassium currents produce spikes on top of that envelope."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "A depolarizing pacemaker current",
+    "start_seconds": 1026,
+    "duration_seconds": 29.18,
+    "narrated": true,
+    "paragraphs": [
+      "The experimental trace at the top separates the calcium spike, fast sodium spikes, and slower pacemaker depolarization. The model traces below show voltage, T current, and I h during the same rhythm. I h is inward and activates with hyperpolarization, helping the voltage escape the negative phase. The slide also notes the complementary possibility of an outward current that slowly deactivates during hyperpolarization, reducing its hyperpolarizing influence."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "Fast-slow analysis of a rebound burst",
+    "start_seconds": 1057,
+    "duration_seconds": 26.26,
+    "narrated": true,
+    "paragraphs": [
+      "Treat h as the slow variable and inspect the black bifurcation diagram of the fast voltage and potassium subsystem. During inhibition, voltage moves to the hyperpolarized branch and h increases. At release, applied current returns to zero and the state enters the repetitive-spiking regime. During that rebound burst, h decreases until spiking ends at the SNIC threshold. The blue trajectory then returns to the original resting state."
+    ]
+  },
+  {
+    "page": 42,
+    "title": "Comparing rhythmic bursting with parabolic bursting",
+    "start_seconds": 1084,
+    "duration_seconds": 27.38,
+    "narrated": true,
+    "paragraphs": [
+      "The upper plot shows the fast-subsystem branches and the projected trajectory of the full model during rhythmic bursting. The lower plot expands the blue trajectory. The question asks whether a SNIC at burst termination makes this parabolic bursting. Compare both endpoints: here onset is a saddle-node transition, while termination is a SNIC. The circle-circle parabolic mechanism introduced earlier has SNIC transitions at both ends."
+    ]
+  },
+  {
+    "page": 43,
+    "title": "The inferior olive provides another example",
+    "start_seconds": 1112,
+    "duration_seconds": 27.82,
+    "narrated": true,
+    "paragraphs": [
+      "The anatomical image locates the inferior olivary nucleus. The upper right diagram labels the currents contributing to a low-threshold event and its afterhyperpolarization. The circular diagram follows their sequence: inward currents recruit action potentials, calcium entry activates outward calcium-dependent potassium current, and hyperpolarization recruits I h and recovery of T current. The next recordings examine this rebound mechanism."
+    ]
+  },
+  {
+    "page": 44,
+    "title": "Sag during inhibition and rebound at release",
+    "start_seconds": 1141,
+    "duration_seconds": 26.59,
+    "narrated": true,
+    "paragraphs": [
+      "The lower protocol applies progressively stronger hyperpolarizing current steps. In the voltage responses above, the membrane initially moves negative and then partially depolarizes during the pulse: the sag. After release, a low-threshold calcium spike can occur. The annotations connect sag with the hyperpolarization-activated inward mixed-cation current and rebound with the recovered T-type calcium current."
+    ]
+  },
+  {
+    "page": 45,
+    "title": "Resting voltage changes the response",
+    "start_seconds": 1169,
+    "duration_seconds": 28.82,
+    "narrated": true,
+    "paragraphs": [
+      "The five inferior-olive records begin at different maintained voltages. Near the depolarized end, inhibition is insufficient to recruit a substantial T-current rebound. At intermediate levels, release can be followed by transient rhythmic low-threshold events. At the more hyperpolarized end, sag current is already recruited at rest and cannot provide the same additional recruitment during inhibition. Compare the whole response, including the voltage during the pulse and the events after release."
+    ]
+  },
+  {
+    "page": 46,
+    "title": "Following channel availability through the cycle",
+    "start_seconds": 1199,
+    "duration_seconds": 25.62,
+    "narrated": true,
+    "paragraphs": [
+      "The four statements summarize the mechanism. Hyperpolarization lets T channels recover from inactivation, so h increases. After release, inward T current generates a low-threshold calcium spike that can recruit fast sodium spikes. Depolarization then inactivates T current, lowering h and helping end the burst. Rhythmic recurrence depends on the balance of currents, including inward I h during the silent phase."
+    ]
+  },
+  {
+    "page": 47,
+    "title": "The fast subsystem during rebound",
+    "start_seconds": 1225,
+    "duration_seconds": 27.14,
+    "narrated": true,
+    "paragraphs": [
+      "In this sketch, voltage is vertical and T-channel availability h increases to the right. The red curves give fast-subsystem equilibria and the orange envelope gives repetitive spikes. The blue curve is the slow h nullcline. The hyperpolarizing current corresponds to the equilibrium branch with the more negative resting voltage. Release changes the fast-subsystem diagram while h initially remains elevated, allowing entry into the spiking state."
+    ]
+  },
+  {
+    "page": 48,
+    "title": "Blocking fast sodium spikes",
+    "start_seconds": 1253,
+    "duration_seconds": 24.7,
+    "narrated": true,
+    "paragraphs": [
+      "With tetrodotoxin blocking sodium current, the fast voltage and potassium subsystem loses its periodic-spiking branch. The remaining red equilibrium branches still form a folded structure, and the blue h nullcline supplies slow feedback. The slow voltage and availability dynamics can therefore continue to generate rhythmic low-threshold calcium events after the fast sodium spikes have been removed."
+    ]
+  },
+  {
+    "page": 49,
+    "title": "Rotating the fast-subsystem diagram",
+    "start_seconds": 1279,
+    "duration_seconds": 23.98,
+    "narrated": true,
+    "paragraphs": [
+      "Rotate the preceding diagram so voltage increases horizontally and h vertically. The red curve retains its folds, and the blue availability nullcline decreases with voltage. This orientation makes the slow calcium-spike trajectory easier to follow. During a negative-voltage segment h recovers, and during the depolarized segment h falls. The same slow feedback can organize a recurring calcium waveform."
+    ]
+  },
+  {
+    "page": 50,
+    "title": "Calcium spikes while potassium current remains",
+    "start_seconds": 1304,
+    "duration_seconds": 23.75,
+    "narrated": true,
+    "paragraphs": [
+      "The upper plot shows the sodium-blocked model and its slow trajectory. The middle waveform contains broad rhythmic calcium spikes, with the fast sodium spikes removed. The lower diagram rotates the geometry into the usual voltage-horizontal orientation. In this model, voltage-gated potassium current remains. Next we simplify further to the minimal voltage-and-availability model."
+    ]
+  },
+  {
+    "page": 51,
+    "title": "A minimal two-variable model",
+    "start_seconds": 1329,
+    "duration_seconds": 26.66,
+    "narrated": true,
+    "paragraphs": [
+      "The handwritten equations retain only T-type calcium current and leak in voltage balance. Calcium activation is instantaneous, represented by m infinity squared, while h evolves toward its decreasing equilibrium function. The red curve is the voltage nullcline and the blue curve is the h nullcline. Their black intersection is the resting state. Here h equal to zero means complete inactivation, and h equal to one means full availability."
+    ]
+  },
+  {
+    "page": 52,
+    "title": "The complete rebound path",
+    "start_seconds": 1356,
+    "duration_seconds": 27.26,
+    "narrated": true,
+    "paragraphs": [
+      "The dashed red voltage nullcline corresponds to negative applied current during inhibition. The solid red curve corresponds to release, with applied current back at zero. The blue h nullcline stays fixed. The black trajectory first hyperpolarizes and recovers h, then depolarizes rapidly after release. T-current inactivation lowers h during the subsequent calcium event, and the trajectory eventually returns to the resting intersection."
+    ]
+  },
+  {
+    "page": 53,
+    "title": "Starting at rest",
+    "start_seconds": 1385,
+    "duration_seconds": 20.46,
+    "narrated": true,
+    "paragraphs": [
+      "Begin at the black intersection of the solid voltage nullcline and the blue availability nullcline. Both voltage and h are stationary there. Most T channels are inactivated at this resting voltage compared with the more negative voltages at the left of the graph. We will now apply inhibition and follow the state through the same geometry one stage at a time."
+    ]
+  },
+  {
+    "page": 54,
+    "title": "Hyperpolarization allows de-inactivation",
+    "start_seconds": 1406,
+    "duration_seconds": 20.55,
+    "narrated": true,
+    "paragraphs": [
+      "Negative applied current raises the voltage nullcline to the dashed red position. Voltage responds quickly by moving leftward. At the more negative voltage, h then increases toward the blue nullcline as T channels recover from inactivation. The elevated black point marks the inhibited state. This increase in availability prepares the later rebound."
+    ]
+  },
+  {
+    "page": 55,
+    "title": "Release restores the original nullcline",
+    "start_seconds": 1428,
+    "duration_seconds": 19.94,
+    "narrated": true,
+    "paragraphs": [
+      "When inhibition ends, the solid red voltage nullcline becomes relevant again. The state initially retains the elevated h established during inhibition. Because voltage changes faster than h, the first response is a rapid depolarizing movement to the right. The slow gate has not yet had time to lose the availability that was recovered during the pulse."
+    ]
+  },
+  {
+    "page": 56,
+    "title": "The calcium excursion and return",
+    "start_seconds": 1449,
+    "duration_seconds": 25.1,
+    "narrated": true,
+    "paragraphs": [
+      "Follow the upper horizontal arrow to the right-hand branch of the voltage nullcline. Depolarization inactivates T current, so h decreases and the trajectory descends along that branch. Once the depolarized excursion ends, voltage returns rapidly toward the resting side. The lower leftward arrow and the black resting point complete the route. This is the two-variable explanation of a post-inhibitory low-threshold spike."
+    ]
+  },
+  {
+    "page": 57,
+    "title": "Relating both phases to the two nullclines",
+    "start_seconds": 1475,
+    "duration_seconds": 25.78,
+    "narrated": true,
+    "paragraphs": [
+      "The combined sketch places the full rebound trajectory beside both voltage nullclines. The dashed curve explains the initial hyperpolarization and recovery of h. After release, the solid curve explains the rapid rightward movement, slow loss of availability, and return to rest. The blue h nullcline is the same throughout. Applied current changes voltage balance, while the state-dependent gate carries the memory of inhibition."
+    ]
+  },
+  {
+    "page": 58,
+    "title": "The calculated minimal-model response",
+    "start_seconds": 1501,
+    "duration_seconds": 23.14,
+    "narrated": true,
+    "paragraphs": [
+      "The upper phase plane is the primer calculation for the minimal model. Below it, the voltage trace shows a hyperpolarizing response followed by a single large calcium spike after release. The h trace rises during inhibition and falls during the calcium event. The bottom current pulse aligns the three stages in time. Both sodium and voltage-gated potassium action-potential currents have been removed in this minimal model."
+    ]
+  },
+  {
+    "page": 59,
+    "title": "Preparing a rhythmic trajectory",
+    "start_seconds": 1526,
+    "duration_seconds": 23.9,
+    "narrated": true,
+    "paragraphs": [
+      "Now place the availability nullcline so it intersects the middle branch of the voltage nullcline. The marked initial condition is minus eighty-five millivolts and h equal to one half. With voltage fast compared with h, begin by determining the rapid voltage motion toward an outer branch. Then determine whether h rises or falls on that branch. This provides the first part of the requested trajectory sketch."
+    ]
+  },
+  {
+    "page": 60,
+    "title": "Completing the fast-slow cycle",
+    "start_seconds": 1551,
+    "duration_seconds": 23.86,
+    "narrated": true,
+    "paragraphs": [
+      "Continue the construction from the same marked initial condition. On a hyperpolarized branch, availability recovers and h rises. At the knee, voltage jumps to the depolarized branch. T-current inactivation then lowers h until the other knee is reached, where voltage jumps back. The intersection on the middle branch is unstable in this separated-time-scale picture, and the outer trajectory repeats."
+    ]
+  },
+  {
+    "page": 61,
+    "title": "Rhythmic low-threshold calcium spikes",
+    "start_seconds": 1575,
+    "duration_seconds": 25.1,
+    "narrated": true,
+    "paragraphs": [
+      "The blue arrows show the completed relaxation cycle. The nearly horizontal segments are rapid voltage changes at nearly fixed h. Along the depolarized red branch, h decreases; along the hyperpolarized portion, it recovers. Repeated travel around this path gives rhythmic low-threshold calcium spikes. Fast sodium spikes can be added to the depolarized portion in a model that includes the action-potential currents."
+    ]
+  },
+  {
+    "page": 62,
+    "title": "Companion demonstration after tetrodotoxin",
+    "start_seconds": 1601,
+    "duration_seconds": 23.15,
+    "narrated": true,
+    "paragraphs": [
+      "The companion demonstration shows isolated rhythmic calcium spikes after tetrodotoxin. Compare the broad recurring events with the spike-bearing bursts shown earlier. Blocking the sodium spikes exposes the slower waveform organized by calcium-channel availability. The next primer figure summarizes how maintained hyperpolarizing current can select these different rhythmic responses."
+    ]
+  },
+  {
+    "page": 63,
+    "title": "Applied current selects the rhythmic response",
+    "start_seconds": 1626,
+    "duration_seconds": 27.18,
+    "narrated": true,
+    "paragraphs": [
+      "The upper phase plane compares voltage nullclines for several maintained hyperpolarizing currents. The lower traces show the corresponding calcium-spike rhythms during the current pulses. Compare the intersections marked with one and two stars using their h values. The double-star intersection has the smaller h and therefore more T-current inactivation. The current protocol changes both the resting availability and whether the state enters the recurring fast-slow cycle."
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+NSCI/APSC 351 — Lecture 2
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Postsynaptic responses and function families ===
+
+In Lecture 2 we begin describing biological signals quantitatively. We will compare postsynaptic potentials, estimate characteristic times, and learn a precise language for the shapes of functions. A central distinction is between a quantitative difference, such as a larger amplitude, and a qualitative difference, such as an additional phase of curvature. These tools will help us read experimental traces and analyze models. Keep asking what is on each axis, which interval is being considered, and which features survive a change in the scale of the axes.
+
+=== PAGE 02 | From transmitter to voltage response ===
+
+The presynaptic terminal releases neurotransmitter into a synaptic cleft. Transmitter binds receptors on the postsynaptic membrane and changes ionic conductances, either directly or through a signaling pathway. Those conductance changes alter membrane current and therefore voltage. Its shape can reflect several processes: release, receptor activation, channel kinetics, and electrical filtering by the membrane. 
+
+=== PAGE 03 | An excitatory postsynaptic potential ===
+
+In this schematic experiment, one electrode stimulates the presynaptic neuron and another records voltage in the postsynaptic neuron. The small upward deflection is an excitatory postsynaptic potential, or EPSP. It depolarizes the membrane in this example and can increase the probability of a spike. The EPSP is a graded voltage response. Later we will express synaptic current as a conductance times a driving force. That description will explain why the voltage response depends on the postsynaptic voltage as well as receptor activation.
+
+=== PAGE 04 | An inhibitory postsynaptic potential ===
+
+The recording now shows a downward, hyperpolarizing postsynaptic response. This is one familiar form of inhibition. The relevant comparison includes the synaptic reversal potential, the initial membrane voltage, and the effect on spike generation. For this figure, identify the stimulus, the recording site, and the sign of the voltage response. We will develop the current-balance reasoning needed to generalize beyond the schematic.
+
+=== PAGE 05 | Summation and threshold ===
+
+Two excitatory inputs arrive close enough in time that their voltage responses overlap. In the drawing, the combined depolarization reaches a threshold and a much larger action potential follows. The graded postsynaptic response and the regenerative spike are different phenomena. Notice also that the resting level and threshold shown here are illustrative values for this schematic.
+
+=== PAGE 06 | Current injection and repetitive firing ===
+
+These recordings compare membrane voltage during two maintained current steps. The smaller step produces relatively sparse firing, while the larger step produces a faster train of spikes. The applied current is approximately constant during each step, and the voltage changes over time. Read the current and voltage scales separately, and distinguish the spacing of spikes from the duration of an individual spike. A later model will connect firing behavior to voltage-dependent currents; for now the traces motivate careful descriptions of timing and waveform.
+
+=== PAGE 07 | Different sensory neuron populations ===
+
+The anatomical drawing locates trigeminal and geniculate ganglia in relation to cranial nerve pathways. The following recordings concern cultured neurons from these populations. Our immediate purpose is to recognize that action potentials can differ in their detailed shapes even though both count as spikes. Those differences can reveal differences in underlying membrane mechanisms.
+
+=== PAGE 08 | Comparing action potential shapes ===
+
+The upper traces show voltage during action potentials in trigeminal and geniculate neurons. The lower traces show rates of voltage change. The arrows draw attention to features of repolarization, including a shoulder in one example. A shoulder can be easier to identify as a change in the derivative than as a small bend in the voltage trace. The figure illustrates a general method: derivatives expose when a response is rising or falling rapidly and whether the rate of change itself changes direction.
+
+=== PAGE 09 | A corticostriatal example ===
+
+This slide places a striatal neuron in its circuit setting and shows its morphology. Cortical stimulation can recruit synaptic input to the striatal cell; direct current injection instead acts through the recording electrode. Those are distinct experimental manipulations even if both can produce depolarization and spikes. Circuit stimulation includes presynaptic and synaptic processes, while current injection more directly probes the cell's response to an imposed current. The next slide compares these conditions and spontaneous activity. 
+
+=== PAGE 10 | Different routes to a spike ===
+
+The columns compare cortical stimulation, a current pulse, and spontaneous activity. The upper row shows the broader voltage response, while the lower row magnifies spike onset. Notice the different time scales. The numbers beside the lower traces mark voltages associated with spike initiation in these examples. Similar-looking spikes can be embedded in very different slow voltage trajectories.
+
+=== PAGE 11 | Up and down states ===
+
+The membrane potential alternates between relatively hyperpolarized down states and depolarized up states, with spikes occurring during parts of the depolarized episodes. The marked levels near minus seventy-eight and minus fifty-four millivolts orient us to this particular recording. 
+
+=== PAGE 12 | Timing in a cricket auditory circuit ===
+
+These five recordings show responses of identified neurons in a female cricket's auditory pathway. A sound stimulus drives activity at the bottom, while other cells show excitation, inhibition, delayed responses, and different spike patterns. Compare the timing of the blue cell's hyperpolarization with its later depolarizing rebound and with responses in the other cells. 
+
+=== PAGE 13 | A circuit hypothesis and its responses ===
+
+The diagram adds the proposed circuit organization beside the same response traces. Excitatory and inhibitory interactions transform the auditory input before the feature-selective output. In particular, inhibition followed by a delayed response can contribute to a timing-sensitive computation when combined with another input. This is another reason to develop a language for response shape, latency, and characteristic time.
+
+=== PAGE 14 | Ionotropic and metabotropic receptors ===
+
+An ionotropic receptor is itself an ion channel. Ligand binding changes the channel's activity, directly changing membrane conductance. A metabotropic receptor acts through intracellular signaling that subsequently regulates channels or other effectors. In the schematic, the extra signaling steps separate receptor activation from the membrane current. This distinction helps explain why the examples that follow have different timing and shape.
+
+=== PAGE 15 | Two response waveforms ===
+
+The blue ionotropic response rises promptly and decays, while the black metabotropic response has a slower, more gradual onset and a broader peak. Both are transient depolarizing responses. They differ quantitatively in amplitude and duration, and we will show that they also differ qualitatively in the sequence of curvature changes. Start with the axis scales. A curve that looks narrow on one plot may look broad after rescaling, so visual comparisons require a clear statement of whether physical units or normalized coordinates are being used.
+
+=== PAGE 16 | Full width at half maximum ===
+
+One way to quantify duration is the full width at half maximum. Measure the height of the response above its baseline, find half that height, and measure the time between the rising and falling crossings. In these examples, the marked widths are about five milliseconds and fifty-three milliseconds. This measure describes how long the response remains above a specified fraction of its peak. The characteristic time introduced next uses the largest absolute rate of change. The next definition, characteristic time, answers a different question and can therefore give a very different number.
+
+=== PAGE 17 | Introducing characteristic time ===
+
+We want a time scale that captures how rapidly a signal can change relative to the total size of its change. A response with a brief sharp edge and a long tail can have a short characteristic time even when its overall duration is long. The definition compares a vertical range with a maximum absolute slope. This construction is useful for voltage traces, chemical signals, and other smooth functions, provided we specify the interval and the measured signal clearly.
+
+=== PAGE 18 | Range divided by maximum absolute slope ===
+
+Let the signal be s of t. Subtract its minimum from its maximum on the interval of interest to obtain its range. Next find the largest magnitude of its derivative, including either a rising or a falling segment. The characteristic time is the range divided by that maximum absolute slope. Signal units divided by signal units per time give time. Graphically, take a tangent with the steepest absolute slope and ask how long it would take that tangent to traverse the full vertical range.
+
+=== PAGE 19 | The fast response ===
+
+For this ionotropic response, the steepest rise occurs near stimulus onset. The tangent reaches the response's full vertical range over about zero point seven milliseconds, which is the marked characteristic time. Compare that with the five-millisecond half-maximum width discussed earlier. There is no contradiction: one measure describes a rapid edge relative to the full range, while the other measures the interval between two half-height crossings. Identify which measure is appropriate before comparing the speed or duration of two physiological responses.
+
+=== PAGE 20 | The slow response ===
+
+The metabotropic response has its steepest rise after a delay. Extending the tangent at that point across the full vertical range gives a characteristic time of about twenty-four milliseconds. The marked rectangle shows the horizontal interval associated with that construction. The ratio of range to maximum absolute slope separates the size of the signal from the speed of its fastest change. Comparing this value with the ionotropic example quantifies an important difference between the responses.
+
+=== PAGE 21 | A sharp feature in a broader response ===
+
+Pause and estimate the characteristic time of the full waveform. First identify its minimum and maximum, then locate the steepest edge by absolute slope. The narrow spike near ten milliseconds is important because its rise or fall is much faster than the broad tail. Draw a tangent there and compare its traversal time with the time-axis scale. The vertical scale cancels in the range-to-slope ratio. The narrow feature makes the characteristic time much shorter than the full twenty-millisecond window.
+
+=== PAGE 22 | Multiple time scales ===
+
+This waveform contains a narrow early feature followed by a larger, slower response. The total range comes from the full signal, while the maximum absolute slope may occur at the narrow feature. Identify the full range and the steepest slope as separate steps. That is why simply taking the width of the largest peak can give the wrong answer. Estimate the fastest tangent and its traversal of the full range using the fifty-millisecond time axis. The example shows how a single signal can contain several time scales, even when we summarize it with one characteristic time.
+
+=== PAGE 23 | A sinusoid ===
+
+For a pure sinusoid, the characteristic time is proportional to its period. To see this, write s of t as A times sine of omega t, with positive amplitude A. Over a full cycle the range is two A, and the largest absolute derivative is A times omega. Their ratio is two divided by omega. Since the period is two pi divided by omega, the characteristic time is the period divided by pi. The amplitude cancels.
+
+=== PAGE 24 | A periodic signal with a sharp complex ===
+
+The electrocardiogram repeats with a heartbeat period, but its fastest changes occur during the sharp QRS complex. The period measures the spacing of repeated cycles. The characteristic time measures the traversal of the full signal range at its largest absolute slope. It can therefore be much shorter than the interval between beats.
+
+=== PAGE 25 | Qualitative analysis ===
+
+Now we turn from time scales to the shapes of functions. We will describe whether a function is positive or negative, increasing or decreasing, and concave upward or downward. Calculus expresses these observations through the signs of the function, its first derivative, and its second derivative. The point is to develop a language that works with both a graph and an equation. Later, these same ideas will help us interpret current-voltage relations and the right-hand sides of differential equations.
+
+=== PAGE 26 | Comparing after rescaling ===
+
+Rescale the horizontal and vertical axes so that the two peaks coincide. This removes differences in peak amplitude and time to peak from the comparison. The curves have different shapes. The blue response begins by rising rapidly and then slowing as it approaches the peak. The black response initially accelerates before its rise slows. Those are different curvature sequences. Rescaling by positive constants changes numerical slopes and times, but it preserves the signs of derivatives at corresponding points. That lets us separate scale from qualitative structure.
+
+=== PAGE 27 | Signs of derivatives ===
+
+Both responses are positive after onset and first increase, then decrease. For the blue curve, the first derivative is initially positive and its second derivative negative: it rises while slowing. After the peak, it falls, first steepening and then flattening toward baseline. The black curve has an additional early phase with positive first and second derivatives: it rises while accelerating. Its second derivative then changes sign before the peak. The additional inflection distinguishes the two responses qualitatively. An inflection point is where the curve changes concavity.
+
+=== PAGE 28 | A rational function to analyze ===
+
+Consider y equals x plus one divided by x squared plus one. The denominator is positive for every real x, so the function is defined on the whole real line. Its sign is determined by x plus one: negative below minus one and positive above minus one. The graph shows a local minimum at a negative x and a local maximum at a positive x. Differentiate with the quotient rule. The numerator of the first derivative simplifies to one minus two x minus x squared, while the denominator is the positive square of x squared plus one.
+
+=== PAGE 29 | Checking the qualitative intervals ===
+
+Set the first-derivative numerator equal to zero. The critical points are x equals minus one plus or minus the square root of two. The derivative is negative outside these two roots and positive between them, matching the decreasing, increasing, decreasing sequence in the graph. Differentiate again to locate curvature changes. The second derivative has numerator two times the quantity x cubed plus three x squared minus three x minus one, over a positive denominator. Factor the cubic as x minus one times x squared plus four x plus one. Its three roots, minus two minus square root three, minus two plus square root three, and one, divide the concavity intervals.
+
+=== PAGE 30 | The domain matters ===
+
+These shifted bell-shaped curves have the same overall qualitative sequence on the entire real line: each rises to a single maximum and falls. Restrict attention to nonnegative x, shown by the shaded region, and the comparison changes. The black curve is already descending throughout that restricted domain, while the blue curve first rises and then falls. A function is specified by its rule and domain together. We assess qualitative similarity on the specified domain.
+
+=== PAGE 31 | Practicing qualitative descriptions ===
+
+Use this exercise to practice reading graphs before calculating. For each curve, move from left to right and describe its sign, whether it rises or falls, and how its slope changes. Then compare the ordered sequences. A complete comparison includes zeros, turning points, and changes in concavity on the specified domain. You can pause the video and make a sign table, then use derivatives to check the features you identified visually.
+
+=== PAGE 32 | What qualitative similarity means here ===
+
+In this course, two sufficiently smooth functions are qualitatively similar on specified domains when their signs and the signs of their first and second derivatives follow the same ordered sequence on intervals of positive length. The boundaries can occur at different numerical values. This definition is more detailed than simply saying that both curves rise or both saturate. Visual inspection develops intuition, while calculation establishes the sign pattern for an analytic formula. State the domain and the level of comparison so another person knows exactly what your claim means.
+
+=== PAGE 33 | A family of saturating curves ===
+
+These curves differ in scale but share the same pattern on the nonnegative domain: they are positive after zero, increasing, concave downward, and approach a limiting value. Each can be written as v x divided by x plus kappa, with positive v and kappa. The parameter v is the limiting height, and kappa is the input producing half that height. Divide the output by v and the input by kappa to obtain the common form x-hat divided by one plus x-hat. Positive axis rescaling therefore makes the members coincide.
+
+=== PAGE 34 | Natural and specified domains ===
+
+The formula x divided by x plus two has a vertical asymptote at minus two and a horizontal asymptote at one. Its natural real domain excludes minus two. But a concentration-response model may deliberately restrict x to nonnegative values. On that domain the output begins at zero and approaches one from below, so its range is zero inclusive to one exclusive. The other branch of the hyperbola is irrelevant to that biological use.
+
+=== PAGE 35 | Receptor binding curves ===
+
+For a simple reversible ligand-receptor model at steady state, the bound receptor concentration is total receptor times free ligand concentration divided by the dissociation constant plus free ligand concentration. This is a hyperbolic function. When free ligand equals the dissociation constant, half the receptors are bound. The free receptor concentration decreases with the complementary hyperbolic curve, and free plus bound receptor remains equal to the conserved total.
+
+=== PAGE 36 | Hyperbolic and sigmoidal binding ===
+
+The graph contrasts oxygen saturation curves for myoglobin and hemoglobin. The myoglobin curve is hyperbolic, whereas the hemoglobin curve has a sigmoidal, or S-shaped, appearance on this linear input axis. A sigmoidal curve has a region in which slope increases before it decreases. This gives us a physiological setting for qualitative comparison and motivates families with an adjustable exponent, which we will examine next.
+
+=== PAGE 37 | The logistic function ===
+
+The logistic function is one divided by one plus the exponential of minus x. It is positive and increasing on the whole real line, approaches zero and one at opposite ends, and passes through one half at x equals zero. Its slope increases before zero and decreases afterward, giving an inflection at zero. That makes it sigmoidal on a linear x axis. Later, similar functions will describe voltage-dependent channel activation. Here it is an example of how an explicit formula determines a qualitative shape, including asymptotes, monotonicity, and curvature.
+
+=== PAGE 38 | Hill functions and axis scales ===
+
+A Hill function has the form v times x to the n divided by kappa to the n plus x to the n, for nonnegative input and positive scale parameters. At x equals kappa, the output is v over two for every positive n. With n equal to one the curve is hyperbolic. For the integer examples n equal to two or four, it is sigmoidal on a linear concentration axis. The right-hand plot uses a logarithmic input axis, which changes apparent curvature: even the n-equals-one curve looks S-shaped there. Always read the axis transformation before making a qualitative claim. These distinctions will carry into our later analysis of channels and membrane dynamics.

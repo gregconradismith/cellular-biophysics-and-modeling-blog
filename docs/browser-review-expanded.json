@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "browser": "Chrome native UI",
+  "observed": {
+    "desktop_menu": "Shared Hemingway uppercase links, slash separators, direct Unit 1/2/3 and Resources dropdowns",
+    "keyboard_dropdown": "Tab focus opened Home dropdown with course links",
+    "lecture21": "Embedded video controls, private slides link, required summaries and optional full articles visible",
+    "mobile_width_css_pixels": 390,
+    "mobile_menu": "Menu opened; Unit 2 expanded to all eight lectures; Lecture 9 opened its study page",
+    "lecture9_mobile": "Heading, slide PDF link and core readings present"
+  },
+  "scope": "Representative layout and navigation checks plus all-page automated fidelity/link checks."
+}

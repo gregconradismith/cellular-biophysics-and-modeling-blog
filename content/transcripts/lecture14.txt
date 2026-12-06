@@ -1,0 +1,161 @@
+NSCI/APSC 351 — Lecture 14
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Square-wave bursting and the saddle loop ===
+Lecture 14 develops square-wave bursting from the geometry of a fast subsystem and a slowly changing variable. The title figure shows a resting branch below a family of spiking orbits. A fold initiates the active phase, and a saddle homoclinic orbit ends it. We first review the bifurcations that distinguish these transitions, then connect the diagrams to cellular and network recordings.
+
+=== PAGE 02 | Review: identify Hopf bifurcations ===
+Begin with the four bifurcation diagrams. Blue denotes stable steady states, red denotes unstable steady states, and green denotes stable periodic solutions. In each panel, find where the upper steady-state branch changes stability and the periodic solutions shrink toward it. Those are the candidate Hopf points. Compare that local change with the lower folds and the other endpoints of the periodic branches.
+
+=== PAGE 03 | The marked Hopf points ===
+The yellow points mark Hopf bifurcations in all four diagrams. At each marked point, the stable blue equilibrium branch becomes the unstable red branch, and the green periodic-solution envelope closes onto that equilibrium. The rest of the diagram can differ considerably while retaining this local Hopf structure. The other endpoints of the green branches require their own explanation.
+
+=== PAGE 04 | Supercritical Hopf in the phase plane ===
+The lower portraits show a supercritical Hopf bifurcation. Read them from the stable equilibrium on the right toward the oscillatory state on the left. At the transition, small stable periodic orbits appear around an unstable equilibrium. The stable cycle grows as the parameter moves farther past the critical value. Its amplitude approaches zero at onset, matching the green branches meeting at the marked point above.
+
+=== PAGE 05 | Review: identify saddle-node bifurcations ===
+Now look for saddle-node bifurcations. Follow each lower stable blue branch toward the place where it meets the red unstable branch. A stable node and a saddle can merge at such a fold. Compare the position of this meeting with the green periodic solutions. The fold of the equilibrium branch and the endpoint of a periodic branch are distinct features to inspect.
+
+=== PAGE 06 | The lower saddle-node folds ===
+The yellow points identify the lower folds in all four diagrams. At each one, the lower stable branch meets an unstable branch. In a phase portrait, this corresponds to a stable node colliding with a saddle. In some panels a periodic orbit also reaches this parameter value; in others its endpoint is elsewhere. The surrounding flow determines how the local saddle-node participates in the full transition.
+
+=== PAGE 07 | Local saddle-node geometry ===
+The lower portraits show the collision directly. On the left, a stable node lies below a saddle. At the critical parameter, they merge into a saddle-node. On the right, neither equilibrium remains, and trajectories pass through the region. The upper diagram records the two equilibrium branches and their fold. One eigenvalue vanishes at the collision, so this is a local bifurcation.
+
+=== PAGE 08 | The upper folds ===
+The additional yellow points mark the upper folds of the red equilibrium branches. A saddle-node collision can also involve an unstable node and a saddle. Both arms at each upper fold are colored red, indicating unstable equilibria. To understand their local phase portraits, reverse the flow in the stable-node example.
+
+=== PAGE 09 | Reversing the flow ===
+Here the arrows of the saddle-node example have been reversed. A node that attracted trajectories becomes an unstable node that repels them. The saddle remains a saddle, with its stable and unstable directions exchanged. Reading left to right, the pair is created through the saddle-node. Both branches in the upper bifurcation diagram are unstable, consistent with the open-circle equilibria.
+
+=== PAGE 10 | Review: identify a SNIC ===
+A saddle-node on an invariant circle, abbreviated SNIC, combines the local collision with a global return path. Locate the lower fold in each diagram and compare it with the lower end of the green periodic branch. Ask which panels allow a periodic orbit to emerge directly as the resting node and saddle disappear. The next slide marks the intended cases.
+
+=== PAGE 11 | The SNIC cases ===
+The two diagrams in the left column are the SNIC cases. The vertical yellow guides show the periodic branch beginning at the same parameter value as the lower saddle-node. The associated phase portrait contains an invariant circle through the critical saddle-node. After the equilibria disappear, the trajectory can travel around the circle, with a very long passage through the former saddle-node region.
+
+=== PAGE 12 | The invariant-circle transition ===
+Read these portraits from the precritical case at the bottom to the postcritical case at the top. Initially, a stable node and saddle lie on the surrounding invariant set. At the critical value, they merge into a saddle-node loop. Beyond the collision, the loop carries a periodic solution. Near onset, slow motion near the vanished equilibria makes the period large and the firing frequency small.
+
+=== PAGE 13 | A different endpoint: the saddle homoclinic orbit ===
+The highlighted upper-right diagram has a different termination of the periodic branch. The green branch meets the saddle branch away from the lower saddle-node fold. The slide identifies this as a saddle homoclinic bifurcation, also called a saddle loop. Here a trajectory leaves a saddle and returns to that same saddle. We will use this global connection to explain the end of square-wave bursts.
+
+=== PAGE 14 | Checking the remaining diagram ===
+The slide asks us to examine the lower-right diagram. Its added green endpoint is labeled impossible because a periodic branch appears without a corresponding transition in the depicted flow. Use this as a consistency check: trace the periodic solutions to their origin and identify the bifurcation that creates or destroys them. The two left-column SNIC cases and the upper-right saddle-loop case provide the comparisons.
+
+=== PAGE 15 | From bifurcations to bursting ===
+Return to the title figure with the review in place. The blue path alternates between the lower resting branch and the family of spiking orbits. The jump into spiking occurs at a fold. The return to rest occurs when the periodic orbit meets a saddle. A slow variable moves the fast subsystem between these two transitions, producing repeated active and silent phases.
+
+=== PAGE 16 | Electrical bursting in different cells ===
+The recordings at the right show several ways that bursts appear in membrane voltage. Spikes cluster into active phases separated by quieter intervals, and their amplitudes and timing vary across examples. The labels include pancreatic beta cells, a dopamine-containing neuron, other neurons, and a gonadotroph. Bifurcation theory gives us a way to compare the mechanisms behind these different burst patterns.
+
+=== PAGE 17 | A respiratory neuron and motor output ===
+The upper trace is the membrane potential of a rhythm-generating respiratory neuron. The lower trace is hypoglossal motor output, labeled twelve on the slide. The numbered diagram follows the sequence: a post-burst hyperpolarized refractory state, recovery toward firing, recruitment through recurrent excitation, and an inspiratory burst. Activity-dependent intrinsic and synaptic processes then reverse the positive feedback and end the burst. Compare the timing of the cellular spikes and the population output.
+
+=== PAGE 18 | Pancreatic beta-cell bursting ===
+The pancreatic beta cell links electrical activity to insulin secretion. The membrane diagram places calcium entry, potassium currents, and metabolic regulation in the same system. At the lower left, compare the control voltage record with the record labeled BAPTA. This calcium-buffering manipulation changes the burst pattern. The example motivates our later question: how can intracellular calcium and an outward potassium current provide the slow feedback that organizes bursts?
+
+=== PAGE 19 | Pituitary examples ===
+The upper recordings compare pituitary gonadotrophs and lactotrophs; the lower records expand their individual events. The bar above the gonadotroph trace marks gonadotropin-releasing hormone, or G N R H. The slide connects this signal to intracellular calcium signaling and hormone secretion. Focus on the electrical patterns: repeated spikes can be grouped into slower events, and their grouping differs between the two cell types.
+
+=== PAGE 20 | An intrinsically bursting pacemaker neuron ===
+This membrane-potential trace comes from a Tritonia neuron at ten degrees Celsius. Each active phase contains a group of action potentials, followed by a long quieter interval. The caption identifies the rhythm as endogenous to the pacemaker cell. Read the time axis across both bursts and compare the fast spacing of spikes with the much slower interval between bursts.
+
+=== PAGE 21 | Signatures of square-wave bursting ===
+The annotations identify two signatures in the Tritonia trace. First, spikes slow down toward the end of an active phase: the intervals between them increase. Second, the voltage minima between spikes remain above the more hyperpolarized voltage of the silent phase. These are the square-wave signatures emphasized in the primer. We will connect the slowing of spikes to approach toward a saddle homoclinic orbit.
+
+=== PAGE 22 | The geometric ingredients ===
+The next part develops four linked ideas. We distinguish homoclinic and heteroclinic trajectories, compare local with global bifurcations, examine the saddle homoclinic orbit transition, and then interpret a bifurcation diagram as the fast subsystem of a larger model. This lets a slowly changing physiological variable move the cell between rest and repetitive firing.
+
+=== PAGE 23 | Heteroclinic and homoclinic connections ===
+In the upper drawing, the highlighted trajectory joins two different fixed points, p and q. This is a heteroclinic connection. In the lower drawing, the trajectory leaves the saddle p, travels around a loop, and returns to p. This is a homoclinic connection. The distinction concerns the endpoints of the trajectory, while the arrows show its direction of travel.
+
+=== PAGE 24 | Local and global changes ===
+The upper sequence shows the local saddle-node collision: a node and saddle merge and disappear. The lower sequence changes a connection between two distinct saddles. At the critical parameter, a heteroclinic trajectory joins them. This is a global bifurcation because it depends on where a trajectory travels through the phase plane. The local eigenvectors near either saddle alone do not specify that connection.
+
+=== PAGE 25 | Approaching the saddle loop ===
+Follow the three rows as j decreases. In the top row, a stable periodic orbit surrounds an unstable equilibrium, alongside a separate stable resting point. At the middle value, about minus zero point five zero nine six, the orbit meets the saddle and forms a homoclinic loop. In the bottom row, the periodic orbit has disappeared. A trajectory leaving the saddle takes a long excursion and then returns toward the stable resting state.
+
+=== PAGE 26 | The saddle loop in the bifurcation diagram ===
+The lower plot summarizes the same family. Solid blue marks stable equilibria, dotted blue marks unstable equilibria, and black curves show the minimum and maximum of periodic solutions. At the saddle homoclinic point, labeled S H O, the periodic branch meets the saddle branch. The small portraits above show the changing saddle manifolds. Between the fold and saddle-loop thresholds, rest and a stable oscillation coexist.
+
+=== PAGE 27 | Adding a slow variable ===
+Replace the fixed applied parameter with a slow variable z. The black diagram now describes the fast subsystem for each frozen value of z. The gray curve is the z nullcline. The blue trajectory follows a resting branch, jumps into spiking at the fold, moves along the periodic solutions, and returns to rest at the saddle homoclinic endpoint. The lower trace shows the resulting active and silent phases.
+
+=== PAGE 28 | Changing the slow time scale ===
+Compare this burst with the preceding example. The fast subsystem and the placement of the slow nullcline are the same, but the slow variable now changes five times more slowly. More spikes fit into each active phase, and the silent interval also lengthens. The primer gives the active-phase duration as one hundred twenty-five time units, compared with twenty-five before. Slowing the slow variable stretches the burst envelope.
+
+=== PAGE 29 | Fold-homoclinic bursting ===
+The name fold-homoclinic bursting identifies the two transitions at the ends of the active phase. The blue resting path reaches a fold and jumps into the yellow family of spiking orbits. Slow evolution carries the state along that family until the saddle homoclinic transition ends spiking. The state then jumps down and recovers along the resting branch. This is the geometric organization of square-wave bursting.
+
+=== PAGE 30 | Matching the trajectory and voltage trace ===
+The upper insets show the fast phase portrait at successive positions in the burst. Begin at the resting equilibrium, pass the fold into repetitive firing, and follow the cycle until it approaches the saddle-loop transition. The lower voltage trace repeats this sequence. Spikes become more widely spaced near termination, reflecting slow passage near the saddle, and the voltage then falls into the silent phase.
+
+=== PAGE 31 | Intracellular calcium during bursts ===
+The upper pair of recordings follows intracellular calcium and membrane voltage in an Aplysia neuron. Calcium rises during a burst and falls during the quiet interval. The lower panel resolves calcium buildup during individual action potentials. The recording therefore connects fast electrical spikes with a slower change in intracellular calcium, providing a candidate variable that could feed back on membrane currents.
+
+=== PAGE 32 | A slow outward current ===
+If the slow variable s activates an outward current, increasing s is hyperpolarizing. The stable voltage branch therefore slopes downward as s increases. The gray s nullcline is positioned so that s rises during the depolarized active phase and falls during the hyperpolarized silent phase. This slow negative feedback can carry the fast subsystem around a hysteresis loop, alternating repetitive firing and rest.
+
+=== PAGE 33 | A calcium-balance extension of Morris–Lecar ===
+The upper equations form a fast subsystem with voltage V and potassium activation w. Current balance includes calcium, voltage-gated potassium, leak, and calcium-activated potassium currents. The lower equation tracks intracellular calcium: inward calcium current adds calcium, and removal lowers its concentration. The small epsilon separates this calcium time scale from the faster electrical variables. At the bottom, a Hill function makes potassium conductance increase with calcium concentration.
+
+=== PAGE 34 | Closing the calcium feedback loop ===
+Calcium enters with each action potential and activates calcium-dependent potassium current. The increasing outward current progressively favors hyperpolarization until spiking terminates at the saddle-loop transition. During the silent phase, calcium concentration decreases, potassium conductance falls, and the resulting reduction of outward current favors depolarization. Eventually the fast subsystem reaches its fold and spiking begins again. The slow calcium balance closes the cycle.
+
+=== PAGE 35 | Voltage, calcium, and the burst path ===
+The upper panel overlays the rapid voltage spikes with the slower calcium waveform. Calcium builds during the active phase and declines during the silent phase. The lower panel plots the trajectory against the calcium-dependent activation variable z, together with the fast-subsystem branches. Match the transition into spiking and the later return to rest with the two turns of this slow trajectory.
+
+=== PAGE 36 | Testing calcium as a slow variable ===
+Compare the membrane-potential record above with cytosolic calcium below. Calcium rises across each active phase and falls between bursts. That timing is consistent with the slow calcium-dependent outward-current mechanism we have just described. Use the ten-second scale to compare the calcium envelope with the individual electrical events. The source identifies this as a rat pituitary somatotroph recording.
+
+=== PAGE 37 | A contrasting calcium record ===
+This gonadotroph recording poses a different timing question. Before G N R H, the cell fires tonically. After stimulation, voltage events are accompanied by pronounced calcium transients. Compare the rise and fall of calcium with the voltage waveform: calcium changes sharply during each event, rather than simply building slowly across a train of fast spikes. The slide asks why this pattern differs from the slow calcium-gated potassium example.
+
+=== PAGE 38 | Spinal motoneurons during locomotor-like activity ===
+The preparation at the right shows recordings from the ventral surface of a neonatal rat spinal cord. The upper left traces come from lumbar roots L three, L four, and L five. The lower intracellular trace records a motoneuron during locomotor-like activity. The intermediate response illustrates antidromic identification. Compare the bursts in the root signals with the repeated depolarizations and spikes in the identified cell.
+
+=== PAGE 39 | Population episodes in embryonic spinal cord ===
+These ventral-root suction-electrode recordings come from an embryonic chick spinal cord. At embryonic day seven point five, episodes of activity recur after long silent phases. The upper annotation defines the interval from the beginning of one episode to the beginning of the next. The expanded trace below reveals several cycles within an episode. Episode duration and the spacing of cycles are different time scales to keep track of.
+
+=== PAGE 40 | Development changes the episode pattern ===
+At embryonic day ten, the episodes are longer and are separated by longer intervals. The expanded lower trace begins with a sustained tonic component and then develops repeated cycles. Each cycle is itself a burst of population activity. Compare this older-embryo pattern with the shorter episode on the previous page, using the different scale bars to separate changes in duration from changes in appearance.
+
+=== PAGE 41 | Reading the experimental comparison ===
+The caption states the developmental comparison explicitly. These are ventral-root recordings of chick spinal cord activity at embryonic days seven point five and ten. With development, the interval and episode duration lengthen, while cycle frequency and the tonic depolarization increase. Older embryos also show a leading tonic phase before cycling. The listed means and standard deviations quantify the examples shown in the preceding two slides.
+
+=== PAGE 42 | Slow depression and network square-wave bursting ===
+In the Tabak model, a is fast population activity and s is slow synaptic strength. The right-hand trace shows high activity during an episode while synaptic strength decreases. On the left, decreasing s moves the fast subsystem toward the saddle-loop endpoint, terminating the cycles. Synaptic strength recovers during the quiet phase. A faster depression process helps generate the cycles within each episode, while slow depression organizes the episodes themselves.
+
+=== PAGE 43 | A phase-resetting prediction ===
+Suppose a stimulus interrupts the silent phase before spontaneous activity would normally begin. In the model, the stimulus carries activity above the separating threshold and into the spiking branch. The slow variable has completed only part of its recovery. The resulting active phase should therefore be shorter than an ordinary spontaneous episode. The arrows locate the stimulus in the time trace and in the fast-subsystem diagram.
+
+=== PAGE 44 | The shortened evoked episode ===
+The red marker identifies stimulation during the silent phase. The following episode begins early, and the green brackets emphasize its short active phase. The slide presents this as the predicted phase resetting: advancing the onset also shortens the ensuing activity. Compare the evoked episode with the neighboring spontaneous episodes and relate the difference to the amount of slow recovery available when stimulation occurs.
+
+=== PAGE 45 | An excitable system primed to burst ===
+Moving the slow nullcline can place the full system at a stable resting point rather than on a sustained bursting trajectory. A small perturbation returns to rest. A larger depolarization crosses the fast-subsystem threshold and produces a burst. The slow variable changes during that burst until spiking ends at the saddle loop. The trajectory then recovers to its original resting state. This is the primer example of a system primed to burst.
+
+=== PAGE 46 | Four ways to begin repetitive firing ===
+The four traces summarize onset mechanisms, from top to bottom: saddle-node, saddle-node on an invariant circle, supercritical Hopf, and subcritical Hopf. The arrows mark the onset of sustained spiking as injected current increases. Compare the first oscillations in each row: their frequency and amplitude reveal different features of the underlying bifurcation. These onset transitions form one half of the classification of bursting.
+
+=== PAGE 47 | Four ways to end repetitive firing ===
+The portraits summarize four ways a stable periodic orbit can disappear. From top to bottom, they show a SNIC transition, a supercritical Hopf transition, a fold of limit cycles, and a saddle homoclinic orbit. Follow each row across its three phase portraits. The periodic orbit can meet an equilibrium, shrink into one, collide with another periodic orbit, or encounter a saddle loop. Each geometry gives a different route back toward rest.
+
+=== PAGE 48 | Termination patterns in recordings ===
+The experimental whole-cell traces show the four termination patterns listed on the preceding slide. At the top, spikes slow toward a SNIC transition. The second trace loses oscillation amplitude through a supercritical Hopf. The third ends through a fold of limit cycles, and the fourth slows toward a saddle homoclinic transition. Use the arrows to compare the final cycles and the voltage reached after spiking ends.
+
+=== PAGE 49 | Combining onset and termination ===
+The left column compares the four onset traces under increasing injected current. The right column compares four termination traces under decreasing current. The connecting lines emphasize that onset and termination are separate choices in the classification. Square-wave bursting combines fold onset with saddle homoclinic termination. Compare its signatures with the Hopf and cycle-fold alternatives before assigning a mechanism to a burst pattern.
+
+=== PAGE 50 | Rules for drawing phase portraits ===
+When sketching the two-dimensional fast subsystem, draw the equilibria, periodic orbits, and saddle manifolds, with arrows showing the local flow. Distinct trajectories cannot cross, and their directions must agree with any nullclines you include. A limit cycle encloses an equilibrium. Draw homoclinic and heteroclinic connections explicitly, and keep the implied direction field continuous. These rules let us check whether a proposed sequence of portraits can explain the observed transition.

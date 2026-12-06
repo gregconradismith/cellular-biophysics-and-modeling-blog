@@ -1,0 +1,339 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Bifurcations of scalar ordinary differential equations",
+    "start_seconds": 36,
+    "duration_seconds": 34.38,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Lecture 8 of NSCI/APSC 351, Cellular Biophysics and Modeling. We have used phase diagrams to understand voltage dynamics at fixed applied current. Now we ask how the long-term behavior changes as a parameter varies. A smoothly changing parameter can cause a stable state to disappear or exchange stability with another state. The illustration begins with an equation whose phase diagram has no zero crossing at the displayed parameter value. We will connect this absence of equilibrium to a larger family of phase diagrams and to its bifurcation diagram."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "What changes at a bifurcation",
+    "start_seconds": 71,
+    "duration_seconds": 34.06,
+    "narrated": true,
+    "paragraphs": [
+      "A steady state, fixed point, or equilibrium is a value at which the right-hand side of an autonomous differential equation is zero. Bifurcation theory studies qualitative changes in such states and their stability as parameters vary. A small change in a parameter usually shifts a stable equilibrium a little. Near a critical parameter value, however, the number of equilibria or their stability can change. The parameter itself can vary smoothly even when the set of possible long-term outcomes changes qualitatively. A bifurcation diagram plots the equilibrium states against the parameter."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Three elementary bifurcations",
+    "start_seconds": 106,
+    "duration_seconds": 33.34,
+    "narrated": true,
+    "paragraphs": [
+      "We will study folds, pitchforks, and transcritical bifurcations in scalar equations. A fold joins a stable and an unstable branch that meet and disappear. A pitchfork involves a central branch and a symmetric pair of additional branches. A transcritical bifurcation involves two intersecting branches that exchange stability. The fold is especially important for the membrane examples because it persists under small changes in the equation, although its location moves. The other two elementary forms require additional structure, such as symmetry or a constraint preserving a branch. We begin with the fold."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Solving for a fold analytically",
+    "start_seconds": 140,
+    "duration_seconds": 32.26,
+    "narrated": true,
+    "paragraphs": [
+      "Consider d y by d t equals y squared minus two y plus mu. Here y changes with time, while mu is a fixed parameter for each member of the family. Set the derivative to zero and apply the quadratic formula. The steady values are one plus or minus the square root of one minus mu. For mu less than one there are two distinct real equilibria. At mu equal to one they coincide at y equal to one. For mu greater than one there is no real equilibrium. The critical parameter value is therefore one."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Moving the phase diagram",
+    "start_seconds": 174,
+    "duration_seconds": 31.94,
+    "narrated": true,
+    "paragraphs": [
+      "Changing mu translates the entire upward-opening parabola vertically. Its minimum remains at y equal to one, and its minimum value is mu minus one. For mu below one, the minimum is negative and the curve crosses the horizontal axis twice. At mu equal to one, the minimum just touches the axis. Above one the curve is positive everywhere. You can locate the bifurcation without solving the full time-dependent equation: find where a zero of the right-hand side becomes tangent to the horizontal axis. At this point both f and its derivative with respect to y vanish."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Two equilibria and two basins of behavior",
+    "start_seconds": 206,
+    "duration_seconds": 33.98,
+    "narrated": true,
+    "paragraphs": [
+      "Well below the critical value, the lower intersection has negative slope and is attracting. The upper intersection has positive slope and is repelling. Below the lower equilibrium, the derivative is positive, so solutions increase toward it. Between the two equilibria, the derivative is negative, so solutions decrease toward the lower one. Above the upper equilibrium, the derivative is positive and solutions move away to larger y. A trajectory starting exactly at either equilibrium remains constant in the deterministic model. The unstable equilibrium separates attraction to the lower state from upward escape."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Approaching the critical value",
+    "start_seconds": 241,
+    "duration_seconds": 34.06,
+    "narrated": true,
+    "paragraphs": [
+      "As mu increases toward one from below, the two equilibria move closer together. Their values are one minus and one plus the square root of one minus mu. Differentiating the right-hand side gives two y minus two. At the attracting equilibrium this becomes minus two times the square root of one minus mu. Its magnitude approaches zero near the fold, so the local exponential relaxation becomes slower. The linearized time constant is one divided by that magnitude, in the equation's time units. The local relaxation slows as the fold is approached."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Beyond the fold",
+    "start_seconds": 277,
+    "duration_seconds": 26.98,
+    "narrated": true,
+    "paragraphs": [
+      "For mu greater than one, the parabola lies entirely above zero, so y increases for every initial value. No equilibrium remains. Just above the fold, the derivative can still be small near y equal to one, creating a slow passage through the region where the two equilibria used to be. Exactly at mu equal to one, the equation is d y by d t equals y minus one, all squared. The equilibrium attracts from below and repels from above."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Assembling the bifurcation diagram",
+    "start_seconds": 305,
+    "duration_seconds": 23.9,
+    "narrated": true,
+    "paragraphs": [
+      "Imagine rotating each phase line vertically and placing it at its corresponding horizontal value of mu. Filled points trace the attracting branch, and open points trace the repelling branch. Joining these points produces the fold-shaped equilibrium curve on the right. The lower solid branch and upper dotted branch meet at mu equal to one. For a fixed parameter, actual dynamics move vertically according to the associated phase line."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Reflections preserve the fold type",
+    "start_seconds": 329,
+    "duration_seconds": 31.9,
+    "narrated": true,
+    "paragraphs": [
+      "A fold can open to the left or to the right, and its stable branch can be above or below the unstable branch. Replacing the parameter with its negative reflects the diagram horizontally. Replacing the dependent variable with its negative reflects it vertically, with the transformed differential equation determining the corresponding arrows. Neither reflection changes the defining event: two equilibria, one stable and one unstable away from criticality, meet and disappear. Identify the fold by its meeting stable and unstable branches."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Precritical and postcritical require a direction",
+    "start_seconds": 362,
+    "duration_seconds": 27.1,
+    "narrated": true,
+    "paragraphs": [
+      "For these folds, begin on the attracting branch and move the parameter toward the point where that attractor disappears. The side supporting the attracting branch is called precritical; beyond its disappearance is postcritical. In one orientation, increasing the parameter moves toward the fold. In the reflected orientation, decreasing the parameter does so. State which attractor you are following and how the parameter is changing before assigning these words to the two regimes."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "A branch diagram implies dynamics",
+    "start_seconds": 390,
+    "duration_seconds": 28.98,
+    "narrated": true,
+    "paragraphs": [
+      "This sketch shows a fold with its attracting branch above its repelling branch. The horizontal axis is the parameter and the vertical axis is the steady-state value. The vertical phase line at each parameter contains all possible state values. To make a prediction about such a point, hold the parameter fixed and ask whether the derivative is positive or negative there. The solid and dotted branches provide boundaries where that sign changes. The next slide adds the phase-line arrows that are implicit in this sketch."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Reading the arrows between branches",
+    "start_seconds": 420,
+    "duration_seconds": 27.54,
+    "narrated": true,
+    "paragraphs": [
+      "On the side with two equilibria, the arrows point toward the upper solid branch and away from the lower dotted branch. Above the stable branch, the derivative is negative. Between the branches it is positive. Below the unstable branch it is negative again. On the other side of the critical parameter there is no zero crossing, and the arrows point downward throughout this local drawing. If the stable state disappears during a parameter change, a trajectory must leave that region."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "A second fold equation",
+    "start_seconds": 449,
+    "duration_seconds": 36.78,
+    "narrated": true,
+    "paragraphs": [
+      "The displayed equation, d y by d t equals mu minus y squared, illustrates the opposite orientation from our first example. Its equilibria are plus and minus the square root of mu when mu is positive. The positive equilibrium is stable because the derivative with respect to y is minus two y. The negative equilibrium is unstable. At mu equal to zero the branches meet, and for negative mu there are no equilibria. At the displayed value, minus zero-point-nine, the derivative is negative everywhere. The time courses therefore decrease, consistent with the phase diagram and the absence of equilibrium branches there."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Silent separator",
+    "start_seconds": 487,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 16,
+    "title": "A symmetric pitchfork",
+    "start_seconds": 488,
+    "duration_seconds": 34.7,
+    "narrated": true,
+    "paragraphs": [
+      "Now consider d y by d t equals mu y minus y cubed. Unlike the fold example, y equal to zero is an equilibrium for every parameter value because the right-hand side contains a factor of y. The equation also has reflection symmetry: changing the sign of y changes the sign of the derivative. Nonzero equilibria therefore occur in positive and negative pairs. We can find them by factoring the steady-state equation as y times mu minus y squared. This gives y equal to zero and, when mu is positive, the additional values plus and minus the square root of mu."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "The supercritical pitchfork",
+    "start_seconds": 523,
+    "duration_seconds": 35.73,
+    "narrated": true,
+    "paragraphs": [
+      "Differentiate mu y minus y cubed with respect to y to obtain mu minus three y squared. At the zero equilibrium the derivative is mu, so zero attracts for negative mu and repels for positive mu. At either nonzero equilibrium, substituting y squared equal to mu gives minus two mu, which is negative when those branches exist. Thus two stable states appear as the central state loses stability. At mu equal to zero, the equation is minus y cubed: positive states decrease and negative states increase, so zero remains attracting, with nonexponential relaxation."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "The subcritical pitchfork",
+    "start_seconds": 560,
+    "duration_seconds": 29.82,
+    "narrated": true,
+    "paragraphs": [
+      "Reverse the sign of the cubic term: d y by d t equals mu y plus y cubed. The equilibria are zero and, for negative mu, plus and minus the square root of minus mu. The derivative is mu plus three y squared. At the nonzero equilibria it equals minus two mu, which is positive because mu is negative. Those two branches are unstable, while the central branch is stable before it loses stability at zero. At criticality, y cubed points away from zero on both sides."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Identifying the precritical side",
+    "start_seconds": 591,
+    "duration_seconds": 31.98,
+    "narrated": true,
+    "paragraphs": [
+      "The four drawings include horizontal reflections. In each case, locate the solid segment of the central branch. Following that stable state toward the branch intersection identifies the precritical side. The new branches can lie either to the left or to the right depending on the parameter convention. For a supercritical pitchfork, the pair of stable branches lies beyond loss of stability of the central state. For a subcritical pitchfork, the pair of unstable branches lies on the side where the central state is still stable. The branch stabilities determine the classification."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Symmetry and the pitchfork classification",
+    "start_seconds": 624,
+    "duration_seconds": 30.3,
+    "narrated": true,
+    "paragraphs": [
+      "The two upper diagrams are supercritical, and the lower two are subcritical. Reflecting the parameter axis does not exchange these classifications. Reversing time, however, reverses every phase-line arrow, exchanging attractors and repellers; combined with a parameter reflection, it connects the two cubic normal forms. Exact pitchfork structure also depends on the equation's symmetry. A small constant term that breaks the symmetry usually unfolds the pitchfork into a different arrangement involving a fold."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "Two branches in a transcritical bifurcation",
+    "start_seconds": 655,
+    "duration_seconds": 36.65,
+    "narrated": true,
+    "paragraphs": [
+      "The next family is d y by d t equals mu y minus y squared. Set the derivative to zero and factor to get y times mu minus y. The two equilibrium branches are y equal to zero and y equal to mu. Unlike a fold, both branches exist on both sides of the critical parameter; unlike a pitchfork, there is no symmetric pair of additional branches. They intersect at mu equal to zero. The recorded screencast constructs this example by plotting phase diagrams first and then carrying their equilibria into the parameter-versus-state plane. We will follow that same reasoning."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Exchanging stability",
+    "start_seconds": 693,
+    "duration_seconds": 32.78,
+    "narrated": true,
+    "paragraphs": [
+      "The derivative with respect to y is mu minus two y. On the zero branch it equals mu; on the branch y equal to mu it equals minus mu. For negative mu, zero is stable and the negative nonzero equilibrium is unstable. For positive mu, zero is unstable and the positive nonzero equilibrium is stable. The two branches exchange stability at their intersection. At mu equal to zero, the equation becomes minus y squared. Flow is leftward on both sides: zero attracts from the right and repels from the left."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Orientation and physical context",
+    "start_seconds": 727,
+    "duration_seconds": 10.79,
+    "narrated": true,
+    "paragraphs": [
+      "All four drawings show the same crossing and exchange of stability under reflections. Precritical and postcritical are defined relative to the branch being followed and the direction of parameter change."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Silent separator",
+    "start_seconds": 738,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 25,
+    "title": "Returning to the motoneuron experiment",
+    "start_seconds": 739,
+    "duration_seconds": 34.42,
+    "narrated": true,
+    "paragraphs": [
+      "The turtle spinal motoneuron was studied with tetrodotoxin suppressing fast sodium spikes and serotonin promoting plateau behavior. In the upper trace, a brief depolarizing pulse initiates a sustained high-voltage plateau, and a hyperpolarizing pulse terminates it. The repeated small test pulses in the lower trace produce smaller voltage deflections during the plateau than at rest, indicating lower local input resistance there. The caption attributes the experiment to Hounsgaard and Kiehn. We will use it to connect current balance, stable branches, and switching."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "The spinal motor circuit",
+    "start_seconds": 775,
+    "duration_seconds": 25.34,
+    "narrated": true,
+    "paragraphs": [
+      "The diagram locates an alpha motoneuron in the spinal cord and its axon projecting to skeletal muscle. Sensory afferents and interneurons supply inputs within the spinal circuit. The arrow locates the alpha motoneuron soma used in the next recording. This anatomical context matters when interpreting sustained activity: an intrinsic plateau in a motoneuron can prolong its output after a brief initiating input."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Persistent firing after a brief pulse",
+    "start_seconds": 801,
+    "duration_seconds": 17.47,
+    "narrated": true,
+    "paragraphs": [
+      "Before the positive pulse, firing is sparse. Afterward, the cell fires repeatedly at roughly forty spikes per second until a negative pulse returns it to the low-activity state. The same baseline applied current can therefore coexist with different observed activity depending on prior stimulation."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Thresholds are different dynamical questions",
+    "start_seconds": 820,
+    "duration_seconds": 30.22,
+    "narrated": true,
+    "paragraphs": [
+      "The overlay uses phase lines to illustrate a low stable voltage, a high stable voltage, and an unstable boundary between their basins. The dashed horizontal line marks the action-potential threshold. A positive pulse can push the slow voltage across its basin boundary; a negative pulse can move it back. In the threshold screencast, varying a brief pulse's amplitude reveals either a graded peak response or a much sharper transition with substantial changes in latency."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Answering the experimental questions",
+    "start_seconds": 851,
+    "duration_seconds": 36.54,
+    "narrated": true,
+    "paragraphs": [
+      "At A, the applied pulse is inward in the convention that positive applied current depolarizes the membrane. Once the plateau is sustained after that pulse ends, inward and outward ionic contributions balance at the high voltage. In the calcium-plus-leak model, inward calcium current balances outward leak current at the plateau. At B, the trace is in the down state after the terminating pulse. For C, the larger voltage deflections below the plateau indicate higher local resistance in the down state. Without serotonin-supported calcium current, the upper stable state is eliminated in this model."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Current balance and local resistance",
+    "start_seconds": 888,
+    "duration_seconds": 34.18,
+    "narrated": true,
+    "paragraphs": [
+      "The calcium current and leak sum to a nonmonotone total current. Reflecting that total current and dividing by capacitance produces the voltage phase diagram at zero applied current. Its three zero crossings give low and high attracting voltages separated by an unstable threshold. The time courses in this illustrative model approach the high state faster because the positive total-current slope is larger there. The appropriate local relaxation time is capacitance divided by that differential slope. For current density, use capacitance per area and slope conductance per area consistently."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Two folds delimit bistability",
+    "start_seconds": 924,
+    "duration_seconds": 33.62,
+    "narrated": true,
+    "paragraphs": [
+      "Applied current shifts the voltage phase diagram vertically. Over an intermediate range, three equilibria coexist; outside that range only one remains. The corresponding bifurcation diagram has two solid attracting branches connected by a dotted repelling branch, with a fold at each end of the bistable interval. The left fold is approximately minus six-point-four in the displayed current-density units. The right fold is approximately plus one, consistent with the plotted axis and the three equilibria at zero applied current. The critical values depend on the chosen model parameters."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Reading a stimulation sequence",
+    "start_seconds": 958,
+    "duration_seconds": 37.1,
+    "narrated": true,
+    "paragraphs": [
+      "At each labeled epoch, compare the imposed current with the vertical phase line at the same location on the bifurcation diagram. A sufficiently positive pulse removes the low equilibrium and moves voltage toward the upper branch. A smaller pulse can leave the low basin intact and fail to switch the cell. When the pulse ends, the cell remains in the upper state if its voltage is in the upper basin. A sufficiently negative pulse removes the high equilibrium and drives the reverse switch. Applied-current steps change the parameter immediately while membrane voltage remains continuous. This connects stimulus, state, and history in one geometric account of bistability."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Silent ending",
+    "start_seconds": 996,
+    "duration_seconds": 2.0,
+    "narrated": false,
+    "paragraphs": []
+  }
+]

@@ -1,26 +1,23 @@
 # Cellular Biophysics and Modeling course blog
 
-Public course-blog pilot for **NSCI/APSC 351**, Greg Conradi Smith, William & Mary.
+[Open the course blog](https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/).
 
-[Open the published course blog](https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/).
+Public course blog for **NSCI/APSC 351**, Greg Conradi Smith, William & Mary. The shared Hemingway Rewritten menu has Home, Unit 1, Unit 2, Unit 3 and Resources dropdowns, matching the other course blogs.
 
-The pilot provides a homepage and dated course update; current course/resource navigation; three unit directories; all 24 updated lecture video links; the existing Lecture 19C assigned-talks link; a complete Lecture 3 page with the approved video, 45 timestamped transcript sections and exact canonical TXT download; readings, models/games, local search, RSS, sitemap and 404 page. The existing evergreen course site and Blackboard remain unchanged.
+All 24 narrated lectures have a permanent study page with their current YouTube video, exact production slides PDF, reading citations with DOI and private PDF links, approved slide-linked transcript, and canonical TXT download. The site also provides three unit directories, a combined readings bibliography, models/games, local transcript search, RSS, sitemap and a 404 page. The assigned Lecture 19C Sherman and Connors talks remain on Blackboard.
 
 ## Editing
 
-- `content/lectures.json`: public lecture IDs, titles, units, current YouTube IDs and Blackboard resource URLs. Update a video once here.
-- `content/pages/*.md`: editable course, reading and model prose.
-- `content/posts/*.md`: course posts; the pilot's post metadata is in `scripts/build.py`.
-- `content/transcripts/`: approved canonical narration and its slide-linked section data. Keep canonical scientific spelling, not TTS pronunciation substitutions.
-- `templates/page.html`: shared header, navigation, sidebar and footer.
-- `theme/assets/course.css` and `course.js`: responsive layout, mobile menu and browser-local search.
-- `docs/provenance.json`: source and asset fingerprints.
+- `content/lectures.json`: IDs, titles, units, YouTube IDs, study routes, slide PDFs and Blackboard resource links. Change a video once here.
+- `content/resources.json`: per-lecture reading citations, core/required-summary/recommended groups, DOI links, full-paper PDFs and reading-summary PDFs.
+- `content/transcripts/`: canonical narration and sanitized section data. Keep scientific spelling and approved wording.
+- `content/pages/*.md`: course and models prose. Readings are generated from resources.json.
+- `content/posts/*.md`: course updates; current post metadata is in scripts/build.py.
+- `templates/page.html`: shared page structure and sidebar. The catalog generates the menu in scripts/build.py.
+- `theme/assets/course.css` and `course.js`: shared-theme overrides, keyboard/mobile dropdowns and browser-local search.
+- `docs/`: provenance, import fingerprints and validation records.
 
-The source files are authoritative. `dist/` is generated and ignored.
-
-## Build and check
-
-Requires Python 3.11 or newer.
+`dist/` is generated and ignored. Requires Python 3.11 or newer:
 
 ```sh
 python3 -m venv .venv
@@ -30,18 +27,14 @@ python3 -m venv .venv
 python3 -m http.server 8766 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8766/. Validation checks local HTML/CSS links and fragments, unique video IDs, exact canonical transcript bytes and sections, asset hashes, XML feeds and the public-file boundary. Live desktop/mobile behavior and YouTube embedding require browser checks as well.
+The optional `scripts/import_published_transcripts.py --source-root /path/to/cbm-nsci351` updates the explicitly selected published narration from the private instructor checkout. It verifies publication hashes, video IDs and timing sequences and exports no raw media. A normal site build requires only this public repository and the pinned Python dependency.
 
-## GitHub Pages
+## Publication and checks
 
-A push to `main` builds and checks the site, then deploys the checked output with GitHub Actions. Pull requests build and check without deploying. The repository's Pages publishing source is GitHub Actions. Read the Actions result and inspect the live site before claiming publication.
+Pushes to main build/check then deploy the checked output through GitHub Actions. Pull requests build/check without deploying. Verify the Actions result and live pages. Local checks cover every transcript paragraph, timestamp and exact downloadable TXT, all internal HTML/CSS links and fragments, resource links, asset hashes, XML and the public-file boundary. Inspect representative desktop/mobile pages as well.
 
-## Public and restricted materials
+## Private PDFs
 
-This repository contains only the selected public site content. It contains no reading PDFs, slides PDFs, instructor assessments, answer keys, rosters, student records, voice conditioning inputs, audio caches or raw production exports. Restricted reading/slide links open the existing Blackboard lecture document and use existing course access. The existing instructor repository remains private, with its complete media backups.
+Individual slide and reading PDFs link to the existing [private PDF companion](https://github.com/gregconradismith/cellular-biophysics-and-modeling-private). Current additions are under docs/wp-content/uploads/2026/12/ there, with per-lecture indexes and a checksum manifest. Existing archive paths are reused for available readings. GitHub access remains necessary; Blackboard retains current assignment instructions and highlighted excerpts. Required-summary labels for 20A and 21 follow the course reading guides. Related full articles are listed as recommended; 20B recommendations do not create a new required assignment.
 
-Videos stream from YouTube. Students need no GitHub account for the public pages, search or transcripts. Blackboard requires their normal course access. RSS is a static feed; email subscriptions and comments are not implemented. No old office-hour announcements, calendar dates or WordPress password forms were copied.
-
-## Next extension
-
-Expand approved study pages and public reading citations across the remaining lectures, using the current catalog. Retain Lecture 19C's assigned talks. Add a full current syllabus/calendar only from the approved course documents. This pilot does not automatically publish new scholarly interpretations or rewrite the approved narration.
+This public repository contains no reading/slide PDFs, voice inputs, production media, assessments, answer keys, rosters, student records or private history. The private companion stays private. The older evergreen course site and Blackboard content are unchanged. RSS is available; comments and email subscriptions are not implemented.

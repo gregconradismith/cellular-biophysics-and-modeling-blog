@@ -1,24 +1,32 @@
-# Course blog pilot handoff
+# Course blog handoff
 
-Prepared 5 December 2026 for Greg Conradi Smith, NSCI/APSC 351.
+Updated 5 December 2026.
 
-## Scope
+## Completed expansion
 
-A fresh public repository hosts the curated blog; the private instructor source, evergreen course site and Blackboard remain unchanged. The public pilot has 12 routes, all 24 current video links, three current unit directories and the existing assigned Lecture 19C talks link. Lecture 3 has its complete approved narration in 45 timestamped sections, the updated video opening and exact canonical TXT download. The readings pilot contains Lecture 3 citations and a link to the existing full bibliography; the remaining 23 complete study pages have not been migrated.
+All 24 current narrated lectures now have permanent study pages: embedded YouTube video and direct watch link, exact production-slide PDF in the existing private course companion, core/required-summary and recommended reading lists with DOI/private PDF links, complete canonical narration in 998 timestamped sections and exact TXT downloads. Lecture 3 retains its original pilot URL. The existing Lecture 19C Sherman and Connors talks remain linked through Blackboard.
 
-## Editing and validation
+The menu now uses the shared Hemingway course-blog format: Home, Unit 1, Unit 2, Unit 3 and Resources, with uppercase links, slash separators, desktop dropdowns and a mobile toggle. Unit dropdowns open individual lecture pages. This follows Greg's explicit request to use the menu bar and private reading links the same way as his other course blogs.
 
-README.md describes the source structure and reproducible Python build. Modify the catalog once to change a video URL. Rebuild and run scripts/check_site.py; inspect representative desktop/mobile pages before publication. GitHub Actions builds and checks main before deploying dist/ to Pages; pull requests only build/check. Action references are pinned to verified official tag commit SHAs; Python Markdown is pinned in requirements.txt.
+The 36-route site includes the combined readings bibliography, video library, unit directories, models/games, search across all narration, course update, RSS, sitemap and 404 page. README.md describes editable source and build/deployment steps. The importer verifies each canonical manuscript against its current publication hash and pairs every section with the actual with-opening timeline; offsets are not assumed to be uniform.
 
-Local checks passed: 12 routes, 343 internal HTML references, 24 unique video IDs, all 45 canonical transcript sections and exact TXT bytes, manifest hashes and XML parsing. Browser observations are in docs/browser-review.json. The mobile footer width inherited from the legacy theme was reset to prevent overflow. The mobile menu was expanded and its Videos link opened the catalog. The embedded Lecture 3 player advanced and displayed the textbook-cover opening. Search for efflux returned the Lecture 3 study page.
+## Source fidelity and access
 
-## Public boundary
+Canonical narration wording and scientific spelling are unchanged. No new explanatory caveats or assigned readings were invented. Core reading groups come from the existing course pages and current source maps. Required-summary labels for 20A and 21 follow the course reading guides; full articles are recommended. 20B recommendations do not assign new required reading. DOI matches were checked from PDF title pages or publisher/PubMed title records; mismatched Crossref results were rejected. Current assignment instructions and highlighted selections remain in Blackboard.
 
-No reading/slide PDFs, private production media, voice inputs, student records or assessments are copied. Blackboard links use existing access. Theme/font and book-artwork provenance are recorded in theme/CREDITS.md and docs/provenance.json. No old private repository history is carried into this fresh repository. No email, comments or subscription form is implemented; the update feed is RSS.
+The public repository contains citations, URLs and selected narration, not reading/slide PDFs or production media. All PDF links target the existing private cellular-biophysics-and-modeling-private companion. Existing permissions remain necessary. The instructor repository and evergreen public course site are unchanged.
 
-## Publication
+## Private PDF publication
 
-Target: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
+Private companion commit: 20cbf5ee52477b5ea1fb066b99099381fa4d94c7. Added 65 PDFs, 311601741 bytes: all 24 production slide decks, primer chapters/preface, required summaries and missing recommended readings. Existing archive PDFs are reused. The additions live under docs/wp-content/uploads/2026/12/; per-lecture indexes are docs/_materials/course-blog-lecture-*.md. The private source manifest records origin paths and SHA-256 values.
+
+Verified every new PDF's local SHA-256 and remote Git blob SHA/size, and all 120 individual PDF link targets against the authenticated remote tree. Private repository visibility remains private; local/tracking/live main match. See docs/private-pdf-verification.json. No private Pages hosting or access grants were added.
+
+## Validation and publication
+
+All-page validation passes: 36 routes, 2993 local HTML references, 24 unique current videos, 24 full study pages, 998 exact manuscript sections and timestamp links, exact canonical downloads, source asset fingerprints, XML feeds and no public PDFs. The browser review confirmed desktop keyboard dropdowns and a 390-pixel mobile menu leading from Unit 2 to Lecture 9; Lecture 21 showed required summaries and optional full-paper links. See docs/browser-review-expanded.json.
+
+The expanded public deployment is the next step. Push the checked source, require a successful Pages workflow, verify live bytes and representative live pages, then record evidence. The existing docs/live-verification.json describes the earlier pilot, not this expansion. Source sync alone is not deployment verification.
+
+Public site: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
 Repository: https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog
-
-Published and verified: initial source commit 6ddb167fada1645a29fb991d3a7bfd40631d9ca8, Actions run 47584691455. Both build and deploy succeeded. All 43 deployed files returned HTTP 200 and matched the checked local build byte for byte. Live browser checks confirmed the homepage, Lecture 3 route, embedded player controls, transcript section anchor and efflux search result. Details are in docs/live-verification.json. Subsequent handoff/evidence-only commits do not change the deployed site bytes; verify their workflow before completion.

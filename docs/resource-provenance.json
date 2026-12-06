@@ -1,0 +1,398 @@
+{
+  "course_commit": "dfe157fdae76dc82ef9d32df9329acf08e6d8379",
+  "private_repository": "gregconradismith/cellular-biophysics-and-modeling-private",
+  "public_reference_repository": "gregconradismith/cellular-biophysics-and-modeling",
+  "labels": "Core / further groups follow course sources. Required summaries for 20A and 21 follow November 2026 guides. 20B sources are recommended, not newly assigned.",
+  "new_private_assets": [
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture1-Slides.pdf",
+      "sha256": "32d71facf4de805b362c4705f3368b843f9dd06269e826a497034cc364efdb7f",
+      "bytes": 11803716,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture2-Slides.pdf",
+      "sha256": "846596f199fde6e244f9991922059b3349978e7995ea7e6459ad635973bb26d7",
+      "bytes": 4361641,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture3-Slides.pdf",
+      "sha256": "06bc87dbc2f8caa2b5da7062e436fc6f3cfb5e8184dab637065521ed60de0749",
+      "bytes": 17308630,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture4-Slides.pdf",
+      "sha256": "2ea89073f02608797492f0ca2c6bc1f8b5292d280cc79acd70db99dbc8690418",
+      "bytes": 6764090,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture5-Slides.pdf",
+      "sha256": "262fe532f986e4bc19f4ed2ea623dff694dafffe7e62ef69df1ceadc5092943d",
+      "bytes": 8510054,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture6-Slides.pdf",
+      "sha256": "17237fb4f76dc156857298fc967f37182b21664026b23bffaad3556f80303229",
+      "bytes": 3742474,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture7-Slides.pdf",
+      "sha256": "d5997da5276007c3f533eb39299420a280cfabfe6a19c5f59d6f3abcb214af22",
+      "bytes": 8760612,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture8-Slides.pdf",
+      "sha256": "8bd7efe4cd0bb77c545379edf6007c5902e0151405679866564db9b09e7c0c13",
+      "bytes": 6899880,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture9-Slides.pdf",
+      "sha256": "f5ab0b9426eb02d10a3ebc5e4e99956597e165be8602726a7aa028cd75cac8be",
+      "bytes": 17707273,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture10-Slides.pdf",
+      "sha256": "d142ea5f50e334c1e2e0cdecd3cf44a90e16ce1d6c2b29a6efbc2aa33b89dbf1",
+      "bytes": 8230949,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture11-Slides.pdf",
+      "sha256": "bca8f9ffdcb11bfe0d0a5bfac3ffc48b5d3413f23f8c6dfc86daa0a83e2587fa",
+      "bytes": 3176759,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture12-Slides.pdf",
+      "sha256": "8925ba2d7a0d144737b7ad96ac41c043cec35826d86cbd4202f82101b699fa95",
+      "bytes": 1916824,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture13-Slides.pdf",
+      "sha256": "10ef0206c2329805c9f41008359ea0f6231b29abe4fec38284b7df64de5d4b1c",
+      "bytes": 11296612,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture14-Slides.pdf",
+      "sha256": "eca7b4912f08fc6562db65f342c275f08862461a067c247bc4873b1f362102d5",
+      "bytes": 10540969,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture15-Slides.pdf",
+      "sha256": "6f45aefd4ff4c96331d3db5929f0b278dac430f68ad0071ceb5fd805a83395f1",
+      "bytes": 10147614,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture16-Slides.pdf",
+      "sha256": "2bf41d2be3c3ec4485de7720724d4ebd1e73f4bc9301a0ccf8e2dd082abb7d0d",
+      "bytes": 9338666,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture17A-Slides.pdf",
+      "sha256": "e13de2845a28b0f3fb845e4cc4ca486163863692f40e6ec9ee59174f2eebcfca",
+      "bytes": 4739078,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture17B-Slides.pdf",
+      "sha256": "99424c6d824f85c3de295f5b09e167495bc2b18ca3243bab5c91e5034eb233d3",
+      "bytes": 5194138,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture18-Slides.pdf",
+      "sha256": "cf0ea5ab768ab38119001ff7049f07ba43c8ec867753bf85751b835cb1dd025b",
+      "bytes": 10517573,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture19A-Slides.pdf",
+      "sha256": "7e2eb20632dd7359631acf1dfc747f58764a2ef8b2331376f76bb14888779ed1",
+      "bytes": 11507003,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture19B-Slides.pdf",
+      "sha256": "9c5f32d2b9c559996f14971b1e1da0fae3927ef10be99c41d63513985eafb639",
+      "bytes": 10917389,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture20A-Slides.pdf",
+      "sha256": "2b013e3f12b9e6fd8b04cae3dd1917c4b8ab17acfe23e21151fbfcfb4a250e43",
+      "bytes": 5546879,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture20B-Slides.pdf",
+      "sha256": "aa4acb1fe60d0eccb0c0a0b53376ff0417d4f814cbcf4cc1a7dea9ada2aa065c",
+      "bytes": 7588893,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/Lecture21-Slides.pdf",
+      "sha256": "bbce7018471ae36f8894a43fcd57e93e1dc8637fc12ed8d899c18412a97b313a",
+      "bytes": 14009737,
+      "kind": "slides"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch17_type_ii_excitability_and_oscillations_hopf_bifurcation.pdf",
+      "sha256": "5062b8d96451081dc155158e6cb845e8d8b15491cafdd8c747429d84e0cc5919",
+      "bytes": 5071667,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch05_function_families_and_characteristic_times.pdf",
+      "sha256": "20c5ba33fe7a75a0da82051e7955a4fee11cd7c5527fe239ce0219bf2cc33c67",
+      "bytes": 3199222,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch01_introduction.pdf",
+      "sha256": "1028f272a7e2118ff69c1385dac24fd3665ff49faa57bdfa31fcdb87721460b4",
+      "bytes": 3068589,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch18_type_i_excitability_and_oscillations_snic_and_sho_bifurcations.pdf",
+      "sha256": "bae5b2598dd589aa1cca3e3d8dd376c084bc35aa178620e65f8f44582f3d1e02",
+      "bytes": 3877883,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch07_nernst_equilibrium_potential.pdf",
+      "sha256": "8dc6edb471687737c9b6fcd2f01409cde6af1350d20dccabe86d185982233161",
+      "bytes": 3112063,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/CH09_ghk_theory_of_membrane_permeation.pdf",
+      "sha256": "3d686a38735cca84d5dc98bd7f9cffbbfbd4d10d1b0807f4fb549e35cf820e41",
+      "bytes": 3071040,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch11_regenerative_ionic_currents_and_bistability.pdf",
+      "sha256": "b4845ebd72c0590ec05e1cf37677dbfe449c23b75ca8654aa16377d095095237",
+      "bytes": 3292464,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch06_bifurcation_diagrams_of_scalar_odes.pdf",
+      "sha256": "77333abd40d98a894506a857231965201b6f040afde429ae286206c8edf94708",
+      "bytes": 3058995,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch02_compartmental_modeling.pdf",
+      "sha256": "959a885ee2ea79ebbb164ba2dcf1b00351fce08f35800e791b8dd4906996c18a",
+      "bytes": 3323381,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch08_current_balance_equation.pdf",
+      "sha256": "6505f7b45342be4057a8f9dae54f9999d2bd987ec3b2a8568a1d679bd049e1c2",
+      "bytes": 3058321,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch20_synaptic_currents.pdf",
+      "sha256": "2c40dfbd7d33adcbad6c81a4006f17023cf76047f1e1628e2988a2bd7cb8e275",
+      "bytes": 3352876,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch13_hodgkinhuxley_model_of_the_action_potential.pdf",
+      "sha256": "b297b9e8109e0a5b6ae4764fe63150bb6f586fc6a95482e7b0626cd7da50a99c",
+      "bytes": 3915785,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch03_phase_diagrams.pdf",
+      "sha256": "ee13b7b883289c2b9317a7c522aa66ad72d498a29e53419b8a316005480d7c28",
+      "bytes": 3142440,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch10_voltagegated_ionic_currents.pdf",
+      "sha256": "ab41f416b0204b11d507d8d9ef90d33e10545c69d2fecaf9b5eec9f31d43a3c1",
+      "bytes": 3176319,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch19_lowthreshold_calcium_spike.pdf",
+      "sha256": "bca6cc6b9a8b36871eceb32f6319d2bf2e6a72589991d73b3aef1d40c40215fe",
+      "bytes": 3968524,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch14_morrislecar_model.pdf",
+      "sha256": "f0646f2c8a8bea8338cef0f36d3cae2d31c87316d0a5c0df396439322a8ec80b",
+      "bytes": 3822950,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch16_linear_stability_analysis.pdf",
+      "sha256": "f19fae4773c6fd117b1a8a31ddee48f438c9e8fb2e3a86c60d6c20f353abc735",
+      "bytes": 3381853,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch04ligands_receptors_and_rate_laws.pdf",
+      "sha256": "60108196874fe0ad2cd9fcf3f3832c7d7aa90535a837c19414ab9c175c83d381",
+      "bytes": 3148468,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch12_voltageclamp_recording.pdf",
+      "sha256": "904e17bb58c88e435b414a3e8f5a197ea5c1b187fcc50e579e150b2c8c73c4c7",
+      "bytes": 3283337,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/Ch15_phase_plane_analysis.pdf",
+      "sha256": "26ebd06a3b2b64d1357a4b269a9d9b8e9414fe9469fd5ea0f709d92958cf9cd5",
+      "bytes": 3337571,
+      "kind": "textbook chapter"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/primer/00_Preface.pdf",
+      "sha256": "93aca59956fb4a9ef296676e7b6cba6f527dd1460ff304f1fd2d40806161d020",
+      "bytes": 107320,
+      "kind": "textbook preface"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/bullock.pdf",
+      "sha256": "55560b209627030f1fa822b8bcdcd9109ce56c58ecf46177ee8df4e22478c4c7",
+      "bytes": 413529,
+      "kind": "reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/braddick-summary.pdf",
+      "sha256": "f9a3af219a969f4a98ef8535270d423255e68a86907cd2018d191f54648dd219",
+      "bytes": 118993,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/carandini-summary.pdf",
+      "sha256": "d9a313f1aed195ff6c866728207c24ea825c8289c505f361b85406affb6a92a1",
+      "bytes": 45539,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/baden-summary.pdf",
+      "sha256": "799c34b73167c71b4a65d99e55071227b86543166015f026b87525c03ac4a282",
+      "bytes": 45785,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/wang2010-summary.pdf",
+      "sha256": "5107015f7c51d3a74c8af460692d56b100df18f2ce3e8aa4931352fa63144663",
+      "bytes": 45090,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/uhlhaas-summary.pdf",
+      "sha256": "127b24b71feabbb84ae5d07b37dba0f03d125879fb9581a4a1c94ed0a24dacd3",
+      "bytes": 44889,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/pusch.pdf",
+      "sha256": "a4033b58053febf47f3921049e781b6e072e48fb8cb88131432d61e3f1db4479",
+      "bytes": 3090552,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/knudsen.pdf",
+      "sha256": "4f1aca4c0f2b9b090959a427dc4c87f1ecf98b8f7fb5603d511d8ef0edd6fc12",
+      "bytes": 6896837,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/doupe.pdf",
+      "sha256": "1b726046f8fbe559ab1b78415e1540b7d514a1ba147ced8a2323729d18ae4625",
+      "bytes": 703263,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/olveczky.pdf",
+      "sha256": "4d5b94d7878bd92604d285a6baee858c347008723bda38be1feaebeca3b0247e",
+      "bytes": 419540,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Buzsaki-Anastassiou-and-Koch-2012-Reading-Summary.pdf",
+      "sha256": "0859a45e0a58df607cfc361e786b769463ee8d686a2c89c872e69bb4f0461f67",
+      "bytes": 45285,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Destexhe-and-Bedard-2013-Reading-Summary.pdf",
+      "sha256": "587ee2669b6127e71b800a52d13cbf8077f7ff6238bbbe4e2e9bbc34d4c2981e",
+      "bytes": 42286,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Marozzi-and-Jeffery-2012-Reading-Summary.pdf",
+      "sha256": "111421779af9228596b3770633820b85b3f3a3b851f01ce3c8cc417ecaf1bf98",
+      "bytes": 43572,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Kiehn-and-Forssberg-2014-Reading-Summary.pdf",
+      "sha256": "90bdafe64e77d738f305be9c9081cec9a518217574685a50dbed2220c6e258c9",
+      "bytes": 45431,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Uhlhaas-and-Singer-2010-Reading-Summary.pdf",
+      "sha256": "127b24b71feabbb84ae5d07b37dba0f03d125879fb9581a4a1c94ed0a24dacd3",
+      "bytes": 44889,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Wang-2010-Reading-Summary.pdf",
+      "sha256": "5107015f7c51d3a74c8af460692d56b100df18f2ce3e8aa4931352fa63144663",
+      "bytes": 45090,
+      "kind": "reading summary"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/Tyson2007-BringingCartoonsToLife.pdf",
+      "sha256": "aa32f4f4f536cb158f14a37b6c965c19860413e999f2aa40adb4e61565932ce5",
+      "bytes": 143602,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/FallEtalCh1.pdf",
+      "sha256": "f389dc4a86d8d1b0804146281eb9d12f950c0d9590e61dbe188d23834764304d",
+      "bytes": 507950,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf",
+      "sha256": "1656b931a991717e1c154047a72e22fe522b95e758bed8f0de6f8d14059e4187",
+      "bytes": 3289118,
+      "kind": "recommended reading"
+    },
+    {
+      "path": "docs/wp-content/uploads/2026/12/readings/PhasePlaneMethodsAndQualitativeSolutionsByEdelstein-Keshet.pdf",
+      "sha256": "24f32613dee2f59d02793543b59e7888f06cbea9280f8258ef93f12db7d0e4b7",
+      "bytes": 16271980,
+      "kind": "recommended reading"
+    }
+  ]
+}

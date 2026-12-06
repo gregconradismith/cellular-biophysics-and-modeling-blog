@@ -1,0 +1,570 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Voltage clamp and the squid giant axon",
+    "start_seconds": 36,
+    "duration_seconds": 39.57,
+    "narrated": true,
+    "paragraphs": [
+      "This is Lecture 9 of cellular biophysics and modeling, NSCI and APSC 351. We will connect two topics: voltage-clamp recording, and the classical experiments and mathematical model of Hodgkin and Huxley.",
+      "The squid diagram on the right identifies the giant axon. On the left, the command voltage is stepped to a depolarized value, and the membrane current changes with time. Comparing recordings made with different extracellular sodium concentrations helps separate an inward sodium current from an outward potassium current. We will work through the recording method before interpreting those experiments and the gating variables used to model them."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "From membrane voltage to membrane currents",
+    "start_seconds": 76,
+    "duration_seconds": 44.78,
+    "narrated": true,
+    "paragraphs": [
+      "The left column lists the membrane dynamics we have studied: current balance, exponential relaxation, current-voltage relations, and bistability. We now add action potentials, or excitability, and repetitive spiking, or oscillations.",
+      "The upper-right box introduces a second recording mode. In current clamp, we prescribe an applied current and measure the voltage response. In voltage clamp, we prescribe a command voltage and measure the current needed to maintain it.",
+      "The lower-right box previews the mathematical consequence. Our models will include systems of ordinary differential equations, because the membrane voltage and the states of voltage-gated channels change together. Phase-plane analysis will help us understand systems with two variables."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "How voltage clamp measures current",
+    "start_seconds": 122,
+    "duration_seconds": 42.81,
+    "narrated": true,
+    "paragraphs": [
+      "Start with current balance. Capacitance times the rate of change of voltage equals applied current minus ionic membrane current. Imagine adjusting the applied current continuously so that the membrane follows a chosen command voltage.",
+      "During a constant part of that command, the voltage derivative is approximately zero. Current balance then requires the applied current to balance the ionic membrane current. The equipment records the current it supplies, giving us a measurement of the current evoked by that voltage.",
+      "At the rising and falling edges of a voltage pulse, the membrane is also being charged or discharged. Those brief changes produce capacitative transients. We will separate them from the slower changes in ionic current."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Current clamp and voltage clamp",
+    "start_seconds": 166,
+    "duration_seconds": 50.09,
+    "narrated": true,
+    "paragraphs": [
+      "Look first at the current-clamp experiment on the left. The black trace is the applied-current stimulus. A positive current pulse depolarizes the membrane. The blue voltage trace rises toward a new value, then returns toward rest when the pulse ends. The current-balance differential equation describes that voltage response.",
+      "Now look at the voltage-clamp experiment on the right. The black trace is the command voltage. The equipment supplies whatever current is required to produce that voltage trajectory, and the blue trace shows the measured applied current.",
+      "The equation underneath separates that current into capacitance times the voltage derivative, plus ionic current. When interpreting an electrical recording, identify the quantity controlled by the experimenter and the quantity recorded as the response. That distinction determines how to read the traces."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Capacitative transients and delayed activation",
+    "start_seconds": 217,
+    "duration_seconds": 46.61,
+    "narrated": true,
+    "paragraphs": [
+      "The command voltage in the second panel rises from minus seventy to minus ten millivolts. The blue trace at the top is the total current needed to maintain that command.",
+      "The gray capacitative-current trace has a positive transient when the membrane is depolarized and a negative transient when it returns to the holding voltage. Between those edges, the voltage is constant and the capacitative current is zero.",
+      "The bottom gray trace shows the ionic component. An outward current develops gradually during the depolarizing pulse: this is activation. At the end of the pulse, the driving force changes immediately. The remaining ionic current then decreases as the channels deactivate. Voltage clamp lets us observe these time-dependent changes in channel activity while controlling the voltage."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "The delayed-rectifier potassium current",
+    "start_seconds": 264,
+    "duration_seconds": 45.37,
+    "narrated": true,
+    "paragraphs": [
+      "Here is an experimental example of a delayed-rectifier potassium current, also labeled I K V or I K D R. The upper traces show a family of command-voltage steps. The lower traces show the outward currents those steps evoke.",
+      "Follow one current trace from the beginning of the pulse toward its end. Initially, relatively little current flows. The outward current increases over time and approaches a plateau. The orange points sample an early part of the response; the red points sample the later plateau.",
+      "Notice the horizontal scale: this frog-heart example develops over seconds. The voltage steps determine both the amount of current recruited and its time course. A current-voltage summary can be constructed by plotting each plateau current against its corresponding command voltage."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Constructing a plateau current-voltage relation",
+    "start_seconds": 311,
+    "duration_seconds": 46.09,
+    "narrated": true,
+    "paragraphs": [
+      "The lower-left panel shows the holding voltage and the different step voltages. Each step produces one of the current traces above it. To make the blue current-voltage relation on the right, take the late, plateau current from each trace and plot it at the voltage used for that trial.",
+      "For the depolarizing steps, larger plateau currents appear as points farther above the horizontal axis. This produces the outward-rectifying shape we have discussed in earlier lectures.",
+      "The orange points show what happens if current is sampled earlier. At that time, activation is incomplete, so the outward currents are smaller. The time at which the measurement is taken is therefore part of the definition of this current-voltage summary. For a persistent current, the plateau gives a useful way to summarize the fully developed response."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "A differential equation for channel activation",
+    "start_seconds": 358,
+    "duration_seconds": 52.93,
+    "narrated": true,
+    "paragraphs": [
+      "The current equation has three factors: a maximal conductance, a gating factor, and the driving force, voltage minus the potassium equilibrium potential. The dimensionless gating variable m lies between zero and one. Its power determines how that variable contributes to the fraction of channels available to conduct.",
+      "The differential equation says that m relaxes toward a voltage-dependent steady state, m infinity of V. The left graph shows this increasing activation function. At more depolarized voltages, its steady-state value is larger.",
+      "The right graph shows the voltage-dependent relaxation time, tau m. A smaller time constant means faster relaxation. At a fixed command voltage, the target value and time constant are fixed, so the gating variable follows exponential relaxation toward that target. A voltage step changes both the target and the rate of approach."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "A calcium current activated by depolarization",
+    "start_seconds": 412,
+    "duration_seconds": 50.01,
+    "narrated": true,
+    "paragraphs": [
+      "The command-voltage traces at the top step from a holding voltage of minus sixty-two millivolts to several more depolarized values. The current traces below move downward, indicating inward current. The calcium current develops over a few milliseconds after the voltage step.",
+      "The red points mark plateau currents for the illustrated steps. Match those points to the current-voltage relation at the lower right. That graph includes measurements at additional command voltages as well.",
+      "At the negative and intermediate voltages shown, depolarization recruits an inward calcium current. The resulting current-voltage relation has the regenerative form introduced earlier in the course. Here we can see how that relation is obtained experimentally: control the voltage, record the evoked current, and choose a consistent time at which to measure its size."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Four varieties of persistent current",
+    "start_seconds": 463,
+    "duration_seconds": 47.77,
+    "narrated": true,
+    "paragraphs": [
+      "Classify each panel using two questions. Does depolarization or hyperpolarization activate the current? Is the evoked ionic current inward or outward?",
+      "The top-left example is a depolarization-activated outward current, like the delayed rectifier. The top-right example is a depolarization-activated inward current, like the calcium current we just examined.",
+      "In the bottom-left panel, hyperpolarization activates an outward current. In the bottom-right panel, hyperpolarization activates an inward current. The direction of the command step and the direction of ionic current are separate properties.",
+      "These examples are persistent: after activation, a substantial current continues for the duration of the voltage pulse. The narrow transients at the pulse edges are the capacitative responses discussed earlier."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Identifying a hyperpolarization-activated inward current",
+    "start_seconds": 512,
+    "duration_seconds": 38.97,
+    "narrated": true,
+    "paragraphs": [
+      "Use the command voltages at lower left to interpret the current traces above. The more hyperpolarizing steps recruit larger downward deflections. Downward current is negative, so it is inward.",
+      "The answer to the first question is therefore hyperpolarization activation. The answer to the second is inward current. This example is labeled I h, a current also encountered under the name I sag.",
+      "The current-voltage plot on the right summarizes the plateau values. Moving leftward to more negative step voltages produces more negative plateau current. Follow one voltage step, its current trace, and its point on the summary plot to make sure those three representations tell the same story."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Activation followed by inactivation",
+    "start_seconds": 552,
+    "duration_seconds": 43.09,
+    "narrated": true,
+    "paragraphs": [
+      "The command voltage in the bottom panel is held at a depolarized value during the pulse. The ionic current above first increases in magnitude and then decreases, even while that voltage is maintained.",
+      "The first phase is activation: conducting channels are recruited. The later decrease is inactivation: the available current declines during the maintained stimulus. The total measured current is the sum of this ionic component and the capacitative transients at the pulse edges.",
+      "This gives a new type of time dependence. A transient current can have a large peak and a smaller plateau. We will model it using an activation variable and an inactivation variable, each with its own voltage-dependent steady state and time constant."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Separating sodium and calcium contributions",
+    "start_seconds": 596,
+    "duration_seconds": 49.45,
+    "narrated": true,
+    "paragraphs": [
+      "This recording is from a snail neuron. The command potential steps from minus fifty to minus seven-point-five millivolts. In the solution containing one hundred millimolar extracellular sodium, the current has a pronounced early inward phase.",
+      "Compare that trace with the response in sodium-free solution. Removing extracellular sodium greatly reduces the early inward component. The inward current that remains is carried by calcium and has slower activation and inactivation.",
+      "The comparison separates contributions that overlap in the original membrane-current recording. The difference between the two traces identifies the sodium-dependent component. Manipulating extracellular ionic concentrations, together with channel blockers when appropriate, is an important way to connect an observed current trace to the ions and channels responsible for it."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "Four varieties of transient current",
+    "start_seconds": 646,
+    "duration_seconds": 40.33,
+    "narrated": true,
+    "paragraphs": [
+      "Apply the same two-question classification to transient currents. In the top row, depolarization activates the current. In the bottom row, hyperpolarization activates it. In the left column, the ionic current is outward; in the right column, it is inward.",
+      "Within each panel, the recruited current reaches a peak and then declines during the maintained voltage pulse. This activation followed by inactivation gives the biphasic time course.",
+      "The combination of current direction, voltage dependence, and kinetics provides a systematic way to describe voltage-clamp recordings. In the next part, we will use those ideas to understand the sodium and potassium currents of the squid giant axon."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "Part transition — intentional silent hold",
+    "start_seconds": 687,
+    "duration_seconds": 1.0,
+    "narrated": false,
+    "paragraphs": []
+  },
+  {
+    "page": 16,
+    "title": "Classical experiments and the Hodgkin–Huxley model",
+    "start_seconds": 688,
+    "duration_seconds": 32.34,
+    "narrated": true,
+    "paragraphs": [
+      "We now turn to the classical biophysics of the squid giant axon. Keep the voltage-clamp framework in mind as we connect the measurements on the left to the experimental preparation on the right.",
+      "Our goal is to understand how the time-dependent activation and inactivation of membrane currents can generate an action potential and repetitive spiking. Hodgkin and Huxley's model combines current balance with differential equations for channel gating. We will examine the experimental observations, the form of the model, and the explanations that emerge when the equations are simulated."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "The primer as a companion",
+    "start_seconds": 722,
+    "duration_seconds": 26.9,
+    "narrated": true,
+    "paragraphs": [
+      "The accompanying reading is from Cellular Biophysics and Modeling: A Primer on the Computational Biology of Excitable Cells. Chapters twelve and thirteen develop the recording methods and the Hodgkin–Huxley model used in this lecture.",
+      "The figures connect the experimental protocol, the measured response, and the mathematical equations. As you read, keep asking which quantity is controlled and which is measured, and connect each current to its conductance, gating variables, and driving force."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "Chapter 12: voltage-clamp recording",
+    "start_seconds": 750,
+    "duration_seconds": 28.62,
+    "narrated": true,
+    "paragraphs": [
+      "Chapter twelve develops voltage-clamp recording from the current-balance equation. It explains capacitative transients, delayed activation, inactivation, and the construction of current-voltage relations.",
+      "The chapter also introduces gating-variable equations. These describe relaxation toward a steady-state value that depends on voltage, with a time constant that can also depend on voltage. That framework will let us turn the observed current traces into a dynamical model."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Chapter 13: the action-potential model",
+    "start_seconds": 779,
+    "duration_seconds": 28.3,
+    "narrated": true,
+    "paragraphs": [
+      "Chapter thirteen brings together the squid giant axon experiments and the Hodgkin–Huxley equations. The model has four state variables: membrane voltage, sodium activation, sodium inactivation, and potassium activation.",
+      "The chapter follows the model through voltage-clamp responses, action potentials, refractory behavior, anodal break excitation, and repetitive spiking. We will use its figures to relate the internal gating dynamics to the electrical responses of the membrane."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "Classical experimental figures",
+    "start_seconds": 809,
+    "duration_seconds": 26.78,
+    "narrated": true,
+    "paragraphs": [
+      "Several experimental figures in this lecture come from Bertil Hille's Ion Channels of Excitable Membranes. They show the protocols and measurements that underlie the classical account of the squid giant axon.",
+      "Read each figure from its experimental setup to its response. First identify voltage or current clamp. Then identify the sign of the current, the timing of activation and inactivation, and the ionic manipulation used to separate components."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "Reviewing the two recording modes",
+    "start_seconds": 836,
+    "duration_seconds": 42.37,
+    "narrated": true,
+    "paragraphs": [
+      "In the current-clamp example on the left, the black applied-current pulse is the stimulus and the blue membrane-voltage trace is the response. Positive applied current depolarizes the cell; when the pulse ends, the voltage relaxes toward rest.",
+      "In the voltage-clamp example on the right, the black command-voltage pulse is prescribed. The blue trace records the applied current needed to maintain it. The total membrane current includes a capacitative component during rapid voltage changes and an ionic component.",
+      "Between the capacitative transients, voltage is constant. The recorded applied current then measures the ionic current flowing at that command potential. Establish this stimulus-response relationship before interpreting a figure's waveform."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Phases of an action potential",
+    "start_seconds": 880,
+    "duration_seconds": 42.46,
+    "narrated": true,
+    "paragraphs": [
+      "Begin at the resting membrane potential. A sufficiently strong depolarization recruits voltage-gated sodium channels. Inward sodium current promotes further depolarization, which recruits still more inward current. This regenerative interaction produces the rapid upstroke.",
+      "The sodium current then inactivates while the outward potassium current develops. The balance shifts toward repolarization, and voltage falls again. Potassium conductance can remain elevated as the membrane returns through its resting voltage, producing an afterhyperpolarization.",
+      "The action-potential waveform is therefore a sequence of changing current balances. The gating variables in the Hodgkin–Huxley model provide a way to follow the channel processes responsible for that sequence."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Excitability and repetitive firing",
+    "start_seconds": 923,
+    "duration_seconds": 42.85,
+    "narrated": true,
+    "paragraphs": [
+      "The upper examples show that action potentials differ across cell types. Compare the narrow Purkinje-cell spike, the pyramidal-cell spike, and the broader dopamine-neuron spike, paying attention to their time scales.",
+      "An individual action potential is an example of excitability. A sustained train of action potentials is an oscillation. In the lower-left panel, increasing the injected current changes the firing response. The graph at lower right summarizes the firing frequency as a function of applied current.",
+      "To obtain a firing frequency, measure the period between successive spikes and take its reciprocal. We will use current-frequency relations to compare models and to distinguish different ways in which repetitive firing begins and ends."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Different action-potential time scales",
+    "start_seconds": 967,
+    "duration_seconds": 29.9,
+    "narrated": true,
+    "paragraphs": [
+      "This comparison places a neuronal action potential and a cardiac action potential on the same time axis. The neuronal spike is brief, typically lasting a few milliseconds. The cardiac-myocyte action potential includes a much longer depolarized phase and can last hundreds of milliseconds.",
+      "Both are examples of electrical excitability. Their different waveforms reflect the currents expressed by the cells and the kinetics of those currents. In this lecture, our detailed model will be the neuronal action potential of the squid giant axon."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Two classical preparations",
+    "start_seconds": 998,
+    "duration_seconds": 37.14,
+    "narrated": true,
+    "paragraphs": [
+      "We will study excitability and oscillations in two classical preparations. Hodgkin and Huxley's squid giant axon model combines a leakage current, a voltage-dependent sodium current, and a delayed-rectifier potassium current.",
+      "The Morris–Lecar model of the barnacle muscle fiber combines a leakage current, a voltage-dependent calcium current, and a delayed-rectifier potassium current. In each case, a regenerative inward current interacts with an outward potassium current and membrane capacitance.",
+      "We begin with Hodgkin and Huxley, then use the simpler Morris–Lecar system to develop phase-plane methods for understanding the dynamics."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "Why the squid giant axon mattered",
+    "start_seconds": 1036,
+    "duration_seconds": 40.78,
+    "narrated": true,
+    "paragraphs": [
+      "The experimental preparation is the large-diameter axon of a normal-sized squid. The cross-section shows how much larger that axon is than surrounding axons. It carries signals involved in the squid's rapid escape response.",
+      "Its large diameter made it possible to manipulate the preparation and insert a wire along the axon. Investigators could control the voltage, record membrane currents, and change ionic concentrations in the bathing solution.",
+      "Hodgkin and Huxley's contributions joined this experimental work to a quantitative mathematical model. They measured voltage-dependent currents and developed equations for current balance and the channel-gating processes that give those currents their time dependence."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Extracellular sodium and spike amplitude",
+    "start_seconds": 1078,
+    "duration_seconds": 43.02,
+    "narrated": true,
+    "paragraphs": [
+      "These are voltage recordings of action potentials evoked by stimulation. In each group, compare the normal-sodium response, the response after extracellular sodium is reduced, and the response after the normal solution is restored.",
+      "Reducing extracellular sodium lowers the action-potential peak. Restoring sodium restores the larger response. This connects the spike's depolarizing phase to sodium influx and to the sodium electrochemical gradient.",
+      "The vertical axis is membrane voltage, and the electrical stimulus triggers a voltage response. Identify this as a current-clamp type of observation. The next figure will instead prescribe a voltage step and measure the resulting membrane current."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Squid-axon voltage-clamp currents",
+    "start_seconds": 1122,
+    "duration_seconds": 37.78,
+    "narrated": true,
+    "paragraphs": [
+      "In panel A, the command voltage moves from minus sixty-five to minus one hundred thirty millivolts. The measured membrane current remains small after the brief pulse-edge responses.",
+      "In panel B, the command voltage moves from minus sixty-five to zero millivolts. A substantial current appears. It first flows inward, producing the downward, negative phase. It then reverses direction and develops into a sustained outward current.",
+      "The direction of the voltage step strongly affects which currents are recruited. The biphasic response to depolarization is the observation we now want to explain using the separate sodium and potassium contributions."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Separating sodium and potassium currents",
+    "start_seconds": 1161,
+    "duration_seconds": 40.62,
+    "narrated": true,
+    "paragraphs": [
+      "The command voltage at the top steps from minus sixty-five to minus nine millivolts. In normal extracellular sodium, the recorded current has an early inward phase followed by an outward phase.",
+      "When most extracellular sodium is replaced, the early inward phase is largely removed. The remaining delayed outward current is attributed primarily to potassium. The lower trace is the difference between the recordings and shows the transient sodium-dependent inward component.",
+      "This comparison supplies separate time courses for the sodium and potassium currents. Sodium activates rapidly and then inactivates. Potassium activates more slowly and remains substantial during the maintained depolarization."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Peak sodium and plateau potassium current",
+    "start_seconds": 1202,
+    "duration_seconds": 37.58,
+    "narrated": true,
+    "paragraphs": [
+      "Repeat the voltage-clamp protocol at several command voltages. For potassium, measure the later plateau current. For sodium, measure the peak inward current. Plot each measurement against its command voltage.",
+      "The potassium points form an outward-rectifying relation. The sodium points form the regenerative current-voltage relation discussed earlier. Its most negative values correspond to strong inward sodium current; at sufficiently positive voltages, the sodium driving force decreases and eventually reverses.",
+      "These measurements connect the waveforms from individual voltage-clamp trials to the current-voltage relations used in our membrane models."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Calculating conductance from current",
+    "start_seconds": 1241,
+    "duration_seconds": 40.86,
+    "narrated": true,
+    "paragraphs": [
+      "Assume an ionic current has the Ohmic form: conductance times voltage minus its equilibrium potential. Rearranging gives conductance as current divided by driving force.",
+      "The upper conductance trace shows sodium conductance rising rapidly and then declining during the maintained depolarization. The lower trace shows potassium conductance rising more gradually and remaining elevated.",
+      "Both conductances are nonnegative. For sodium at these voltages, the inward current and its negative driving force give a positive quotient. When the voltage returns to the holding value, sodium conductance falls rapidly and potassium conductance decays more slowly. These time courses constrain the gating equations."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Conductance kinetics at several voltages",
+    "start_seconds": 1283,
+    "duration_seconds": 36.82,
+    "narrated": true,
+    "paragraphs": [
+      "Each row shows sodium and potassium conductance at a different command voltage. The sodium conductance is transient: it rises and falls. The potassium conductance approaches a plateau.",
+      "Compare the rows to see how both the size and speed of these responses change with voltage. Larger depolarizations recruit more conductance, and the activation time course also changes.",
+      "Hodgkin and Huxley's task was to find a compact mathematical description of this family of responses. Voltage-dependent steady-state gating functions and time constants make it possible to represent many different current traces with one system of equations."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Measuring recovery from sodium inactivation",
+    "start_seconds": 1320,
+    "duration_seconds": 39.5,
+    "narrated": true,
+    "paragraphs": [
+      "The upper panels show a two-pulse voltage-clamp experiment. A first depolarizing pulse activates and inactivates sodium current. After a recovery interval, a second pulse tests how much current is available again.",
+      "At a short interval, the second inward response is much smaller. As the recovery interval increases, the second response becomes more like the first.",
+      "The lower graph plots the ratio of the second peak sodium current to the first against the recovery interval. An exponential recovery curve provides an estimate of the inactivation variable's recovery time constant at the voltage used between pulses. Changing that voltage allows the voltage dependence of recovery to be measured."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "The three gating variables",
+    "start_seconds": 1361,
+    "duration_seconds": 41.26,
+    "narrated": true,
+    "paragraphs": [
+      "The columns identify sodium activation m, sodium inactivation h, and potassium activation n. Each column includes a steady-state gating function and a relaxation time constant.",
+      "The steady-state activation variables m infinity and n infinity increase with depolarization. The steady-state inactivation variable h infinity decreases with depolarization. A larger h means more sodium channels are available to conduct when activated.",
+      "Compare the time scales as well as the steady states. Sodium activation is especially fast. The slower changes in sodium inactivation and potassium activation allow an inward sodium current to develop first, followed by a shift toward outward current."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "Why the current factors are n to the fourth and m cubed h",
+    "start_seconds": 1403,
+    "duration_seconds": 46.02,
+    "narrated": true,
+    "paragraphs": [
+      "Follow the potassium-gating traces in the upper panel. During depolarization, n rises toward a larger steady-state value. The n-to-the-fourth curve develops with a more pronounced delay. Multiplying that factor by maximal potassium conductance and driving force produces the modeled potassium current.",
+      "In the lower panel, sodium activation m rises rapidly while h decreases more slowly. Their product, m cubed times h, first rises and then falls. This gives the sodium current its transient time course during a maintained depolarization.",
+      "After repolarization, the activation variables decrease and h recovers upward. The equations combine these processes to account for activation, deactivation, inactivation, and recovery from inactivation."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "Activation, deactivation, inactivation, and recovery",
+    "start_seconds": 1450,
+    "duration_seconds": 44.78,
+    "narrated": true,
+    "paragraphs": [
+      "For an activation variable such as m or n, an increase from zero toward one represents activation. A decrease represents deactivation. The upper diagram shows those two directions.",
+      "For the sodium inactivation variable h, the directions have different names. A decrease in h represents inactivation and reduces the available sodium current. An increase represents recovery from inactivation, also called de-inactivation.",
+      "In the sodium-current expression, both m cubed and h must be appreciable for a large conductance. Depolarization rapidly raises m, then more slowly reduces h. After the membrane repolarizes, m decreases and h recovers, preparing the membrane for another response."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "The four Hodgkin–Huxley equations",
+    "start_seconds": 1496,
+    "duration_seconds": 54.73,
+    "narrated": true,
+    "paragraphs": [
+      "The equivalent circuit contains membrane capacitance and parallel sodium, potassium, and leakage pathways. The voltage equation expresses current balance: applied current is opposed by the sum of the ionic currents.",
+      "The sodium term is maximal sodium conductance times m cubed h, times voltage minus the sodium equilibrium potential. The potassium term is maximal potassium conductance times n to the fourth, times voltage minus the potassium equilibrium potential. The leakage term is leakage conductance times voltage minus the leakage equilibrium potential.",
+      "Three additional differential equations describe m, h, and n. Each variable relaxes toward its own voltage-dependent steady state with its own voltage-dependent time constant. Together with membrane voltage, these make four coupled ordinary differential equations. The graphs on the right show the functions that determine those gating dynamics."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "Exploring a Hodgkin–Huxley simulation",
+    "start_seconds": 1552,
+    "duration_seconds": 37.3,
+    "narrated": true,
+    "paragraphs": [
+      "This simulator integrates the Hodgkin–Huxley equations and displays both membrane voltage and gating variables. The upper panel shows voltage responses to applied-current pulses. The lower panel lets us follow the channel variables during those responses.",
+      "One depolarizing pulse evokes an action potential. A hyperpolarizing pulse can also be followed by an action potential when the pulse ends: anodal break excitation. The model connects this response to recovery of the sodium inactivation variable during hyperpolarization.",
+      "Simulations let us compare a voltage waveform with the currents and gating variables that generate it."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "From spike period to firing frequency",
+    "start_seconds": 1590,
+    "duration_seconds": 33.82,
+    "narrated": true,
+    "paragraphs": [
+      "The browser simulation shows a sustained applied-current pulse and a train of action potentials. The applied current is prescribed, and membrane voltage evolves according to the coupled equations.",
+      "Measure the time between successive spikes to obtain the period. The reciprocal of that period is the firing frequency. Repeating the simulation at several applied currents produces a current-frequency relation.",
+      "We will use simulations of this kind to examine how repetitive firing begins, how frequency changes with stimulation, and how strong depolarization can eventually stop the oscillation."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "Reproducing the voltage-clamp response",
+    "start_seconds": 1625,
+    "duration_seconds": 39.58,
+    "narrated": true,
+    "paragraphs": [
+      "The lower trace prescribes a voltage step from minus sixty-five to minus ten millivolts. In this voltage-clamp simulation, m rises rapidly, n rises more slowly, and h decreases.",
+      "The current trace first moves inward because sodium activation is fast. As sodium inactivates and potassium activation develops, the balance shifts toward outward current. The resulting biphasic response resembles the classical voltage-clamp observation shown at upper left.",
+      "This links the measured current waveform to a specific set of gating dynamics. The same current equations can then be placed in the voltage differential equation to simulate the membrane's response in current-clamp mode."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "Currents and gates during an action potential",
+    "start_seconds": 1665,
+    "duration_seconds": 46.69,
+    "narrated": true,
+    "paragraphs": [
+      "Begin at the resting values printed beside the gating traces: m is about zero-point-zero-five, h about zero-point-six, and n about zero-point-three-two. A brief depolarizing stimulus initiates the voltage response below.",
+      "Rapid sodium activation recruits an inward current and drives the upstroke. Sodium inactivation and increasing potassium activation then shift the net ionic current outward, producing repolarization.",
+      "Follow the potassium-current trace beyond the spike. Its persistence contributes to the afterhyperpolarization. As the gating variables recover, the currents return toward their resting balance and the membrane approaches rest. The three panels connect channel kinetics, ionic currents, and the action-potential waveform on a common time axis."
+    ]
+  },
+  {
+    "page": 42,
+    "title": "Latency and the refractory period",
+    "start_seconds": 1713,
+    "duration_seconds": 43.25,
+    "narrated": true,
+    "paragraphs": [
+      "The left panel compares responses to brief current pulses of different amplitudes. A stronger pulse produces a shorter delay before the spike. Near threshold, the action potential develops after a longer latency. The five-microampere-per-square-centimeter pulse shown is subthreshold.",
+      "The right panels compare pairs of current pulses. When there is enough recovery time, each pulse evokes an action potential. When the second pulse arrives sooner, it fails to evoke a second full spike.",
+      "The gating traces explain the difference. Sodium availability, represented by h, has recovered further in the successful case. Potassium activation also changes during recovery. The response to a new stimulus therefore depends on the membrane's recent voltage history and its current channel state."
+    ]
+  },
+  {
+    "page": 43,
+    "title": "Anodal break excitation",
+    "start_seconds": 1757,
+    "duration_seconds": 42.09,
+    "narrated": true,
+    "paragraphs": [
+      "The lower traces show increasingly strong hyperpolarizing current steps. During each pulse, membrane voltage falls. After sufficiently strong hyperpolarization, ending the pulse is followed by an action potential.",
+      "The gating panel shows an important part of the explanation: h increases during hyperpolarization. Sodium channels recover from inactivation, making more sodium current available as the membrane returns toward resting voltages. For a sufficiently recovered state, the regenerative inward current can trigger a spike after release from the hyperpolarizing stimulus.",
+      "This is anodal break excitation. It illustrates how the response to a stimulus depends on the preceding evolution of the gating variables."
+    ]
+  },
+  {
+    "page": 44,
+    "title": "Repetitive spiking",
+    "start_seconds": 1801,
+    "duration_seconds": 37.7,
+    "narrated": true,
+    "paragraphs": [
+      "A sustained suprathreshold applied current produces repeated action potentials. The voltage trace at the bottom shows the oscillation, while the upper panels show the associated gating variables and ionic currents.",
+      "Within each cycle, sodium activation rapidly recruits inward current. Sodium inactivation and potassium activation promote repolarization. Recovery between spikes allows another depolarizing phase to develop while the applied current remains present.",
+      "Measure the interval between successive spikes and convert it to a frequency. This connects the repeated time-domain pattern to the current-frequency summary on the next slide."
+    ]
+  },
+  {
+    "page": 45,
+    "title": "Summarizing repetitive firing and depolarization block",
+    "start_seconds": 1839,
+    "duration_seconds": 50.29,
+    "narrated": true,
+    "paragraphs": [
+      "The left panel shows responses to current steps of increasing amplitude. A small suprathreshold step evokes a single action potential. Larger steps produce repetitive spiking. At the largest illustrated current, the response settles to a depolarized voltage after an initial transient: depolarization block.",
+      "The upper-right diagram summarizes equilibrium voltage and the maximum and minimum voltages of periodic responses as applied current changes. The lower-right diagram instead plots firing frequency against applied current.",
+      "For this Hodgkin–Huxley model, repetitive firing begins at a finite frequency. Follow the stable oscillation branch toward its lower-current limit: the spike train stops at a nonzero frequency. We will return to this feature when comparing different types of excitability and oscillations."
+    ]
+  },
+  {
+    "page": 46,
+    "title": "Why move to a two-dimensional model?",
+    "start_seconds": 1891,
+    "duration_seconds": 43.29,
+    "narrated": true,
+    "paragraphs": [
+      "The Hodgkin–Huxley framework gives us a quantitative way to simulate action potentials and compare membrane models with experiments. Its four coupled nonlinear equations also present an analytical challenge.",
+      "We will next study the Morris–Lecar model of excitable barnacle muscle. It has three variables in its fuller form, and an approximation based on fast calcium activation reduces it to two. With two variables, we can draw trajectories, nullclines, and equilibria in a phase plane.",
+      "Phase-plane analysis, linear stability analysis, and bifurcation theory will help explain excitability and oscillations. The FitzHugh–Nagumo model will provide a particularly simple two-variable system in which to practice these methods."
+    ]
+  },
+  {
+    "page": 47,
+    "title": "Deriving the gating-variable equation",
+    "start_seconds": 1935,
+    "duration_seconds": 53.84,
+    "narrated": true,
+    "paragraphs": [
+      "The diagram represents a gate switching between closed and open states. Let alpha of V be the opening rate and beta of V the closing rate. If p is the probability of being open, the closed probability is one minus p.",
+      "The rate of change of p is alpha times one minus p, minus beta times p. Expanding gives alpha minus the product of p and the sum of alpha and beta.",
+      "At a fixed voltage, set that derivative to zero. The steady-state open probability is alpha divided by alpha plus beta. Define the time constant as one divided by alpha plus beta. Substituting these expressions rewrites the equation as its steady-state value minus p, divided by the time constant.",
+      "This is the relaxation form used for Hodgkin–Huxley gating variables. The voltage dependence of the transition rates determines both the equilibrium gating function and the speed of relaxation."
+    ]
+  }
+]

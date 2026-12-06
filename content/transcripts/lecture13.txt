@@ -1,0 +1,230 @@
+NSCI/APSC 351 — Lecture 13
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | The Morris–Lecar phase plane ===
+Lecture 13 connects the Morris–Lecar equations to two forms of excitability and repetitive firing. The two portraits on the title slide anticipate the difference. On the left, a saddle helps organize a sharp threshold. On the right, trajectories can make graded excursions. We will follow the nullclines, trajectories, and bifurcation diagrams that explain these responses.
+
+=== PAGE 02 | Two state variables and potassium gating speed ===
+The reduced model has two dynamical variables: membrane voltage V and potassium activation w. Calcium activation is represented by its instantaneous equilibrium function, m infinity of V. The top equation balances applied current against leakage, calcium, and potassium currents. In the second equation, phi scales the speed of potassium gating. Smaller phi makes w evolve more slowly; larger phi makes it evolve faster.
+
+=== PAGE 03 | The equivalent circuit ===
+The circuit places the calcium, potassium, and leakage branches in parallel with the membrane capacitance and applied current. Each ionic branch combines a conductance with its reversal potential. The calcium and potassium conductances depend on voltage; the leakage conductance is passive. The capacitative current describes charge accumulating across the membrane as voltage changes.
+
+=== PAGE 04 | Activation curves and relaxation times ===
+The left panel shows the equilibrium activation functions. Both increase with voltage, and potassium activation is shifted toward more positive voltages than calcium activation. The right panel shows the voltage-dependent relaxation times. These are different functions from the activation curves. Their values determine how quickly a gating variable approaches its voltage-dependent equilibrium. The reduced model uses instantaneous calcium activation and retains potassium activation as a dynamic variable.
+
+=== PAGE 05 | Deriving the potassium nullcline ===
+To find the w nullcline, set d w over d t to zero. With a positive gating rate and a finite time constant, this gives w equals w infinity of V. Thus the potassium nullcline is simply the equilibrium activation curve. Applied current does not appear in this expression. A trajectory crosses this nullcline horizontally because its w component is momentarily stationary.
+
+=== PAGE 06 | The potassium nullcline in the plane ===
+In this drawing, voltage increases to the right and potassium activation increases upward. The green sigmoid is the w nullcline. At each voltage, its height gives the fraction of potassium channels open at equilibrium. Near the left end that fraction is small; toward the right end it approaches one. Motion through the green curve is horizontal.
+
+=== PAGE 07 | Deriving the voltage nullcline ===
+The voltage nullcline is the set where the current-balance equation vanishes. Applied current then equals the sum of the calcium, potassium, and leakage currents. Unlike the w nullcline, this curve depends on applied current. Its folded shape reflects regenerative inward calcium current together with outward potassium and leakage currents. Holding w fixed can reveal one or three possible steady voltages.
+
+=== PAGE 08 | The folded voltage nullcline ===
+The pink curve is the voltage nullcline for the indicated current. At a large fixed w, outward potassium current favors a hyperpolarized steady voltage. At intermediate w, a horizontal line can cross the curve three times: a hyperpolarized branch, an intermediate branch, and a depolarized branch. These are the fast voltage equilibria when potassium activation is held fixed.
+
+=== PAGE 09 | Reading the two derivative fields ===
+The upper panel shades the rate of voltage change and draws the voltage nullcline in black. The sign changes across that curve. The lower panel does the same for potassium activation and its nullcline. Combining these two components gives the direction of motion at each point of the phase plane. The nullclines identify where one component vanishes.
+
+=== PAGE 10 | Combining the flow directions ===
+The black voltage nullcline and gray potassium nullcline intersect at the stable resting point near minus sixty-one millivolts. Below the potassium nullcline, w increases; above it, w decreases. Below the voltage nullcline, voltage increases; above it, voltage decreases. Combine the signs in each labeled region to obtain the diagonal direction of motion. At the intersection, both derivatives vanish.
+
+=== PAGE 11 | Exploring excitability ===
+Use the linked Morris–Lecar simulator to explore a brief depolarizing perturbation. Begin at rest, change the initial voltage, and compare the resulting voltage trace with the trajectory in the phase plane. The next figures show how different starting voltages can produce different excursions before the system returns to the same resting state.
+
+=== PAGE 12 | Graded type 2 responses ===
+The upper traces begin from the different initial voltages listed at the right. Some return toward rest almost immediately; others first make a larger depolarizing excursion. The largest response reaches about thirty-one millivolts and then passes through an afterhyperpolarization. The lower traces show potassium activation. Response amplitude and latency depend on the initial voltage, giving the graded threshold illustrated here.
+
+=== PAGE 13 | Graded trajectories in the phase plane ===
+The blue trajectories begin near the same small potassium activation but at different voltages. Some move rightward into a substantial excursion before returning; others take a shorter route back toward the black resting point. They cross the voltage nullcline vertically and the potassium nullcline horizontally. The different paths explain the different peak amplitudes and latencies in the preceding time traces.
+
+=== PAGE 14 | Separating the time scales ===
+Now make potassium activation slow compared with voltage. In the equations, this can be achieved by reducing phi. Away from the voltage nullcline, voltage then changes much faster than w, so the initial motion is nearly horizontal. This separation lets us explain an evoked spike as a sequence of fast voltage changes and slow potassium-gating changes.
+
+=== PAGE 15 | Fast and slow epochs of an evoked spike ===
+Follow the large blue trajectory from the resting point. In epoch one, calcium activation drives a rapid depolarization to the right. In epoch two, potassium activation increases and the trajectory moves along the depolarized branch toward its knee. In epoch three, calcium current deactivates and voltage falls rapidly. In epoch four, potassium channels deactivate and the membrane recovers along the hyperpolarized branch. The smaller dashed response returns without the large excursion.
+
+=== PAGE 16 | Aligning voltage and potassium activation ===
+The vertical guides align the epochs across the voltage and potassium-activation traces. Voltage changes rapidly during the upstroke and downstroke. Potassium activation changes more slowly, rising during the depolarized portion and declining during recovery. Compare the solid large excursion with the dashed small response. Slowing potassium activation makes the transition between these responses much sharper.
+
+=== PAGE 17 | A finite current pulse ===
+The stimulus at the bottom is a fifty-microampere-per-square-centimeter current pulse. Applied current raises the voltage nullcline during the pulse, as shown by the dashed curve in the phase-plane inset. The trajectory first moves through slow depolarization and then the rapid upstroke. When the pulse ends, the voltage nullcline returns to its original position. The remaining trajectory completes repolarization and recovery. The voltage and potassium traces on the right show the same sequence in time.
+
+=== PAGE 18 | From an evoked spike to repetitive firing ===
+Next use sustained applied current rather than a brief perturbation. The linked simulator lets us vary that current and ask whether the membrane approaches a steady voltage, fires repetitively, or enters depolarization block. We will connect those sustained responses to the position of the voltage nullcline and to periodic trajectories.
+
+=== PAGE 19 | Responses to increasing applied current ===
+Read the voltage traces from the bottom upward. Thirty microamperes per square centimeter gives a subthreshold response, and eighty gives an evoked excursion followed by relaxation. At one hundred thirty and one hundred eighty, spikes repeat during the step. At two hundred thirty, the membrane settles to a depolarized voltage during the stimulus. That upper response is depolarization block.
+
+=== PAGE 20 | Applied current moves one nullcline ===
+This hand-drawn phase plane uses an applied current of fifty microamperes per square centimeter. The pink voltage nullcline has moved upward relative to its zero-current position. The green potassium nullcline remains fixed. Their intersection is still on the hyperpolarized branch, at a relatively small open fraction of potassium channels. This is a stable resting state for the indicated current.
+
+=== PAGE 21 | Sensitivity of the voltage nullcline ===
+Compare the two black voltage nullclines at zero and fifty microamperes per square centimeter. The upward shift is larger at hyperpolarized voltages and smaller at depolarized voltages. At fixed voltage, an increase in applied current requires an increase in outward potassium current for balance. Consequently, the required change in w is inversely proportional to the potassium driving force and its maximum conductance. The blue guides illustrate this difference in sensitivity.
+
+=== PAGE 22 | A hand-drawn periodic trajectory ===
+At an applied current of one hundred fifty microamperes per square centimeter, the intersection lies on the middle branch and is unstable in this example. The black arrows trace a closed orbit around it. Repeated travel around that orbit corresponds to repetitive firing: voltage and potassium activation return to the same pair of values after each cycle.
+
+=== PAGE 23 | Repetitive firing as a limit cycle ===
+The numerical portrait shows the same idea with a direction field. The blue closed trajectory surrounds the open-circle equilibrium. Follow its arrows around the loop: voltage rises, potassium activation increases, voltage falls, and potassium activation recovers. The solid voltage nullcline for the applied current lies above the dotted zero-current nullcline. A closed trajectory is a periodic solution, or limit cycle.
+
+=== PAGE 24 | A stable depolarized state ===
+At the larger applied current of three hundred microamperes per square centimeter, the voltage nullcline has moved far enough upward that its intersection with the potassium nullcline lies beyond the depolarized knee. The filled point marks a stable equilibrium. The sustained response is now a depolarized steady voltage rather than repetitive firing.
+
+=== PAGE 25 | What the knees tell us ===
+The slide states the stability rule for this Morris–Lecar phase plane. An equilibrium outside the knees of the voltage nullcline is stable. An equilibrium inside the knees can be stable or unstable. Thus the position of an intersection is useful, and the linear stability calculation determines its stability in the intermediate region.
+
+=== PAGE 26 | The current–voltage bifurcation diagram ===
+Applied current is the horizontal axis and voltage is the vertical axis. Follow the branch of steady states as current increases. It begins stable, loses stability, and becomes stable again at more depolarized voltages. Periodic solutions are plotted by their maximum and minimum voltage. The three dashed vertical guides correspond to the resting, oscillatory, and depolarization-block examples at fifty, one hundred fifty, and three hundred microamperes per square centimeter.
+
+=== PAGE 27 | Slow potassium gating and repetitive firing ===
+Again separate the time scales, with fast voltage and slow potassium activation. This makes the limit cycle resemble a sequence of fast jumps between the outer voltage branches connected by slow motion along those branches. We can explain the oscillation by tracking calcium activation and potassium activation around this repeating path.
+
+=== PAGE 28 | A hand-drawn relaxation cycle ===
+Begin on the left branch of the pink voltage nullcline. Potassium channels gradually close, outward current decreases, and voltage slowly increases. At the lower knee, calcium activation produces a rapid jump to the right branch. Potassium channels then open, moving the state upward and leftward. At the upper knee, calcium current deactivates and voltage jumps back to the hyperpolarized branch. The arrows join these stages into a relaxation oscillation.
+
+=== PAGE 29 | The four epochs on the numerical cycle ===
+In this numbered numerical portrait, epoch one is the rapid rightward depolarization. Epoch two is slow potassium activation on the depolarized branch. Epoch three is rapid repolarization to the left. Epoch four is slow potassium deactivation on the hyperpolarized branch. The closed blue path repeats these four epochs in the indicated arrow direction.
+
+=== PAGE 30 | The hand-drawn voltage cycle ===
+The voltage trace shows repeated slow rises, rapid upstrokes, gradual declines on the depolarized branch, and rapid downstrokes. The circled labels refer to the hand-drawn cycle shown earlier. Use the slopes of the trace to distinguish slow changes from fast jumps, then match each part of the trace to a location on that phase-plane cycle.
+
+=== PAGE 31 | Delayed potassium activation ===
+The upper panel gives voltage and the lower panel gives w together with its instantaneous equilibrium value. During depolarization, w infinity rises rapidly, while the actual potassium activation follows more slowly. During repolarization, w infinity falls rapidly, but w remains elevated and continues to support outward current. Potassium deactivation then permits the next depolarization. The epoch guides align the fast and slow changes.
+
+=== PAGE 32 | Explaining the relaxation mechanism ===
+The handwritten explanation follows the ionic mechanism. On the hyperpolarized branch, potassium activation decreases and the membrane depolarizes gradually. At the knee, calcium channels activate and drive the rapid upstroke. On the depolarized branch, potassium activation increases and gradually hyperpolarizes the membrane. At its knee, calcium channels deactivate and rapid repolarization completes the return. The delayed outward current provides the recovery process.
+
+=== PAGE 33 | Stability when potassium gating is very slow ===
+With very slow potassium gating, the slide gives a sharper version of the knee rule. Intersections outside the knees are stable; intersections inside the knees are unstable. The next sequence illustrates this as applied current moves the voltage nullcline upward through the potassium nullcline.
+
+=== PAGE 34 | Fifty microamperes: stable rest ===
+At fifty microamperes per square centimeter, the filled intersection lies on the hyperpolarized outer branch. The blue portion of the voltage nullcline highlights the branch between the knees. The resting intersection is to its left and is stable in this slow-potassium example.
+
+=== PAGE 35 | One hundred microamperes: unstable equilibrium ===
+At one hundred microamperes per square centimeter, the intersection has moved onto the middle portion of the voltage nullcline. The open circle marks an unstable equilibrium. With potassium activation very slow, this intersection between the knees supports the oscillatory regime described by the surrounding fast-slow geometry.
+
+=== PAGE 36 | One hundred fifty microamperes ===
+At one hundred fifty microamperes per square centimeter, the intersection remains between the two knees. It is marked unstable. Increasing applied current has moved the intersection to a more depolarized voltage and a larger potassium activation, while the green potassium nullcline has stayed in the same position.
+
+=== PAGE 37 | Two hundred microamperes ===
+At two hundred microamperes per square centimeter, the intersection is approaching the depolarized knee but remains on the intermediate branch. It is still marked unstable. Continue following the same intersection as the voltage nullcline rises: the next panel carries it onto the depolarized outer branch.
+
+=== PAGE 38 | Two hundred fifty microamperes: depolarization block ===
+At two hundred fifty microamperes per square centimeter, the intersection lies to the right of the depolarized knee. The filled point is stable. The membrane approaches a depolarized steady voltage, completing the sequence from stable rest through oscillations to depolarization block.
+
+=== PAGE 39 | Reading six current-dependent portraits ===
+These six panels collect the sequence in one figure. The bottom-left portrait has stable rest at low current; the top-right portrait has a stable depolarized state at high current. The other panels show closed blue trajectories around unstable equilibria. Applied current shifts the voltage nullcline upward through this sequence. The figure connects individual phase portraits to the rest, repetitive-firing, and depolarization-block portions of the bifurcation diagram.
+
+=== PAGE 40 | Practice with four response types ===
+Pause and identify the response in each panel. The upper-left trajectory is subthreshold; the upper-right trajectory makes one large excursion and returns. The lower-left panel shows repetitive firing. The lower-right trajectory approaches a depolarized steady state. The accompanying exercise assigns applied currents of forty, sixty, one hundred fifty, and two hundred fifty microamperes per square centimeter to these four panels in that order.
+
+=== PAGE 41 | Constructing a potassium-activation diagram ===
+This exercise gives the voltage bifurcation diagram and asks for its counterpart in potassium activation. Preserve the same applied-current axis and the same current values at the transitions. Follow the equilibrium value of w along the steady-state branch, then mark the smallest and largest w reached on each periodic orbit. Use solid and dotted lines to distinguish stable and unstable equilibria.
+
+=== PAGE 42 | The potassium-activation solution ===
+The solution shows equilibrium potassium activation increasing with applied current. The solid blue portions are stable and the dotted blue portion is unstable. The two black curves give the minimum and maximum potassium activation during the periodic solution. Compare this with the voltage diagram: both describe the same solutions, using a different state variable on the vertical axis.
+
+=== PAGE 43 | A different form of bistability ===
+Now examine an applied current near ninety microamperes per square centimeter. The model can support both a stable resting voltage and a stable repetitive oscillation at the same maintained current. Use the linked simulator to test how a brief pulse can select between these two sustained responses.
+
+=== PAGE 44 | Rest and oscillation coexist ===
+At the marked current of ninety, the vertical slice meets a stable equilibrium, an unstable periodic orbit, and a stable periodic orbit. The periodic solutions each contribute a maximum and minimum voltage to this plot. The stable resting state and stable oscillation coexist. The unstable periodic orbit separates the surrounding basins of attraction in the phase plane.
+
+=== PAGE 45 | Zooming in on the coexistence region ===
+The enlarged diagram separates the nearby branches. Read the stable equilibrium near the lower center, the minimum and maximum of the unstable periodic orbit, and the wider voltage range of the stable periodic orbit. The small phase-plane sketch summarizes their nesting: a stable equilibrium lies inside an unstable cycle, which is enclosed by the stable outer cycle. The Hopf point and the fold of periodic solutions organize this coexistence.
+
+=== PAGE 46 | The stable outer cycle ===
+In the phase plane at ninety microamperes per square centimeter, the blue closed path is the stable periodic orbit. The resting intersection remains stable as well. A state in the outer cycle’s basin continues around the loop, repeatedly activating inward calcium current and then outward potassium current. A state sufficiently near the resting point instead approaches rest.
+
+=== PAGE 47 | The unstable cycle between the attractors ===
+The added small dashed loop surrounds the stable resting point. It represents the unstable periodic orbit between rest and the larger stable oscillation. Moving a state across this loop changes which sustained response it approaches. The geometry provides a threshold between the resting attractor and the oscillatory attractor.
+
+=== PAGE 48 | Switching with timed pulses ===
+The lower trace maintains a baseline current of ninety and adds two brief depolarizing pulses. The first pulse initiates repetitive firing. The second, delivered at the appropriate phase, terminates the oscillation and the voltage returns to rest. Both outcomes occur at the same baseline current. The pulses change the state and therefore which basin of attraction contains it.
+
+=== PAGE 49 | The switching paths in the phase plane ===
+The first pulse carries the state from the resting neighborhood to the outside of the unstable cycle, after which it approaches the large periodic orbit. The second pulse moves the state across the separating cycle in the other direction, into the resting basin. It then spirals back toward the stable equilibrium. The timing of the second pulse determines where it moves the state relative to this boundary.
+
+=== PAGE 50 | Slow passage through a Hopf bifurcation ===
+Next consider applied current that changes slowly through the onset of oscillations. The linked simulator lets us compare the observed voltage trace with the steady-state and periodic branches of a bifurcation diagram. We will distinguish supercritical and subcritical Hopf bifurcations by the stability and location of the nearby periodic solutions.
+
+=== PAGE 51 | Supercritical Hopf geometry ===
+Follow the stable steady-state branch toward the bifurcation. On passing the critical parameter value, the equilibrium becomes unstable and small stable periodic orbits surround it. Those stable oscillations occur on the post-critical side. Their amplitude grows continuously from zero near the bifurcation. This is the supercritical Hopf configuration shown by the solid periodic branch.
+
+=== PAGE 52 | Subcritical Hopf geometry ===
+In the subcritical drawing, the small periodic orbits are unstable and lie on the pre-critical side, where the equilibrium is still stable. They shrink into the equilibrium at its loss of stability. In the Morris–Lecar example, the periodic branch folds farther away and becomes stable, providing the large stable oscillation reached when the rest point loses stability.
+
+=== PAGE 53 | A gradual onset in amplitude ===
+The upper drawing shows the supercritical Hopf branches. In the voltage trace below, applied current increases slowly and oscillations begin with small amplitude. Their size grows as current continues to increase. The oscillation has a finite frequency near onset. Compare the small initial cycles in the trace with the small stable periodic orbits next to the critical point.
+
+=== PAGE 54 | A sudden onset in amplitude ===
+For the subcritical Hopf example, the lower voltage trace begins sustained spiking at a substantial amplitude. The small periodic orbits near the equilibrium are unstable, while the attracting periodic solution lies farther away. Thus slow passage through loss of resting stability produces a large oscillatory response. As in the preceding Hopf example, the oscillations begin with a finite frequency.
+
+=== PAGE 55 | Questions for the Hopf animation ===
+The embedded Hopf animation provides a check on these ideas. As applied current increases, ask whether the period at onset is finite or infinite, then examine whether the first sustained oscillations have small or substantial amplitude. In the sequence discussed in the original lecture recording, the finite-frequency, large-amplitude onset identifies the subcritical Hopf pattern.
+
+=== PAGE 56 | Turning to type 1 behavior ===
+We now return to the comparison on the title slide and focus on the type 1 portrait on the left. The new phase plane will contain a stable resting point, a saddle threshold, and an unstable spiral. Their arrangement explains sharp-threshold excitability and the onset of very low frequency repetitive firing.
+
+=== PAGE 57 | Changing the potassium-gating parameter set ===
+The type 1 example uses a different potassium-gating parameter set. The inset compares the voltage-dependent potassium relaxation-time curves. In the resulting phase plane, the voltage and potassium nullclines intersect three times. We will use those intersections and the saddle’s special trajectories to explain the change in excitability and oscillation onset.
+
+=== PAGE 58 | Rest, threshold, and an unstable spiral ===
+At the indicated subcritical applied current, R is the stable resting node on the left. T is the saddle, which organizes a threshold. U is the unstable spiral farther to the right. The three intersections have different stability: the node has negative real eigenvalues, the saddle has real eigenvalues of opposite signs, and the spiral has complex eigenvalues with positive real part.
+
+=== PAGE 59 | Stable and unstable saddle manifolds ===
+Recall the saddle portrait from the preceding lecture. Trajectories on the stable manifold approach the saddle; trajectories on the unstable manifold depart from it. Near the saddle, the two directions follow its eigenvectors. Continuing them into the nonlinear phase plane gives the special curves labeled M s and M u here.
+
+=== PAGE 60 | The stable manifold as a threshold boundary ===
+The purple curves add the saddle manifolds to the type 1 Morris–Lecar phase plane. The stable manifold approaches T along its two branches. It forms the threshold boundary, or separatrix. A state on the excursion side of this boundary takes a long route around the unstable spiral before returning to rest. Trajectories cannot cross the separating solution.
+
+=== PAGE 61 | Following an excitable excursion ===
+The overlaid trajectory shows the long route back to rest. Once across the threshold boundary, the state depolarizes, moves around the unstable spiral, repolarizes, and returns to the resting node. Initial conditions just beyond the threshold can have long latency, while the resulting excursion remains full sized. Follow the outer path and compare it with the short return on the resting side.
+
+=== PAGE 62 | Comparing the two phase-plane mechanisms ===
+The left drawing has the type 1 threshold structure: the saddle’s stable manifold separates short returns from large excursions. The right drawing shows the type 2 arrangement, with graded excursions organized around a single resting point. Compare how a small change in initial voltage changes the route back to rest in each portrait.
+
+=== PAGE 63 | Comparing the voltage responses ===
+The left traces show full-sized action potentials with different latencies, illustrating the sharp threshold in this type 1 example. On the right, the responses have different amplitudes, illustrating the graded threshold of the type 2 example. These time-domain signatures correspond to the two phase-plane geometries on the preceding slide.
+
+=== PAGE 64 | Type 1 repetitive firing ===
+We now increase sustained applied current in the type 1 configuration. Track the resting node and saddle as the voltage nullcline rises. Their approach and eventual collision will organize the transition from an excitable resting state to a periodic orbit with a very long period near onset.
+
+=== PAGE 65 | The subcritical manifold geometry ===
+Before the critical current, the resting node and saddle are distinct. One unstable branch of the saddle takes the short route to rest; the other travels around the unstable spiral and returns by the long route. The stable manifold forms the threshold boundary between the nearby responses. This geometry prepares the invariant-circle structure involved in the bifurcation.
+
+=== PAGE 66 | The critical saddle-node ===
+At the illustrated critical current near forty microamperes per square centimeter, the rest point and threshold point meet at R slash T. They form a saddle-node equilibrium on the surrounding invariant circle. The unstable spiral remains inside. Flow along the circle slows at the saddle-node, where the vector field vanishes.
+
+=== PAGE 67 | The post-critical periodic orbit ===
+At the larger illustrated current of fifty microamperes per square centimeter, the resting node and saddle have disappeared. The remaining intersection is unstable, and the black arrows form a stable periodic orbit around it. Near the location where the two equilibria collided, motion is slow. Farther around the excursion it is faster.
+
+=== PAGE 68 | Long periods near onset ===
+The voltage trace just above the critical current shows widely separated spikes. Each cycle includes a long interval of slow voltage change near the former saddle-node region, followed by a rapid spike. Moving the current closer to threshold from above makes that slow interval longer. This is the arbitrarily low frequency onset characteristic of the type 1 oscillations shown here.
+
+=== PAGE 69 | Saddle-node on an invariant circle ===
+Read the three schematic portraits from left to right. A stable node and saddle lie on an invariant circle before the bifurcation. They merge into a saddle-node at the critical value. Afterward, the circle carries a periodic solution without those two fixed points. This is a saddle-node on an invariant circle, abbreviated SNIC. An invariant set carries any trajectory that starts on it.
+
+=== PAGE 70 | The SNIC bifurcation diagram ===
+The blue vertical guides mark subcritical, critical, and supercritical applied currents. At low current, the diagram has a stable resting branch and unstable equilibria. At the saddle-node, the resting node and saddle meet, and the stable periodic solution begins. Its maximum and minimum voltage form the two outer branches. The phase-plane sketches above show the matching circle before, at, and after the collision.
+
+=== PAGE 71 | Slow passage through the SNIC ===
+The upper diagram identifies the saddle-node on an invariant circle. In the voltage trace below, slowly increasing current produces full-sized spikes that initially occur at low frequency. As current increases further, the intervals shorten. Compare this onset with the finite-frequency Hopf examples: here the period can grow without bound as the critical current is approached from above.
+
+=== PAGE 72 | Questions for the SNIC animation ===
+For the companion SNIC animation, focus on the long delay near onset and the intervals between the first spikes. The question asks whether oscillations emerge with a finite or infinite period. In the limiting approach to the critical current, the period diverges. The original lecture uses this slow onset to distinguish the type 1 case from the Hopf example.
+
+=== PAGE 73 | Comparing the bifurcation diagrams ===
+The left pair summarizes the type 1 SNIC onset: the resting node meets a saddle, and the firing-frequency curve rises continuously from zero. The right pair summarizes the subcritical Hopf type 2 example: the rest point loses stability at a finite onset frequency. Both can produce repetitive action potentials. The phase-plane geometry and bifurcation structure explain why their frequency-current relations begin differently.

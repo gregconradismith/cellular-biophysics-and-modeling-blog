@@ -1,0 +1,135 @@
+NSCI/APSC 351 — Lecture 6
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Rectification and membrane permeation ===
+
+Lecture 6 examines nonlinear current-voltage relations. Many membrane currents have curved current-voltage relations. We will distinguish nonlinearity caused by channel gating or block from rectification predicted by the Goldman-Hodgkin-Katz theory even at fixed permeability. Then we will connect current-voltage shape to voltage dynamics, stability, and responses to injected current. 
+
+=== PAGE 02 | Reviewing a passive response ===
+
+Point B marks the hyperpolarized voltage during a negative applied current pulse. At a sustained plateau, the outward-positive ionic current equals that negative applied current, so the ionic current is inward. During the transition, capacitive current also participates in the balance. If the only passive conductance increases while its reversal potential stays fixed, the zero-current resting voltage A remains at that reversal. The time constant C becomes smaller if capacitance is unchanged, and the magnitude of the steady voltage deflection from A to B decreases because input resistance decreases. 
+
+=== PAGE 03 | The conservation equation persists ===
+
+The current-balance equation is capacitance times the voltage derivative equals applied current minus ionic current. The particular ionic law shown here is the Ohmic potassium expression. Conservation of charge gives the current-balance equation for the chosen ionic current relation. We can replace it with a measured nonlinear current-voltage relation or a permeation model and retain the same balance. That distinction is useful: a constitutive assumption can change while the conservation principle remains. The membrane capacitance converts the net charging current into a rate of voltage change.
+
+=== PAGE 04 | The linear reference case ===
+
+The Ohmic potassium current is g K times V minus E K. It reverses at E K and has the same slope at every voltage. Above E K it carries outward positive current; below E K it carries inward negative current. In the absence of applied current, those signs push voltage back toward E K. This simple relation is our reference case for deciding what changes when a current rectifies. 
+
+=== PAGE 05 | Applied current shifts the balance ===
+
+For the linear passive membrane, increasing applied current shifts the phase diagram upward and raises its steady voltage. Negative applied current lowers it. The parallel lines have the same slope, so their relaxation time constants are equal when capacitance and conductance stay fixed. This produces the familiar relation V steady equals E K plus I applied over g K. We will shortly replace the straight current-voltage line with a curved one.
+
+=== PAGE 06 | Increasing conductance ===
+
+With zero applied current and fixed reversal potential, all three passive phase lines cross at the same steady voltage. Their slopes differ. A larger conductance gives a more negative slope in the voltage phase diagram, causing deviations to relax faster when capacitance is fixed. A smaller conductance gives a shallower slope and slower relaxation. At nonzero fixed applied current, changing conductance also changes the steady displacement from reversal. At zero applied current, these lines cross the voltage axis at the same reversal potential.
+
+=== PAGE 07 | A blocker experiment ===
+
+The same cell is tested with hyperpolarizing current pulses in control conditions and in the presence of Z D seven two eight eight. The drug condition produces larger voltage deflections, so the effective input resistance is greater over this range. The time-dependent sag is also reduced. The larger hyperpolarizing responses correspond to reduced conductance. 
+
+=== PAGE 08 | Reading the experimental conditions ===
+
+The caption specifies three-hundred-millisecond pulses from minus three hundred picoamps to zero, in fifty-picoamp increments, with paired recordings from the same cell. The endpoint voltage-current relation is steeper in the drug condition, indicating greater input resistance. Input conductance is the reciprocal of input resistance. 
+
+=== PAGE 09 | Nonlinear current-voltage relations ===
+
+The potassium and sodium examples show currents that vary nonlinearly with voltage. Channel activation and inactivation can make a current small in one voltage range and large in another. The sodium example includes an inward region followed by a return toward zero as voltage increases. The changing curve slope quantifies the nonlinearity. When discussing conductance, distinguish the chord quantity, current divided by its driving force, from the differential slope of the current-voltage curve. The two conductance measures coincide for an Ohmic current.
+
+=== PAGE 10 | A regenerative inward current ===
+
+The calcium current becomes more inward over part of the depolarizing voltage range. In that interval, increasing voltage makes the outward-positive current more negative. Through current balance, that extra inward current tends to depolarize the membrane further, giving positive feedback. This is the regenerative part of the relation. Beyond the inward-current minimum, increasing voltage reduces the magnitude of inward current and eventually reaches reversal. Saying that a current is inward is therefore different from saying that it is regenerative: regeneration concerns how the current changes with voltage over a particular interval.
+
+=== PAGE 11 | Inward-rectifier potassium channels ===
+
+These potassium current-voltage relations favor inward current over outward current. Altering extracellular potassium moves the reversal potential and changes the curves. Inward rectification means greater conductance on the inward-current side of reversal. At voltages above E K, an inward-rectifier channel can still carry outward current, though it may be strongly limited.
+
+=== PAGE 12 | Gating and block as mechanisms ===
+
+Two mechanisms can produce nonlinear current-voltage relations. Voltage-dependent channel gating changes the probability that a channel occupies a conducting configuration. Voltage-dependent block changes how effectively an otherwise available pore passes ions. For inward-rectifier potassium channels, intracellular magnesium and polyamines can limit outward flow. For voltage-gated calcium channels, voltage sensors and conformational changes regulate opening. These examples show that a similar broad graphical description can arise from different molecular mechanisms. Next we introduce the GHK permeation model for nonlinear ionic currents.
+
+=== PAGE 13 | GHK assumptions ===
+
+GHK theory assumes a constant electric field within an idealized membrane and independent permeation of ions. Constant field means that electrical potential changes linearly with the coordinate across the membrane, because the field is minus its spatial derivative. Independence means that the model neglects interactions among permeating ions. Together with electrodiffusion and boundary concentrations, they predict a nonlinear current-voltage relation even when permeability itself is fixed. Such rectification must be distinguished from voltage-dependent changes in channel availability.
+
+=== PAGE 14 | Potential and concentration profiles ===
+
+The upper profile is the assumed linear electrical potential across the membrane. The lower profile is an ion concentration distribution consistent with that field, the boundary concentrations, and a steady flux. The theory uses the imposed electrical profile to calculate concentration and current.
+
+=== PAGE 15 | The GHK current-density equation ===
+
+The equation combines permeability, valence, membrane voltage, temperature, and the concentrations on the two sides. The exponential factor contains minus z times V divided by the thermal voltage, where thermal voltage is R T over F. Multiplying the molar flux density by z F converts it to conventional current density. The units are current per membrane area. At V equal to zero, the displayed fraction has a removable zero-over-zero form; the physical current has a finite limit.
+
+=== PAGE 16 | Flux density and dimensions ===
+
+Permeability has dimensions of length per time. Multiplying by a concentration gives amount per area per time, the dimensions of a material flux density. The voltage ratio and exponential terms are dimensionless. A further factor z F converts amount flux to charge flux, or current density. Use consistent length and concentration units with the permeability. Total current requires multiplying current density by membrane area.
+
+=== PAGE 17 | Sodium reversal remains Nernstian ===
+
+For the representative sodium concentrations, sodium is much higher outside than inside. The GHK current is nonlinear but reverses at the sodium Nernst potential, near positive sixty millivolts for the rounded example. To verify this, set the current to zero and require the concentration numerator to vanish. Rearranging the exponential relation and taking the natural logarithm gives E sodium equal to R T over z F times log of outside over inside concentration. The GHK current crosses zero at the Nernst potential for that ion.
+
+=== PAGE 18 | Inward rectification from concentration asymmetry ===
+
+Compare current magnitudes at similarly displaced voltages on either side of sodium's reversal. The inward branch is steeper and carries a larger current magnitude than the outward branch. In GHK theory with fixed permeability, that asymmetry results from the concentration difference and the voltage dependence of electrodiffusion. Permeability remains constant in this GHK example. A nonlinear permeation law and a nonlinear gating law are distinct modeling choices.
+
+=== PAGE 19 | A graphical definition of inward rectification ===
+
+The piecewise-linear sketch summarizes inward rectification with a larger slope on the inward-current side and a smaller slope on the outward-current side. The piecewise-linear sketch approximates the smooth GHK curve. In this example the overall current-voltage relation is concave downward. Current still changes sign at its reversal, and both branch slopes are positive. These positive slopes will matter for stability: a membrane can rectify substantially while retaining a restoring current response to voltage perturbations.
+
+=== PAGE 20 | Changing the sodium concentration ratio ===
+
+Reducing extracellular sodium lowers the sodium equilibrium potential and weakens the asymmetry of the GHK curve. When inside and outside concentrations become equal, reversal is at zero and the fixed-permeability GHK current becomes linear. This is a useful limiting check on the formula. 
+
+=== PAGE 21 | Limiting slopes for cations ===
+
+For a positive-valence ion at strongly positive voltage, the exponential factor becomes very small, and the limiting current is proportional to intracellular concentration times voltage. At strongly negative voltage, the limiting slope is proportional to extracellular concentration. The shared factor includes permeability, z squared, Faraday's constant, and inverse thermal voltage, so both limiting slopes are positive. For sodium, the larger outside concentration makes the negative-voltage inward branch steeper. These limiting lines help us sketch the qualitative curve, while the Nernst potential fixes its zero crossing.
+
+=== PAGE 22 | Potassium rectifies outward ===
+
+Potassium has the opposite concentration asymmetry: intracellular concentration is much larger than extracellular concentration. The positive-voltage limiting slope is therefore much larger than the negative-voltage limiting slope. The GHK potassium curve is outward rectifying and convex upward in this example. Its zero crossing is still the negative potassium Nernst potential. Notice how the same theoretical equation gives inward rectification for one cation and outward rectification for another solely because their concentration ratios differ. Channel selectivity and permeability enter the parameters, while the concentration asymmetry shapes this particular rectification.
+
+=== PAGE 23 | Outward rectification ===
+
+The simplified sketch has a shallow inward branch and a steep outward branch. A fixed-size positive displacement from reversal produces a larger outward current than the inward current produced by a comparable negative displacement. This is the functional sense in which current flows more readily outward. The local slope varies continuously along the smooth GHK relation. The sketch preserves the broad geometry needed to reason about current balance and response amplitudes.
+
+=== PAGE 24 | Chloride and the sign of charge ===
+
+For a negative-valence ion, the roles of inside and outside concentration in the limiting slopes are reversed relative to a cation. At strongly positive voltage, the chloride current's limiting slope is proportional to outside chloride; at strongly negative voltage, it is proportional to inside chloride. Both slopes remain positive because the prefactor involves z squared. Remember that conventional current follows positive charge: inward chloride movement carries outward-positive current. Keeping the valence inside the exponential and the charge-to-flux conversion prevents us from applying a cation argument to an anion with the wrong sign.
+
+=== PAGE 25 | Similar curves from different ions ===
+
+With potassium higher inside and chloride higher outside, both GHK currents can be outward rectifying. Outward chloride movement is negative current, whereas outward potassium movement is positive current. Outward-positive potassium current is carried by potassium leaving, while outward-positive chloride current is carried by chloride entering. Both tend to hyperpolarize the membrane when they dominate the net current. This comparison is a strong reminder to distinguish ionic flux, conventional current, and the voltage effect of that current.
+
+=== PAGE 26 | From an I-V curve to a phase diagram ===
+
+With no applied current, d V by d t equals minus ionic current divided by positive capacitance. To obtain the phase diagram, reflect the current-voltage relation vertically and rescale its height. The positive slope of the GHK current becomes a negative slope of the rate-versus-voltage curve. Its zero remains at E K, and arrows point toward that point from both sides. The positive ionic-current slope corresponds to a stable steady voltage.
+
+=== PAGE 27 | Steady voltage for a nonlinear current ===
+
+Applied current shifts the voltage phase diagram vertically, moving its zero. The correct equilibrium condition for a nonlinear GHK current is I potassium evaluated at V steady equals I applied. For a GHK curve, solve the nonlinear balance or approximate it locally with a slope conductance. Near the steady voltage, the local relaxation time is capacitance divided by the differential current slope.
+
+=== PAGE 28 | Unequal voltage responses to equal currents ===
+
+For an outward-rectifying current, positive and negative current steps of equal magnitude generally produce unequal steady voltage deflections. The depolarized branch has a larger differential conductance and therefore a smaller local voltage response per unit current. The hyperpolarized branch has a smaller conductance and can show a larger deflection. Read this figure as a qualitative consequence of the nonlinear balance.
+
+=== PAGE 29 | Comparing the two rectifications ===
+
+The upper sketches contrast inward and outward rectification. Reflecting them produces the lower phase diagrams. Raising or lowering applied current moves each reflected curve vertically, but the resulting equilibrium shifts differ because the branch slopes differ. Inward rectification gives relatively small responses on its high-conductance hyperpolarized side and larger responses on its low-conductance depolarized side. Outward rectification gives the opposite tendency. These sketches assume increasing current-voltage relations. A negative-slope region, such as the regenerative calcium example, can produce qualitatively different stability behavior.
+
+=== PAGE 30 | Geometry predicts the response ===
+
+The voltage sketches make the branch asymmetry visible in time. Under comparable equal-magnitude current steps, an inward-rectifying membrane can depolarize more than it hyperpolarizes; an outward-rectifying membrane can hyperpolarize more than it depolarizes. The phase diagrams explain why: the steady state occurs where applied current balances the nonlinear ionic current. This comparison links a static voltage-clamp relation to a current-clamp response.
+
+=== PAGE 31 | Distinguishing resting, steady, reversal, and equilibrium ===
+
+A steady voltage is a point where the voltage derivative vanishes. A resting voltage is the stable voltage observed under specified resting conditions, usually with no applied current. A reversal potential belongs to a particular current and is where that current changes sign. For an ideal channel permeable to one ion, its reversal equals that ion's Nernst equilibrium potential. The resting voltage is where the sum of ionic currents is zero. At that voltage, the ionic current contributions balance one another. 

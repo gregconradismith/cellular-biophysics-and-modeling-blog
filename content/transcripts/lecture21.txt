@@ -1,0 +1,177 @@
+NSCI/APSC 351 — Lecture 21
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | Introduction ===
+Our focus today will be to review the firing properties of different physiological classes of cortical neurons.  This will be followed by analysis of the connections among excitatory and inhibitory cells in cortex, and how inhibition can influence the timing of activity in cortical neuron population responses.
+
+Because this is our final lecture - and an asynchronous lecture at that - the narration is purposefully brief.  I recommend pausing the recording whenever you need more time to examine a figure or fully digest my comments.
+
+=== PAGE 02 | Electrophysiological classes ===
+This introductory slide lists the names of four more-or-less well-established classes of cortical neurons: regular spiking, fast spiking, intrinsic bursting, and chattering. The examples come from cat primary visual cortex. The classification is based on the neurons' firing properties in response to sustained depolarizing current.
+
+It is important to note that this is a physiological classification of cortical neurons. My understanding is that there is some correspondence to morphology - as we saw for X and Y type thalamocortical relay neurons - but we will not explore this. As I show you the next several slides, compare the traces - the voltage response to depolarizing current steps - and consider the spacing of spikes, the presence of bursts, and the shape of individual action potentials.
+
+=== PAGE 03 | Regular spiking and adaptation ===
+This neuron responds to a depolarizing current pulse with a train of spikes, but notice that the intervals between successive spikes become longer throughout the pulse. This decrease in instantaneous firing rate is referred to as spike-frequency adaptation.  The phenomenon is so common that it is considered the normal or "regular" response of a cortical neuron to depolarization. Regular-spiking neurons are often pyramidal or spiny stellate cells (excitatory, glutamatergic). 
+
+The ionic basis of spike frequency adaptation cannot be identified from these current-clamp traces alone, but as we have discussed in prior lectures, one possible mechanism of spike frequency adaptation is the recruitment of an outward potassium current with each action potential via calcium influx activating a calcium-dependent potassium current. However, other channel dynamics can produce adaptation, for example, if depolarization causes the slow reduction of an inward ionic current. 
+
+The lower plots show an average regular spiking cell action potential and the rate of change of voltage during the action potential.
+
+=== PAGE 04 | Fast spiking ===
+This slide shows the response of a different class of cortical neuron referred to as "fast spiking".
+
+In comparison with the regularly spiking cell of the previous slide, the action potentials in this fast-spiking neuron's response to depolarization are closely spaced and remain closely spaced during sustained current injection. The representative action potential is also brief in comparison to the action potential of the previously shown regular spiking cell. These are characteristic features of the fast-spiking cortical neurons.
+
+Brief spikes and rapid recovery can support high firing rates. One possible ionic mechanism is faster than normal potassium-channel activation and rapid sodium-channel recovery, but establishing that this is the case would require voltage clamp recordings.  
+
+Many fast-spiking cortical neurons are inhibitory, but inhibitory neurons are extremely diverse.  An interesting question is whether there is some logic to this observation that inhibitory neurons are so often fast-spiking.  What do you think?
+
+=== PAGE 05 | Intrinsic bursting ===
+For this intrinsically bursting neuron, a depolarizing current step produces an initial cluster of closely spaced spikes, followed by more separated spikes. The label intrinsically bursting describes that observed response.  The name intrinsically bursting can be confusing. Intrinsic refers to the cell’s own membrane mechanisms, not to spontaneous rhythmic bursting without stimulation. These neurons are primed to produce an initial burst in response to depolarization. That resembles the burst response of a thalamic reticular cell, but the firing pattern alone does not establish the same ionic mechanism.
+
+=== PAGE 06 | Chattering ===
+The fourth physiological class of cortical neuron is "chattering cells." Chattering cells produce repeated brief bursts of action potentials during sustained depolarization. Within a burst, spikes are close together, and there are only a couple of spikes per burst.
+
+The paper about chattering cells by Gray and McCormick connects these superficial pyramidal neurons with gamma-frequency activity in visual cortex. According to these authors, the intrinsic rhythmic responses make them candidates for contributing to a network rhythm. Given the purported role of gamma oscillations in perception, attention, synaptic plasticity, memory, and even consciousness, this is an intriguing - if bold - hypothesis. 
+
+I would just give one caveat here: a neuron that can burst rhythmically under current injection need not serve as the pacemaker in an intact circuit. Network bursting can occur without any neuron being an intrinsic burster or pacemaker.  Furthermore, as we will see later, there is evidence that inhibitory synaptic input may organize cortical rhythms in the gamma frequency range. Although not shown here, it is well-known that highly irregular individual responses can coexist with rhythmic population activity.
+
+=== PAGE 07 | Auditory-cortex microcircuits ===
+This study by Oswald et al. focuses on measured connections between neurons in auditory cortex. The investigators made simultaneous recordings from pyramidal cells and fast-spiking interneurons. They asked how connection patterns and synaptic properties depended on the spatial arrangement of the cells within auditory cortex.
+
+The recordings shown in this paper distinguish reciprocal pairs of neurons, connected in both directions, from pairs of neurons lacking that reciprocity. The paper also reports that the recorded neurons exhibit differences in a slow inhibitory component mediated by metabotropic GABA B receptors.
+
+=== PAGE 08 | Reading a connected-cell experiment ===
+This slide summarizes these results on connections between neurons in auditory cortex. The green cell is a fast-spiking interneuron. The red and blue cells are regular-spiking pyramidal neurons. Panel B compares their responses to injected current. Panel C tests synaptic connections. Stimulating the interneuron (shown in green) produces inhibitory responses in both pyramidal cells. Stimulating the red pyramidal cell produces excitation in the interneuron. On the other hand, stimulating the blue pyramidal cell does not produce a detected excitatory response in that interneuron under these conditions. This is what is meant by "one pyramidal-interneuron pair is reciprocal, while the other is not." Multi-electrode stimulation and recording establish the functional connections between cells, while the location and morphology of the neurons are established after the fact by filling cells with a dye and staining the brain tissue.
+
+=== PAGE 09 | Target-specific inhibition ===
+An extremely important question concerns the relationship between neurotransmitter types and firing properties of various types of neurons whose somata and dendrites are typically located in particular cortical layers. One might ask: to what extent are there general principles of circuit organization in cortical tissue? The figure below is reproduced from a paper discussing how inhibitory interneurons contact different regions of the pyramidal neuron shown in red.
+
+Dendrite-targeting interneurons act on regions that receive and integrate synaptic input. Basket cells contact the region around the cell body. Axo-axonic cells contact the axon initial segment, where action potentials normally begin.  
+
+Note that local circuit inhibition does more than reduce the number of spikes of a postsynaptic neuron. By changing when a neuron can respond to its excitatory inputs, inhibition can help organize the timing of spiking activity in individual neurons and across networks of neurons. To understand that timing, we need to ask which interneurons are involved, where their synapses act, and how their effects change during repeated activity.
+
+=== PAGE 10 | Hippocampal microcircuit ===
+We will not dwell on this figure in detail, but I am showing it so you can get a sense of the complexity of the microcircuit located in the hippocampal region called CA3. Red elements indicate excitatory cells and pathways, while blue elements indicate inhibitory cells and pathways. The horizontal bands identify different anatomical layers. If you trace one pyramidal cell through the diagram, you will see different interneurons contact its cell body, axonal region, or dendrites.  The dashed circles represent connections with regions outside of hippocampal CA3.
+
+=== PAGE 11 | Neocortical microcircuit ===
+This diagram of a neocortical microcircuit emphasizes organization across cortical layers. Pyramidal neurons in different layers send outputs to different targets, while interneuron classes differ in the compartments and layers they contact.
+
+The phrase cortical column ought to be mentioned here. The term is used in different ways.   Functional cortical columns - already discussed in the context of Hubel and Wiesel's work - group neurons with related response properties such as orientation selectivity or ocular dominance. Anatomical cortical columns are different.  This term describes radial organization of neuron cell bodies and dendrites across cortical depth, especially if that columnar and layered anatomical structure appears to repeat as you move laterally through the cortical tissue.
+
+Notice that the vertical pathways interact with horizontal connections, both short-range and long-range.
+
+=== PAGE 12 | Barrel cortex ===
+Rat barrel cortex gives us an anatomical setting in which sensory input and local circuitry can be related. In this sensory system, individual whiskers are associated with recognizable structures in cortical layer four, which are referred to as barrels. 
+
+A barrel is a layer-four structure; the cortical column associated with it extends through layers above and below. The lower-left panel shows thalamic pathways entering the cortex, while the lower-right panel places primary somatosensory cortex within a larger network of cortical connections.
+
+The next slide focuses on Barry Connors' studies of local inhibitory circuits in layer four of barrel cortex.
+
+=== PAGE 13 | Two inhibitory systems ===
+You may have already seen this slide in the second video assigned during Thanksgiving week, which was a presentation by Barry Connors. As I recall, the first video was a seminar by Murray Sherman. 
+
+The circuit shown here is more easily understood than the microcircuits that were shown earlier.  In this figure, Connors distinguishes regular-spiking excitatory neurons from two inhibitory populations: fast-spiking cells and low-threshold-spiking cells. Thalamocortical and corticothalamic cells and projections are also shown.
+
+If you trace the connections around the central regular-spiking cell, you will see that excitation recruits interneurons, and these interneurons return inhibition. The zigzag links represent electrical coupling mediated by gap junctions within the inhibitory populations. The small circles and bars are, of course, meant to represent chemical synapses. There is no agreed upon way to indicate excitatory and inhibitory synapses in pictures of this kind. But if you look carefully at the wiring of the microcircuit you should be able to determine which chemical synapses are excitatory and which are inhibitory.
+
+=== PAGE 14 | Intrinsic properties in layer four ===
+The intrinsic firing properties of layer 4 neurons in rat barrel cortex are similar to what we discussed at the beginning of the lecture.  Panel A compares responses of regular-spiking, fast-spiking, and low-threshold-spiking cells to depolarizing current steps. These LTS cells are inhibitory interneurons, a different population from the intrinsically bursting pyramidal cells shown earlier.  Panel B is a detail - it expands the voltage after a spike, showing differences in after-hyperpolarization (often abbreviated AHP).
+
+In panel C, depolarizing current step amplitudes were adjusted to give an initial firing frequency near one hundred hertz. The regular-spiking and low-threshold-spiking populations then slow substantially. This is the phenomenon of spike-frequency adaptation we discussed earlier.  The fast-spiking population maintains a much steadier frequency; it does not adapt nearly as much.
+
+=== PAGE 15 | Measuring electrical coupling ===
+In the recordings on this slide, fast-spiking cells appear on the left and low-threshold-spiking cells on the right. In panel B, current is applied to cell one while the voltage dynamics are recorded from both cells.
+
+Notice that hyperpolarizing cell one also hyperpolarizes cell two. Depolarizing cell one produces a slower voltage change and small spike-related deflections in cell two. Those responses are clear evidence of electrical coupling between the recorded cells.
+
+=== PAGE 16 | Depression and facilitation ===
+The responses shown here are excitatory postsynaptic potentials recorded in a fast-spiking cell (on the left) and an LTS cell (on the right).  In both cases, a regular-spiking presynaptic neuron is stimulated with injected current so that it delivers eight spikes at forty hertz to the FS or LTS cell.
+
+On the left, excitation of a fast-spiking cell begins strongly and then decreases. This is referred to as short-term synaptic depression. On the right, excitation of a low-threshold-spiking cell grows during the train. This is synaptic facilitation. Overlap between responses also raises the voltage envelope, so quantified amplitudes are used to assess the change in individual responses.
+
+=== PAGE 17 | Combining intrinsic and synaptic dynamics ===
+Let's return to the rat barrel cortex circuit diagram, which now includes a legend for synaptic dynamics. Black pathways show strongly depressing connections. Gray pathways show facilitating or weakly depressing connections. The different terminal symbols distinguish excitation from inhibition.
+
+The important point is that in rat barrel cortical columns many aspects of the neuronal circuitry are to some degree understood. There are multiple physiological cell types, chemical transmission and electrical coupling, and two types of short-term synaptic plasticity. I hope it is clear at this point why neuroscientists will sometimes use Hodgkin-Huxley-style conductance based modeling to simulate the complexity of these microcircuits.  As for me, I do not see how one could make any prediction about the microcircuits' dynamics without a realistic mathematical model.
+
+=== PAGE 18 | Rhythms with irregular individual spikes ===
+Panel A illustrates a model neuron receiving a weak sinusoidal current together with a much larger noisy input. The raster shows repeated realizations of this noisy response. Although individual spike times are irregular, averaging across realizations reveals a firing rate that changes with the sinusoidal input. We can also interpret this as an equivalent population of neurons receiving the same oscillatory component and independent noise.
+
+Panel B shows experimental data: spike counts as a function of gamma phase for hippocampal CA1 place cells in freely moving rats. The phase dependence is modest, but it provides another example of rhythmic modulation coexisting with irregular individual spikes.
+
+These simulations show that irregularly spiking neurons can nevertheless exhibit a rhythmic population response.  Population rhythmicity, precise synchrony of spike times, and reliable participation on every cycle are distinct properties of network responses that may sometimes coexist, but these different aspects of neural synchrony do not have to agree.
+
+=== PAGE 19 | Connectivity and collective activity ===
+In the network simulations of a cortical inhibitory network shown here, neurons are arranged in a one-dimensional array. In panel A on the left, inhibitory connections are predominantly local. Below are shown the voltage of a single neuron and the population firing rate. This rate summarizes the population’s spike output; it is a different measurement from the local field potential. Panel B shows what happens when some local connections are replaced by longer-range inhibitory connections: the raster develops vertical structure and the population rate becomes strongly rhythmic. Nevertheless, individual neurons spike irregularly.
+
+Note that the observation made in this simulation - that inhibition can lead to synchronization - runs counter to what we observed in our discussion of central pattern generators composed of mutually inhibitory burst-capable cells. In that case we saw inhibition leading to anti-phase synchronization with escape or release dynamics. These simulations involve many inhibitory spiking neurons, whereas our earlier central pattern generators involved a small circuit of burst-capable cells. The effect of inhibition depends on the cellular dynamics, synaptic interactions, and network connectivity.
+
+=== PAGE 20 | Frequency bands and function ===
+This table was discussed early in the unit - in the context of power spectral analysis of EEGs. The table organizes brain rhythms into theta, alpha, beta, and gamma frequency bands. Each frequency range is associated with certain anatomical settings, and various functions or capabilities of our brains such as memory, attention, sensory gating, and so on.  These are broad associations and they are well documented.  However, in the context of cortical inhibitory networks that we have been discussing, power spectral analyses definitely need to be extended and refined.
+
+=== PAGE 21 | Distinguishing measures ===
+This slide shows several ways that neuronal oscillation and cortical function can be analyzed - the first one being power spectral analysis of the EEG or local field potentials. Additional concepts (and response measures) include coherence, correlation (as a measure of synchrony) and something called phase synchrony. All of these measurements are often grouped under the broader concept of synchrony, but each quantifies a different aspect of network response and answers different questions. 
+
+A power spectrum describes how signal power is distributed across frequencies. Coherence is a normalized frequency-specific relation between two signals, based on their cross-spectrum and individual spectra. Spike correlation describes how spike timing covaries across cells or across temporal lags. Phase synchrony describes consistency in relative phase. It focuses on timing rather than amplitude, although estimating phase becomes unreliable when the underlying oscillatory signal is weak or noisy.
+
+=== PAGE 22 | Timing and communication ===
+This slide attempts to communicate the perceived importance of neural oscillations and synchrony for the function of cortical networks.  The three colored groups represent groups of interacting neuronal populations. The waveforms schematically describe rhythmic changes in their activity or excitability. Vertical marks indicate spikes, and the arrows show when those spikes reach another population.
+
+The idea is that input arriving during a more excitable phase can be more effective than the same input arriving during a less excitable phase. Thus relative timing of spikes with respect to the gamma oscillation can influence neuronal communication without requiring a change in the number of incoming spikes.
+
+This is a hypothesis - a proposed mechanism that is illustrated schematically. Nevertheless, neuroscientists have given a lot of thought to the question of how inhibitory interneurons might generate gamma oscillations and synchrony and, thereby, "gate" the long-range communication of cortical neurons.
+
+=== PAGE 23 | Possible consequences of rhythmic inhibition ===
+This colorful slide summarizes one viewpoint on these issues.  Consider the upper inhibitory cell and the pyramidal cells beneath it. Rhythmic inhibition creates alternating periods of stronger suppression and greater opportunity to fire. Shared timing can align outputs from several cells.
+
+The lower part of the diagram shows how that coordinated input might influence another circuit. Depending on relative timing, inputs can sum more effectively or encounter inhibition. The labels describe several possible consequences, including changes in gain, response variability, and sensitivity to input timing.
+
+How can we distinguish rhythmic activity within one recording from coordinated timing between recordings? Autocorrelation addresses the first question; cross-correlation addresses the second. Cross-correlation can help assess long-range coordination, although it does not by itself establish information transfer.
+
+=== PAGE 24 | Autocorrelation ===
+Autocorrelation compares a signal with a time-shifted copy of itself. In the equation, multiply the signal S at time t by the signal at time t minus a time delay tau, then average over time. 
+
+For a spike train, we can instead think about counting spike pairs separated by each lag. At zero lag, every spike pairs with itself unless that contribution is explicitly removed (often it is). A central peak alone therefore does not establish rhythmicity.  
+
+Compare the two autocorrelation plots. The rhythmic example on the right has repeated side peaks, corresponding to preferred separations between spikes. Their spacing estimates a period.
+
+=== PAGE 25 | Cross-correlation ===
+Cross-correlation compares two different signals. The equation averages the signal from neuron A at time t multiplied by the signal from neuron B at time t minus tau.
+
+With this particular convention, a positive lag means a spike in neuron B precedes a spike in neuron A. Other conventions reverse the sign, so it is important to read the figure caption carefully. 
+
+In any case, the rhythmic example on the right has a narrow central peak with additional side structure. This indicates coordinated timing, but it does not necessarily imply a direct synaptic connection. Shared input, common stimulus locking, and a population rhythm can all produce correlations.
+
+=== PAGE 26 | Local rhythms and long-range synchrony ===
+This final figure shows how cross-correlation can give important information about cortical networks. The left diagram emphasizes local interactions among pyramidal neurons and inhibitory interneurons, including electrical coupling. As we have discussed, the idea is that local inhibitory timing can help organize a rhythm within a region.
+
+The right diagram asks a different question: how is timing coordinated between hemispheres? In this experiment, recordings were made in cat visual cortex with the corpus callosum intact and after it was sectioned. In the experiment summarized here, sectioning the corpus callosum abolished synchronization between the hemispheres while leaving synchronization within each hemisphere intact. This result supports a role for callosal connections in coordinating interhemispheric timing.
+
+=== PAGE 27 | Interpreting the source caption ===
+
+
+=== PAGE 28 | Connecting the course ===
+This slide is meant to remind you of how much you have learned this semester. It was certainly a pleasure for me to guide you through the many levels of explanation developed across the course: membrane transport and ion channels, differential equations, excitability and bursting, synaptic interactions, sensory processing, and network rhythms.
+
+=== PAGE 29 | Further reading ===
+These books offer different routes for further exploration of the mathematical and biophysical ideas behind the course. Some emphasize single-neuron computation, others dynamical systems, network models, or broader physical principles. 
+
+I would also recommend "The Synaptic Organization of the Brain" by Gordon Shepherd.
+
+I'll see you in a few days. 
+
+Enjoy the process of consolidating your learning as you prepare for the final exam.  
+
+And good luck!
+

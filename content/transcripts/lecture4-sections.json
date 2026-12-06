@@ -1,0 +1,505 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "From relaxation to equilibrium potentials",
+    "start_seconds": 36,
+    "duration_seconds": 29.3,
+    "narrated": true,
+    "paragraphs": [
+      "Lecture 4 connects the exponential relaxation model with the electrical potential across a cell membrane. First we will review exponential relaxation and its time constant. Then we will explain how selective permeability and ionic concentration differences give rise to a Nernst equilibrium potential. Finally we introduce the Goldman-Hodgkin-Katz voltage equation for several permeant ions. Keep the distinction between an equilibrium potential for one ion and a resting membrane potential determined by several processes in mind throughout."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "The route through this lecture",
+    "start_seconds": 66,
+    "duration_seconds": 33.22,
+    "narrated": true,
+    "paragraphs": [
+      "Our first task is to connect a phase diagram, a differential equation, and a family of relaxation curves. The calcium experiment then gives us a setting in which to separate response amplitude from recovery time. The second part introduces membrane voltage and its sign convention, followed by Nernst calculations. We end by asking why a real resting membrane potential can depart from a potassium-only prediction. These are connected ideas: a steady state is a balance of rates, and changing a rate or a permeability changes the conditions under which that balance occurs."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Reviewing the first compartment model",
+    "start_seconds": 100,
+    "duration_seconds": 39.01,
+    "narrated": true,
+    "paragraphs": [
+      "The model assumes constant calcium influx j and an efflux rate proportional to concentration, k times c. Thus d c by d t equals j minus k c. Setting the rate to zero gives the steady concentration j divided by k. On the phase diagram, concentrations below that value have a positive rate and move upward; concentrations above it have a negative rate and move downward. The solution is the steady value plus the initial deviation multiplied by exponential minus k t. The graph of rate versus concentration and the graph of concentration versus time describe the same model from different viewpoints."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "The calcium experiment and G93A",
+    "start_seconds": 140,
+    "duration_seconds": 26.9,
+    "narrated": true,
+    "paragraphs": [
+      "The study concerns cultured cortical neurons from a mouse model carrying the G93A substitution in SOD1. G93A means glycine is replaced by alanine. A brief voltage manipulation opens voltage-gated calcium channels, increases calcium entry, and raises cytosolic calcium. The following recovery can be compared with our simple model. We will use the calcium transient to study influx and efflux in the compartment model."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "A brief depolarization and recovery",
+    "start_seconds": 168,
+    "duration_seconds": 25.78,
+    "narrated": true,
+    "paragraphs": [
+      "The control trace shows cytosolic calcium before and after a one-point-five-second depolarization. Its fitted recovery time constant is about eight-point-three seconds. Calcium entry during the pulse is rapid relative to the subsequent recovery, which motivates treating the post-pulse peak as an initial condition for a relaxation model. The diagram labels plasma membrane calcium ATPase as one relevant removal mechanism."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "Turning a pulse into an initial condition",
+    "start_seconds": 195,
+    "duration_seconds": 24.06,
+    "narrated": true,
+    "paragraphs": [
+      "Time zero for the recovery model is the end of the brief calcium influx. The concentration c zero is then above the baseline steady state. Afterward, influx returns to its background value and the deviation relaxes exponentially. This separates two questions. What determines the size of the peak reached during the pulse? What determines the fractional rate at which the post-pulse deviation disappears?"
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Hypothetical faster recovery",
+    "start_seconds": 220,
+    "duration_seconds": 27.02,
+    "narrated": true,
+    "paragraphs": [
+      "These overlaid traces show a hypothetical comparison. They begin with similar peaks, but the blue trace returns toward baseline faster than the green control. Within a single-exponential recovery model, that means a smaller time constant, or a larger effective fractional clearance rate k. The slope depends on both the deviation from baseline and the rate constant. Compare the fraction of the deviation remaining after the same elapsed time to identify a genuine difference in recovery rate."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Hypothetical slower recovery",
+    "start_seconds": 248,
+    "duration_seconds": 15.15,
+    "narrated": true,
+    "paragraphs": [
+      "The blue hypothetical trace now decays more slowly from a similar peak. Its deviation from baseline remains a larger fraction of the initial deviation at later times. The simple model would represent that difference with a larger time constant, equivalently a smaller k."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Hypothetical smaller amplitude",
+    "start_seconds": 264,
+    "duration_seconds": 19.51,
+    "narrated": true,
+    "paragraphs": [
+      "Here the experimental-colored trace has a smaller peak, while its apparent recovery shape is otherwise similar. A smaller peak after the same stimulation is consistent with a smaller net calcium load. The comparison reminds us to separate the amplitude established during stimulation from the fractional recovery rate measured afterward."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Hypothetical larger amplitude",
+    "start_seconds": 284,
+    "duration_seconds": 33.54,
+    "narrated": true,
+    "paragraphs": [
+      "Now the blue trace begins at a larger peak. If both deviations decay with the same time constant, the blue trace will initially fall more steeply in absolute concentration units simply because it has farther to fall. The absolute slope depends on the size of the deviation as well as its fractional rate constant. Divide each deviation from baseline by its own initial deviation to compare normalized recovery. If the normalized curves coincide, the same k can describe both, despite their different peak sizes. This is the distinction that will be important for interpreting the actual data."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Separating peak size from recovery",
+    "start_seconds": 319,
+    "duration_seconds": 25.58,
+    "narrated": true,
+    "paragraphs": [
+      "The overlay highlights a larger blue response that converges toward the same baseline. Use the earlier hypothetical cases as a checklist. Is the peak different? Is the baseline different? Does the fractional recovery change, or does the absolute slope merely reflect a different initial deviation? These are separate parameters in the model. We now turn from schematic comparisons to the measured control and G93A responses."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "The measured calcium responses",
+    "start_seconds": 346,
+    "duration_seconds": 24.78,
+    "narrated": true,
+    "paragraphs": [
+      "The experimental panels show a larger calcium response in G93A neurons, with fitted recovery time constants of about eight-point-three seconds in control and eight-point-two seconds in G93A. Within the simple recovery model, the time constants support similar effective fractional clearance, while the larger response is consistent with greater net calcium entry during the pulse. The shaded area measures the time integral of the calcium elevation."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "Calcium transients and N-type channel expression",
+    "start_seconds": 371,
+    "duration_seconds": 14.35,
+    "narrated": true,
+    "paragraphs": [
+      "The larger response and similar recovery time constant correspond to increased calcium influx and a similar efflux rate constant. The paper investigates N-type channel expression and function to support a more specific interpretation."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "A positive decay-rate constant",
+    "start_seconds": 387,
+    "duration_seconds": 33.9,
+    "narrated": true,
+    "paragraphs": [
+      "For pure exponential decay, write d x by d t equals minus k x, with k positive. The explicit minus sign and positive parameter make the direction of change clear for a positive x. The solution is x zero times exponential minus k t, satisfying both the differential equation and the initial value. If x zero is zero, the solution remains zero. The physical dimension of k is inverse time so that k t is dimensionless. A parameter's sign convention is part of the model definition and must be stated before interpreting it."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "What half-life means",
+    "start_seconds": 422,
+    "duration_seconds": 22.3,
+    "narrated": true,
+    "paragraphs": [
+      "For a nonzero exponential decay toward zero, the half-life is the time needed for the quantity to become one half of its initial value. Successive intervals of the same length halve the remaining amount again. An ideal exponential approaches zero asymptotically. For relaxation toward a nonzero baseline, apply the half-life calculation to the deviation from baseline."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Deriving the half-life",
+    "start_seconds": 445,
+    "duration_seconds": 30.42,
+    "narrated": true,
+    "paragraphs": [
+      "Substitute the half-life into x equals x zero exponential minus k t and set the result equal to x zero over two. For nonzero x zero, cancel that factor. Taking natural logarithms gives minus k times the half-life equals natural log of one half. Since that logarithm is minus natural log two, the half-life is natural log two divided by k. The result has units of time. Notice that the initial amplitude cancels, so the same decay rate gives the same half-life for any nonzero starting amplitude."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "Characteristic time of an exponential",
+    "start_seconds": 476,
+    "duration_seconds": 34.22,
+    "narrated": true,
+    "paragraphs": [
+      "For a positive exponential decay considered from zero to arbitrarily late time, the range is x zero and the largest absolute derivative is k times x zero at the start. Their ratio is one over k. Thus the characteristic time defined in Lecture 2 equals the exponential time constant in this particular case. The steepest tangent reaches zero after that interval, while the actual exponential is still at one over e of its starting value. If the domain is truncated to a finite interval, its measured range changes, so specify the domain when using the range-over-slope definition."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "The exponential time constant",
+    "start_seconds": 512,
+    "duration_seconds": 27.42,
+    "narrated": true,
+    "paragraphs": [
+      "After one time constant, an exponential decay retains one over e, about thirty-seven percent, of its previous value. The same statement holds starting from any point along the exponential: advance by one time constant and the current value is divided by e. The curve has a constant fractional decay rate. For relaxation, it is the deviation from the steady value that is divided by e. A time constant is longer than a half-life by the factor one over natural log two."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Two parameterizations of one equation",
+    "start_seconds": 540,
+    "duration_seconds": 33.26,
+    "narrated": true,
+    "paragraphs": [
+      "The equation d x by d t equals j minus k x can also be written as minus x minus x infinity divided by tau. Expanding the second expression gives minus x over tau plus x infinity over tau. The equations agree when k equals one over tau and j equals x infinity over tau. Equivalently, x infinity is j over k. The first form highlights influx and a proportional efflux rate. The second highlights the steady value and recovery time. The two forms describe the same dynamics and emphasize different parameters."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "The signed deviation relaxes",
+    "start_seconds": 574,
+    "duration_seconds": 33.46,
+    "narrated": true,
+    "paragraphs": [
+      "Subtract the steady value from the solution. The result is the initial deviation multiplied by exponential minus t over tau. If the initial value is above the steady state, that deviation is positive and decreases toward zero. If it is below, the deviation is negative and increases toward zero while its magnitude decreases. In both cases the magnitude is reduced by the same factor over one time constant. Saying simply that x decays would be misleading in the second case, because x itself rises. It is the deviation that relaxes."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "A new kind of equilibrium",
+    "start_seconds": 609,
+    "duration_seconds": 28.26,
+    "narrated": true,
+    "paragraphs": [
+      "We now turn to electrical equilibrium for an ion across a membrane. The Nernst potential is the membrane voltage at which the electrical and chemical tendencies for that ion's movement balance, giving no net passive flux of that species. The approximate potassium, sodium, chloride, and calcium values shown on the slide provide useful orientation. Their signs and magnitudes arise from concentration ratios, valences, and temperature, which we will examine step by step."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "Potentials require a reference",
+    "start_seconds": 638,
+    "duration_seconds": 33.98,
+    "narrated": true,
+    "paragraphs": [
+      "The extracellular space is assigned a reference potential of zero. The cytoplasm is shown near minus sixty-five millivolts relative to that reference. The endoplasmic reticulum is also drawn near minus sixty-five millivolts, so its potential difference relative to the cytoplasm is approximately zero in this schematic. The mitochondrial matrix is near minus two hundred fifty millivolts relative to outside, giving about minus one hundred eighty-five millivolts relative to the cytoplasm. Always subtract the potentials on the two sides of the membrane of interest."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Selective permeability and gradients",
+    "start_seconds": 673,
+    "duration_seconds": 26.42,
+    "narrated": true,
+    "paragraphs": [
+      "The lipid bilayer strongly limits the passage of dissolved ions, while membrane proteins provide selective pathways and active transport. Pumps and transporters maintain concentration differences; selective passive permeability helps determine the voltage that develops across the membrane. These are complementary roles. Conversely, once ions can cross selectively, a small separation of charge can create an electrical force opposing further net movement."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Membrane voltage and charge separation",
+    "start_seconds": 700,
+    "duration_seconds": 30.5,
+    "narrated": true,
+    "paragraphs": [
+      "We define membrane voltage as the inside electrical potential minus the outside potential. A negative value means that the inside is at lower electrical potential. The drawing emphasizes uncompensated charges close to the two sides of the insulating membrane. The bulk intracellular and extracellular solutions can remain nearly electrically neutral. A small fraction of the ions redistributes to establish the membrane voltage. This charge-storage picture will lead directly to the membrane-capacitor term in the current-balance equation."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "A potassium-selective thought experiment",
+    "start_seconds": 732,
+    "duration_seconds": 37.1,
+    "narrated": true,
+    "paragraphs": [
+      "Initially, two compartments contain different concentrations of potassium chloride but no voltage difference. Imagine making the separating membrane permeable to potassium while chloride remains unable to cross. Potassium initially moves down its concentration gradient. Charge separation develops because chloride cannot accompany the net potassium movement. The emerging electrical force opposes further net potassium diffusion. At equilibrium the two tendencies balance. At equilibrium, the opposing microscopic movements of ions balance. The concentration gradient and voltage jointly determine that balance."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "The Nernst equation",
+    "start_seconds": 770,
+    "duration_seconds": 36.1,
+    "narrated": true,
+    "paragraphs": [
+      "For potassium, the equilibrium potential is R T divided by z F, times the natural logarithm of the outside concentration divided by the inside concentration. R is the gas constant, T the absolute temperature, F Faraday's constant, and z the ion's signed valence. For potassium, z is positive one. Because potassium is usually more concentrated inside, the logarithm is negative and the equilibrium potential is negative. This sign agrees with the thought experiment. The formula uses the same inside-minus-outside voltage convention as the rest of the course."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Concentrations and signs",
+    "start_seconds": 807,
+    "duration_seconds": 31.66,
+    "narrated": true,
+    "paragraphs": [
+      "The table gives the concentrations used in these calculations. Potassium is higher inside; sodium and calcium are higher outside. Chloride is an anion, so its negative valence reverses the sign associated with a given concentration ratio. For calcium, the valence is positive two, which halves the voltage factor relative to a monovalent cation at the same ratio. Before calculating, predict the sign from the concentration ratio and valence. This simple check catches many inside-outside and sign errors."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Substituting the potassium values",
+    "start_seconds": 840,
+    "duration_seconds": 27.58,
+    "narrated": true,
+    "paragraphs": [
+      "Use four millimolar potassium outside and one hundred fifty-five millimolar inside, with a temperature of three hundred ten kelvin. Because both concentrations use the same units, their ratio is dimensionless. R T divided by F has units of joules per coulomb, which are volts. Temperature enters the equation in kelvin. For monovalent potassium, divide by positive one for the valence. We can now separate the calculation into a voltage factor and a dimensionless logarithm."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "Completing the calculation",
+    "start_seconds": 868,
+    "duration_seconds": 34.98,
+    "narrated": true,
+    "paragraphs": [
+      "The voltage factor is about zero point zero two six seven volts, or twenty-six-point-seven millivolts. The concentration ratio, four over one hundred fifty-five, is about zero point zero two five eight. Its natural logarithm is negative, about minus three-point-six-six. Multiplying gives an equilibrium potential close to minus ninety-eight millivolts. The slide's rounded arithmetic is consistent with that scale. The negative sign matters physically: an inside-negative electrical tendency is needed to oppose potassium's tendency to leave the higher-concentration interior."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Constants and physical dimensions",
+    "start_seconds": 904,
+    "duration_seconds": 31.02,
+    "narrated": true,
+    "paragraphs": [
+      "Avogadro’s constant is approximately six-point-zero-two times ten to the twenty-third per mole. Multiplying that number by Boltzmann's constant gives the gas constant R. Multiplying it by elementary charge gives Faraday's constant F, the magnitude of charge per mole of monovalent elementary charges. Thus R T over F has dimensions of energy divided by charge, or voltage. Keeping the units visible makes the Nernst equation easier to audit and prevents errors of a thousand when converting volts to millivolts."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "The thermal voltage scale",
+    "start_seconds": 936,
+    "duration_seconds": 32.06,
+    "narrated": true,
+    "paragraphs": [
+      "At ordinary room temperature, R T over F is approximately twenty-five millivolts. Near physiological temperature it is closer to twenty-seven millivolts. The table also gives the factor for a base-ten logarithm, which is about two-point-three-zero-three times larger. At room temperature that is roughly fifty-eight to fifty-nine millivolts per tenfold concentration ratio for a monovalent ion. Be explicit about the logarithm base. A natural logarithm uses the smaller voltage factor; a common logarithm uses the larger one."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Temperature dependence",
+    "start_seconds": 969,
+    "duration_seconds": 22.31,
+    "narrated": true,
+    "paragraphs": [
+      "The representative equilibrium potentials differ between twenty-one and thirty-seven degrees Celsius because the factor R T over F increases with absolute temperature. Holding the concentration ratio fixed, a negative equilibrium potential becomes somewhat more negative as temperature increases, and a positive one becomes more positive. This comparison isolates the equation's explicit temperature factor."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Useful approximate landmarks",
+    "start_seconds": 993,
+    "duration_seconds": 17.59,
+    "narrated": true,
+    "paragraphs": [
+      "The rounded values are useful landmarks: potassium near minus ninety millivolts, sodium near plus sixty, chloride near minus eighty-five, and calcium near plus one hundred fifteen. They help us judge signs and driving forces quickly. Memorize the qualitative ordering together with the assumptions."
+    ]
+  },
+  {
+    "page": 34,
+    "title": "What the Nernst potential tells us",
+    "start_seconds": 1011,
+    "duration_seconds": 30.26,
+    "narrated": true,
+    "paragraphs": [
+      "Selective permeability can create a membrane voltage, and the Nernst potential identifies the voltage at which one permeant species has zero net passive flux. That definition is species specific. The fact that potassium is often the dominant resting permeability explains why resting voltage is commonly near its equilibrium potential, but other ions and electrogenic transport can shift the actual value. Keep R T over F as a convenient thermal voltage scale, and keep the sign convention explicit."
+    ]
+  },
+  {
+    "page": 35,
+    "title": "A non-neuronal example",
+    "start_seconds": 1043,
+    "duration_seconds": 32.58,
+    "narrated": true,
+    "paragraphs": [
+      "This paper examines potassium channels and membrane potential in isolated human articular chondrocytes, the cells of cartilage. The example shows that membrane biophysics is relevant well beyond neurons. The displayed summary identifies two-pore-domain potassium channels as contributors to membrane potential in this preparation. We will focus on the potassium-concentration experiment in the next figure. The scientific question is whether changing extracellular potassium shifts voltage in a way consistent with a strong potassium permeability."
+    ]
+  },
+  {
+    "page": 36,
+    "title": "Raising extracellular potassium",
+    "start_seconds": 1076,
+    "duration_seconds": 28.74,
+    "narrated": true,
+    "paragraphs": [
+      "The recording shows depolarization as extracellular potassium is increased in steps, followed by recovery when the original solution returns. In the plot to the right, voltage is compared with potassium concentration on a logarithmic horizontal axis. A potassium-dominated membrane is expected to shift toward a less negative potassium equilibrium potential as the outside concentration rises. Agreement with that prediction is described as Nernstian behavior."
+    ]
+  },
+  {
+    "page": 37,
+    "title": "Potassium channel architecture",
+    "start_seconds": 1106,
+    "duration_seconds": 24.35,
+    "narrated": true,
+    "paragraphs": [
+      "The schematic compares ways of assembling a potassium-selective pore. In familiar inward-rectifier and voltage-gated potassium channel families, four subunits contribute pore-forming loops to one channel. In the two-pore-domain family, each subunit contributes two pore domains and two subunits form the channel. Despite the different subunit organization, the resulting structure provides a central selective pathway."
+    ]
+  },
+  {
+    "page": 38,
+    "title": "Potassium channel structure",
+    "start_seconds": 1131,
+    "duration_seconds": 20.03,
+    "narrated": true,
+    "paragraphs": [
+      "The monomer drawings compare two, four, and six transmembrane-segment arrangements. The six-segment layout includes a voltage-sensing region in voltage-gated families, while two-pore-domain channels have a different architecture. Inward rectification, voltage dependence, ligand regulation, and mixed-ion selectivity differ across the families listed."
+    ]
+  },
+  {
+    "page": 39,
+    "title": "Valence and preparation-specific values",
+    "start_seconds": 1152,
+    "duration_seconds": 29.22,
+    "narrated": true,
+    "paragraphs": [
+      "The general Nernst expression applies to each ion using its signed valence. Calcium has positive two, chloride negative one, and sodium and potassium positive one. The reproduced table refers to mammalian skeletal muscle and includes assumptions in its footnotes. In particular, the chloride value is linked to an assumed resting voltage, and the calcium estimate differs from our rounded classroom landmark. Always connect a calculated potential with the concentrations, valence, temperature, and preparation used."
+    ]
+  },
+  {
+    "page": 40,
+    "title": "Resting voltage versus ion equilibria",
+    "start_seconds": 1182,
+    "duration_seconds": 37.5,
+    "narrated": true,
+    "paragraphs": [
+      "Place a typical resting voltage near minus sixty-five millivolts alongside the approximate equilibrium potentials. The resting voltage is above potassium's equilibrium potential and below sodium's. Opening potassium-selective channels at that voltage tends to drive outward positive current and oppose depolarization. Opening sodium-selective channels tends to drive inward positive current. Chloride and calcium require their own valence and concentration information. These comparisons anticipate the driving-force expression V minus E. A cell can have zero total current while individual ionic currents are nonzero and balance one another."
+    ]
+  },
+  {
+    "page": 41,
+    "title": "Several permeant ions",
+    "start_seconds": 1221,
+    "duration_seconds": 22.51,
+    "narrated": true,
+    "paragraphs": [
+      "The diagram emphasizes a larger potassium permeability and a smaller sodium permeability. Sodium shifts the resting voltage away from a purely potassium equilibrium value. For a specified set of ionic concentrations and relative permeabilities, a model can predict the zero-total-current voltage. That is the role of the Goldman-Hodgkin-Katz voltage equation introduced next."
+    ]
+  },
+  {
+    "page": 42,
+    "title": "The GHK voltage equation",
+    "start_seconds": 1244,
+    "duration_seconds": 34.86,
+    "narrated": true,
+    "paragraphs": [
+      "For the monovalent ions potassium, sodium, and chloride, the GHK voltage is R T over F times a natural logarithm of two permeability-weighted sums. The numerator contains outside potassium, outside sodium, and inside chloride. The denominator contains inside potassium, inside sodium, and outside chloride. Chloride's placement is reversed because it is negatively charged. The formula is a zero-total-current result under the GHK model's assumptions, including independent permeation and a constant electric field."
+    ]
+  },
+  {
+    "page": 43,
+    "title": "A controlled approximation",
+    "start_seconds": 1280,
+    "duration_seconds": 32.3,
+    "narrated": true,
+    "paragraphs": [
+      "First consider when chloride can be omitted: either its contribution is negligible, or it is at electrochemical equilibrium at the voltage being considered. Next divide numerator and denominator by potassium permeability and define alpha as sodium permeability divided by potassium permeability. If alpha times intracellular sodium is small compared with intracellular potassium, the denominator is approximately intracellular potassium. The resulting voltage depends on outside potassium plus alpha times outside sodium."
+    ]
+  },
+  {
+    "page": 44,
+    "title": "Interpreting the reduced expression",
+    "start_seconds": 1314,
+    "duration_seconds": 31.54,
+    "narrated": true,
+    "paragraphs": [
+      "The approximate expression is R T over F times the natural logarithm of outside potassium plus alpha times outside sodium, divided by inside potassium. The denominator has been simplified, but the sodium contribution in the numerator remains. At low outside potassium, the sodium concentration term can be appreciable even with a small sodium permeability. The products of permeability and concentration determine the sizes of the terms. This will explain why the voltage can deviate strongly from a potassium-only prediction at low outside potassium."
+    ]
+  },
+  {
+    "page": 45,
+    "title": "When outside potassium is high",
+    "start_seconds": 1346,
+    "duration_seconds": 29.34,
+    "narrated": true,
+    "paragraphs": [
+      "If outside potassium is much larger than alpha times outside sodium, the sodium term in the numerator is negligible. Under the other approximations already stated, the voltage expression reduces to the potassium Nernst form. The comparison is between terms in the equation. Raising extracellular potassium moves the cell toward that regime and also makes the potassium equilibrium potential less negative. The approximation becomes useful when we want to explain a particular portion of a voltage-versus-potassium graph."
+    ]
+  },
+  {
+    "page": 46,
+    "title": "When outside potassium is low",
+    "start_seconds": 1376,
+    "duration_seconds": 29.78,
+    "narrated": true,
+    "paragraphs": [
+      "As outside potassium decreases, alpha times outside sodium can become comparable to it or larger. The sodium contribution then prevents the numerator from following outside potassium alone. Consequently, voltage departs from the straight Nernst prediction on a semilogarithmic concentration plot. Under this reduced expression with nonzero alpha, taking outside potassium toward zero leaves a finite sodium-dependent numerator. A pure potassium Nernst potential would instead continue becoming more negative."
+    ]
+  },
+  {
+    "page": 47,
+    "title": "Why the Nernst line is straight here",
+    "start_seconds": 1407,
+    "duration_seconds": 35.54,
+    "narrated": true,
+    "paragraphs": [
+      "The horizontal axis is logarithmic in outside potassium concentration. With intracellular potassium fixed, the potassium Nernst potential is proportional to the logarithm of outside potassium plus a constant. It is therefore a straight line on this semilogarithmic plot. Converting from natural to base-ten logarithms multiplies R T over F by natural log ten. Near room temperature the resulting change is about fifty-eight millivolts for a tenfold increase in concentration. The slope is expressed in millivolts per decade, meaning per tenfold change in concentration."
+    ]
+  },
+  {
+    "page": 48,
+    "title": "The deviation from the Nernst line",
+    "start_seconds": 1444,
+    "duration_seconds": 23.5,
+    "narrated": true,
+    "paragraphs": [
+      "The solid voltage curve approaches the potassium Nernst line at high extracellular potassium but bends away at lower concentrations. The reduced GHK expression accounts for that behavior through the sodium term in its numerator. Notice the two complementary descriptions: an asymptotic potassium-dominated regime and a regime in which a smaller permeability matters because of a favorable concentration term."
+    ]
+  },
+  {
+    "page": 49,
+    "title": "Connecting equilibrium and permeability",
+    "start_seconds": 1468,
+    "duration_seconds": 37.46,
+    "narrated": true,
+    "paragraphs": [
+      "We have distinguished three things: the concentration and voltage balance for one ion, the zero-total-current voltage for several permeant ions, and the time-dependent relaxation of a state variable. The Nernst equation supplies the first; the GHK voltage equation supplies a particular model of the second. Dynamics will require a charge-balance equation and a membrane capacitance, which we develop next. When using either equilibrium formula, specify concentrations, valences, temperature, sign convention, and assumptions about permeability. Those details turn an equation from a memorized expression into a quantitative biological explanation."
+    ]
+  }
+]

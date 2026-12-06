@@ -1,0 +1,101 @@
+NSCI/APSC 351 — Lecture 19B
+Complete with-opening narration; section headers are not spoken.
+
+=== OPENING | Textbook cover ===
+Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.
+
+I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.
+
+This lecture is copyright 2026 Greg Conradi Smith.
+
+Let’s begin.
+
+=== PAGE 01 | From thalamic pathways to spatial coding ===
+Lecture 19B connects drivers and modulators in the thalamus with receptive fields, cortical maps, and hippocampal spatial coding. We begin with the organization of visual input and feedback. Then we compare center-surround responses, orientation tuning, and the response of a population to a spatial stimulus. Finally, place cells and grid cells extend the receptive-field idea to an animal’s location, while theta phase precession and replay bring precise spike timing back into the discussion.
+
+=== PAGE 02 | Perception and ambiguous visual input ===
+The companion rotating-silhouette demonstration can support two perceived directions of rotation. Compare that ambiguity with the mirror exercise from the preceding lecture: you can see a partner’s eyes shift between fixation points, yet have difficulty seeing your own saccades in a mirror. These examples motivate the lecture’s question about how sensory signals and ongoing brain processes combine to produce a percept. We will now approach that question through the anatomy and synaptic physiology of the visual thalamus.
+
+=== PAGE 03 | Counting inputs to the LGN ===
+The slide lists retinal input as roughly ten to twenty percent of the relay’s inputs, cortical input as forty percent, and brainstem input as thirty percent, with inhibition from local interneurons and reticular cells. Retinal information reaches visual cortex through relay-cell spikes, but many influences on those relay cells originate elsewhere. The recorded lecture calls simple input counting an anatomical democracy, then asks what changes if some synapses are much stronger than others. That leads to a functional distinction between information-bearing drivers and pathways that modulate its transmission.
+
+=== PAGE 04 | Following drivers and modulators through the circuit ===
+Start with the solid green retinal pathway. It excites relay cells through ionotropic glutamate receptors, and relay cells carry output toward visual cortex. Their collaterals also recruit inhibitory reticular cells. Red GABAergic pathways return inhibition through receptors with fast GABA-A and slower GABA-B actions. The brainstem pathway and descending layer-six cortical pathway are drawn as modulators. Follow their contacts with relay cells and inhibitory cells. A longer-lasting change in conductance can shift membrane voltage and the availability of voltage-gated currents, including the T current that determines whether a later input evokes a low-threshold burst. Connect the circuit signs to the current-balance and receptor mechanisms from the primer.
+
+=== PAGE 05 | Synaptic dynamics distinguish two glutamatergic pathways ===
+The driver and modulator examples both release glutamate, but their synaptic organization differs. Driver contacts are relatively proximal and produce large excitatory responses; the illustrated modulatory contacts are more distal and recruit metabotropic as well as ionotropic receptors. The driver is labeled depressing: successive closely spaced presynaptic events produce smaller responses. The modulator is labeled facilitating: the responses grow during a train. Distinguish those changes in the individual synaptic responses from temporal summation. Membrane voltage can remain elevated between events because capacitance makes it relax more slowly than a brief current pulse. Thus successive potentials can overlap even before we ask whether each new synaptic event is larger or smaller.
+
+=== PAGE 06 | The driver-modulator framework ===
+Compare the table’s anatomical and physiological criteria together. Drivers have large excitatory postsynaptic potentials, large terminals with multiple contacts, relatively few synapses, and thicker axons. Modulators have smaller responses, smaller terminals, more numerous synapses, and thinner axons. The transmitter and projection rows extend the comparison. This is the framework developed in the assigned Sherman material. Use it to connect the source of a pathway with the receptor actions and synaptic properties that shape its effect on a relay cell.
+
+=== PAGE 07 | First-order and higher-order pathways ===
+The first-order relay at the left receives its driver from below cortex, as the L G N receives retinal input. It projects to a cortical recipient area and receives modulatory feedback from layer six. In the higher-order pathway, a driver descends from layer five of one cortical area to a thalamic relay, then reaches another cortical area. Layer-six feedback remains a separate modulatory connection. Trace each green driver and each purple dashed modulator. The lecture presents this as a framework for communication through a cortex-thalamus-cortex route, alongside direct connections between cortical areas.
+
+=== PAGE 08 | Two questions about sensory organization ===
+We now move to receptive fields and cortical maps. A receptive field asks how stimulation at different positions changes the activity of one recorded neuron. A sensory map asks how locations in the sensory periphery relate to the organization of responses across the nervous system. We will begin with touch, carry the same questions into vision, and then compare spatial receptive fields in the hippocampal system.
+
+=== PAGE 09 | Somatosensory maps and acuity ===
+The drawing at the right maps regions of the body onto somatosensory cortex. The exaggerated hands, lips, and tongue indicate the large cortical representation of regions with high sensory acuity. At the left, compare the smaller, more finely distributed receptive fields in the hand with the larger receptive fields in the foot. The somatosensory pathway carries these signals through thalamic relays to cortex. The map links the location of stimulation with the location of responsive neurons, while receptive-field size affects how finely nearby stimuli can be distinguished.
+
+=== PAGE 10 | Center, surround, and background activity ===
+The shaded intervals mark stimulation. Touching the center increases the recorded cortical neuron’s spike rate. Touching the surrounding region decreases it, while stimulation farther away produces little change. Little response means little change from the neuron’s background activity. A nonzero background rate permits both increases and decreases to carry information. Now change perspectives: another neuron may have its center where this neuron has its surround. One skin location therefore excites some neurons and suppresses others. The recorded lecture also connects sensation to movement: when you identify a texture with your eyes closed, you naturally move your fingers across it. The animal’s exploration and the resulting sensory signal belong in the same account of the task.
+
+=== PAGE 11 | Local circuitry and lateral inhibition ===
+The left plot summarizes the center-surround response: a central increase in activity and flanking decreases relative to baseline. The circuit at the right gives a mechanism for that organization. Local stimulation excites the central pathway, and inhibitory interneurons reduce activity in neighboring pathways. Follow the excitatory route and the lateral inhibitory connections. The signs beside the output show the resulting increase in the center and decreases on either side. This local circuit connects the receptive-field description to synaptic excitation and inhibition.
+
+=== PAGE 12 | Retinal projections and cortical organization ===
+Follow the colored projections from the two eyes through the optic chiasm to the L G N and visual cortex. Nasal retinal fibers cross at the chiasm, while temporal retinal fibers remain on the same side. The arrangement brings information about one side of visual space to the opposite cerebral hemisphere. The insets also show segregation by eye in geniculate layers and ocular-dominance organization in visual cortex. Keep the position in visual space distinct from which eye provides the signal as you trace the pathways.
+
+=== PAGE 13 | An on-center visual receptive field ===
+The yellow bars indicate light presentation. A central spot increases the on-center cell’s firing. A peripheral spot or an annulus illuminating the surround suppresses it. With diffuse illumination, center and surround contributions oppose one another and the sustained response is much smaller. Compare each stimulus with its spike train, including activity before stimulation and after the light ends. The receptive field is a region in visual space whose illumination changes this neuron’s activity; the response depends on where the contrast falls within that region.
+
+=== PAGE 14 | A difference of Gaussians ===
+The red surface is a narrow positive Gaussian representing the center. The yellow surface is a broader Gaussian representing the surround. Subtracting the surround gives the blue difference-of-Gaussians profile, with a positive central peak and a negative surrounding region. The lower plot gives a one-dimensional cross-section through the same construction. Follow red minus yellow to blue at the center, at the flanks, and far away. This gives us a simple mathematical description of how stimulus position contributes positively or negatively to a response.
+
+=== PAGE 15 | Combining stimulus and receptive field ===
+Read each column from the upper contrast profile to the lower product. A bright central spot overlaps the positive part of the receptive field and contributes positively. A bright surround overlaps its negative part and contributes negatively. A broad bright bar overlaps both. Add the contributions across position to obtain the predicted change in response. As the slide states, uniform brightening cancels in this balanced spatial model. The calculation makes the center-surround idea explicit: the same amount of light has a different effect depending on where it falls relative to the recorded neuron’s receptive field.
+
+=== PAGE 16 | Orientation tuning in visual cortex ===
+The records at the left compare responses to bars presented at different orientations. The tuning curve at the lower right summarizes the largest response near a preferred orientation and weaker responses as the bar rotates away. The upper-right drawing shows how an arrangement of center-surround inputs can contribute to an elongated receptive field with alternating response regions. This was the central idea in the Hubel and Wiesel account discussed in the recording. Compare the location-dependent center-surround description with the additional dependence on orientation that appears at this cortical stage.
+
+=== PAGE 17 | One receptive field versus a population pattern ===
+There are two experiments to distinguish. In the first, hold the electrode at one neuron and vary the stimulus location to map that cell’s receptive field. In the second, fix the stimulus and compare many neurons with receptive fields centered at different locations. For a point stimulus, the second experiment can also produce a center-surround pattern across the population. For the broad bar drawn here, add the contributions from all its illuminated positions. Responses near the edges differ strongly, while center and surround contributions can largely cancel within a uniformly illuminated region. The lecture connects this contrast sensitivity to reading a book in very different illumination: light adaptation changes the operating state, while the boundaries between ink and page remain informative.
+
+=== PAGE 18 | Following changes over time ===
+Now the bar represents a stimulus over time. The labeled output begins with a large onset response, relaxes toward a sustained response, and changes again when stimulation ends. Follow the marked time-out dip and the after-discharge as the system returns toward its earlier state. The recorded lecture uses this sketch to connect sensory responses with adaptation: a sudden change can produce a transient response that declines even while the stimulus continues. Keep the temporal axis here distinct from the spatial axis on the preceding slide.
+
+=== PAGE 19 | Adaptation in the sensory-gating experiment ===
+Return to the cortical recordings from waking, sleep, and waking again. The visual-stimulation bars align the responses with the light. During waking, the rate rises sharply at onset, declines during the stimulus, and briefly falls below its earlier level at offset. The red annotations trace those features. During synchronized sleep, the visual stimulus changes the response much less. The same experiment therefore illustrates both state-dependent sensory transmission and the time course of adaptation within a response. Compare those two questions using the EEG state and the stimulus-aligned histograms.
+
+=== PAGE 20 | Simple cells, complex cells, and nonlinear models ===
+The upper-left model uses a center-surround filter followed by rectification. The next uses an elongated orientation-selective filter and a nonlinear output function. The complex-cell model combines two phase-shifted filters after squaring their outputs. In that example, different spatial phases of a similarly oriented stimulus can produce a strong response. Follow the filter, nonlinear transformation, and summation in each diagram. The graph at the right compares predicted responses during natural visual stimulation. The assigned reading asks how well these models explain the early visual system and which response features require a richer description.
+
+=== PAGE 21 | Spatial receptive fields in another system ===
+The final section extends the receptive-field idea to place cells, grid cells, and related spatial signals. The diagrams locate the hippocampus and entorhinal cortex. Instead of moving a spot across the retina or touching different skin locations, let an awake animal move through an environment while recording a neuron. We can then ask how its firing depends on the animal’s position, direction, or relation to environmental boundaries.
+
+=== PAGE 22 | A hippocampal place cell ===
+The gray path follows a rat exploring an enclosure. The highlighted dots mark positions where one hippocampal neuron fires, concentrated in a particular region. That region is its place field. Other neurons can have place fields elsewhere in the same enclosure. The electrode records a unit while the animal moves, and the spatial plot aligns each spike with the animal’s location. This gives the receptive-field idea a new variable: position in the environment.
+
+=== PAGE 23 | Seven place cells on a triangular track ===
+The black dots mark the rat’s head positions as it runs repeated laps around a triangular track. The colored dots mark spikes from seven C A one place cells, using a different color for each neuron. Follow one color around the track and locate the region where it is concentrated. Then compare another cell. The neurons have different preferred locations, so the active population changes as the rat moves. The source describes repeated clockwise laps with food stops along the arms, giving a common behavioral path for the simultaneous recordings.
+
+=== PAGE 24 | A grid cell in entorhinal cortex ===
+The path again covers the enclosure, but one cell now fires at several locations arranged in a hexagonal pattern. This is a grid cell in medial entorhinal cortex. Compare its repeated firing locations with the single localized place field on the preceding example. The slide describes grid cells with similar spacing and orientation but different spatial phases, so their firing locations are shifted relative to one another. Follow the repeated field centers and the hexagonal arrangement drawn over the path.
+
+=== PAGE 25 | Several spatial response variables ===
+Compare the four panels. The place cell fires mainly in one region of the enclosure. The head-direction cell has a preferred heading, summarized by a polar firing-rate plot. The grid cell fires at multiple spatially repeated locations. The border cell is active near one wall. In the spatial plots, black shows the animal’s path and red marks spikes. These cells describe different variables of the same moving animal: location, direction, repeated spatial position, and proximity to a boundary.
+
+=== PAGE 26 | Three forms of remapping ===
+The upper row stretches the enclosure. The blue field stays near the left wall, the red field near the right wall, and the green field elongates. The middle row illustrates rate remapping: field positions remain similar, while the firing rates of different cells change in box B and return in box A. The lower row illustrates global remapping, where field locations and which cells are active can change more extensively between environments. Follow each cell’s color across a row before comparing the three transformations.
+
+=== PAGE 27 | Reading the remapping definitions ===
+The source box gives names to those three changes: place-field deformation, rate remapping, and global place remapping. Deformation relates spatial fields to altered environmental geometry. Rate remapping changes activity levels without a corresponding relocation of the fields. Global remapping reorganizes the place-cell map more extensively. The box also discusses how grid patterns can shift or deform with environmental changes. Use these definitions to describe which measured property changed in an experiment: the position of a field, the rate within it, or the organization of the map.
+
+=== PAGE 28 | Theta phase precession ===
+As the rat crosses the red and blue place fields, each colored raster marks spikes from the corresponding cell. The black wave is the hippocampal theta field oscillation. Follow the dotted guides from successive red spike bursts to the wave: the first spikes occur at progressively earlier phases as the rat moves through that field. This is phase precession. In the overlap, the blue cell is entering its field while the red cell is leaving its field, so their spikes occupy different phases of the same theta cycle. The figure links spatial position with spike timing relative to a population rhythm.
+
+=== PAGE 29 | Compressed sequences during sharp-wave ripples ===
+Compare panel A during movement with panel B during rest or sleep. The scale changes from one second to one hundred milliseconds. In the sharp-wave-ripple example, the red and blue cells fire in a compressed sequence related to their earlier activity during movement. The recorded lecture also discusses reverse replay. The slide proposes a role for replay in memory consolidation. Connect the place-field ordering during behavior with the sequence of spikes in the shorter event, keeping the two time scales explicit.
+
+=== PAGE 30 | Place, phase, sequence, and memory ===
+The final caption brings the two examples together. Theta phase relates spikes to progress through overlapping place fields during movement. Sharp-wave ripples can contain compressed reactivation of an earlier sequence during rest or sleep. The lecture connects those observations with episodic memory: remembering an ordered experience includes relationships between places and events. Its memory-palace example makes the connection concrete by imagining information stored along a route through familiar rooms. The closing scientific question is how spatial firing patterns, precise spike phases, and replay contribute together to learning and memory.

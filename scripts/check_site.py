@@ -37,16 +37,43 @@ for path in OUT.rglob('*'):
 for name in ('feed.xml','sitemap.xml'):ET.parse(OUT/name)
 lectures=json.loads((ROOT/'content/lectures.json').read_text());assert len(lectures)==24 and len({x['youtube_id'] for x in lectures})==24
 assert all(re.fullmatch('[A-Za-z0-9_-]{11}',x['youtube_id']) and x['blackboard_url'].startswith('https://blackboard.wm.edu/ultra/') for x in lectures)
-assert hashlib.sha256((OUT/'downloads/lecture3-narration.txt').read_bytes()).hexdigest()==hashlib.sha256((ROOT/'content/transcripts/lecture3.txt').read_bytes()).hexdigest()
-sections=json.loads((ROOT/'content/transcripts/lecture3-sections.json').read_text());text=(OUT/'lectures/compartment-modeling/index.html').read_text()
 from html import escape
-for section in sections:
-    assert all('<p>'+escape(p)+'</p>' in text for p in section['paragraphs'])
-    assert f'&amp;t={section["start_seconds"]}s' in text
+imports=json.loads((ROOT/'docs/transcript-import.json').read_text())['lectures']
+resources=json.loads((ROOT/'content/resources.json').read_text())
+section_count=0
+for lecture,record in zip(lectures,imports):
+    identifier=lecture['id']; assert record['lecture']==identifier
+    stem='lecture'+identifier
+    manuscript=ROOT/record['canonical_file']
+    assert hashlib.sha256(manuscript.read_bytes()).hexdigest()==record['canonical_sha256']
+    assert (OUT/'downloads'/f'{stem}-narration.txt').read_bytes()==manuscript.read_bytes()
+    section_file=ROOT/record['sections_file']
+    assert hashlib.sha256(section_file.read_bytes()).hexdigest()==record['sections_sha256']
+    sections=json.loads(section_file.read_text()); section_count+=len(sections)
+    assert len(sections)==record['section_count']
+    headers=list(re.finditer(r'^=== (OPENING|PAGE\s+(\d+)) \| (.*?) ===\s*$',manuscript.read_text(),re.M))
+    assert len(headers)==len(sections)
+    text=(OUT/lecture['study_route'].strip('/')/'index.html').read_text()
+    for index,(heading,section) in enumerate(zip(headers,sections)):
+        end=headers[index+1].start() if index+1<len(headers) else len(manuscript.read_text())
+        paragraphs=[p.strip() for p in re.split(r'\n\s*\n',manuscript.read_text()[heading.end():end].strip()) if p.strip()]
+        assert section['page']==int(heading[2] or 0) and section['title']==heading[3]
+        assert section['paragraphs']==paragraphs
+        assert all('<p>'+escape(p)+'</p>' in text for p in paragraphs)
+        assert f'&amp;t={section["start_seconds"]}s' in text
+        assert section['start_seconds']<record['duration_seconds']
+    assert lecture['slides_url'] in text and lecture['youtube_id'] in text
+    assert lecture['slides_pages']==len(sections)-1
+    for reading in resources[identifier]['core_readings']+resources[identifier]['recommended_readings']:
+        assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
+        assert escape(reading['pdf_url']) in text
+        if reading.get('doi_url'):assert escape(reading['doi_url']) in text
+    assert 'id="site-navigation"' in text and 'Unit 1' in text and 'Unit 3' in text
+assert len(resources)==len(lectures)==len(imports)==24
 for row in json.loads((ROOT/'docs/provenance.json').read_text())['assets']:
     path=ROOT/row['file'];assert hashlib.sha256(path.read_bytes()).hexdigest()==row['sha256']
 for path in parsers:
     s=path.read_text()
     if any(word in s for word in ('@@BASE@@','wp-login.php','api_key','wp-admin/','password-protected')):failures.append(f'Unresolved or prohibited markup: {path}')
-report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'canonical_transcript_sections_verified':len(sections),'canonical_download_bytes_exact':True,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
+report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(lectures),'canonical_transcript_sections_verified':section_count,'canonical_download_bytes_exact':True,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
 (ROOT/'docs/validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2));raise SystemExit(bool(failures))

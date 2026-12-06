@@ -3,6 +3,8 @@
     "page": 0,
     "title": "Textbook cover",
     "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
     "paragraphs": [
       "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
       "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
@@ -14,6 +16,8 @@
     "page": 1,
     "title": "From compartmental models to predictions",
     "start_seconds": 36,
+    "duration_seconds": 55.16,
+    "narrated": true,
     "paragraphs": [
       "In this lecture, we will build a simple model of calcium concentration in a cell and use it to answer two questions. What concentration will the cell approach, and how quickly will it get there?",
       "We will connect three descriptions of the same process. A compartment diagram tells us what enters and leaves. A differential equation turns that accounting into a rate of change. A phase diagram lets us predict the direction of change without first finding a formula for the solution.",
@@ -25,6 +29,8 @@
     "page": 2,
     "title": "Compartments in pharmacokinetics",
     "start_seconds": 92,
+    "duration_seconds": 60.0,
+    "narrated": true,
     "paragraphs": [
       "A compartment can represent a fluid volume, a tissue, or a physiological region. It is a part of a system that we choose to describe using a small number of variables.",
       "In this pharmacokinetic diagram, one compartment represents drug in the blood, another represents drug stored in tissue, and a third represents a metabolite in the blood. Drug enters the blood, exchanges with tissue, is converted to metabolite, and leaves through elimination pathways.",
@@ -36,6 +42,8 @@
     "page": 3,
     "title": "Compartments in brain vasculature",
     "start_seconds": 153,
+    "duration_seconds": 46.85,
+    "narrated": true,
     "paragraphs": [
       "Here the compartments represent parts of the brain's fluid and vascular system. The colored boxes distinguish arteries, capillaries, veins, the venous sinus, and cerebrospinal fluid. The arrows indicate exchanges or flows between the modeled regions.",
       "This example makes an important point about scale. A compartmental model groups vascular detail into aggregate variables.",
@@ -47,6 +55,8 @@
     "page": 4,
     "title": "Compartments can represent population states",
     "start_seconds": 201,
+    "duration_seconds": 54.09,
+    "narrated": true,
     "paragraphs": [
       "Compartmental modeling also applies when the compartments are categories rather than physical regions. This host-vector diagram groups individuals according to infection status.",
       "On the left are host states, including susceptible, exposed, infectious, and recovered. On the right are vector states, with a sequence of exposed stages leading to an infectious state. A transition arrow means that an individual changes category.",
@@ -58,6 +68,8 @@
     "page": 5,
     "title": "Compartments in neuronal electrical models",
     "start_seconds": 256,
+    "duration_seconds": 52.97,
+    "narrated": true,
     "paragraphs": [
       "In a neuron, different compartments may represent different portions of the membrane. The upper drawing separates a soma from a dendritic segment. Current can cross the membrane through channels and synapses, and axial current can flow between adjacent regions.",
       "The circuit drawing represents a membrane segment using capacitance and several ionic conductance pathways. Later we will write a current balance for such a segment. The quantity accumulating will be electrical charge, and membrane voltage will be related to that charge through capacitance.",
@@ -69,6 +81,8 @@
     "page": 6,
     "title": "Material balance in numbers of molecules",
     "start_seconds": 310,
+    "duration_seconds": 52.25,
+    "narrated": true,
     "paragraphs": [
       "Let n be the number of molecules of a chemical species inside a cell. Its time derivative, d n by d t, is the rate at which that number changes.",
       "For the open cell on the left, molecules enter at the rate capital J in and leave at the rate capital J out. The balance is d n by d t equals capital J in minus capital J out.",
@@ -81,6 +95,8 @@
     "page": 7,
     "title": "Number and concentration formulations",
     "start_seconds": 363,
+    "duration_seconds": 72.72,
+    "narrated": true,
     "paragraphs": [
       "Concentration is amount divided by volume. With the notation on this slide, n equals V times c, where V is the compartment volume and c is concentration.",
       "If V is constant, differentiating gives d n by d t equals V times d c by d t. Now start with the number balance on the left and divide every term by V. We obtain d c by d t equals lowercase j in minus lowercase j out.",
@@ -93,6 +109,8 @@
     "page": 8,
     "title": "Calcium is distributed across compartments",
     "start_seconds": 437,
+    "duration_seconds": 39.34,
+    "narrated": true,
     "paragraphs": [
       "The cell contains several calcium compartments. In this schematic, extracellular calcium is about two millimolar, cytosolic calcium is about one hundred nanomolar, and calcium in the endoplasmic reticulum is about five hundred micromolar.",
       "The important feature is the large concentration difference. Two millimolar is two million nanomolar, so the extracellular value shown is about twenty thousand times the cytosolic value. The endoplasmic reticulum also contains a concentrated calcium store.",
@@ -103,6 +121,8 @@
     "page": 9,
     "title": "Calcium movement and the choice of model boundary",
     "start_seconds": 477,
+    "duration_seconds": 35.3,
+    "narrated": true,
     "paragraphs": [
       "This version of the diagram adds transport pathways. Calcium can cross the plasma membrane and can also move between the cytosol and the endoplasmic reticulum.",
       "When a calcium channel opens in the plasma membrane, calcium can enter the cytosol. Calcium pumps provide routes for moving calcium in the opposite direction. The endoplasmic reticulum has its own uptake and release pathways, which can change cytosolic calcium without moving calcium across the outer cell boundary.",
@@ -113,6 +133,8 @@
     "page": 10,
     "title": "Channels and pumps motivate influx and efflux",
     "start_seconds": 513,
+    "duration_seconds": 48.09,
+    "narrated": true,
     "paragraphs": [
       "The influx arrow is associated here with voltage-gated calcium channels. The slide uses L-type channels as an example. Depolarization can activate these high-voltage-activated channels and increase calcium entry.",
       "The output arrow is associated with plasma membrane calcium ATPases, often abbreviated PMCA. These pumps use chemical energy to help move calcium out of the cytosol.",
@@ -124,6 +146,8 @@
     "page": 11,
     "title": "A channel is a molecular mechanism behind a rate",
     "start_seconds": 562,
+    "duration_seconds": 36.62,
+    "narrated": true,
     "paragraphs": [
       "This schematic shows the subunit organization of an L-type calcium channel. The large alpha-one subunit contains the calcium-conducting pore. The other labeled subunits are associated components of the channel complex.",
       "The arrows show calcium crossing the membrane through the pore. The slide also lists three classes of L-type calcium-channel blockers: dihydropyridines, phenylalkylamines, and benzothiazepines.",
@@ -135,6 +159,8 @@
     "page": 12,
     "title": "A pump is a molecular mechanism behind clearance",
     "start_seconds": 600,
+    "duration_seconds": 42.61,
+    "narrated": true,
     "paragraphs": [
       "The plasma membrane calcium ATPase provides a different mechanism: active transport. The upper schematic shows its membrane-spanning segments and cytosolic regions, including the ATP-binding and calmodulin-binding regions.",
       "The lower sequence represents a transport cycle. Calcium binds on the cytosolic side, ATP-dependent steps change the pump's state, and calcium is released on the extracellular side before the pump returns to a state that can bind calcium again.",
@@ -145,6 +171,8 @@
     "page": 13,
     "title": "The first model and its candidate solution",
     "start_seconds": 644,
+    "duration_seconds": 76.95,
+    "narrated": true,
     "paragraphs": [
       "Here are the assumptions of our first model: an open, well-mixed compartment of constant volume, constant calcium influx, and efflux proportional to intracellular calcium concentration.",
       "Substituting those rate laws into the concentration balance gives d c by d t equals j minus k c, with c at time zero equal to c zero. We take j to be nonnegative and k to be positive. The subscript out in the diagram labels the same efflux rate constant written simply as k in the equation.",
@@ -157,6 +185,8 @@
     "page": 14,
     "title": "Predicting dynamics without solving the equation",
     "start_seconds": 721,
+    "duration_seconds": 57.56,
+    "narrated": true,
     "paragraphs": [
       "Suppose we had not been given the solution formula. Could we still predict what the concentration would do?",
       "The equation itself gives the answer locally. At any concentration c, calculate j minus k c. A positive result means concentration is increasing. A negative result means it is decreasing. A zero result identifies a concentration that can remain constant.",
@@ -169,6 +199,8 @@
     "page": 15,
     "title": "Reading the first phase diagram",
     "start_seconds": 780,
+    "duration_seconds": 68.36,
+    "narrated": true,
     "paragraphs": [
       "The horizontal axis is concentration, c. The vertical axis is its rate of change, d c by d t. The blue line is the right-hand side of the differential equation, j minus k c.",
       "Its vertical intercept is j and its slope is minus k. Since k is positive, the line slopes downward. To find the horizontal intercept, set j minus k c equal to zero. This gives c sub s s equals j divided by k.",
@@ -181,6 +213,8 @@
     "page": 16,
     "title": "Connecting a phase line to time courses",
     "start_seconds": 849,
+    "duration_seconds": 55.77,
+    "narrated": true,
     "paragraphs": [
       "The left panel repeats the phase diagram. The arrows along its horizontal axis summarize the direction of motion and form a phase line.",
       "In the middle, that phase line is rotated so that concentration increases vertically. This lets us compare its arrows with the time courses on the right.",
@@ -193,6 +227,8 @@
     "page": 17,
     "title": "What decays during exponential relaxation?",
     "start_seconds": 906,
+    "duration_seconds": 66.44,
+    "narrated": true,
     "paragraphs": [
       "An exponentially relaxing concentration can increase. So what, exactly, is decaying?",
       "Write the solution as x of t equals x zero minus x infinity, times e to the minus t over tau, plus x infinity. Subtracting x infinity from both sides shows that the exponentially decaying quantity is the deviation from the limiting value.",
@@ -205,6 +241,8 @@
     "page": 18,
     "title": "Initial value, limiting value, and time constant",
     "start_seconds": 974,
+    "duration_seconds": 50.49,
+    "narrated": true,
     "paragraphs": [
       "The two panels separate three features of exponential relaxation.",
       "On the left, the initial value changes while the limiting value and time constant remain fixed. Each trajectory starts at a different height, but the same fraction of its initial deviation remains after a given number of time constants.",
@@ -216,6 +254,8 @@
     "page": 19,
     "title": "Two ways to parameterize the same model",
     "start_seconds": 1025,
+    "duration_seconds": 72.35,
+    "narrated": true,
     "paragraphs": [
       "We can describe this model using the influx and efflux parameters, j and k, or using the steady state and time constant.",
       "Begin with d c by d t equals j minus k c. Factor out k to obtain k times the quantity j divided by k minus c. Now identify j divided by k as c sub s s, and one divided by k as tau.",
@@ -228,12 +268,16 @@
     "page": 20,
     "title": "Black separator - explicit silent hold",
     "start_seconds": 1098,
+    "duration_seconds": 1.0,
+    "narrated": false,
     "paragraphs": []
   },
   {
     "page": 21,
     "title": "From assumptions to an experimental prediction",
     "start_seconds": 1099,
+    "duration_seconds": 50.81,
+    "narrated": true,
     "paragraphs": [
       "Before looking at data, connect the pieces of the model again. The assumptions specify the rates. The balance equation gives the differential equation. Its phase diagram identifies a stable steady state, and its solutions describe exponential approach to that state.",
       "Two measurable features suggest two different kinds of information. The limiting concentration gives the ratio j over k. The relaxation time gives one over k. In the idealized model, knowing both lets us recover both parameters.",
@@ -245,6 +289,8 @@
     "page": 22,
     "title": "The G93A calcium experiment",
     "start_seconds": 1151,
+    "duration_seconds": 55.97,
+    "narrated": true,
     "paragraphs": [
       "This study by Pieri and colleagues examines calcium channels and calcium signals in cortical neurons from a transgenic mouse model used in amyotrophic lateral sclerosis research.",
       "The G93A designation refers to a glycine-to-alanine substitution in the SOD1 protein. SOD1 is a copper-zinc superoxide dismutase.",
@@ -256,6 +302,8 @@
     "page": 23,
     "title": "Reading the control calcium trace",
     "start_seconds": 1208,
+    "duration_seconds": 54.09,
+    "narrated": true,
     "paragraphs": [
       "The vertical axis is intracellular calcium concentration in nanomolar. Time runs horizontally, and the scale bar corresponds to five seconds. The inset shows the voltage protocol, including a one-point-five-second depolarization to zero millivolts.",
       "The control trace begins near its resting calcium concentration. The stimulus produces a rapid increase, followed by a much slower return toward baseline. The fitted recovery in this representative trace has a time constant of eight-point-three seconds.",
@@ -267,6 +315,8 @@
     "page": 24,
     "title": "A brief influx pulse becomes an initial condition",
     "start_seconds": 1263,
+    "duration_seconds": 46.45,
+    "narrated": true,
     "paragraphs": [
       "This slide shows how the experiment is related to our constant-parameter model. The rapid influx is represented as an increase in calcium concentration above its resting level.",
       "For the recovery phase, we choose time zero after the brief influx and call the elevated concentration c zero. We then use the baseline influx and efflux parameters to describe the return toward c sub s s.",
@@ -279,6 +329,8 @@
     "page": 25,
     "title": "Hypothetical case: faster fractional recovery",
     "start_seconds": 1311,
+    "duration_seconds": 35.01,
+    "narrated": true,
     "paragraphs": [
       "The next four slides are hypothetical comparison cases for interpreting traces.",
       "Here the blue experimental curve and green control curve rise to approximately the same peak above a common baseline, but the blue curve returns toward baseline more rapidly.",
@@ -290,6 +342,8 @@
     "page": 26,
     "title": "Hypothetical case: slower fractional recovery",
     "start_seconds": 1347,
+    "duration_seconds": 53.04,
+    "narrated": true,
     "paragraphs": [
       "Now the traces again begin their recovery from approximately the same peak displacement, but the blue experimental curve remains elevated longer than the green control curve.",
       "In a single-exponential description, slower fractional recovery means a larger tau and therefore a smaller k. This is the opposite of the previous hypothetical case.",
@@ -302,6 +356,8 @@
     "page": 27,
     "title": "Hypothetical case: a smaller peak",
     "start_seconds": 1401,
+    "duration_seconds": 49.37,
+    "narrated": true,
     "paragraphs": [
       "In this comparison, the blue experimental trace has a smaller peak increase than the green control trace. Both recover toward a similar baseline.",
       "A smaller peak is consistent with a smaller calcium load during the stimulus. That smaller calcium load gives a smaller initial displacement for the recovery.",
@@ -314,6 +370,8 @@
     "page": 28,
     "title": "Hypothetical case: a larger peak",
     "start_seconds": 1451,
+    "duration_seconds": 43.45,
+    "narrated": true,
     "paragraphs": [
       "Here the blue experimental trace has a larger peak increase than the green control trace. This is consistent with a larger stimulus-evoked calcium load.",
       "A larger signal can remain visibly above baseline longer even when its fractional decay time constant is unchanged. It can also have a steeper initial downward slope. In our model, the initial recovery slope is minus k times the initial deviation. A larger deviation therefore produces a larger absolute rate of decrease at the same k.",
@@ -324,6 +382,8 @@
     "page": 29,
     "title": "The actual data: peak size and recovery time",
     "start_seconds": 1496,
+    "duration_seconds": 62.56,
+    "narrated": true,
     "paragraphs": [
       "These are the representative control and G93A traces from the study. The G93A trace has the larger calcium increase. The fitted recovery time constants printed on the examples are eight-point-three seconds for control and eight-point-two seconds for G93A.",
       "The study also compares groups of cells. Its group analysis finds a larger stimulus-evoked calcium increase and larger area under the transient in G93A neurons, while the fitted recovery time constants are not significantly different.",
@@ -336,6 +396,8 @@
     "page": 30,
     "title": "Connecting the model inference to mechanism",
     "start_seconds": 1559,
+    "duration_seconds": 30.62,
+    "narrated": true,
     "paragraphs": [
       "The paper's broader conclusion draws on several kinds of evidence. Electrophysiological recordings and pharmacological separation of current components implicate a larger N-type calcium-channel contribution in G93A neurons. Protein and immunolabeling measurements provide evidence for increased N-type channel expression.",
       "The larger evoked calcium signal occurs without a statistically significant difference in fitted recovery time.",
@@ -346,6 +408,8 @@
     "page": 31,
     "title": "What the simple model has taught us",
     "start_seconds": 1591,
+    "duration_seconds": 49.13,
+    "narrated": true,
     "paragraphs": [
       "Return to the model summary. Constant calcium influx and concentration-proportional efflux produce a linear differential equation with a stable steady state and exponential relaxation.",
       "The steady state is j over k. The time constant is one over k. The initial condition determines where a particular trajectory begins. The phase diagram tells us which way that trajectory moves, and the solution formula tells us its time course.",
@@ -358,12 +422,16 @@
     "page": 32,
     "title": "Black separator - explicit silent hold",
     "start_seconds": 1641,
+    "duration_seconds": 1.0,
+    "narrated": false,
     "paragraphs": []
   },
   {
     "page": 33,
     "title": "Exponential growth and decay",
     "start_seconds": 1642,
+    "duration_seconds": 71.04,
+    "narrated": true,
     "paragraphs": [
       "Let capital M of t be a nonnegative quantity that changes with time. It could represent a concentration or another quantity for which the proposed rate law is appropriate.",
       "Assume that its rate of change is proportional to its current value. The differential equation is d M by d t equals alpha times M. Associate the initial condition M at time zero equals M zero.",
@@ -376,6 +444,8 @@
     "page": 34,
     "title": "Checking physical dimensions",
     "start_seconds": 1714,
+    "duration_seconds": 59.64,
+    "narrated": true,
     "paragraphs": [
       "This slide uses mass density as an example. The symbol m represents mass per volume, so its physical dimensions are mass divided by length cubed.",
       "The derivative d m by d t has those dimensions divided by time. On the right-hand side, alpha times m must have the same dimensions. Therefore alpha has dimensions of inverse time.",
@@ -388,6 +458,8 @@
     "page": 35,
     "title": "Solving by separation of variables",
     "start_seconds": 1775,
+    "duration_seconds": 62.48,
+    "narrated": true,
     "paragraphs": [
       "We can derive the exponential solution by separating variables. First suppose the initial value M zero is positive, so division by M is legitimate along the positive solution.",
       "Start with d M by d t equals alpha M. Move M to the denominator on the left and multiply by d t. This gives d M divided by M equals alpha d t.",
@@ -400,6 +472,8 @@
     "page": 36,
     "title": "Checking the differential equation and initial condition",
     "start_seconds": 1838,
+    "duration_seconds": 71.32,
+    "narrated": true,
     "paragraphs": [
       "Check the formula by substitution into the differential equation and initial condition. A solution of an initial value problem must satisfy both the differential equation and the initial condition.",
       "Take the proposed function M zero times the exponential of alpha t. M zero is constant, so it remains outside the derivative. By the chain rule, differentiating the exponential gives the same exponential multiplied by alpha.",
@@ -413,6 +487,8 @@
     "page": 37,
     "title": "The sign of alpha determines the dynamics",
     "start_seconds": 1910,
+    "duration_seconds": 69.52,
+    "narrated": true,
     "paragraphs": [
       "Assume the initial value m zero is positive. If alpha is positive, the exponential factor increases and the solution exhibits exponential growth. Larger positive alpha gives faster growth from the same starting value.",
       "If alpha is zero, the derivative is zero and the solution remains constant. If alpha is negative, the solution decreases toward zero without becoming negative.",
@@ -425,6 +501,8 @@
     "page": 38,
     "title": "A positive decay constant and an explicit minus sign",
     "start_seconds": 1981,
+    "duration_seconds": 68.76,
+    "narrated": true,
     "paragraphs": [
       "For decay, it is convenient to write d x by d t equals minus k x, with k explicitly assumed positive. The solution is x of t equals x zero times e to the minus k t.",
       "This is the same equation as the previous proportional-growth equation with alpha equal to minus k. We have simply chosen a parameter convention that makes the intended sign easy to see.",
@@ -437,6 +515,8 @@
     "page": 39,
     "title": "What half-life means",
     "start_seconds": 2051,
+    "duration_seconds": 60.96,
+    "narrated": true,
     "paragraphs": [
       "The half-life is the time required for a positive exponentially decaying quantity to become one-half of its initial value. It is denoted here by tau with a subscript one-half.",
       "On the graph, begin at x zero on the vertical axis, move down to x zero over two, and find the corresponding time on the horizontal axis. That time is the half-life.",
@@ -449,6 +529,8 @@
     "page": 40,
     "title": "Deriving the half-life",
     "start_seconds": 2113,
+    "duration_seconds": 60.76,
+    "narrated": true,
     "paragraphs": [
       "Begin with the defining condition: x at the half-life equals x zero divided by two. Substitute the exponential solution to obtain x zero times e to the minus k times the half-life, equals x zero over two.",
       "For a positive initial value, divide both sides by x zero. The exponential factor must therefore equal one-half.",
@@ -462,6 +544,8 @@
     "page": 41,
     "title": "Exponential time constant and half-life",
     "start_seconds": 2174,
+    "duration_seconds": 62.8,
+    "narrated": true,
     "paragraphs": [
       "The exponential time constant, tau, is the time required for a decaying quantity to decrease by a factor of e. After that time, the remaining value is x zero divided by e, approximately thirty-seven percent of x zero.",
       "Compare e to the minus k t with e to the minus t over tau. Matching the exponents gives tau equals one divided by k.",
@@ -474,6 +558,8 @@
     "page": 42,
     "title": "Characteristic time for exponential decay",
     "start_seconds": 2238,
+    "duration_seconds": 67.08,
+    "narrated": true,
     "paragraphs": [
       "The book defines characteristic time using the size of the signal's range divided by its maximum absolute rate of change, over the domain being considered.",
       "For a positive exponential decay starting at time zero and followed over all later times, the upper value is x zero and the infimum is zero. The total range is therefore x zero. Zero is approached as a limit, even though the curve does not reach it at finite time.",
@@ -486,6 +572,8 @@
     "page": 43,
     "title": "Writing the equation in terms of tau",
     "start_seconds": 2306,
+    "duration_seconds": 66.12,
+    "narrated": true,
     "paragraphs": [
       "We can write the decay model directly in terms of its time constant: d x by d t equals minus x over tau, with tau positive. Its solution is x zero times e to the minus t over tau.",
       "The exponent must be dimensionless, so tau has the same physical dimensions as time. In the left graph, changing x zero changes amplitude while leaving the fractional decay time unchanged. In the right graph, increasing tau slows the decay while keeping the initial value fixed.",
@@ -497,6 +585,8 @@
     "page": 44,
     "title": "Black end slide - explicit silent hold",
     "start_seconds": 2373,
+    "duration_seconds": 2.0,
+    "narrated": false,
     "paragraphs": []
   }
 ]

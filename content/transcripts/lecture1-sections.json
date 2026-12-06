@@ -1,0 +1,345 @@
+[
+  {
+    "page": 0,
+    "title": "Textbook cover",
+    "start_seconds": 0,
+    "duration_seconds": 36.0,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to Cellular Biophysics and Modeling, a required course in William & Mary’s undergraduate Neuroscience Program. I’m Greg Conradi Smith.",
+      "I wrote the textbook Cellular Biophysics and Modeling and created these slides, drawing largely on figures from the book. Generative AI prepared the initial narration transcript from my course materials, and I edited the transcript. The voice you hear is an AI-generated version of my voice, and AI tools helped synchronize the narration with the slides.",
+      "This lecture is copyright 2026 Greg Conradi Smith.",
+      "Let’s begin."
+    ]
+  },
+  {
+    "page": 1,
+    "title": "Cellular biophysics and modeling",
+    "start_seconds": 36,
+    "duration_seconds": 35.62,
+    "narrated": true,
+    "paragraphs": [
+      "Welcome to cellular biophysics and modeling, NSCI and APSC 351. Our subject is how physical mechanisms give rise to the electrical and chemical signals of living cells. The neuron in this image is paired with a differential equation for membrane voltage. That pairing captures the course: we will connect biological structures to quantitative rules for how their states change with time. We will develop the equation step by step. By studying currents, conductances, and the membrane's capacity to store charge, we will learn what each term means and what the equation predicts."
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Mathematics meets neuroscience",
+    "start_seconds": 72,
+    "duration_seconds": 34.26,
+    "narrated": true,
+    "paragraphs": [
+      "The overlap in this diagram is our working territory. On the neuroscience side are electrophysiology and cell signaling: membrane potentials, ionic currents, and chemical messengers. On the mathematical side are dynamics and differential equations: rules that describe change. We will learn these subjects together. For example, an ion channel is a protein, but its effect on voltage depends on how its conductance interacts with an electrical driving force and with other currents. A mathematical model helps us keep those interactions consistent and turn a proposed mechanism into a prediction."
+    ]
+  },
+  {
+    "page": 3,
+    "title": "Why use mathematics?",
+    "start_seconds": 107,
+    "duration_seconds": 33.26,
+    "narrated": true,
+    "paragraphs": [
+      "Why should mathematics matter for understanding a living cell? Consider a signal that rises after stimulation and then returns toward baseline. Quantitative models describe how high a calcium signal rises, how quickly it recovers, and whether it oscillates. Those questions concern relationships among processes acting over time. A derivative measures a rate of change, and a differential equation relates that rate to the cell's present state and inputs. Mathematics gives us a language for asking whether a collection of plausible mechanisms actually produces the behavior we observe."
+    ]
+  },
+  {
+    "page": 4,
+    "title": "Graphical reasoning and computation",
+    "start_seconds": 142,
+    "duration_seconds": 35.22,
+    "narrated": true,
+    "paragraphs": [
+      "Our emphasis will be on intuitive graphical methods as well as calculation and simulation. A graph of a rate of change can reveal whether a variable increases or decreases, where it can remain constant, and whether small perturbations grow or disappear. A simulation then shows a particular time course for chosen parameters and initial conditions. These approaches complement one another. Calculus supplies the language, graphical analysis supplies understanding, and computation helps explore cases that are difficult to solve by hand. We will develop the dynamics through concrete biological examples."
+    ]
+  },
+  {
+    "page": 5,
+    "title": "From hypothesis to prediction",
+    "start_seconds": 178,
+    "duration_seconds": 28.06,
+    "narrated": true,
+    "paragraphs": [
+      "Follow the cycle from experiment to hypothesis, then from hypothesis to prediction, and back to experiment. Words and diagrams can express a conceptual model. Differential equations make the assumptions more explicit and allow us to calculate their consequences. A mathematical model turns its assumptions into quantitative predictions. Disagreement is useful too, because it can expose a missing mechanism, an inappropriate approximation, or a mistaken interpretation of the measurement."
+    ]
+  },
+  {
+    "page": 6,
+    "title": "What is the brain's basic plan?",
+    "start_seconds": 207,
+    "duration_seconds": 26.02,
+    "narrated": true,
+    "paragraphs": [
+      "Before narrowing our attention to individual cells, let us ask how those cells fit into the brain's organization. A useful answer needs several scales: major anatomical regions, pathways between regions, local circuits, individual neurons, and molecular signaling mechanisms. The anatomical overview establishes a framework for the cellular examples. Identify the view and the main structures in each brain image."
+    ]
+  },
+  {
+    "page": 7,
+    "title": "Mechanisms and larger questions",
+    "start_seconds": 234,
+    "duration_seconds": 19.63,
+    "narrated": true,
+    "paragraphs": [
+      "The passage from Larry Swanson emphasizes that broad questions about thought, perception, and coordinated behavior do not have a single agreed explanatory framework. Cellular mechanisms provide a firmer starting point. We understand many aspects of nerve impulse conduction and synaptic transmission in considerable quantitative detail."
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Comparative gross anatomy",
+    "start_seconds": 255,
+    "duration_seconds": 25.3,
+    "narrated": true,
+    "paragraphs": [
+      "These photographs compare brains from a frog, rat, cat, monkey, and human. Notice both shared organization and differences in the relative prominence and folding of structures. Vertebrate brains share major organizational features, and different lineages elaborate them differently. Comparative anatomy helps us recognize common components before asking how their circuits and cellular properties support different behaviors."
+    ]
+  },
+  {
+    "page": 9,
+    "title": "Two views of a rat brain",
+    "start_seconds": 281,
+    "duration_seconds": 25.14,
+    "narrated": true,
+    "paragraphs": [
+      "The same rat brain is shown from above and from the side. Changing the viewing direction changes which structures are exposed. The paired cerebral hemispheres dominate the upper view, while the side view makes the relation between cerebrum, cerebellum, and brainstem easier to appreciate. A surface photograph hides internal structures and most of the connections between regions. Sections and schematic drawings will supply complementary information."
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Functional regions of cortex",
+    "start_seconds": 307,
+    "duration_seconds": 33.14,
+    "narrated": true,
+    "paragraphs": [
+      "This lateral cortical map marks primary somatosensory cortex as S one, primary visual cortex as V one, and primary auditory cortex as A one. It also indicates motor and association regions. Sensory information passes through multiple stages, and cortical regions receive feedback as well as feedforward input. The useful question is how a region participates in a connected system. Later we will connect such circuit questions to the electrical properties of the neurons involved."
+    ]
+  },
+  {
+    "page": 11,
+    "title": "Looking beneath the cortical surface",
+    "start_seconds": 341,
+    "duration_seconds": 18.63,
+    "narrated": true,
+    "paragraphs": [
+      "The cutaway image reveals structures that are not visible in an external photograph. Locate the thalamus near the center, the hippocampus and amygdala deeper in the forebrain, and the brainstem and cerebellum below and behind the cerebral hemispheres. The basal ganglia include several interconnected nuclei, some of which are labeled here."
+    ]
+  },
+  {
+    "page": 12,
+    "title": "A schematic vertebrate brain",
+    "start_seconds": 361,
+    "duration_seconds": 21.59,
+    "narrated": true,
+    "paragraphs": [
+      "The schematic compresses a three-dimensional brain into a simplified longitudinal plan. The spinal cord continues into the hindbrain, followed by midbrain structures, while thalamic and forebrain regions occupy more anterior positions. This is a useful example of abstraction. A diagram can sacrifice geometric detail to make relationships easier to see."
+    ]
+  },
+  {
+    "page": 13,
+    "title": "How many neurons?",
+    "start_seconds": 383,
+    "duration_seconds": 30.14,
+    "narrated": true,
+    "paragraphs": [
+      "How many neurons are there in a brain? Before answering, specify the organism, the region, and what is being counted. A whole-brain count differs from a cortical count, and neurons must be distinguished from other cell types. The important point for this introduction is the enormous scale of the system. Even a rough count raises a second question: how can so many cells produce coordinated activity? Counting parts is a beginning, but their organization, connections, and changing physiological states are essential to explaining what the system does."
+    ]
+  },
+  {
+    "page": 14,
+    "title": "The scale of a brain",
+    "start_seconds": 415,
+    "duration_seconds": 24.22,
+    "narrated": true,
+    "paragraphs": [
+      "The slide places an approximate human neuron count beside an estimate of the number of stars in the Milky Way. The textbook uses a similar comparison to motivate an order-of-magnitude calculation. If each neuron were represented by a grain of sand, how large would the collection be? Such exercises require us to state assumptions, keep units consistent, and distinguish a rough estimate from a measurement."
+    ]
+  },
+  {
+    "page": 15,
+    "title": "A transistor comparison",
+    "start_seconds": 440,
+    "duration_seconds": 13.67,
+    "narrated": true,
+    "paragraphs": [
+      "This slide uses a particular phone processor as a comparison, reporting nineteen billion transistors for the A seventeen Pro. Both biological and engineered systems contain very many interacting components."
+    ]
+  },
+  {
+    "page": 16,
+    "title": "Choosing the relevant level",
+    "start_seconds": 454,
+    "duration_seconds": 23.67,
+    "narrated": true,
+    "paragraphs": [
+      "The two lists run from large systems down to smaller components. On the biological side are brain, microcircuit, neuron, synapse, signaling complex, ion channel, and protein phosphorylation. On the computer side are network, computer, processor, integrated circuit, and transistor. A single neuron contains many channels and can perform substantial integration within its dendrites."
+    ]
+  },
+  {
+    "page": 17,
+    "title": "The neuron doctrine",
+    "start_seconds": 479,
+    "duration_seconds": 13.91,
+    "narrated": true,
+    "paragraphs": [
+      "Two central ideas of the neuron doctrine are that neurons are discrete cellular units and that their organization supports directional communication. The familiar sequence is dendrites, cell body, axon, and synaptic terminals."
+    ]
+  },
+  {
+    "page": 18,
+    "title": "What counts as a neuron type?",
+    "start_seconds": 494,
+    "duration_seconds": 32.7,
+    "narrated": true,
+    "paragraphs": [
+      "How many types of neurons are there? There is no useful answer until we say how a type is defined. We can classify neurons by shape, location, molecular markers, connections, neurotransmitter, or electrical behavior. Each classification emphasizes a different feature of the cell. Two neurons with similar shapes may express different ionic currents, while neurons in different regions may share a physiological mechanism. Our course focuses on the relationship between membrane mechanisms and dynamics, so electrical properties will be one important dimension of neuronal diversity."
+    ]
+  },
+  {
+    "page": 19,
+    "title": "Morphological diversity",
+    "start_seconds": 528,
+    "duration_seconds": 28.14,
+    "narrated": true,
+    "paragraphs": [
+      "Compare the reconstructed cells using the scale bars, which represent one hundred micrometers. Panels A and B show pyramidal neurons from cortex and hippocampus. Panel C shows a cerebellar Purkinje cell with an extensive dendritic arbor. Panel D shows a spinal motoneuron, with its axon not reconstructed, and panel E a cortical stellate neuron. Branching determines where synaptic inputs can arrive and how far signals must travel."
+    ]
+  },
+  {
+    "page": 20,
+    "title": "The importance of viewing direction",
+    "start_seconds": 557,
+    "duration_seconds": 14.51,
+    "narrated": true,
+    "paragraphs": [
+      "These two drawings show a Purkinje neuron from different orientations. In one view the dendritic arbor appears broad and highly branched; in the other it appears remarkably thin. The apparent difference comes from geometry and viewing direction."
+    ]
+  },
+  {
+    "page": 21,
+    "title": "Diversity across brain regions",
+    "start_seconds": 572,
+    "duration_seconds": 24.35,
+    "narrated": true,
+    "paragraphs": [
+      "This collection extends the comparison to pyramidal, thalamic, cerebellar, brainstem, and other neuronal forms. Dendritic architecture, synaptic placement, intrinsic conductances, and the surrounding circuit work together. The course will give us ways to connect measured voltage responses and ionic currents to mechanistic models, even when a full morphological reconstruction is unavailable."
+    ]
+  },
+  {
+    "page": 22,
+    "title": "From cells to pathways",
+    "start_seconds": 598,
+    "duration_seconds": 34.38,
+    "narrated": true,
+    "paragraphs": [
+      "Recognizing individual cell types leads naturally to the question of connectivity. Which neurons communicate with which others? Where does information enter a pathway, which intermediate stages does it pass through, and where can feedback act? A wiring diagram supplies constraints, but the same connections can support different activity patterns when the properties of the cells or synapses change. To understand a circuit, we will ultimately need both its architecture and its dynamics. The next figures provide a broad anatomical map on which to place those later cellular mechanisms."
+    ]
+  },
+  {
+    "page": 23,
+    "title": "Sensory pathways",
+    "start_seconds": 633,
+    "duration_seconds": 29.94,
+    "narrated": true,
+    "paragraphs": [
+      "The highlighted routes distinguish major sensory systems within a shared brain plan. The auditory route begins at the inner ear, passes through brainstem stations and the inferior colliculus, and continues through the medial geniculate region toward auditory cortex. Visual information travels from the retina toward the lateral geniculate region and visual cortex; the superior colliculus participates in another visual route. Olfactory pathways are also shown. Follow each route as a sequence of connections."
+    ]
+  },
+  {
+    "page": 24,
+    "title": "Somatic sensation and spinal circuits",
+    "start_seconds": 664,
+    "duration_seconds": 37.46,
+    "narrated": true,
+    "paragraphs": [
+      "Here the highlighted pathways emphasize somatic sensation and its relations to spinal and brainstem circuitry. Some sensory signals ascend through dorsal column and medial lemniscal routes, while other ascending routes and local connections have different destinations. Notice also the monosynaptic reflex arc connecting a sensory input to a motor output at the spinal level. The reflex arc uses a local spinal circuit. The diagram helps distinguish local circuits from longer ascending pathways, while reminding us that both rely on the same basic cellular operations: synaptic input, membrane integration, and action potential generation."
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Motor pathways and feedback",
+    "start_seconds": 702,
+    "duration_seconds": 33.06,
+    "narrated": true,
+    "paragraphs": [
+      "The motor schematic highlights descending cortical and brainstem routes, interactions with basal ganglia, and connections involving the cerebellum. Motor output reaches skeletal muscle through motor neurons, but control is distributed across several interacting systems. Feedback, sensory information, and the physiological state of participating neurons affect the result. At the cellular level, whether an input excites, inhibits, or changes the timing of a response depends on ionic conductances and reversal potentials. Those are the mechanisms we will develop in detail."
+    ]
+  },
+  {
+    "page": 26,
+    "title": "Reading a classic anatomical synthesis",
+    "start_seconds": 737,
+    "duration_seconds": 24.46,
+    "narrated": true,
+    "paragraphs": [
+      "Nauta and Feirtag's article provides a classic account of brain organization and is part of the assigned reading. Read the anatomical figures actively. Trace a pathway, identify its major relays, and compare the explanation in the text with what the arrows actually show. Its value here is the organizational framework. You should come away able to place a cellular experiment within a region and a pathway."
+    ]
+  },
+  {
+    "page": 27,
+    "title": "Why read primary literature?",
+    "start_seconds": 762,
+    "duration_seconds": 25.58,
+    "narrated": true,
+    "paragraphs": [
+      "Primary papers let us examine the connection between a scientific claim and the evidence used to support it. Begin by identifying the question, preparation, manipulation, and measurement. Then ask what was directly observed and what required a model or additional assumptions. The next examples preview ideas we will learn: voltage-gated currents, subthreshold oscillations, current-voltage relations, and the way cellular mechanisms influence circuits."
+    ]
+  },
+  {
+    "page": 28,
+    "title": "Currents and subthreshold oscillations",
+    "start_seconds": 789,
+    "duration_seconds": 18.27,
+    "narrated": true,
+    "paragraphs": [
+      "This study asks how different voltage-gated potassium currents contribute to membrane potential oscillations in hippocampal interneurons. The abstract describes patch recordings that separate currents by their kinetics and pharmacology, followed by a single-compartment model to investigate their functional consequences."
+    ]
+  },
+  {
+    "page": 29,
+    "title": "A model of deep brain stimulation",
+    "start_seconds": 808,
+    "duration_seconds": 29.14,
+    "narrated": true,
+    "paragraphs": [
+      "The title explicitly identifies this work as a computational model. Rubin and Terman examine how high-frequency stimulation could alter pathological rhythmicity and thalamic relay behavior. The proposed mechanism is more subtle than simply suppressing all activity: a change in the pattern of inhibition can improve responses in the modeled relay cell. Later in the course, phase-plane analysis and low-threshold calcium currents will make that reasoning accessible. For now, notice the scientific structure."
+    ]
+  },
+  {
+    "page": 30,
+    "title": "Calcium and potassium channel complexes",
+    "start_seconds": 838,
+    "duration_seconds": 21.63,
+    "narrated": true,
+    "paragraphs": [
+      "This example connects molecular organization to electrical function. The abstract reports complexes between calcium channels and large-conductance calcium-activated potassium channels. Calcium entering near a potassium channel can create a highly local signal that activates an outward current rapidly. That outward current can oppose depolarization and affect firing or transmitter release."
+    ]
+  },
+  {
+    "page": 31,
+    "title": "Persistent sodium current and bursting",
+    "start_seconds": 861,
+    "duration_seconds": 25.94,
+    "narrated": true,
+    "paragraphs": [
+      "The final paper preview concerns persistent sodium current in inspiratory neurons of the pre-Bötzinger complex. The abstract describes slow voltage ramps and pharmacology used to isolate a persistent inward current, then relates its properties to models of bursting. A key idea is a nonmonotonic current-voltage relation, including a region of negative slope. We will learn why the slope of a current-voltage curve matters for stability and regenerative behavior."
+    ]
+  },
+  {
+    "page": 32,
+    "title": "Course organization",
+    "start_seconds": 888,
+    "duration_seconds": 29.66,
+    "narrated": true,
+    "paragraphs": [
+      "Use the current Blackboard course pages and syllabus for administrative information, assigned readings, and deadlines. For studying, keep the slides, textbook, and your own notes together. When a diagram or equation is unfamiliar, write down a specific question about a variable, unit, mechanism, or inference. Those precise questions are much easier to resolve than a general feeling that a topic is difficult. Our aim is to build a connected understanding that you can use in later lectures and primary papers."
+    ]
+  },
+  {
+    "page": 33,
+    "title": "Practice and collaboration",
+    "start_seconds": 918,
+    "duration_seconds": 32.94,
+    "narrated": true,
+    "paragraphs": [
+      "Understanding grows through practice. Work through the problems, draw the graphs yourself, and explain the reasoning to another person. Collaboration is particularly useful when you compare approaches and identify where an assumption enters an argument; follow the current course policies for submitted work. After this introduction, you should be able to explain why dynamic biological phenomena call for quantitative models, place cellular mechanisms within larger circuits. In the next lecture we begin developing the graphical and temporal language needed to analyze those mechanisms."
+    ]
+  }
+]
