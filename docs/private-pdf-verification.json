@@ -10,5 +10,10 @@
   "all_link_paths_present": true,
   "source_main_equals_live_main": true,
   "visibility": "private",
-  "method": "Compare local PDF bytes with manifest SHA-256 and remote Git blob SHA/size; verify every public PDF link target in the authenticated private remote tree."
+  "method": "Compare local PDF bytes with manifest SHA-256 and remote Git blob SHA/size; verify every public PDF link target in the authenticated private remote tree.",
+  "representative_binary_downloads_verified": [
+    "docs/wp-content/uploads/2026/12/Lecture3-Slides.pdf",
+    "docs/wp-content/uploads/2026/12/readings/braddick-summary.pdf"
+  ],
+  "authenticated_browser_pdf_preview": "Lecture21-Slides.pdf rendered successfully"
 }

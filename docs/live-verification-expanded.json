@@ -1,0 +1,472 @@
+{
+  "verified_on": "2026-12-05",
+  "source_commit": "13845c5ace0aba1d7d0f5d399ffbd11da6f5180e",
+  "workflow_run": 47586909810,
+  "build": "success",
+  "deployment": "success",
+  "html_routes": 36,
+  "complete_study_pages": 24,
+  "canonical_sections": 998,
+  "published_files": 90,
+  "all_published_files_match_local_build": true,
+  "private_pdf_link_targets": 120,
+  "private_pdf_verification": "docs/private-pdf-verification.json",
+  "browser_checks": [
+    "Live Lecture 21 showed private slide link, required summary PDFs and DOI links, and recommended full articles",
+    "Private Lecture 21 slides opened and rendered successfully in the authenticated GitHub browser session",
+    "Live homoclinic search returned five results, with Lecture 14 first and Lecture 15 also present",
+    "Desktop and mobile navigation checked before deployment; deployed HTML/CSS/JS match local bytes"
+  ],
+  "files": [
+    {
+      "path": "feed.xml",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "search-index.json",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": ".nojekyll",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "course/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "resources/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "models/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "search/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "videos/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/CREDITS.md",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "readings/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture5-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture19A-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture12-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture16-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture1-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture17B-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture17A-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture11-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture19B-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture6-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture2-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture15-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture8-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture18-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture21-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture20A-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture20B-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture9-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture14-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture3-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture7-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture10-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture13-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "downloads/lecture4-narration.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-8/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-1/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-6/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-7/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-9/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-19a/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-17a/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-18/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-11/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-16/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-20a/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-10/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-21/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-5/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-2/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-4/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-19b/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/compartment-modeling/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-17b/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-20b/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-15/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-12/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-13/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "lectures/lecture-14/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/7872ecf4a09bd2f753.svg",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/textbook-cover.png",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/080339c55b9a96481b.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/155de4bf3e5569436e.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e3219ff04ddfba891d.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/8bf501369a5c99c72b.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/26db4d9db98816ef19.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/22dd635e6e08b286a4.ttf",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/194c482dfd762300c7.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/5df65705dac7712a5f.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course.js",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/a611c2fe40f7cf7aed.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/c7d1a98b0da0889be9.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/62958b55b13980ce6a.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/b6ca9c4674794b486a.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/b47e694864294106ee.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e95351cc4bb04d8874.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/4e55ac6a370042d32b.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course.css",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/2a9cf01218a2963e0c.woff2",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/course-banner.jpeg",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/e149d189005cbc4fae.eot",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/licenses/Lato-OFL.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "theme/assets/licenses/Raleway-OFL.txt",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/1/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/3/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "units/2/index.html",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "2026/12/05/lecture-videos-and-transcripts/index.html",
+      "status": 200,
+      "exact": true
+    }
+  ]
+}
