@@ -6,7 +6,7 @@ The public NSCI/APSC 351 blog has 24 permanent lecture study pages, with embedde
 
 ## Current review direction and December 6 site audit
 
-Greg now authorizes several substantive improvements at a time, including typos, broken links and usability fixes. This supersedes the historical one-suggestion-at-a-time approval cadence below. Batch commits/pushes roughly every five changes; do not request approval for each routine website improvement. New scientific narration caveats still require his explicit review.
+Greg requested several suggested improvements per review batch, superseding the historical one-suggestion-at-a-time cadence below. The current batch was implemented under that request. His updated editorial instructions now preapprove clear typos, misspellings, duplicated words and obvious copying/OCR errors without individual questions; present further substantive content or design decisions for review. Preserve meaning, citations, link destinations and quotations except unambiguous transcription errors. Batch commits/pushes roughly every five changes. New scientific narration caveats still require his explicit review.
 
 The current batch routes all 20 primer reading entries through the verified Swem catalog e-book and W&M-authenticated chapter links, using registered chapter DOIs in content/primer-access.json. All 36 sidebars and the About page use the library e-book. Native catalog inspection confirmed Cambridge eBooks online access and concurrent-access wording; a Chapter 2 proxy test reached W&M OpenAthens sign-in. No enrolled-student account test or completed e-book download was performed. Preserve both library and existing private GitHub/Blackboard routes. The site checker now enforces these library routes.
 
