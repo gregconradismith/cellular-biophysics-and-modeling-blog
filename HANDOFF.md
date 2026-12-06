@@ -4,6 +4,22 @@ Updated 6 December 2026.
 
 The public NSCI/APSC 351 blog has 24 permanent lecture study pages, with embedded current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. Lecture 19C remains the existing assigned Sherman and Connors talks in Blackboard.
 
+## Current review direction and December 6 site audit
+
+Greg now authorizes several substantive improvements at a time, including typos, broken links and usability fixes. This supersedes the historical one-suggestion-at-a-time approval cadence below. Batch commits/pushes roughly every five changes; do not request approval for each routine website improvement. New scientific narration caveats still require his explicit review.
+
+The current batch routes all 20 primer reading entries through the verified Swem catalog e-book and W&M-authenticated chapter links, using registered chapter DOIs in content/primer-access.json. All 36 sidebars and the About page use the library e-book. Native catalog inspection confirmed Cambridge eBooks online access and concurrent-access wording; a Chapter 2 proxy test reached W&M OpenAthens sign-in. No enrolled-student account test or completed e-book download was performed. Preserve both library and existing private GitHub/Blackboard routes. The site checker now enforces these library routes.
+
+Lecture 1 further reading now includes Gerald E. Schneider (2014), Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind, with its verified MIT Press page. No unverified DOI, PDF or licensed library link was invented. Required Nauta & Feirtag reading is preserved.
+
+The same batch restores Lecture 19C's assigned talks to ordered listings, the readings index, search, and neighboring lecture navigation; adds 25 readings jump links grouped by unit; fixes hyphen/en-dash and straight/curly apostrophe searches while preserving displayed spelling; improves visited-link contrast and search keyboard focus; and versions CSS/JS/search-index URLs for returning readers. Existing assigned talks remain unchanged.
+
+Local validation passes all 36 routes, 4,225 local references, 998 canonical transcript sections/search destinations and exact narration/caption downloads. Every primer entry was checked individually against Crossref metadata; all 25 readings jump targets exist. Four punctuation-pair searches return identical destinations, and five Unicode/highlight cases pass. Native Chrome reviewed desktop readings, Lecture 19C jump navigation, all 16 Hodgkin-Huxley results, and the reading index/library-link wrapping at 390px. Preview tab/server and device emulation/DevTools are closed; Keynote was not used.
+
+An automated audit checked 130 public destinations: 94 reachable, 32 publisher-blocked/rate-limited, 3 Scholarpedia HTTP 502 responses despite valid DOI registrations, and 1 private companion landing page requiring authentication. All 164 private PDF targets exist in the authenticated GitHub tree. No permanent broken destination was confirmed. These availability checks do not prove student access. See docs/site-audit-2026-12-06.json and the instructor archive's external-link-audit.json.
+
+Publish this validated batch and require a successful Pages workflow plus exact comparison of every live output. Final source SHA, workflow, live-byte and Git parity evidence belongs in the instructor repository at docs/course-blog-review-2026-12-06/site-audit-publication-verification.json. Do not treat this pre-publication review record as proof that deployment succeeded.
+
 ## Current PDF access and reading audit
 
 Greg chose both PDF routes. Student PDFs and assignment instructions use each lecture's Blackboard document, with existing course access. Individual PDF links also open the existing private GitHub companion, requiring separate repository access. The repository currently has no nonowner collaborators or teams; no permissions were changed. An enrolled-student account test was not performed, so do not claim that GitHub student access was verified.

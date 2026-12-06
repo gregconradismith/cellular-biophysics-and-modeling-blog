@@ -9,3 +9,5 @@ Public exports are an explicit selection. Never copy a private Git history, read
 Use the current lecture catalog, including split lecture IDs. Preserve the approved canonical transcript wording and scientific spelling. Any new interpretive caveats in narration require Greg's explicit review. Preserve the existing assigned Lecture 19C talks.
 
 Update HANDOFF.md after meaningful work. Commit and push requested work, verify local/tracking/live SHA parity, and distinguish source sync from successful Pages deployment. Never treat a successful push as proof that the live website changed.
+
+Primer book and chapter access links must use the verified W&M Libraries catalog permalink and institutional chapter routes in content/primer-access.json. Keep the library route on every primer reading and the textbook sidebar; do not substitute an unproxied publisher/DOI link for student access. Preserve the private PDF and Blackboard routes.

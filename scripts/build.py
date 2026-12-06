@@ -3,6 +3,8 @@ from pathlib import Path
 from html import escape
 from html.parser import HTMLParser
 import json
+import hashlib
+import re
 import shutil
 from xml.sax.saxutils import escape as xml_escape
 import markdown
@@ -12,8 +14,17 @@ OUT = ROOT / 'dist'
 SITE = json.loads((ROOT / 'content/site.json').read_text())
 LECTURES = json.loads((ROOT / 'content/lectures.json').read_text())
 RESOURCES = json.loads((ROOT / 'content/resources.json').read_text())
+PRIMER = json.loads((ROOT / 'content/primer-access.json').read_text())
 TEMPLATE = (ROOT / 'templates/page.html').read_text()
 PAGES, INDEX = {}, []
+# Keep assigned talks in the course sequence without treating them as narrated media.
+ASSIGNED = {**SITE['assigned_talks'], 'title': 'Assigned Sherman and Connors talks', 'study_route': '/units/3/#lecture-19c', 'kind': 'assigned-talks'}
+COURSE_SEQUENCE = []
+for lecture in LECTURES:
+    COURSE_SEQUENCE.append(lecture)
+    if lecture['id'] == '19B':
+        COURSE_SEQUENCE.append(ASSIGNED)
+
 
 
 class Text(HTMLParser):
@@ -90,7 +101,21 @@ def listing(lectures):
     for lecture in lectures:
         name = f'Lecture {lecture["id"]}: {lecture["title"]}'
         result += f'<li><a class="lecture-name" href="{local(lecture["study_route"])}">{escape(name)}</a><span class="lecture-duration">{duration(lecture["duration_seconds"])} · narrated slides</span><div class="lecture-links"><a href="{escape(watch(lecture))}">YouTube video</a><a href="{local(lecture["study_route"])}">Study page &amp; transcript</a><a href="{escape(lecture["slides_url"])}">Slides PDF · private GitHub</a><a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a></div></li>'
+        if lecture['id'] == '19B':
+            result += f'<li id="lecture-19c"><span class="lecture-name">Lecture 19C: Assigned Sherman and Connors talks</span><p>{escape(SITE["assigned_talks"]["title"])}</p><div class="lecture-links"><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></div></li>'
     return result + '</ul>'
+
+
+def primer_access(record):
+    doi = record.get('doi_url', '').removeprefix('https://doi.org/')
+    if not (doi == PRIMER['doi'] or doi.startswith(PRIMER['doi'] + '.')):
+        return []
+    if doi == PRIMER['doi']:
+        match = re.search(r'Chapter (\d+):', record['citation'])
+        chapter = match[1] if match else 'preface' if 'Preface' in record['citation'] else None
+        if chapter:
+            doi = PRIMER['chapters'][chapter]['doi']
+    return [('W&M library e-book', PRIMER['catalog_url']), ('Chapter via W&M' if doi != PRIMER['doi'] else 'E-book via W&M', PRIMER['institution_doi_base'] + doi)]
 
 
 def reading_list(records):
@@ -103,8 +128,11 @@ def reading_list(records):
             assert record['citation'].startswith(name) and record.get('source_url')
             citation = f'<a href="{escape(record["source_url"])}">{escape(name)}</a>' + escape(record['citation'][len(name):])
         result += '<li>' + citation + '<span class="reading-links">'
-        for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source')]:
-            if record.get(key) and not (key == 'source_url' and linked_source):
+        library_links = primer_access(record)
+        for label, url in library_links:
+            result += f' <a href="{escape(url)}">[{escape(label)}]</a>'
+        for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source'), ('publisher_url', 'Publisher')]:
+            if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
                 result += f' <a href="{escape(record[key])}">[{label}]</a>'
         result += '</span></li>'
     return result + '</ul>'
@@ -124,15 +152,24 @@ def reading_sections(identifier, level=2):
 
 def lecture_navigation(position, location):
     lecture = LECTURES[position]
+    sequence_position = next(i for i, item in enumerate(COURSE_SEQUENCE) if item['id'] == lecture['id'])
     links = []
-    if position:
-        previous = LECTURES[position - 1]
+    if sequence_position:
+        previous = COURSE_SEQUENCE[sequence_position - 1]
         links.append(f'<a rel="prev" href="{local(previous["study_route"])}">← Previous: Lecture {previous["id"]}</a>')
     links.append(f'<a href="@@BASE@@units/{lecture["unit"]}/">Unit {lecture["unit"]} lectures</a>')
-    if position + 1 < len(LECTURES):
-        following = LECTURES[position + 1]
+    if sequence_position + 1 < len(COURSE_SEQUENCE):
+        following = COURSE_SEQUENCE[sequence_position + 1]
         links.append(f'<a rel="next" href="{local(following["study_route"])}">Next: Lecture {following["id"]} →</a>')
     return f'<nav class="resource-links lecture-navigation" aria-label="Lecture navigation {location}">' + ''.join(links) + '</nav>'
+
+
+def reading_jump_links():
+    groups = []
+    for unit in SITE['units']:
+        links = ''.join(f'<li><a href="#lecture-{item["id"].lower()}" aria-label="Lecture {item["id"]} readings">{item["id"]}</a></li>' for item in COURSE_SEQUENCE if item['unit'] == unit['id'])
+        groups.append(f'<section><h3>Unit {unit["id"]}</h3><ul>{links}</ul></section>')
+    return '<nav class="reading-jump" aria-label="Jump to lecture readings"><h2>Find a lecture</h2><div class="reading-jump-groups">' + ''.join(groups) + '</div></nav>'
 
 
 if OUT.exists():
@@ -153,16 +190,16 @@ for name, title in [('course', 'About the course'), ('models', 'Models & Games')
 page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a href="{local(path)}">{label}</a></li>' for label, path in [('Readings and PDFs', '/readings/'), ('Lecture video library', '/videos/'), ('Models & Games', '/models/'), ('Search all lecture transcripts', '/search/')]) + '</ul>'))
 for unit in SITE['units']:
     body = '<p>' + escape(unit['description']) + '</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
-    if unit['id'] == 3:
-        talks = SITE['assigned_talks']
-        body += f'<h2>Assigned talks</h2><p><strong>Lecture 19C: {escape(talks["title"])}</strong><br><a href="{escape(talks["blackboard_url"])}">Open the existing Sherman and Connors talks and notes on Blackboard</a>.</p>'
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
-page('/videos/', 'Lecture video library', article('Lecture video library', '<p>Each lecture has a YouTube video, slide-linked transcript, slides PDF, and reading links. Videos include the textbook-cover opening and authorship/AI disclosure.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
+page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slides PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
-reading_body = reading_intro
+reading_body = reading_intro + reading_jump_links()
 for lecture in LECTURES:
     reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3) + '</section>'
+    if lecture['id'] == '19B':
+        reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p></section>'
 page('/readings/', 'Readings', article('Readings', reading_body))
+INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3})
 section_count = 0
 for position, lecture in enumerate(LECTURES):
     identifier = lecture['id']
@@ -204,15 +241,19 @@ unit_options = '<option value="">All units</option>' + ''.join(f'<option value="
 search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div></form><p>Choose a unit to search its lectures, transcripts and reading references.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
 page('/search/', 'Search', article('Search the course', search), False)
 page('/404.html', 'Page not found', article('Page not found', '<p><a href="@@BASE@@">Return to the course homepage</a> or browse the <a href="@@BASE@@videos/">lecture library</a>.</p>'), False)
+index_json = json.dumps(INDEX, ensure_ascii=False, separators=(',', ':'))
+versions = {'@@STYLE_VERSION@@': hashlib.sha256((ROOT/'theme/assets/course.css').read_bytes()).hexdigest()[:12], '@@SCRIPT_VERSION@@': hashlib.sha256((ROOT/'theme/assets/course.js').read_bytes()).hexdigest()[:12], '@@SEARCH_VERSION@@': hashlib.sha256(index_json.encode()).hexdigest()[:12]}
 for route, record in PAGES.items():
     depth = len(route.strip('/').split('/')) if route.strip('/') and route.endswith('/') else 0
     base = '../' * depth or './'
     dest = OUT / (route.strip('/') + '/index.html' if route.endswith('/') and route != '/' else 'index.html' if route == '/' else route.lstrip('/'))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@BASE@@', base)
+    rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)
+    for token, version in versions.items():
+        rendered = rendered.replace(token, version)
     assert '@@' not in rendered
     dest.write_text(rendered)
-(OUT / 'search-index.json').write_text(json.dumps(INDEX, ensure_ascii=False, separators=(',', ':')))
+(OUT / 'search-index.json').write_text(index_json)
 url = SITE['url']
 rss = f'<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>{xml_escape(SITE["title"])}</title><link>{url}/</link><description>Course updates for NSCI/APSC 351</description><item><title>{post_title}</title><link>{url}{post_route}</link><guid>{url}{post_route}</guid><pubDate>Sat, 05 Dec 2026 12:00:00 -0500</pubDate><description>{xml_escape(plain(post_body))}</description></item></channel></rss>'
 (OUT / 'feed.xml').write_text(rss)

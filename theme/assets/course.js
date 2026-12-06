@@ -17,7 +17,7 @@ if(form){
  const more=document.createElement('button');
  more.type='button';more.className='search-more';more.textContent='Show more results';
  more.setAttribute('aria-controls','search-results');more.hidden=true;results.after(more);
- const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase();
+ const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
  // Map normalized matches back to the original text so spelling and accents survive.
  function matchRanges(text,words){
   let folded='',offset=0;const positions=[];
@@ -66,7 +66,7 @@ if(form){
   const version=++searchVersion;
   more.hidden=true;more.onclick=null;results.textContent='Searching…';
   try{
-   if(!index){const response=await fetch(document.body.dataset.base+'search-index.json');if(!response.ok)throw Error('Search index unavailable');index=await response.json();}
+   if(!index){const response=await fetch(document.body.dataset.base+'search-index.json?v='+encodeURIComponent(document.body.dataset.searchVersion));if(!response.ok)throw Error('Search index unavailable');index=await response.json();}
    // A later submission owns the results even if an earlier fetch finishes last.
    if(version!==searchVersion)return;
    const words=normalize(query).trim().split(/\s+/).filter(Boolean);if(!words.length){results.textContent='Enter a topic or phrase.';return;}

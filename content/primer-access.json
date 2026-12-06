@@ -1,0 +1,113 @@
+{
+  "doi": "10.1017/9780511793905",
+  "catalog_url": "https://wm.primo.exlibrisgroup.com/permalink/01COWM_INST/u26amc/alma991033182129803196",
+  "institution_doi_base": "https://doi-org.proxy.wm.edu/",
+  "metadata_source": "https://api.crossref.org/works?filter=isbn:9780511793905&rows=100",
+  "chapters": {
+    "preface": {
+      "doi": "10.1017/9780511793905.001",
+      "registered_title": "Preface",
+      "pages": "xi-xii"
+    },
+    "1": {
+      "doi": "10.1017/9780511793905.002",
+      "registered_title": "Introduction",
+      "pages": "1-12"
+    },
+    "2": {
+      "doi": "10.1017/9780511793905.004",
+      "registered_title": "Compartmental Modeling",
+      "pages": "15-41"
+    },
+    "3": {
+      "doi": "10.1017/9780511793905.005",
+      "registered_title": "Phase Diagrams",
+      "pages": "42-58"
+    },
+    "4": {
+      "doi": "10.1017/9780511793905.006",
+      "registered_title": "Ligands, Receptors and Rate Laws",
+      "pages": "59-80"
+    },
+    "5": {
+      "doi": "10.1017/9780511793905.007",
+      "registered_title": "Function Families and Characteristic Times",
+      "pages": "81-97"
+    },
+    "6": {
+      "doi": "10.1017/9780511793905.008",
+      "registered_title": "Bifurcation Diagrams of Scalar ODEs",
+      "pages": "98-112"
+    },
+    "7": {
+      "doi": "10.1017/9780511793905.010",
+      "registered_title": "The Nernst Equilibrium Potential",
+      "pages": "115-131"
+    },
+    "8": {
+      "doi": "10.1017/9780511793905.011",
+      "registered_title": "The Current Balance Equation",
+      "pages": "132-153"
+    },
+    "9": {
+      "doi": "10.1017/9780511793905.012",
+      "registered_title": "GHK Theory of Membrane Permeation",
+      "pages": "154-168"
+    },
+    "10": {
+      "doi": "10.1017/9780511793905.014",
+      "registered_title": "Voltage-Gated Ionic Currents",
+      "pages": "171-184"
+    },
+    "11": {
+      "doi": "10.1017/9780511793905.015",
+      "registered_title": "Regenerative Ionic Currents and Bistability",
+      "pages": "185-198"
+    },
+    "12": {
+      "doi": "10.1017/9780511793905.016",
+      "registered_title": "Voltage-Clamp Recording",
+      "pages": "199-215"
+    },
+    "13": {
+      "doi": "10.1017/9780511793905.017",
+      "registered_title": "Hodgkin-Huxley Model of the Action Potential",
+      "pages": "216-232"
+    },
+    "14": {
+      "doi": "10.1017/9780511793905.019",
+      "registered_title": "The Morris-Lecar Model",
+      "pages": "235-251"
+    },
+    "15": {
+      "doi": "10.1017/9780511793905.020",
+      "registered_title": "Phase Plane Analysis",
+      "pages": "252-274"
+    },
+    "16": {
+      "doi": "10.1017/9780511793905.021",
+      "registered_title": "Linear Stability Analysis",
+      "pages": "275-294"
+    },
+    "17": {
+      "doi": "10.1017/9780511793905.023",
+      "registered_title": "Type II Excitability and Oscillations (Hopf Bifurcation)",
+      "pages": "297-318"
+    },
+    "18": {
+      "doi": "10.1017/9780511793905.024",
+      "registered_title": "Type I Excitability and Oscillations (SNIC and SHO Bifurcations)",
+      "pages": "319-337"
+    },
+    "19": {
+      "doi": "10.1017/9780511793905.025",
+      "registered_title": "The Low-Threshold Calcium Spike",
+      "pages": "338-352"
+    },
+    "20": {
+      "doi": "10.1017/9780511793905.026",
+      "registered_title": "Synaptic Currents",
+      "pages": "353-367"
+    }
+  }
+}

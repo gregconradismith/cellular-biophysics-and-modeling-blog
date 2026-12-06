@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local source/build and native Chrome review; final live proof is in the instructor repository after deployment.",
+  "changes": [
+    "Route every primer reading and textbook sidebar through W&M Libraries, with institutional chapter links.",
+    "Add Gerald E. Schneider (2014), Brain Structure and Its Origins, to Lecture 1 further reading and consolidated index.",
+    "Include existing Lecture 19C assigned talks in listings, readings, search and neighboring lecture navigation.",
+    "Add 25 lecture jump links grouped by unit to the readings index.",
+    "Match hyphen/dash and apostrophe variants in search while preserving scientific spelling and highlights.",
+    "Improve visited link contrast and search keyboard focus.",
+    "Version shared CSS, JavaScript and search index so returning readers receive updates."
+  ],
+  "primer": {
+    "catalog_url": "https://wm.primo.exlibrisgroup.com/permalink/01COWM_INST/u26amc/alma991033182129803196",
+    "metadata_source": "https://api.crossref.org/works?filter=isbn:9780511793905&rows=100",
+    "chapter_registration_records_checked": 21,
+    "reading_entries_checked": 20,
+    "all_entries_have_library_book_and_chapter_routes": true,
+    "all_36_pages_have_library_textbook_links": true,
+    "native_catalog_online_provider": "Cambridge University Press eBooks",
+    "native_catalog_access_model": "Please note that the platform supports concurrent access (EA)",
+    "chapter_route_audition": "Chapter 2 institutional proxy reached W&M OpenAthens Choose how to sign in, with William & Mary Account option. No sign-in was performed.",
+    "enrolled_student_access_tested": false,
+    "entries": [
+      {
+        "lecture": "1",
+        "citation": "Greg Conradi Smith. Apologia / Preface. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.001"
+      },
+      {
+        "lecture": "1",
+        "citation": "Greg Conradi Smith. Chapter 1: Introduction. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.002"
+      },
+      {
+        "lecture": "2",
+        "citation": "Greg Conradi Smith. Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.007"
+      },
+      {
+        "lecture": "3",
+        "citation": "Greg Conradi Smith. Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.004"
+      },
+      {
+        "lecture": "3",
+        "citation": "Greg Conradi Smith. Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.005"
+      },
+      {
+        "lecture": "3",
+        "citation": "Greg Conradi Smith. Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.006"
+      },
+      {
+        "lecture": "4",
+        "citation": "Greg Conradi Smith. Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.010"
+      },
+      {
+        "lecture": "4",
+        "citation": "Nernst equilibrium potential: Supplemental notes.",
+        "chapter_doi": "10.1017/9780511793905.010"
+      },
+      {
+        "lecture": "5",
+        "citation": "Greg Conradi Smith. Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.011"
+      },
+      {
+        "lecture": "6",
+        "citation": "Greg Conradi Smith. Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.012"
+      },
+      {
+        "lecture": "7",
+        "citation": "Greg Conradi Smith. Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.014"
+      },
+      {
+        "lecture": "7",
+        "citation": "Greg Conradi Smith. Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.015"
+      },
+      {
+        "lecture": "8",
+        "citation": "Greg Conradi Smith. Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.008"
+      },
+      {
+        "lecture": "9",
+        "citation": "Greg Conradi Smith. Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.016"
+      },
+      {
+        "lecture": "9",
+        "citation": "Greg Conradi Smith. Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.017"
+      },
+      {
+        "lecture": "10",
+        "citation": "Greg Conradi Smith. Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.019"
+      },
+      {
+        "lecture": "11",
+        "citation": "Greg Conradi Smith. Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.020"
+      },
+      {
+        "lecture": "12",
+        "citation": "Greg Conradi Smith. Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.021"
+      },
+      {
+        "lecture": "12",
+        "citation": "Greg Conradi Smith. Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.023"
+      },
+      {
+        "lecture": "13",
+        "citation": "Greg Conradi Smith. Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
+        "chapter_doi": "10.1017/9780511793905.024"
+      }
+    ]
+  },
+  "schneider": {
+    "citation": "Schneider, Gerald E. (2014). Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind. MIT Press.",
+    "publisher_url": "https://mitpress.mit.edu/9780262026734/brain-structure-and-its-origins/",
+    "source": "https://mitpress.mit.edu/9780262026734/brain-structure-and-its-origins/",
+    "verified_author": "Gerald E. Schneider",
+    "verified_publication_year": 2014,
+    "verified_print_isbn": "9780262026734",
+    "verified_ebook_isbn": "9780262321679",
+    "unverified_pdf_or_library_access_not_added": true
+  },
+  "local_checks": {
+    "html_routes": 36,
+    "reading_jump_targets": 25,
+    "lecture_19c_entries_and_neighbors": "passed",
+    "versioned_assets_match_hashes": true,
+    "canonical_sections": 998,
+    "exact_narration_caption_downloads": true,
+    "javascript_syntax": "passed",
+    "search_variants": {
+      "query_comparisons": [
+        {
+          "queries": [
+            "hodgkin-huxley",
+            "hodgkin–huxley"
+          ],
+          "equal_destinations": true,
+          "result_count": 16
+        },
+        {
+          "queries": [
+            "morris-lecar",
+            "morris–lecar"
+          ],
+          "equal_destinations": true,
+          "result_count": 18
+        },
+        {
+          "queries": [
+            "fitzhugh-nagumo",
+            "fitzhugh–nagumo"
+          ],
+          "equal_destinations": true,
+          "result_count": 9
+        },
+        {
+          "queries": [
+            "brain's",
+            "brain’s"
+          ],
+          "equal_destinations": true,
+          "result_count": 6
+        }
+      ],
+      "original_spelling_and_unicode_offsets_cases_passed": 5
+    }
+  },
+  "browser": {
+    "application": "Native Google Chrome",
+    "desktop_readings_layout": "reviewed",
+    "lecture_19c_reading_jump": "opened correct fragment",
+    "ascii_hodgkin_huxley_search": "16 of 16 results, including en-dash spelling",
+    "mobile_readings_viewport_width": 390,
+    "mobile_reading_jump_links_and_library_link_wrapping": "reviewed",
+    "preview_tab_closed": true,
+    "device_emulation_and_DevTools_closed": true,
+    "preview_server_stopped": true,
+    "keynote_used": false
+  },
+  "external_link_audit_summary": {
+    "public_destinations_checked": 130,
+    "results": {
+      "reachable": 94,
+      "publisher_unavailable_during_check": 3,
+      "blocked_or_rate_limited": 32,
+      "private_repository_authentication_required": 1
+    },
+    "private_pdf_targets_verified": 164,
+    "blackboard_student_access_not_tested": true
+  }
+}

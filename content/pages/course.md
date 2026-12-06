@@ -13,7 +13,7 @@ Assignments, announcements, and current course instructions remain in [Blackboar
 
 ## Textbook
 
-Greg Conradi Smith, *Cellular Biophysics and Modeling: A Primer on the Computational Biology of Excitable Cells*. Cambridge University Press. [Publisher and DOI](https://doi.org/10.1017/9780511793905).
+Greg Conradi Smith, *Cellular Biophysics and Modeling: A Primer on the Computational Biology of Excitable Cells*. Cambridge University Press. [Read the e-book through W&M Libraries](@@BOOK_URL@@).
 
 The [existing online materials collection](https://gregconradismith.github.io/cellular-biophysics-and-modeling/) provides additional readings, exercises, and interactive models.
 
@@ -21,7 +21,7 @@ The [existing online materials collection](https://gregconradismith.github.io/ce
 
 Start with the lecture recording, follow the relevant figures in the slides, and return to the assigned book chapters and research articles. All 24 narrated lectures include searchable transcripts with links to the corresponding points in the video.
 
-Each lecture page links to slides, the YouTube video, required and recommended readings, and the approved narration TXT. Students can open PDFs through Blackboard using their course access. PDF links to the private GitHub companion are also retained for readers with separate repository access. Public DOI and publisher links are listed alongside the readings.
+Each lecture page links to slides, the YouTube video, required and recommended readings, and the approved narration TXT. Students can open PDFs through Blackboard using their course access. PDF links to the private GitHub companion are also retained for readers with separate repository access. Primer chapter links use W&M Libraries access; sign in with your W&M account when prompted. Public DOI and publisher links accompany other readings.
 
 ## Narration and authorship
 
