@@ -6,7 +6,7 @@ const vm=require('node:vm');
 const root=path.resolve(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'theme/assets/course.js'),'utf8');
 const helpers=source.slice(source.indexOf('// Pure search helpers:'),source.indexOf("const form=document.getElementById('site-search');"));
-const context={URLSearchParams};vm.createContext(context);vm.runInContext(helpers,context);
+const context={URLSearchParams,URL};vm.createContext(context);vm.runInContext(helpers,context);
 const index=JSON.parse(fs.readFileSync(path.join(root,'dist/search-index.json'),'utf8'));
 const lectures=JSON.parse(fs.readFileSync(path.join(root,'content/lectures.json'),'utf8'));
 const find=(q,unit='',type='')=>context.findSearchResults(index,q,unit,type);
@@ -118,4 +118,11 @@ for(const [text,words,expected] of [
  const ranges=context.matchRanges(text,words);
  assert.deepEqual(Array.from(ranges,([start,end])=>text.slice(start,end)),expected);checks++;
 }
+// Timestamp playback preserves the embedded video and uses whole-second offsets.
+const playerURL=context.timestampPlayerURL('https://www.youtube-nocookie.com/embed/gdstD_Tdlak?cc_lang_pref=en',838.9);
+const player=new URL(playerURL);
+assert.equal(player.origin,'https://www.youtube-nocookie.com');assert.equal(player.pathname,'/embed/gdstD_Tdlak');assert.equal(player.searchParams.get('cc_lang_pref'),'en');assert.equal(player.searchParams.get('start'),'838');assert.equal(player.searchParams.get('autoplay'),'1');checks++;
+assert.equal(new URL(context.timestampPlayerURL(playerURL,0)).searchParams.get('start'),'0');checks++;
+assert.equal(new URL(context.timestampPlayerURL(playerURL,60)).searchParams.getAll('start').length,1);checks++;
+for(const seconds of [-1,NaN,Infinity,'invalid']){assert.equal(context.timestampPlayerURL(playerURL,seconds),null);checks++;}
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));

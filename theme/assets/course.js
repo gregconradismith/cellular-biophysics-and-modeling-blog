@@ -4,11 +4,16 @@ document.documentElement.classList.add('js');
 const navigation=document.getElementById('site-navigation');
 const menuButton=navigation.querySelector('.menu-toggle');
 menuButton.addEventListener('click',()=>{const open=navigation.classList.toggle('toggled');menuButton.setAttribute('aria-expanded',String(open));});
-for(const item of navigation.querySelectorAll('.menu-item-has-children')){
+const parentMenus=[...navigation.querySelectorAll('.menu-item-has-children')];
+function closeOtherMobileMenus(current){
+ if(!matchMedia('(max-width:800px)').matches)return;
+ parentMenus.filter(item=>item!==current).forEach(item=>item.classList.remove('focus','touch-open'));
+}
+for(const item of parentMenus){
  const link=item.querySelector(':scope > a');
- item.addEventListener('focusin',()=>item.classList.add('focus'));
+ item.addEventListener('focusin',()=>{closeOtherMobileMenus(item);item.classList.add('focus');});
  item.addEventListener('focusout',event=>{if(!item.contains(event.relatedTarget))item.classList.remove('focus');});
- link.addEventListener('click',event=>{if(matchMedia('(max-width:800px)').matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}});
+ link.addEventListener('click',event=>{closeOtherMobileMenus(item);if(matchMedia('(max-width:800px)').matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}});
 }
 navigation.addEventListener('keydown',event=>{
  if(event.key!=='Escape')return;
@@ -103,6 +108,15 @@ function highlightExcerpt(container,text,words){
  }
  container.append(document.createTextNode(text.slice(cursor)));
 }
+function timestampPlayerURL(source,seconds){
+ const start=Number(seconds);
+ if(!Number.isFinite(start)||start<0)return null;
+ const url=new URL(source);
+ url.searchParams.set('start',String(Math.floor(start)));
+ url.searchParams.set('autoplay','1');
+ url.searchParams.set('playsinline','1');
+ return url.href;
+}
 const form=document.getElementById('site-search');
 if(form){
  const field=form.querySelector('input'),unit=form.querySelector('#search-unit'),type=form.querySelector('#search-type'),results=document.getElementById('search-results');let index,searchVersion=0;
@@ -159,7 +173,19 @@ if(form){
      results.append(link);
     }
    }
-  }catch(error){if(version===searchVersion){more.hidden=true;results.textContent='Search could not load. You can still browse the course menu and video library.';}}
+  }catch(error){
+   if(version!==searchVersion)return;
+   index=undefined;more.hidden=true;
+   const message=document.createElement('p');message.textContent='Search could not load. Try again or browse the course materials.';
+   const actions=document.createElement('div');actions.className='search-error-actions';
+   const retry=document.createElement('button');retry.type='button';retry.className='search-more';retry.textContent='Retry search';
+   retry.addEventListener('click',()=>{field.focus();runSearch();});
+   actions.append(retry);
+   for(const [route,label] of [['videos/','Browse lectures'],['readings/','Browse readings']]){
+    const link=document.createElement('a');link.className='search-recovery';link.href=document.body.dataset.base+route;link.textContent=label;actions.append(link);
+   }
+   results.replaceChildren(message,actions);
+  }
  }
  function runSearch(){
   const state={q:field.value.trim(),unit:unit.value,type:type.value};
@@ -180,6 +206,31 @@ if(form){
  window.addEventListener('popstate',restoreSearch);
  restoreSearch();
 
+}
+
+// A timestamp remains a normal YouTube link without JS or on modified clicks.
+const lectureVideo=document.getElementById('lecture-video');
+if(lectureVideo){
+ const frame=lectureVideo.querySelector('iframe');
+ const returnParagraph=document.createElement('p');returnParagraph.className='video-return';returnParagraph.hidden=true;
+ const returnLink=document.createElement('a');returnLink.textContent='Return to transcript passage';returnParagraph.append(returnLink);lectureVideo.after(returnParagraph);
+ let activeTimestamp;
+ returnLink.addEventListener('click',()=>{
+  if(activeTimestamp){activeTimestamp.closest('details').open=true;requestAnimationFrame(()=>activeTimestamp.focus({preventScroll:true}));}
+ });
+ for(const link of document.querySelectorAll('a.timestamp[data-start-seconds]')){
+  link.textContent=link.textContent.replace('Open in video','Play here');
+  link.parentElement.querySelector('.video-external').hidden=false;
+  link.addEventListener('click',event=>{
+   if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+   const source=timestampPlayerURL(frame.src,link.dataset.startSeconds);
+   if(!source)return;
+   event.preventDefault();activeTimestamp=link;
+   returnLink.href='#'+link.closest('details').id;returnParagraph.hidden=false;
+   frame.loading='eager';frame.src=source;
+   lectureVideo.focus({preventScroll:true});lectureVideo.scrollIntoView({block:'start'});
+  });
+ }
 }
 
 // Native disclosures retain keyboard support and all canonical text without JS.

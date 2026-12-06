@@ -80,6 +80,8 @@ for lecture,record in zip(lectures,imports):
         assert section['paragraphs']==paragraphs
         assert all('<p>'+escape(p)+'</p>' in text for p in paragraphs)
         assert f'&amp;t={section["start_seconds"]}s' in text
+        assert f'data-start-seconds="{section["start_seconds"]}"' in text
+        assert f'class="video-external" href="https://www.youtube.com/watch?v={lecture["youtube_id"]}&amp;t={section["start_seconds"]}s"' in text
         assert section['start_seconds']<record['duration_seconds']
     assert lecture['slides_url'] in text and lecture['youtube_id'] in text
     caption=ROOT/'content/captions'/f'{stem}.srt'

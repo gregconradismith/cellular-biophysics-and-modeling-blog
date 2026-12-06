@@ -86,3 +86,13 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .search-filter{display:flex;align-items:center;gap:10px;max-width:100%}
 .search-filter select{min-width:0}
 @media(max-width:600px){.search-filter{width:100%}.search-filter label{flex:0 0 5.5rem}.search-filter select{flex:1}}
+
+.timestamp-links{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.timestamp-links a{display:inline-flex;align-items:center;min-height:44px}
+.video-external[hidden],.video-return[hidden]{display:none!important}
+.video-return a{display:inline-flex;align-items:center;min-height:44px}
+.search-error-actions{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.search-error-actions .search-more{margin:0}
+@media print{.video-return,.video-external{display:none!important}}
+/* Touch menus use explicit state; emulated hover must not keep siblings open. */
+@media(max-width:800px){.main-navigation li:hover>ul{display:none}.main-navigation li.focus>ul,.main-navigation li.touch-open>ul{display:block}}
