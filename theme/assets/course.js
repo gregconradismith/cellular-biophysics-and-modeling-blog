@@ -126,6 +126,10 @@ function timestampPlayerURL(source,seconds){
  url.searchParams.set('playsinline','1');
  return url.href;
 }
+function searchExcerptText(row){
+ const prefix=row.kind==='reading'&&row.reading_category?row.reading_category+'. ':'';
+ return prefix&&row.text.startsWith(prefix)?row.text.slice(prefix.length):row.text;
+}
 function searchResultMetadata(row){
  // Retain the assignment's original label, including optional and unannotated copies.
  return row.kind==='reading'&&row.reading_category?'Unit '+row.unit+' · '+row.reading_category:'';
@@ -141,11 +145,11 @@ if(form){
   const heading=document.createElement('h2'),link=document.createElement('a'),snippet=document.createElement('p');
   link.href=searchResultHref(row,document.body.dataset.base,query);
   link.textContent=row.title;heading.append(link);
-  const excerpt=searchExcerpt(row.text,words);
+  const excerpt=searchExcerpt(searchExcerptText(row),words);
   highlightExcerpt(snippet,excerpt,words);
   article.append(heading);
   const metadata=searchResultMetadata(row);
-  if(metadata){const label=document.createElement('p');label.className='search-result-meta';label.textContent=metadata;article.append(label);}
+  if(metadata){const label=document.createElement('p');label.className='search-result-meta';highlightExcerpt(label,metadata,words);article.append(label);}
   article.append(snippet);return article;
  }
  async function search(query,selectedUnit=unit.value,selectedType=type.value){
