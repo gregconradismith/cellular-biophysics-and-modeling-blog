@@ -55,7 +55,25 @@ def article(title, body, meta=''):
 
 def page(route, title, body, search=True, search_body=None, unit=None, lecture_id=None, kind=None):
     assert route not in PAGES
-    PAGES[route] = {'title': title, 'body': body}
+    # Describe the existing page, using catalog titles rather than new scientific prose.
+    descriptions = {
+        '/': 'NSCI/APSC 351 at William & Mary, taught by Greg Conradi Smith. Explore lecture videos, slides, readings, transcripts and interactive models.',
+        '/course/': 'About NSCI/APSC 351, Cellular Biophysics and Modeling: the course, Greg Conradi Smith’s textbook and how to use the lecture materials.',
+        '/models/': 'Interactive models and games for NSCI/APSC 351, grouped by unit and linked to the lectures they accompany.',
+        '/resources/': 'Find NSCI/APSC 351 readings, the author bibliography, lecture videos, models, games and transcript search.',
+        '/videos/': 'Browse all 24 narrated NSCI/APSC 351 lectures, plus the assigned Lecture 19C talks, with study-page, slide and Blackboard links.',
+        '/readings/': 'Find NSCI/APSC 351 readings by lecture and unit, with required-reading filters, DOI links, SWEM access and course PDF routes.',
+        '/bibliography/': 'Find NSCI/APSC 351 readings by author or title, with source links and links to each assigning lecture.',
+        '/search/': 'Search NSCI/APSC 351 lecture topics, readings, resources and slide-linked transcript passages by unit and result type.',
+        '/404.html': 'This course page could not be found. Browse the Cellular Biophysics and Modeling lecture library or return to the course homepage.',
+    }
+    if kind == 'lecture':
+        description = title + '. Video, slides, reading links and a slide-linked transcript for NSCI/APSC 351 at William & Mary.'
+    elif route.startswith('/units/'):
+        description = title + '. ' + next(item['description'] for item in SITE['units'] if item['id'] == unit)
+    else:
+        description = descriptions.get(route, title + ': course updates for NSCI/APSC 351, Cellular Biophysics and Modeling.')
+    PAGES[route] = {'title': title, 'body': body, 'description': description}
     if search:
         INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit, 'lecture_id': lecture_id, 'kind': kind})
 
@@ -133,8 +151,8 @@ def primer_access(record):
     return [('SWEM', PRIMER['catalog_url'], 'SWEM library e-book catalog'), ('Chapter' if doi != PRIMER['doi'] else 'E-book', PRIMER['institution_doi_base'] + doi, 'Chapter through SWEM · W&M access' if doi != PRIMER['doi'] else 'E-book through SWEM · W&M access')]
 
 
-def reading_link(label, url, description):
-    return f' <a href="{escape(url)}" title="{escape(description)}" aria-label="{escape(description)}">[{escape(label)}]</a>'
+def reading_link(label, url, description, citation):
+    return f' <a href="{escape(url)}" title="{escape(description)}" aria-label="{escape(description + " — " + citation)}">[{escape(label)}]</a>'
 
 
 def reading_list(records):
@@ -149,7 +167,7 @@ def reading_list(records):
         result += f'<li id="{escape(record["reading_id"])}" tabindex="-1">' + citation + '<span class="reading-links">'
         library_links = primer_access(record)
         for label, url, description in library_links:
-            result += reading_link(label, url, description)
+            result += reading_link(label, url, description, record['citation'])
         for key, label, description in [
             ('doi_url', 'DOI', 'DOI'),
             ('pdf_url', 'PDF', 'Private GitHub PDF · repository access required'),
@@ -159,7 +177,7 @@ def reading_list(records):
             ('public_full_text_url', 'Full text', 'Public full text (unannotated)'),
         ]:
             if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
-                result += reading_link(record.get('doi_label', label) if key == 'doi_url' else label, record[key], record.get('doi_description', description) if key == 'doi_url' else description)
+                result += reading_link(record.get('doi_label', label) if key == 'doi_url' else label, record[key], record.get('doi_description', description) if key == 'doi_url' else description, record['citation'])
         result += '</span></li>'
     return result + '</ul>'
 
@@ -219,7 +237,7 @@ post_body = source('posts/2026-12-05-lecture-videos.md')
 page(post_route, post_title, article(post_title, post_body, post_meta))
 intro = '<p class="home-intro">Explore dynamic phenomena in excitable cells through lecture recordings, the textbook, and interactive models.</p><p><a href="@@BASE@@videos/">Browse the lectures</a> · <a href="@@BASE@@readings/">Find the readings</a></p>'
 units = ''.join(f'<a class="unit-link" href="@@BASE@@units/{unit["id"]}/"><strong>Unit {unit["id"]}: {escape(unit["title"])}</strong><br>{escape(unit["description"])}<br><span class="unit-summary">{unit_summary(unit["id"])}</span></a>' for unit in SITE['units'])
-page('/', 'Course updates', article(SITE['title'], intro) + article('Explore the course', units).replace('<h1', '<h2').replace('</h1>', '</h2>') + f'<div class="announcement-list"><article class="entry">{post_meta}<h2 class="entry-title"><a href="{local(post_route)}">{post_title}</a></h2><div class="entry-content">{post_body}</div></article></div>', False)
+page('/', SITE['title'], article(SITE['title'], intro) + article('Explore the course', units).replace('<h1', '<h2').replace('</h1>', '</h2>') + f'<div class="announcement-list"><article class="entry">{post_meta}<h2 class="entry-title"><a href="{local(post_route)}">{post_title}</a></h2><div class="entry-content">{post_body}</div></article></div>', False)
 for name, title in [('course', 'About the course'), ('models', 'Models & Games')]:
     page('/' + name + '/', title, article(title, source('pages/' + name + '.md')))
 page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a href="{local(path)}">{label}</a></li>' for label, path in [('Readings and PDFs', '/readings/'), ('Bibliography by author', '/bibliography/'), ('Lecture video library', '/videos/'), ('Models & Games', '/models/'), ('Search all lecture transcripts', '/search/')]) + '</ul>'))
@@ -229,7 +247,8 @@ for unit in SITE['units']:
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2><p class="unit-summary">{unit_summary(u["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
-reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
+print_actions = '<div class="reading-print-actions"><button type="button" class="reading-print-button" data-print-list>Print / Save PDF</button><span>Prints the current selection. Choose Save as PDF in the print dialog.</span></div>'
+reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p>' + print_actions + '</div>'
 reading_total = sum(len(records) for lecture in LECTURES for _, records in reading_groups(lecture['id']))
 reading_print = f'<p class="reading-print-summary print-only" id="reading-print-summary">Reading list: All units · All readings and resources · {reading_total} entries.</p>'
 reading_body = reading_print + reading_intro + '<p class="reading-view-links">View by lecture · <a href="@@BASE@@bibliography/">View by author</a></p>' + reading_filter + reading_jump_links()
@@ -260,7 +279,7 @@ def bibliography_sources(work):
     records = [reading_lookup[identifier][1] for identifier in work['reading_ids']]
     library_links = primer_access(records[0])
     if library_links:
-        return ''.join(reading_link(label, url, description) for label, url, description in library_links)
+        return ''.join(reading_link(label, url, description, work['citation']) for label, url, description in library_links)
     links, seen = [], set()
     for record in records:
         for key, label, description in [('doi_url', 'DOI', 'DOI'), ('source_url', 'Source', 'Original source'), ('publisher_url', 'Publisher', 'Publisher page'), ('public_full_text_url', 'Full text', 'Public full text (unannotated)')]:
@@ -270,7 +289,7 @@ def bibliography_sources(work):
             seen.add(url)
             if key == 'doi_url':
                 label, description = record.get('doi_label', label), record.get('doi_description', description)
-            links.append(reading_link(label, url, description))
+            links.append(reading_link(label, url, description, work['citation']))
     return ''.join(links)
 
 def bibliography_entry(work):
@@ -295,7 +314,7 @@ authored = sorted((work for work in BIBLIOGRAPHY if work['sort_author']), key=la
 letters = sorted({bibliography_sort(work['sort_author'])[0].upper() for work in authored})
 bibliography_body = f'<p class="reading-print-summary print-only" id="bibliography-print-summary">Bibliography: All authors and titles · {len(BIBLIOGRAPHY)} of {len(BIBLIOGRAPHY)} works and resources.</p>'
 bibliography_body += '<p>Find a work by its first author. Chapters and editions are listed separately; annotated copies and course summaries share their source work. Lecture links open the assigned reading, including its PDF routes and instructions.</p><p class="reading-view-links"><a href="@@BASE@@readings/">View by lecture</a> · View by author</p>'
-bibliography_body += '<form id="bibliography-filter" class="bibliography-filter" role="search" aria-label="Filter bibliography" hidden><label for="bibliography-query">Filter by author or title</label><input id="bibliography-query" name="q" type="search" placeholder="Author or title"><button id="bibliography-clear" type="button">Clear filter</button><p id="bibliography-filter-status" role="status"></p></form>'
+bibliography_body += '<form id="bibliography-filter" class="bibliography-filter" role="search" aria-label="Filter bibliography" hidden><label for="bibliography-query">Filter by author or title</label><input id="bibliography-query" name="q" type="search" placeholder="Author or title"><button id="bibliography-clear" type="button">Clear filter</button><p id="bibliography-filter-status" role="status"></p>' + print_actions + '</form>'
 bibliography_body += '<nav class="bibliography-jump" aria-label="Bibliography by author"><p>Jump to author:</p><div class="bibliography-letters">' + ''.join(f'<a data-bibliography-letter="{letter.lower()}" href="#author-{letter.lower()}">{letter}</a>' for letter in letters) + '<a data-bibliography-letter="resources" href="#resources-by-title">Resources by title</a></div></nav>'
 for letter in letters:
     bibliography_body += f'<section class="bibliography-section" data-bibliography-group="{letter.lower()}" aria-labelledby="author-{letter.lower()}"><h2 id="author-{letter.lower()}" tabindex="-1">{letter}</h2><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in authored if bibliography_sort(work['sort_author'])[0].upper() == letter) + '</ul></section>'
@@ -356,7 +375,8 @@ for route, record in PAGES.items():
         base = urlsplit(SITE['url']).path.rstrip('/') + '/'
     dest = OUT / (route.strip('/') + '/index.html' if route.endswith('/') and route != '/' else 'index.html' if route == '/' else route.lstrip('/'))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@PAGE_CLASS@@', 'home-page' if route == '/' else 'interior-page').replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)
+    page_title = SITE['title'] + ' | NSCI/APSC 351' if route == '/' else record['title'] + ' | ' + SITE['title']
+    rendered = TEMPLATE.replace('@@TITLE@@', escape(page_title)).replace('@@DESCRIPTION@@', escape(record['description'])).replace('@@SITE_TITLE@@', escape(SITE['title'])).replace('@@PREVIEW_IMAGE@@', escape(SITE['url'] + '/theme/assets/course-banner.jpeg')).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@PAGE_CLASS@@', 'home-page' if route == '/' else 'interior-page').replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)
     for token, version in versions.items():
         rendered = rendered.replace(token, version)
     assert '@@' not in rendered

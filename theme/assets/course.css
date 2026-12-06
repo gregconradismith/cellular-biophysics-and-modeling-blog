@@ -124,3 +124,9 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
  .reading-list>li,.bibliography-list>li{break-inside:avoid-page;page-break-inside:avoid}
  .reading-list p,.bibliography-list p{orphans:3;widows:3}
 }
+
+.reading-print-actions{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px}
+.reading-print-actions span{flex:1 1 180px;font-size:.9rem;line-height:1.5;color:var(--muted)}
+.reading-print-button{font:inherit;min-height:44px;padding:10px 16px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+.reading-print-button:focus-visible{outline:3px solid #215879;outline-offset:3px}
+@media print{.reading-print-actions{display:none!important}}

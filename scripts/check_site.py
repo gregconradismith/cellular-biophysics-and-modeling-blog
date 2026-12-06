@@ -8,17 +8,52 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'dist';failures=[];references=
 SITE=json.loads((ROOT/'content/site.json').read_text())
 SITE_PATH=urlsplit(SITE['url']).path.rstrip('/')+'/'
 class Page(HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.ids=set();self.headings=0
+    def __init__(self):super().__init__();self.links=[];self.ids=set();self.headings=0;self.meta={};self.title=[];self.in_title=False;self.anchors=[];self.canonicals=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag=='title':self.in_title=True
+        if tag=='meta':self.meta.setdefault(a.get('name') or a.get('property'),[]).append(a.get('content'))
+        if tag=='a':self.anchors.append(a)
+        if tag=='link' and a.get('rel')=='canonical':self.canonicals.append(a.get('href'))
         if 'id' in a:self.ids.add(a['id'])
         if tag=='h1':self.headings+=1
         for key in ('src','href','action'):
             if a.get(key):self.links.append(a[key])
+    def handle_data(self,data):
+        if self.in_title:self.title.append(data)
+    def handle_endtag(self,tag):
+        if tag=='title':self.in_title=False
 parsers={}
 for path in OUT.rglob('*.html'):
     p=Page();p.feed(path.read_text());parsers[path]=p
     if p.headings!=1:failures.append(f'{path}: expected one h1, got {p.headings}')
+# Published previews use per-page source metadata and permanent absolute URLs.
+descriptions=[]
+for path,parser in parsers.items():
+    title=''.join(parser.title)
+    description=parser.meta['description'];assert len(description)==1 and description[0]
+    descriptions.append(description[0])
+    assert parser.meta['og:title']==[title]
+    assert parser.meta['og:description']==description
+    assert parser.meta['og:url']==parser.canonicals and len(parser.canonicals)==1
+    assert parser.meta['og:type']==['website'] and parser.meta['og:site_name']==[SITE['title']]
+    assert parser.meta['og:image']==[SITE['url']+'/theme/assets/course-banner.jpeg']
+    assert parser.meta['og:image:alt']==['Cellular Biophysics and Modeling course banner']
+    relative=path.relative_to(OUT).as_posix()
+    route='/' if relative=='index.html' else '/'+relative.removesuffix('index.html')
+    assert parser.canonicals==[SITE['url']+route],path
+assert len(set(descriptions))==len(parsers)
+assert ''.join(parsers[OUT/'index.html'].title)==SITE['title']+' | NSCI/APSC 351'
+assert (OUT/'theme/assets/course-banner.jpeg').is_file()
+reading_name_checks=0
+def check_reading_names(entry,citation):
+    global reading_name_checks
+    links=re.search(r'<span class="reading-links">(.*?)</span>',entry,re.S)
+    assert links
+    parser=Page();parser.feed(links[1])
+    for link in parser.anchors:
+        assert link.get('aria-label')==link['title']+' — '+citation,link
+        reading_name_checks+=1
 # Only the homepage retains the full phone masthead; all pages remain static HTML.
 for path in parsers:
     expected = 'home-page' if path == OUT/'index.html' else 'interior-page'
@@ -112,7 +147,7 @@ for lecture,record in zip(lectures,imports):
         if reading.get('public_full_text_url'):
             entry=next(li for li in re.findall(r'<li\b[^>]*>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
             assert f'href="{escape(reading["public_full_text_url"])}"' in entry
-            assert '[Full text]' in entry and 'aria-label="Public full text (unannotated)"' in entry
+            assert '[Full text]' in entry and 'aria-label="'+escape('Public full text (unannotated) — '+reading['citation'])+'"' in entry
         if not reading.get('pdf_url'):continue
         assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text
@@ -168,6 +203,9 @@ for lecture,reading in expected_readings:
     assert reading_html.count(f'id="{identifier}"')==1
     lecture_html=(OUT/lecture['study_route'].strip('/')/'index.html').read_text()
     assert lecture_html.count(f'id="{identifier}"')==1
+    for html in (reading_html,lecture_html):
+        entry=next(li for li in re.findall(r'<li\b[^>]*>.*?</li>',html,re.S) if f'id="{identifier}"' in li)
+        check_reading_names(entry,reading['citation'])
 # The author view must cover every assignment exactly once without merging editions.
 bibliography=json.loads((ROOT/'content/bibliography.json').read_text())['works']
 bib_html=(OUT/'bibliography/index.html').read_text()
@@ -179,6 +217,7 @@ for work in bibliography:
     assert bib_html.count(f'id="{work["id"]}"')==1
     entry=next(item for item in re.findall(r'<li\b[^>]*>.*?</li>',bib_html,re.S) if f'id="{work["id"]}"' in item)
     assert escape(work['citation']) in entry
+    check_reading_names(entry,work['citation'])
     assert f'data-bibliography-text="{escape((work["sort_author"] or "") + " " + work["citation"])}"' in entry
     primer_records=[reading for _,reading in expected_readings if reading['reading_id'] in work['reading_ids'] and reading.get('doi_url','').startswith('https://doi.org/'+primer['doi'])]
     if primer_records:
@@ -197,6 +236,13 @@ assert 'bibliography/' in reading_html and 'readings/' in bib_html
 assert 'id="bibliography-filter"' in bib_html and 'aria-label="Filter bibliography" hidden' in bib_html
 assert 'id="bibliography-filter-status" role="status"' in bib_html
 assert bib_html.count('data-bibliography-entry')==len(bibliography)
+for html in (reading_html,bib_html):
+    assert html.count('data-print-list')==1
+    assert '<button type="button" class="reading-print-button" data-print-list>Print / Save PDF</button>' in html
+    assert 'Prints the current selection. Choose Save as PDF in the print dialog.' in html
+for lecture in lectures:
+    parser=parsers[OUT/lecture['study_route'].strip('/')/'index.html']
+    assert 'Lecture '+lecture['id']+': '+lecture['title'] in parser.meta['description'][0]
 models_html=(OUT/'models/index.html').read_text()
 for lecture in lectures:
     for reading in resources[lecture['id']].get('optional_resources',[]):
@@ -210,5 +256,5 @@ for path in parsers:
     assert escape(primer['catalog_url']) in s, f'Missing textbook library route: {path}'
     assert not re.search(r'href="https://doi.org/10.1017/9780511793905',s), f'Unproxied primer link: {path}'
     if any(word in s for word in ('@@BASE@@','wp-login.php','api_key','wp-admin/','password-protected')):failures.append(f'Unresolved or prohibited markup: {path}')
-report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(lectures),'canonical_transcript_sections_verified':section_count,'search_passage_destinations_verified':len(passage_routes),'canonical_download_bytes_exact':True,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
+report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(lectures),'canonical_transcript_sections_verified':section_count,'search_passage_destinations_verified':len(passage_routes),'canonical_download_bytes_exact':True,'page_metadata_verified':len(parsers),'reading_link_names_verified':reading_name_checks,'print_actions_verified':2,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
 (ROOT/'docs/validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2));raise SystemExit(bool(failures))

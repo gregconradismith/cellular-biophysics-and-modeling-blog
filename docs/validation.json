@@ -7,6 +7,9 @@
   "canonical_transcript_sections_verified": 998,
   "search_passage_destinations_verified": 998,
   "canonical_download_bytes_exact": true,
+  "page_metadata_verified": 37,
+  "reading_link_names_verified": 759,
+  "print_actions_verified": 2,
   "public_reading_pdfs": 0,
   "all_manifest_asset_hashes_match": true,
   "failures": []

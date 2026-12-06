@@ -404,3 +404,8 @@ if(bibliographyFilter){
  clear.addEventListener('click',()=>{input.value='';apply();input.focus();});
  window.addEventListener('hashchange',revealHash);apply(false);revealHash();
 }
+
+// Browser printing preserves each list's current filters and scope summary.
+for(const button of document.querySelectorAll('[data-print-list]')){
+ button.addEventListener('click',()=>window.print());
+}
