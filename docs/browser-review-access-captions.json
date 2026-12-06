@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "browser": "Native Chrome, authenticated instructor session",
+  "public_pages": [
+    {
+      "url": "https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/lectures/lecture-2/",
+      "checked": [
+        "Student PDFs · Blackboard",
+        "Private GitHub PDF labels and separate-access explanation",
+        "English SRT download",
+        "No required reading assigned; optional chapter/resources and two further-reading papers",
+        "Canonical timestamped transcript"
+      ]
+    },
+    {
+      "url": "https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/course/",
+      "checked": [
+        "Fall 2026 syllabus direct Blackboard URL",
+        "Fall 2026 calendar direct Blackboard URL",
+        "All 24 narrated lectures and dual PDF access described"
+      ]
+    }
+  ],
+  "youtube": {
+    "tracks_published": 24,
+    "public_watch_spot_checks": [
+      "1",
+      "2",
+      "20B"
+    ],
+    "canonical_opening_and_scientific_spelling_preserved": true
+  },
+  "blackboard": {
+    "permanent_study_links_saved_and_reload_verified": 24,
+    "shared_20A_20B_document_preserved": true,
+    "existing_21_guide_preserved": true
+  },
+  "private_pdfs": {
+    "new_pdfs": 47,
+    "unique_targets_verified": 164,
+    "new_access_grants": 0,
+    "student_account_test_performed": false
+  },
+  "task_tabs_closed": true,
+  "keynote_used_this_pass": false,
+  "local_preview_server_started": false
+}

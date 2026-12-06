@@ -1,0 +1,699 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-06T02:18:00.065370+00:00",
+  "source_commit": "d5af4ee39483aac24702e9d6e9be64d99a00d8f1",
+  "workflow_run": 47597393667,
+  "workflow_conclusion": "success",
+  "live_files": 114,
+  "all_http_200": true,
+  "all_live_bytes_exactly_match_build": true,
+  "caption_downloads": 24,
+  "html_routes": 36,
+  "private_pdf_targets_verified": 164,
+  "rows": [
+    {
+      "path": ".nojekyll",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026/12/05/lecture-videos-and-transcripts/index.html",
+      "status": 200,
+      "bytes": 9029,
+      "sha256": "8e6f72d958cd0ef4ae2500729f582bf31790e6f5a7d2842185d44421bbec1be0"
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "bytes": 7731,
+      "sha256": "74ee6c704ac46e475e8203abdf5a578a0cbb3db78fda6a05949eb3cf98a6c9cd"
+    },
+    {
+      "path": "course/index.html",
+      "status": 200,
+      "bytes": 10107,
+      "sha256": "98912ec156dab7d8a6715cce72688857ca47748a4de0dfd3e243adf59096e914"
+    },
+    {
+      "path": "downloads/lecture1-narration.txt",
+      "status": 200,
+      "bytes": 17398,
+      "sha256": "62c7e69e1b7b5205773121aecb137bc026209c6cb7b89dce97bc690bea635cad"
+    },
+    {
+      "path": "downloads/lecture1.srt",
+      "status": 200,
+      "bytes": 22440,
+      "sha256": "79e7eab0815bdfce39e0aa555842ad061377d1be6e9229b6ba4910c5c0f04647"
+    },
+    {
+      "path": "downloads/lecture10-narration.txt",
+      "status": 200,
+      "bytes": 23382,
+      "sha256": "0d7fd2166078ca5a4615d927037b265927f17993b2e9baccbecfd215535f3b27"
+    },
+    {
+      "path": "downloads/lecture10.srt",
+      "status": 200,
+      "bytes": 34009,
+      "sha256": "818ee2f9eb583c4360b2d2e98f98fa48592e8bc557d594cf159cb95219e23f35"
+    },
+    {
+      "path": "downloads/lecture11-narration.txt",
+      "status": 200,
+      "bytes": 19747,
+      "sha256": "91be5034d3f94ed38e900065be78786072b718b1665d1225afc317933bd393b7"
+    },
+    {
+      "path": "downloads/lecture11.srt",
+      "status": 200,
+      "bytes": 28794,
+      "sha256": "5a3c3c6b51373067d00c67ab769dd80865c1481645454c2f210240c5dfbc837d"
+    },
+    {
+      "path": "downloads/lecture12-narration.txt",
+      "status": 200,
+      "bytes": 19502,
+      "sha256": "c54bb822ec04d4b85b12dafd10274a5ab700315b844dd6e77e24d677a7ca34e4"
+    },
+    {
+      "path": "downloads/lecture12.srt",
+      "status": 200,
+      "bytes": 24460,
+      "sha256": "a54a3b17dd6ac421a0b7a5b2dcc99d295f79c6ae8d72714205b0d6efd7b639e9"
+    },
+    {
+      "path": "downloads/lecture13-narration.txt",
+      "status": 200,
+      "bytes": 32386,
+      "sha256": "c10ff2b1afbf1f65ce180b05e75b25a23b9b27212918610890a0d832353e85cd"
+    },
+    {
+      "path": "downloads/lecture13.srt",
+      "status": 200,
+      "bytes": 45330,
+      "sha256": "ae944ff63bc9207d3a6019babd922fea94260d1b4572bbe63b169b91e9a9507c"
+    },
+    {
+      "path": "downloads/lecture14-narration.txt",
+      "status": 200,
+      "bytes": 24300,
+      "sha256": "a11e1e3659aeddbae1970aefc6482155c078aa5695375030707f714c60e1b089"
+    },
+    {
+      "path": "downloads/lecture14.srt",
+      "status": 200,
+      "bytes": 34397,
+      "sha256": "47642aed2d7939dd5fdb2b9681adb4a3e37070f36a02deea5d524058c59cdaa8"
+    },
+    {
+      "path": "downloads/lecture15-narration.txt",
+      "status": 200,
+      "bytes": 30356,
+      "sha256": "fd614d8a5886af791f1c3565e25bdfc07246e54be08d2e66c19976b26fba4dc7"
+    },
+    {
+      "path": "downloads/lecture15.srt",
+      "status": 200,
+      "bytes": 42262,
+      "sha256": "b37b26533500c0fe684dfef5ab0e507e566e74e7584218329be8e98436ac3ec5"
+    },
+    {
+      "path": "downloads/lecture16-narration.txt",
+      "status": 200,
+      "bytes": 24103,
+      "sha256": "5ff97ef99a5f2a3430f42b1003850e5e08bf95c1a57e4f37b6aacb2d17ecddfb"
+    },
+    {
+      "path": "downloads/lecture16.srt",
+      "status": 200,
+      "bytes": 33644,
+      "sha256": "3dec96fc61d0bd5d977ebbd38fc212c2657b826af63e613017dfff6417201c35"
+    },
+    {
+      "path": "downloads/lecture17A-narration.txt",
+      "status": 200,
+      "bytes": 13952,
+      "sha256": "70cd5bfbc308e816d96626a872147182629e62a6c799889eeb57de5455cde79c"
+    },
+    {
+      "path": "downloads/lecture17A.srt",
+      "status": 200,
+      "bytes": 19428,
+      "sha256": "ab48eb03568e56655f14cb21701fa646f1af00bd34c4bbae4873647754451c47"
+    },
+    {
+      "path": "downloads/lecture17B-narration.txt",
+      "status": 200,
+      "bytes": 15929,
+      "sha256": "8eb459905b2254c9cd183aa8008b0396d427cf516b32646dca00dfbcf7d89942"
+    },
+    {
+      "path": "downloads/lecture17B.srt",
+      "status": 200,
+      "bytes": 21610,
+      "sha256": "4f65b76870e48903808399e554ebaccbe109f987be75e57fc0c9c5cce01ef5e4"
+    },
+    {
+      "path": "downloads/lecture18-narration.txt",
+      "status": 200,
+      "bytes": 23797,
+      "sha256": "d0b11dd736a1e299b3e66e25fc65b7d19e5ef9532f78e048ff468309101a8a7c"
+    },
+    {
+      "path": "downloads/lecture18.srt",
+      "status": 200,
+      "bytes": 33910,
+      "sha256": "841442039012b8d1633abc7f7f6445f8753fb99373c8f5d3be7a1012b7c62e53"
+    },
+    {
+      "path": "downloads/lecture19A-narration.txt",
+      "status": 200,
+      "bytes": 16396,
+      "sha256": "eb56312bbb70f052de4463cdd43316f2f475deabbc2f41226269645e5190f036"
+    },
+    {
+      "path": "downloads/lecture19A.srt",
+      "status": 200,
+      "bytes": 23300,
+      "sha256": "d1d91cd97b03d1c5e45179c8d95654b0a9923b0d1bc70c52e5e0f965a7ef8938"
+    },
+    {
+      "path": "downloads/lecture19B-narration.txt",
+      "status": 200,
+      "bytes": 20051,
+      "sha256": "8f43f1d20ad58be056aa2577b53b34a56541afa8d1bb34ba84bec6f675bc1eb6"
+    },
+    {
+      "path": "downloads/lecture19B.srt",
+      "status": 200,
+      "bytes": 28750,
+      "sha256": "f77255b949bf43f94834454bf1cb6d214e1e7026e9154752ba38a2cacbf40f3d"
+    },
+    {
+      "path": "downloads/lecture2-narration.txt",
+      "status": 200,
+      "bytes": 21267,
+      "sha256": "d929b2d88d1f755408f822e532e2d066ece260fd7aed0d743c539417c89bb1c4"
+    },
+    {
+      "path": "downloads/lecture2.srt",
+      "status": 200,
+      "bytes": 30391,
+      "sha256": "25578814cccb879c0f952fe7f9540f95a38c79bf79085932c77b7fdb2562ab82"
+    },
+    {
+      "path": "downloads/lecture20A-narration.txt",
+      "status": 200,
+      "bytes": 23152,
+      "sha256": "5c260926d1813cfc7b447222ef8a5e465fa5eaa087466f0b44018d799456f3b2"
+    },
+    {
+      "path": "downloads/lecture20A.srt",
+      "status": 200,
+      "bytes": 34128,
+      "sha256": "f7a0fd0aabb704be3bfb513423e4d4cca9d595d822c7ded31327c45152276006"
+    },
+    {
+      "path": "downloads/lecture20B-narration.txt",
+      "status": 200,
+      "bytes": 27123,
+      "sha256": "4c06a1b597ab2fb54abc12fb9acad38c8ac121ee620848f490e01220ecbda3fd"
+    },
+    {
+      "path": "downloads/lecture20B.srt",
+      "status": 200,
+      "bytes": 37160,
+      "sha256": "e56106d4983f9c2e74b1c2879799fb2927dae27be9ab9cbaae6ed58c4d1fe6c8"
+    },
+    {
+      "path": "downloads/lecture21-narration.txt",
+      "status": 200,
+      "bytes": 25027,
+      "sha256": "81859847b73f4dab48c6e489e75960949da1e0c61e3b4d8df3807d25750f431a"
+    },
+    {
+      "path": "downloads/lecture21.srt",
+      "status": 200,
+      "bytes": 36855,
+      "sha256": "ee419943588f8ec869b3f0ba9bc1a9b36f174ac44fbf17bce886e0186aaf543f"
+    },
+    {
+      "path": "downloads/lecture3-narration.txt",
+      "status": 200,
+      "bytes": 41243,
+      "sha256": "6303f28418d51ac4411b4b02b2340a254597f7cc027fe70c6a246c0946feecfc"
+    },
+    {
+      "path": "downloads/lecture3.srt",
+      "status": 200,
+      "bytes": 60848,
+      "sha256": "07359e1c35cbc83361e3384170e594b7034c2463c50d69ebcd38bd2af553bde1"
+    },
+    {
+      "path": "downloads/lecture4-narration.txt",
+      "status": 200,
+      "bytes": 27076,
+      "sha256": "fabb49d85802553af8d73971f27c2965651fd3086c7e56fc2b1bae4f9267e852"
+    },
+    {
+      "path": "downloads/lecture4.srt",
+      "status": 200,
+      "bytes": 38353,
+      "sha256": "bbf1a88b8c7308401df180ecbd7644d779df096617d9f3bce62cdc9940cdf2b8"
+    },
+    {
+      "path": "downloads/lecture5-narration.txt",
+      "status": 200,
+      "bytes": 21697,
+      "sha256": "3a027ddfbead7928fc25f65c6f1f23db64ff519d4980345ab0994876e15b8e1b"
+    },
+    {
+      "path": "downloads/lecture5.srt",
+      "status": 200,
+      "bytes": 31090,
+      "sha256": "2d3872ecf20386505ad323250235fa7150d1fb406bfa588904427319f75f030b"
+    },
+    {
+      "path": "downloads/lecture6-narration.txt",
+      "status": 200,
+      "bytes": 17791,
+      "sha256": "8c25c91086f902cacaedf54f05842bc4766801fad78c5747d1f959c8efe3c03a"
+    },
+    {
+      "path": "downloads/lecture6.srt",
+      "status": 200,
+      "bytes": 25082,
+      "sha256": "1f24796d5cb26d9b9b7873b5c745a8b7346cadf15539257c17679b00032ac3fc"
+    },
+    {
+      "path": "downloads/lecture7-narration.txt",
+      "status": 200,
+      "bytes": 25358,
+      "sha256": "2920e6df450ce19fcb45220ff8ee5665076f3e35e4ac3420cbf6228060245458"
+    },
+    {
+      "path": "downloads/lecture7.srt",
+      "status": 200,
+      "bytes": 35173,
+      "sha256": "1deee329fde8da951002bdd439b5218a050f0ffa8b86a96675fff2b64795cae8"
+    },
+    {
+      "path": "downloads/lecture8-narration.txt",
+      "status": 200,
+      "bytes": 18073,
+      "sha256": "d241a3b3717efb82b03176df007dbd4d647067aeb35530b916467d22ad50b7de"
+    },
+    {
+      "path": "downloads/lecture8.srt",
+      "status": 200,
+      "bytes": 25890,
+      "sha256": "c86cc994fa81aea2dce1c83d02e7671d06448ac5bb19c452db5d0bffbf38159a"
+    },
+    {
+      "path": "downloads/lecture9-narration.txt",
+      "status": 200,
+      "bytes": 36121,
+      "sha256": "9a4a76b18094772c817207384bcaeba4ba90fc5072a97eed3279fa9089a42dae"
+    },
+    {
+      "path": "downloads/lecture9.srt",
+      "status": 200,
+      "bytes": 52162,
+      "sha256": "78e46d4b27178ea3a0b2fd1160551c209c807981da754e7f87e4bbe64ff37f99"
+    },
+    {
+      "path": "feed.xml",
+      "status": 200,
+      "bytes": 1326,
+      "sha256": "55ae7b7e89d0bbc608035df7f6f0fd712749538b476d9bfcb983220346aba82f"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 9748,
+      "sha256": "443e5f34c649160edc440a11dd9350d525d5da61d6091bd6b059a8db46644328"
+    },
+    {
+      "path": "lectures/compartment-modeling/index.html",
+      "status": 200,
+      "bytes": 67478,
+      "sha256": "3ccea2fc617ee585441c15763be3ebc56620a6ea281a6045ccda758b2fad4bec"
+    },
+    {
+      "path": "lectures/lecture-1/index.html",
+      "status": 200,
+      "bytes": 40151,
+      "sha256": "de24c498a03d3b0ebb4c6e1924446e6347d76930a708f3e59e38c71d00c21bd3"
+    },
+    {
+      "path": "lectures/lecture-10/index.html",
+      "status": 200,
+      "bytes": 44973,
+      "sha256": "d28793a9f105ba878050fc6216372362ff84ced6ef3512a09e22cbf791e0b8b5"
+    },
+    {
+      "path": "lectures/lecture-11/index.html",
+      "status": 200,
+      "bytes": 40011,
+      "sha256": "6bd1a4e08c1a9737e7a2a2ad8e17c0806b32b6413e9b7e23f2d717e80405d152"
+    },
+    {
+      "path": "lectures/lecture-12/index.html",
+      "status": 200,
+      "bytes": 54260,
+      "sha256": "45c05c127213f5f80ed332338d83a59dbfda5f0d950d03fb28e46de2aa0e235a"
+    },
+    {
+      "path": "lectures/lecture-13/index.html",
+      "status": 200,
+      "bytes": 64488,
+      "sha256": "97b1660f8ea484216a5b839170e39dccdd811564e7937393dd3886ef8a139f42"
+    },
+    {
+      "path": "lectures/lecture-14/index.html",
+      "status": 200,
+      "bytes": 51309,
+      "sha256": "ba5ceb5046dea2b486711263fd1283fecb76585e16be0ac038b100d0ccc05c9c"
+    },
+    {
+      "path": "lectures/lecture-15/index.html",
+      "status": 200,
+      "bytes": 61517,
+      "sha256": "dbe4b7b76cc5515432fca6861599f6ef32663bdd27a6e8561aa33564b26e2bf1"
+    },
+    {
+      "path": "lectures/lecture-16/index.html",
+      "status": 200,
+      "bytes": 49507,
+      "sha256": "164afe415ccfcd3640846dec88fb2f3161fad895db36ee57a4888c1431d8dc53"
+    },
+    {
+      "path": "lectures/lecture-17a/index.html",
+      "status": 200,
+      "bytes": 32669,
+      "sha256": "87251b621ed00e8e36e067d6aae70da69a971d0d0c69d2369458e8a1fbb32ada"
+    },
+    {
+      "path": "lectures/lecture-17b/index.html",
+      "status": 200,
+      "bytes": 38225,
+      "sha256": "06d8206b8def77207293b3922114b0c2647006fe1ed282bfb7bc9d54f8e3d32a"
+    },
+    {
+      "path": "lectures/lecture-18/index.html",
+      "status": 200,
+      "bytes": 49199,
+      "sha256": "0bae227f7423b6b8a5a36d831c2977fbdc4e6c20bf98f7e3a9eb67bcfc979b2b"
+    },
+    {
+      "path": "lectures/lecture-19a/index.html",
+      "status": 200,
+      "bytes": 34637,
+      "sha256": "85d01a7fb60b01f2adf7ea1de4d67bdcc6e9059aee2bcca39085c7dad3976792"
+    },
+    {
+      "path": "lectures/lecture-19b/index.html",
+      "status": 200,
+      "bytes": 40788,
+      "sha256": "3b0416ad2ec992d5c39d226f02a5338ad840a55366d2e7d62a73eb8a7e6e9d51"
+    },
+    {
+      "path": "lectures/lecture-2/index.html",
+      "status": 200,
+      "bytes": 44153,
+      "sha256": "fe5f814cee322a74ba44237afe5982c639e2f7490e936185b1217afb95d2a727"
+    },
+    {
+      "path": "lectures/lecture-20a/index.html",
+      "status": 200,
+      "bytes": 43469,
+      "sha256": "f960b38a213199a8bf0fe8a60d2238d6602a2eff4c0ac5cac89bf0599058a9eb"
+    },
+    {
+      "path": "lectures/lecture-20b/index.html",
+      "status": 200,
+      "bytes": 47544,
+      "sha256": "1f4384ceb73dd06fcd4d419c89edb2d0e46936d8911faf8ea44fc68c12198f75"
+    },
+    {
+      "path": "lectures/lecture-21/index.html",
+      "status": 200,
+      "bytes": 49953,
+      "sha256": "5057784a1dcb77d65347a4f1094bcdbccc364b9bbba041f39f42bea5512a6be6"
+    },
+    {
+      "path": "lectures/lecture-4/index.html",
+      "status": 200,
+      "bytes": 54159,
+      "sha256": "b725ae4d669a7a5cd65e53cd6137d8849035d005033427b0887adf58fc49619b"
+    },
+    {
+      "path": "lectures/lecture-5/index.html",
+      "status": 200,
+      "bytes": 46269,
+      "sha256": "65d5974ee49fbd768166e1f5b74caad912f20d4af50e493be82861b48cea4ced"
+    },
+    {
+      "path": "lectures/lecture-6/index.html",
+      "status": 200,
+      "bytes": 38096,
+      "sha256": "12c60ef43cbee339d6784cfb09b9e9c0d2250352d1a9ebb4bb279b1298ae3559"
+    },
+    {
+      "path": "lectures/lecture-7/index.html",
+      "status": 200,
+      "bytes": 54648,
+      "sha256": "5e18cb5ec12b36f55d60f6204629244e44527bf4cfac3196d8a89c55b3e2f021"
+    },
+    {
+      "path": "lectures/lecture-8/index.html",
+      "status": 200,
+      "bytes": 39347,
+      "sha256": "93e63d9ee4282c861d0b3386c142f9979daf24eb59371175bc66d72fb7d26e2b"
+    },
+    {
+      "path": "lectures/lecture-9/index.html",
+      "status": 200,
+      "bytes": 64419,
+      "sha256": "fc700cb64b52d6bdce7f1f7992e6a409864b4a4400d6c7e2dac288f89af3d92f"
+    },
+    {
+      "path": "models/index.html",
+      "status": 200,
+      "bytes": 8695,
+      "sha256": "e0022c080bbc1c55cf320ef382100aca7341c721a25938f3323a2d4ba583694b"
+    },
+    {
+      "path": "readings/index.html",
+      "status": 200,
+      "bytes": 79488,
+      "sha256": "fff94f9523e59c7aab53ed83256aabee7d9e8d359a0014c5c07a7689ffbcf0d9"
+    },
+    {
+      "path": "resources/index.html",
+      "status": 200,
+      "bytes": 7913,
+      "sha256": "012329a274ad1905d0e0a89ae6a341d35ca7abbca93aeef69d013e17feb6d72c"
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "bytes": 117,
+      "sha256": "f0d5fa78d287a4e3c2e77afd2afcbe9cc803c978f7dd80b2fd192ca59961a1f6"
+    },
+    {
+      "path": "search/index.html",
+      "status": 200,
+      "bytes": 8148,
+      "sha256": "5636a1d9848baafabaa151150901bcde521fefd3915985de5f6daaa1e614c44b"
+    },
+    {
+      "path": "search-index.json",
+      "status": 200,
+      "bytes": 692235,
+      "sha256": "cb6d709faf28bd2f6a38b333867845d272bbfc5a05001c2823397ee39e59d1a9"
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 4016,
+      "sha256": "16ed4cfc84570772d8dbd82d0ee2ef505922212c631a1a574e38b26bb8cbcfaa"
+    },
+    {
+      "path": "theme/CREDITS.md",
+      "status": 200,
+      "bytes": 760,
+      "sha256": "b32fd20be616c5c688896e4800a8b7a9a2463be46e19338a35cb73734c4b11a7"
+    },
+    {
+      "path": "theme/assets/080339c55b9a96481b.woff2",
+      "status": 200,
+      "bytes": 2988,
+      "sha256": "b85c84c655bcbba3bd628b2c1fea0fbdb5b158a9022281a2f910e82fd6da5098"
+    },
+    {
+      "path": "theme/assets/155de4bf3e5569436e.woff2",
+      "status": 200,
+      "bytes": 14860,
+      "sha256": "5c3360f8439a1a3f48e8b58fcb6f3a3cbaaa76488a1b846acfe1e3b623c0562f"
+    },
+    {
+      "path": "theme/assets/194c482dfd762300c7.woff2",
+      "status": 200,
+      "bytes": 22612,
+      "sha256": "ae1f0cb889737109badd1ad17e1acf8bb0cbdb80e2fc3c9577ac6fd769335939"
+    },
+    {
+      "path": "theme/assets/22dd635e6e08b286a4.ttf",
+      "status": 200,
+      "bytes": 22188,
+      "sha256": "7cd8dcb9820d7558bcb35bde35d9923a77c8eb9d2a274366261ad55948dfed31"
+    },
+    {
+      "path": "theme/assets/26db4d9db98816ef19.woff2",
+      "status": 200,
+      "bytes": 26520,
+      "sha256": "5730d3e0b43947bf35e7816fdbc1564a3017ba4f9f3e185e91f4095ed6af8838"
+    },
+    {
+      "path": "theme/assets/2a9cf01218a2963e0c.woff2",
+      "status": 200,
+      "bytes": 3028,
+      "sha256": "78e850d569834892d3f4bdfd2084c7a7c0dc64ae4226f3231af30dae706400e2"
+    },
+    {
+      "path": "theme/assets/4e55ac6a370042d32b.woff2",
+      "status": 200,
+      "bytes": 43120,
+      "sha256": "10f1a0ef3f3497901c1c3e9987d0cb97d092a6ce1ff45669a1aed503cf67e6ef"
+    },
+    {
+      "path": "theme/assets/5df65705dac7712a5f.woff2",
+      "status": 200,
+      "bytes": 3124,
+      "sha256": "948d8c34cc2a93e4cd25055841f629296c83378da5352b3653e0bc4a45382c86"
+    },
+    {
+      "path": "theme/assets/62958b55b13980ce6a.woff2",
+      "status": 200,
+      "bytes": 13980,
+      "sha256": "d4ae5188a65370ecfe28f42293bbee8297cfd5712c6aadfdb270d48f2bcd88b0"
+    },
+    {
+      "path": "theme/assets/7872ecf4a09bd2f753.svg",
+      "status": 200,
+      "bytes": 76980,
+      "sha256": "306eb5338cdfb6df6b243aa37a8236bd291ec546c57bd8a439c0fc7aedc00534"
+    },
+    {
+      "path": "theme/assets/8bf501369a5c99c72b.css",
+      "status": 200,
+      "bytes": 60613,
+      "sha256": "bd3f70d70357acbc3e8f1a12f22bdeb350c7bab37a5fcf0d998e8d85bb691aef"
+    },
+    {
+      "path": "theme/assets/a611c2fe40f7cf7aed.css",
+      "status": 200,
+      "bytes": 7335,
+      "sha256": "a9d6a46335f28d6b448854b12e6b586a4dd3c3e07558df89d9e6d0798b824f93"
+    },
+    {
+      "path": "theme/assets/b47e694864294106ee.woff2",
+      "status": 200,
+      "bytes": 21880,
+      "sha256": "efd187f5d8edf6519c273933dc638bbf16ded674f26c295376c9d6f09685babc"
+    },
+    {
+      "path": "theme/assets/b6ca9c4674794b486a.woff2",
+      "status": 200,
+      "bytes": 14868,
+      "sha256": "4b833d8ce706a334bf1349ac9e8a424d2754604bdc412ee1ea0ae75e1379ea92"
+    },
+    {
+      "path": "theme/assets/c7d1a98b0da0889be9.woff2",
+      "status": 200,
+      "bytes": 3068,
+      "sha256": "faa2f0453abc8d16a6a13856d79be9c426ca0e1e492e1edc735d135f2772b2e2"
+    },
+    {
+      "path": "theme/assets/course-banner.jpeg",
+      "status": 200,
+      "bytes": 23669,
+      "sha256": "733224799fb6f8dd6da5d28506b476088600b3dcbb8a8a672b8988e799df332f"
+    },
+    {
+      "path": "theme/assets/course.css",
+      "status": 200,
+      "bytes": 9117,
+      "sha256": "3155356bed3aea6afa629f48b52cbf8765cf1e78f4fca366a963a04dd4a09ed6"
+    },
+    {
+      "path": "theme/assets/course.js",
+      "status": 200,
+      "bytes": 3186,
+      "sha256": "b00a95063a14822daf54d9d6afd631464b55e6604012d78b47a7cd833643cd47"
+    },
+    {
+      "path": "theme/assets/e149d189005cbc4fae.eot",
+      "status": 200,
+      "bytes": 22374,
+      "sha256": "6cd1fc70a66ff6474cbe538f29cad38d9f1d04680f884d594ad8420fc590de2f"
+    },
+    {
+      "path": "theme/assets/e3219ff04ddfba891d.woff2",
+      "status": 200,
+      "bytes": 8120,
+      "sha256": "97aac100e723d66bf1ec1a2fefa395777d005d047823ee432a258de1c14d127c"
+    },
+    {
+      "path": "theme/assets/e95351cc4bb04d8874.woff2",
+      "status": 200,
+      "bytes": 14168,
+      "sha256": "7a7ce1a34f3e9944fe88fc61abbc93b6db383afa2b90815fd7ccea456fbce4e5"
+    },
+    {
+      "path": "theme/assets/licenses/Lato-OFL.txt",
+      "status": 200,
+      "bytes": 4407,
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    },
+    {
+      "path": "theme/assets/licenses/Raleway-OFL.txt",
+      "status": 200,
+      "bytes": 4497,
+      "sha256": "7e946cf1171784d1015279e7dc35f827957a6b5d1f1f659ae0c98e5f5e37ed9b"
+    },
+    {
+      "path": "theme/assets/textbook-cover.png",
+      "status": 200,
+      "bytes": 4162630,
+      "sha256": "293e3713fde1e835f903d9a67bed4794cada5a0a8967141c2249b7b3f5842dbc"
+    },
+    {
+      "path": "units/1/index.html",
+      "status": 200,
+      "bytes": 13572,
+      "sha256": "f74ddf7a6ae4d2788746da941a095f8b769ade1224d87aeac74bb353161d0b50"
+    },
+    {
+      "path": "units/2/index.html",
+      "status": 200,
+      "bytes": 13511,
+      "sha256": "79ee07033e393aad3af7201b4ad821370736b6c1e07199a8f1304c04fcdc9b3a"
+    },
+    {
+      "path": "units/3/index.html",
+      "status": 200,
+      "bytes": 13871,
+      "sha256": "4e1a6dacc5c8b7dc2a17aee7f854d7a240da741fc334425efb1a82eb1cac1dd9"
+    },
+    {
+      "path": "videos/index.html",
+      "status": 200,
+      "bytes": 24497,
+      "sha256": "8c3ccdb76cb7cdb99a5e253fb27ec53cf64f5d27b8d328008458075f2594d74e"
+    }
+  ]
+}
