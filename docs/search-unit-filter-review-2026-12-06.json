@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "behavior": "All units or Units 1\u20133; the unit selection is stored with the query in the URL. Unit searches include that unit\u2019s lectures, transcript passages and reading references. General course pages remain available in All units.",
+  "checks": {
+    "browser": "Native Chrome",
+    "calcium_matches": {
+      "all_units": 132,
+      "unit_1": 57,
+      "unit_2": 62,
+      "unit_3": 12
+    },
+    "unit_2_direct_url_restores_selection_and_62_results": true,
+    "filtered_result_opens_lecture_9_section_9": true,
+    "back_and_reload_restore_query_and_unit": true,
+    "dropdown_switches_unit_1_and_all_units": true,
+    "mobile_viewport_width": 390,
+    "mobile_unit_3_selection_shows_12_results": true,
+    "mobile_filter_layout_reviewed": true,
+    "all_lecture_and_transcript_search_unit_assignments_validated": true,
+    "site_validation": "36 routes / 998 canonical passages and search destinations / exact narration and caption downloads passed",
+    "javascript_syntax": "passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

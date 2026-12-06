@@ -39,11 +39,11 @@ def article(title, body, meta=''):
     return f'<article class="entry"><header class="entry-header">{meta}<h1 class="entry-title">{escape(title)}</h1></header><div class="entry-content">{body}</div></article>'
 
 
-def page(route, title, body, search=True):
+def page(route, title, body, search=True, search_body=None, unit=None):
     assert route not in PAGES
     PAGES[route] = {'title': title, 'body': body}
     if search:
-        INDEX.append({'route': route, 'title': title, 'text': plain(body)})
+        INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit})
 
 
 def duration(seconds):
@@ -116,6 +116,19 @@ def reading_sections(identifier, level=2):
     return result
 
 
+def lecture_navigation(position, location):
+    lecture = LECTURES[position]
+    links = []
+    if position:
+        previous = LECTURES[position - 1]
+        links.append(f'<a rel="prev" href="{local(previous["study_route"])}">← Previous: Lecture {previous["id"]}</a>')
+    links.append(f'<a href="@@BASE@@units/{lecture["unit"]}/">Unit {lecture["unit"]} lectures</a>')
+    if position + 1 < len(LECTURES):
+        following = LECTURES[position + 1]
+        links.append(f'<a rel="next" href="{local(following["study_route"])}">Next: Lecture {following["id"]} →</a>')
+    return f'<nav class="resource-links lecture-navigation" aria-label="Lecture navigation {location}">' + ''.join(links) + '</nav>'
+
+
 if OUT.exists():
     shutil.rmtree(OUT)
 OUT.mkdir()
@@ -137,7 +150,7 @@ for unit in SITE['units']:
     if unit['id'] == 3:
         talks = SITE['assigned_talks']
         body += f'<h2>Assigned talks</h2><p><strong>Lecture 19C: {escape(talks["title"])}</strong><br><a href="{escape(talks["blackboard_url"])}">Open the existing Sherman and Connors talks and notes on Blackboard</a>.</p>'
-    page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body))
+    page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>Each lecture has a YouTube video, slide-linked transcript, slides PDF, and reading links. Videos include the textbook-cover opening and authorship/AI disclosure.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_body = reading_intro
@@ -158,6 +171,8 @@ for position, lecture in enumerate(LECTURES):
     body += f'<p><a href="@@BASE@@downloads/{stem}.srt" download>Download English captions (SRT)</a>. English captions are also available in the YouTube player.</p>'
     body += '<p class="access-note">Students: use the Blackboard link above for course PDFs and assignment instructions. The PDF links below open the private GitHub companion and require separate repository access.</p>'
     body += reading_sections(identifier)
+    # Keep readings searchable separately from individual transcript passages.
+    search_body = body
     body += '<h2>Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
     for section in sections:
         body += f'<li><a href="#section-{section["page"]}">{duration(section["start_seconds"])} · {escape(section["title"])}</a></li>'
@@ -165,17 +180,22 @@ for position, lecture in enumerate(LECTURES):
     for section in sections:
         label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
         body += f'<details class="transcript-section" id="section-{section["page"]}" open><summary><h3><span class="transcript-time">{duration(section["start_seconds"])} · </span>{label}: {escape(section["title"])}</h3></summary><div class="transcript-body"><p><a class="timestamp" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener">{duration(section["start_seconds"])} · Open in video</a></p>' + ''.join('<p>' + escape(p) + '</p>' for p in section['paragraphs']) + '<p class="transcript-return"><a href="#transcript-contents">Back to transcript contents</a></p></div></details>'
-    body += '</div><div class="resource-links">'
-    if position:
-        previous = LECTURES[position - 1]
-        body += f'<a href="{local(previous["study_route"])}">← Lecture {previous["id"]}</a>'
-    body += f'<a href="@@BASE@@units/{lecture["unit"]}/">Unit {lecture["unit"]} lectures</a>'
-    if position + 1 < len(LECTURES):
-        following = LECTURES[position + 1]
-        body += f'<a href="{local(following["study_route"])}">Lecture {following["id"]} →</a>'
-    body += '</div>'
-    page(lecture['study_route'], title, article(title, body))
-search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button></form><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
+    body += '</div>' + lecture_navigation(position, 'after transcript')
+    # Add the second navigation beside the video without indexing neighbor titles.
+    body = body.replace(video, video + lecture_navigation(position, 'near video'), 1)
+    page(lecture['study_route'], title, article(title, body), search_body=search_body, unit=lecture['unit'])
+    # A passage hit links to the existing fragment, which opens its disclosure.
+    for section in sections:
+        label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
+        INDEX.append({
+            'route': lecture['study_route'] + f'#section-{section["page"]}',
+            'title': f'Lecture {identifier} · {duration(section["start_seconds"])} · {label}: {section["title"]}',
+            'text': ' '.join(section['paragraphs']),
+            'kind': 'transcript',
+            'unit': lecture['unit'],
+        })
+unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{u["id"]}">Unit {u["id"]}</option>' for u in SITE['units'])
+search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div></form><p>Choose a unit to search its lectures, transcripts and reading references.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
 page('/search/', 'Search', article('Search the course', search), False)
 page('/404.html', 'Page not found', article('Page not found', '<p><a href="@@BASE@@">Return to the course homepage</a> or browse the <a href="@@BASE@@videos/">lecture library</a>.</p>'), False)
 for route, record in PAGES.items():

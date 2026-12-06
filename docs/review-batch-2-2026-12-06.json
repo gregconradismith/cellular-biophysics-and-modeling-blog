@@ -1,0 +1,40 @@
+{
+  "batch": 2,
+  "target_approved_changes_per_commit": 5,
+  "approved_changes": [
+    {
+      "id": 6,
+      "change": "Search results link directly to timestamped transcript passages.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 7,
+      "change": "Add Show more results so broad searches can reveal matches beyond the first 30.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 8,
+      "change": "Highlight matching search words in result excerpts.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated",
+      "preference": "Always highlight matching words in search excerpts."
+    },
+    {
+      "id": 9,
+      "change": "Add a unit filter to search so students can limit results to the unit they are reviewing.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 10,
+      "change": "Also place Previous/Next lecture links near the video for easier movement through the lectures.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    }
+  ],
+  "approved_changes_in_current_batch": 5,
+  "batch_status": "five_approved_changes_validated_for_publication",
+  "publication_verification": "Instructor repository: docs/course-blog-review-2026-12-06/batch-2-publication-verification.json"
+}

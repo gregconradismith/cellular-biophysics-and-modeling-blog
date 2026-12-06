@@ -76,10 +76,24 @@ for lecture,record in zip(lectures,imports):
         if reading.get('doi_url'):assert escape(reading['doi_url']) in text
     assert 'id="site-navigation"' in text and 'Unit 1' in text and 'Unit 3' in text
 assert len(resources)==len(lectures)==len(imports)==24
+# Search links are generated in JSON rather than HTML; check their destinations too.
+search_index=json.loads((OUT/'search-index.json').read_text())
+passage_routes=[]
+lecture_units={l['study_route']:l['unit'] for l in lectures}
+for row in search_index:
+    route=urlsplit(row['route'])
+    target=OUT/route.path.strip('/')/'index.html' if route.path!='/' else OUT/'index.html'
+    assert target in parsers, f'Missing search page: {row["route"]}'
+    if route.fragment:assert unquote(route.fragment) in parsers[target].ids, f'Missing search passage: {row["route"]}'
+    assert row.get('unit') in (None,1,2,3), f'Invalid search unit: {row["route"]}'
+    if route.path in lecture_units:assert row['unit']==lecture_units[route.path], f'Wrong lecture unit: {row["route"]}'
+    if row.get('kind')=='transcript':passage_routes.append(row['route'])
+expected_passage_routes=[l['study_route']+f'#section-{s["page"]}' for l in lectures for s in json.loads((ROOT/'content/transcripts'/f'lecture{l["id"]}-sections.json').read_text())]
+assert Counter(passage_routes)==Counter(expected_passage_routes), 'Search must cover every canonical passage exactly once'
 for row in json.loads((ROOT/'docs/provenance.json').read_text())['assets']:
     path=ROOT/row['file'];assert hashlib.sha256(path.read_bytes()).hexdigest()==row['sha256']
 for path in parsers:
     s=path.read_text()
     if any(word in s for word in ('@@BASE@@','wp-login.php','api_key','wp-admin/','password-protected')):failures.append(f'Unresolved or prohibited markup: {path}')
-report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(lectures),'canonical_transcript_sections_verified':section_count,'canonical_download_bytes_exact':True,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
+report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(lectures),'canonical_transcript_sections_verified':section_count,'search_passage_destinations_verified':len(passage_routes),'canonical_download_bytes_exact':True,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
 (ROOT/'docs/validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2));raise SystemExit(bool(failures))

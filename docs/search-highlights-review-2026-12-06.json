@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "behavior": "Always-on highlighting of matching words in search excerpts, using mark nodes with literal textContent.",
+  "checks": {
+    "browser": "Native Chrome",
+    "query": "calcium influx",
+    "multiword_and_repeated_highlights_reviewed": true,
+    "mobile_viewport_width": 390,
+    "mobile_wrapping_and_highlight_contrast_reviewed": true,
+    "text_preservation_checks_passed": [
+      "multiple and repeated matches",
+      "precomposed and combining accents",
+      "superscript ion notation",
+      "non-BMP prefix offsets",
+      "overlapping query words",
+      "literal markup",
+      "no matches"
+    ],
+    "site_validation": "36 routes / 998 canonical passages and search destinations / exact narration and caption downloads passed",
+    "javascript_syntax": "passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

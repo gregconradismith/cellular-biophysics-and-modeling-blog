@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "browser": "Native Chrome",
+  "checks": {
+    "query": "calcium",
+    "total_matches": 132,
+    "batch_size": 30,
+    "initial_visible_matches": 30,
+    "next_visible_matches": 60,
+    "third_visible_matches": 90,
+    "all_matches_eventually_visible": 132,
+    "button_hidden_after_final_batch": true,
+    "desktop_focus_moves_to_first_new_result": true,
+    "new_query_Choe_resets_to_two_results_and_hides_button": true,
+    "no_match_query_shows_zero_and_hides_button": true,
+    "mobile_viewport_width": 390,
+    "mobile_show_more_changes_30_to_60": true,
+    "mobile_wrapping_reviewed": true,
+    "site_validation": "36 routes / 998 canonical passages and search destinations / unchanged narration and caption downloads passed",
+    "javascript_syntax": "passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

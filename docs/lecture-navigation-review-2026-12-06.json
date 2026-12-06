@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local checks before publication",
+  "checks": {
+    "lecture_pages_with_two_navigation_regions": 24,
+    "first_last_and_split_lecture_neighbors_verified": true,
+    "canonical_transcript_passages_unchanged": 998,
+    "native_chrome_near_video_links_reviewed": true,
+    "native_chrome_mobile_width": 390,
+    "mobile_wrapping_reviewed": true,
+    "mobile_next_link_opens_lecture_13_from_12": true,
+    "full_site_and_javascript_syntax_checks": "passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

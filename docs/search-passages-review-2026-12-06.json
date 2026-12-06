@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "checks": {
+    "canonical_passage_destinations_verified": 998,
+    "lecture_pages": 24,
+    "canonical_narration_and_captions_unchanged": true,
+    "query": "recovery toward rest",
+    "top_result": "Lecture 12 \u00b7 10:57 \u00b7 Slide 40: Recovery toward rest",
+    "destination": "/lectures/lecture-12/#section-40",
+    "native_chrome_click_opens_passage": true,
+    "native_chrome_back_restores_query_and_results": true,
+    "mobile_width": 390,
+    "mobile_title_and_excerpt_wrapping_reviewed": true,
+    "Choe_reading_search_returns_readings_and_lecture_4": true
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true,
+  "remaining_review_item": "Broad searches report all matches but only display the first 30; calcium has 132 matches. Propose a Show more results button."
+}
