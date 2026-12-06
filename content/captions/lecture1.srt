@@ -1,0 +1,747 @@
+1
+00:00:00,240 --> 00:00:03,280
+Welcome to Cellular Biophysics and Modeling, a
+
+2
+00:00:03,280 --> 00:00:09,440
+required course in William & Mary’s undergraduate  Neuroscience Program. I’m Greg Conradi Smith.
+
+3
+00:00:09,440 --> 00:00:13,680
+I wrote the textbook Cellular Biophysics  and Modeling and created these slides,
+
+4
+00:00:13,680 --> 00:00:18,240
+drawing largely on figures from the book.  Generative AI prepared the initial narration
+
+5
+00:00:18,240 --> 00:00:23,200
+transcript from my course materials, and I  edited the transcript. The voice you hear is
+
+6
+00:00:23,200 --> 00:00:29,440
+an AI-generated version of my voice, and AI tools  helped synchronize the narration with the slides.
+
+7
+00:00:29,440 --> 00:00:33,920
+This lecture is copyright 2026 Greg Conradi Smith.
+
+8
+00:00:33,920 --> 00:00:36,320
+Let’s begin.
+
+9
+00:00:36,320 --> 00:00:43,120
+Welcome to cellular biophysics and modeling,  NSCI and APSC 351. Our subject is how physical
+
+10
+00:00:43,120 --> 00:00:47,840
+mechanisms give rise to the electrical and  chemical signals of living cells. The neuron
+
+11
+00:00:47,840 --> 00:00:52,720
+in this image is paired with a differential  equation for membrane voltage. That pairing
+
+12
+00:00:52,720 --> 00:00:56,960
+captures the course: we will connect  biological structures to quantitative
+
+13
+00:00:56,960 --> 00:01:02,000
+rules for how their states change with  time. We will develop the equation step
+
+14
+00:01:02,000 --> 00:01:07,920
+by step. By studying currents, conductances,  and the membrane's capacity to store charge,
+
+15
+00:01:07,920 --> 00:01:12,720
+we will learn what each term means  and what the equation predicts.
+
+16
+00:01:12,720 --> 00:01:17,200
+The overlap in this diagram is our working  territory. On the neuroscience side are
+
+17
+00:01:17,200 --> 00:01:21,200
+electrophysiology and cell signaling:  membrane potentials, ionic currents,
+
+18
+00:01:21,200 --> 00:01:26,400
+and chemical messengers. On the mathematical  side are dynamics and differential equations:
+
+19
+00:01:26,400 --> 00:01:31,840
+rules that describe change. We will learn  these subjects together. For example, an
+
+20
+00:01:31,840 --> 00:01:36,480
+ion channel is a protein, but its effect  on voltage depends on how its conductance
+
+21
+00:01:36,480 --> 00:01:41,840
+interacts with an electrical driving force and  with other currents. A mathematical model helps
+
+22
+00:01:41,840 --> 00:01:48,080
+us keep those interactions consistent and  turn a proposed mechanism into a prediction.
+
+23
+00:01:48,080 --> 00:01:51,440
+Why should mathematics matter  for understanding a living cell?
+
+24
+00:01:51,440 --> 00:01:54,880
+Consider a signal that rises after  stimulation and then returns toward
+
+25
+00:01:54,880 --> 00:02:01,040
+baseline. Quantitative models describe how high  a calcium signal rises, how quickly it recovers,
+
+26
+00:02:01,040 --> 00:02:07,200
+and whether it oscillates. Those questions concern  relationships among processes acting over time.
+
+27
+00:02:07,200 --> 00:02:11,440
+A derivative measures a rate of change,  and a differential equation relates that
+
+28
+00:02:11,440 --> 00:02:16,320
+rate to the cell's present state and inputs.  Mathematics gives us a language for asking
+
+29
+00:02:16,320 --> 00:02:20,640
+whether a collection of plausible mechanisms  actually produces the behavior we observe.
+
+30
+00:02:20,640 --> 00:02:27,840
+Our emphasis will be on intuitive graphical  methods as well as calculation and simulation.
+
+31
+00:02:27,840 --> 00:02:32,880
+A graph of a rate of change can reveal  whether a variable increases or decreases,
+
+32
+00:02:32,880 --> 00:02:37,520
+where it can remain constant, and whether  small perturbations grow or disappear. A
+
+33
+00:02:37,520 --> 00:02:41,520
+simulation then shows a particular time  course for chosen parameters and initial
+
+34
+00:02:41,520 --> 00:02:46,720
+conditions. These approaches complement one  another. Calculus supplies the language,
+
+35
+00:02:46,720 --> 00:02:51,600
+graphical analysis supplies understanding,  and computation helps explore cases that are
+
+36
+00:02:51,600 --> 00:02:58,480
+difficult to solve by hand. We will develop the  dynamics through concrete biological examples.
+
+37
+00:02:58,480 --> 00:03:03,920
+Follow the cycle from experiment to hypothesis,  then from hypothesis to prediction, and back to
+
+38
+00:03:03,920 --> 00:03:08,880
+experiment. Words and diagrams can express  a conceptual model. Differential equations
+
+39
+00:03:08,880 --> 00:03:12,960
+make the assumptions more explicit and  allow us to calculate their consequences.
+
+40
+00:03:12,960 --> 00:03:16,000
+A mathematical model turns its  assumptions into quantitative
+
+41
+00:03:16,000 --> 00:03:21,520
+predictions. Disagreement is useful too,  because it can expose a missing mechanism,
+
+42
+00:03:21,520 --> 00:03:27,600
+an inappropriate approximation, or a  mistaken interpretation of the measurement.
+
+43
+00:03:27,600 --> 00:03:32,160
+Before narrowing our attention to  individual cells, let us ask how those
+
+44
+00:03:32,160 --> 00:03:37,120
+cells fit into the brain's organization.  A useful answer needs several scales:
+
+45
+00:03:37,120 --> 00:03:42,960
+major anatomical regions, pathways between  regions, local circuits, individual neurons,
+
+46
+00:03:42,960 --> 00:03:48,000
+and molecular signaling mechanisms. The  anatomical overview establishes a framework
+
+47
+00:03:48,000 --> 00:03:54,640
+for the cellular examples. Identify the view  and the main structures in each brain image.
+
+48
+00:03:54,640 --> 00:03:59,120
+The passage from Larry Swanson emphasizes  that broad questions about thought,
+
+49
+00:03:59,120 --> 00:04:04,720
+perception, and coordinated behavior do not have  a single agreed explanatory framework. Cellular
+
+50
+00:04:04,720 --> 00:04:09,760
+mechanisms provide a firmer starting point.  We understand many aspects of nerve impulse
+
+51
+00:04:09,760 --> 00:04:15,280
+conduction and synaptic transmission  in considerable quantitative detail.
+
+52
+00:04:15,280 --> 00:04:19,520
+These photographs compare brains  from a frog, rat, cat, monkey,
+
+53
+00:04:19,520 --> 00:04:24,640
+and human. Notice both shared organization  and differences in the relative prominence
+
+54
+00:04:24,640 --> 00:04:29,360
+and folding of structures. Vertebrate  brains share major organizational features,
+
+55
+00:04:29,360 --> 00:04:35,120
+and different lineages elaborate them differently.  Comparative anatomy helps us recognize common
+
+56
+00:04:35,120 --> 00:04:41,600
+components before asking how their circuits and  cellular properties support different behaviors.
+
+57
+00:04:41,600 --> 00:04:46,480
+The same rat brain is shown from above and  from the side. Changing the viewing direction
+
+58
+00:04:46,480 --> 00:04:51,360
+changes which structures are exposed. The paired  cerebral hemispheres dominate the upper view,
+
+59
+00:04:51,360 --> 00:04:55,920
+while the side view makes the relation between  cerebrum, cerebellum, and brainstem easier to
+
+60
+00:04:55,920 --> 00:05:01,520
+appreciate. A surface photograph hides internal  structures and most of the connections between
+
+61
+00:05:01,520 --> 00:05:08,000
+regions. Sections and schematic drawings  will supply complementary information.
+
+62
+00:05:08,000 --> 00:05:14,320
+This lateral cortical map marks primary  somatosensory cortex as S one, primary
+
+63
+00:05:14,320 --> 00:05:20,240
+visual cortex as V one, and primary  auditory cortex as A one. It also
+
+64
+00:05:20,240 --> 00:05:25,920
+indicates motor and association regions. Sensory  information passes through multiple stages,
+
+65
+00:05:25,920 --> 00:05:31,520
+and cortical regions receive feedback  as well as feedforward input. The useful
+
+66
+00:05:31,520 --> 00:05:36,800
+question is how a region participates in a  connected system. Later we will connect such
+
+67
+00:05:36,800 --> 00:05:41,760
+circuit questions to the electrical  properties of the neurons involved.
+
+68
+00:05:41,760 --> 00:05:46,560
+The cutaway image reveals structures that are  not visible in an external photograph. Locate
+
+69
+00:05:46,560 --> 00:05:51,280
+the thalamus near the center, the hippocampus  and amygdala deeper in the forebrain,
+
+70
+00:05:51,280 --> 00:05:56,080
+and the brainstem and cerebellum below and  behind the cerebral hemispheres. The basal
+
+71
+00:05:56,080 --> 00:06:00,640
+ganglia include several interconnected  nuclei, some of which are labeled here.
+
+72
+00:06:01,440 --> 00:06:06,080
+The schematic compresses a three-dimensional  brain into a simplified longitudinal
+
+73
+00:06:06,080 --> 00:06:11,040
+plan. The spinal cord continues into the  hindbrain, followed by midbrain structures,
+
+74
+00:06:11,040 --> 00:06:17,040
+while thalamic and forebrain regions occupy more  anterior positions. This is a useful example of
+
+75
+00:06:17,040 --> 00:06:24,080
+abstraction. A diagram can sacrifice geometric  detail to make relationships easier to see.
+
+76
+00:06:24,080 --> 00:06:28,960
+How many neurons are there in a brain? Before  answering, specify the organism, the region,
+
+77
+00:06:28,960 --> 00:06:32,960
+and what is being counted. A whole-brain  count differs from a cortical count,
+
+78
+00:06:32,960 --> 00:06:37,600
+and neurons must be distinguished from other cell  types. The important point for this introduction
+
+79
+00:06:37,600 --> 00:06:43,360
+is the enormous scale of the system. Even a rough  count raises a second question: how can so many
+
+80
+00:06:43,360 --> 00:06:48,560
+cells produce coordinated activity? Counting  parts is a beginning, but their organization,
+
+81
+00:06:48,560 --> 00:06:54,320
+connections, and changing physiological states  are essential to explaining what the system does.
+
+82
+00:06:55,360 --> 00:07:00,160
+The slide places an approximate human neuron  count beside an estimate of the number of
+
+83
+00:07:00,160 --> 00:07:04,400
+stars in the Milky Way. The textbook  uses a similar comparison to motivate
+
+84
+00:07:04,400 --> 00:07:09,360
+an order-of-magnitude calculation. If each  neuron were represented by a grain of sand,
+
+85
+00:07:09,360 --> 00:07:14,640
+how large would the collection be? Such  exercises require us to state assumptions,
+
+86
+00:07:14,640 --> 00:07:19,600
+keep units consistent, and distinguish  a rough estimate from a measurement.
+
+87
+00:07:20,400 --> 00:07:24,320
+This slide uses a particular  phone processor as a comparison,
+
+88
+00:07:24,320 --> 00:07:29,600
+reporting nineteen billion transistors  for the A seventeen Pro. Both biological
+
+89
+00:07:29,600 --> 00:07:35,120
+and engineered systems contain  very many interacting components.
+
+90
+00:07:35,120 --> 00:07:39,200
+The two lists run from large systems  down to smaller components. On the
+
+91
+00:07:39,200 --> 00:07:44,800
+biological side are brain, microcircuit,  neuron, synapse, signaling complex,
+
+92
+00:07:44,800 --> 00:07:50,080
+ion channel, and protein phosphorylation.  On the computer side are network, computer,
+
+93
+00:07:50,080 --> 00:07:54,320
+processor, integrated circuit, and  transistor. A single neuron contains
+
+94
+00:07:54,320 --> 00:07:59,840
+many channels and can perform substantial  integration within its dendrites.
+
+95
+00:07:59,840 --> 00:08:04,720
+Two central ideas of the neuron doctrine are  that neurons are discrete cellular units and
+
+96
+00:08:04,720 --> 00:08:08,320
+that their organization supports  directional communication. The
+
+97
+00:08:08,320 --> 00:08:14,720
+familiar sequence is dendrites, cell  body, axon, and synaptic terminals.
+
+98
+00:08:14,720 --> 00:08:19,280
+How many types of neurons are there? There is  no useful answer until we say how a type is
+
+99
+00:08:19,280 --> 00:08:24,960
+defined. We can classify neurons by shape,  location, molecular markers, connections,
+
+100
+00:08:24,960 --> 00:08:29,680
+neurotransmitter, or electrical behavior.  Each classification emphasizes a different
+
+101
+00:08:29,680 --> 00:08:34,640
+feature of the cell. Two neurons with similar  shapes may express different ionic currents,
+
+102
+00:08:34,640 --> 00:08:38,480
+while neurons in different regions  may share a physiological mechanism.
+
+103
+00:08:38,480 --> 00:08:42,720
+Our course focuses on the relationship  between membrane mechanisms and dynamics,
+
+104
+00:08:42,720 --> 00:08:48,320
+so electrical properties will be one  important dimension of neuronal diversity.
+
+105
+00:08:48,320 --> 00:08:54,000
+Compare the reconstructed cells using the scale  bars, which represent one hundred micrometers.
+
+106
+00:08:54,000 --> 00:09:00,160
+Panels A and B show pyramidal neurons from cortex  and hippocampus. Panel C shows a cerebellar
+
+107
+00:09:00,160 --> 00:09:05,680
+Purkinje cell with an extensive dendritic  arbor. Panel D shows a spinal motoneuron,
+
+108
+00:09:05,680 --> 00:09:10,640
+with its axon not reconstructed, and  panel E a cortical stellate neuron.
+
+109
+00:09:10,640 --> 00:09:17,520
+Branching determines where synaptic inputs  can arrive and how far signals must travel.
+
+110
+00:09:17,520 --> 00:09:22,320
+These two drawings show a Purkinje neuron  from different orientations. In one view
+
+111
+00:09:22,320 --> 00:09:27,360
+the dendritic arbor appears broad and highly  branched; in the other it appears remarkably
+
+112
+00:09:27,360 --> 00:09:32,080
+thin. The apparent difference comes  from geometry and viewing direction.
+
+113
+00:09:33,040 --> 00:09:38,800
+This collection extends the comparison to  pyramidal, thalamic, cerebellar, brainstem,
+
+114
+00:09:38,800 --> 00:09:43,360
+and other neuronal forms. Dendritic  architecture, synaptic placement,
+
+115
+00:09:43,360 --> 00:09:48,240
+intrinsic conductances, and the surrounding  circuit work together. The course will give
+
+116
+00:09:48,240 --> 00:09:53,520
+us ways to connect measured voltage responses  and ionic currents to mechanistic models,
+
+117
+00:09:53,520 --> 00:09:57,600
+even when a full morphological  reconstruction is unavailable.
+
+118
+00:09:58,640 --> 00:10:03,360
+Recognizing individual cell types leads  naturally to the question of connectivity.
+
+119
+00:10:03,360 --> 00:10:08,080
+Which neurons communicate with which others?  Where does information enter a pathway,
+
+120
+00:10:08,080 --> 00:10:13,120
+which intermediate stages does it pass  through, and where can feedback act? A
+
+121
+00:10:13,120 --> 00:10:17,840
+wiring diagram supplies constraints, but the  same connections can support different activity
+
+122
+00:10:17,840 --> 00:10:22,800
+patterns when the properties of the cells  or synapses change. To understand a circuit,
+
+123
+00:10:22,800 --> 00:10:26,800
+we will ultimately need both its  architecture and its dynamics.
+
+124
+00:10:26,800 --> 00:10:33,760
+The next figures provide a broad anatomical map  on which to place those later cellular mechanisms.
+
+125
+00:10:33,760 --> 00:10:39,200
+The highlighted routes distinguish major sensory  systems within a shared brain plan. The auditory
+
+126
+00:10:39,200 --> 00:10:44,400
+route begins at the inner ear, passes through  brainstem stations and the inferior colliculus,
+
+127
+00:10:44,400 --> 00:10:49,520
+and continues through the medial geniculate  region toward auditory cortex. Visual
+
+128
+00:10:49,520 --> 00:10:54,480
+information travels from the retina toward the  lateral geniculate region and visual cortex;
+
+129
+00:10:54,480 --> 00:10:59,200
+the superior colliculus participates  in another visual route. Olfactory
+
+130
+00:10:59,200 --> 00:11:04,640
+pathways are also shown. Follow each  route as a sequence of connections.
+
+131
+00:11:04,640 --> 00:11:09,280
+Here the highlighted pathways emphasize somatic  sensation and its relations to spinal and
+
+132
+00:11:09,280 --> 00:11:15,360
+brainstem circuitry. Some sensory signals ascend  through dorsal column and medial lemniscal routes,
+
+133
+00:11:15,360 --> 00:11:19,280
+while other ascending routes and local  connections have different destinations.
+
+134
+00:11:19,280 --> 00:11:24,480
+Notice also the monosynaptic reflex arc connecting  a sensory input to a motor output at the spinal
+
+135
+00:11:24,480 --> 00:11:30,400
+level. The reflex arc uses a local spinal  circuit. The diagram helps distinguish local
+
+136
+00:11:30,400 --> 00:11:35,520
+circuits from longer ascending pathways, while  reminding us that both rely on the same basic
+
+137
+00:11:35,520 --> 00:11:42,320
+cellular operations: synaptic input, membrane  integration, and action potential generation.
+
+138
+00:11:43,120 --> 00:11:47,040
+The motor schematic highlights  descending cortical and brainstem routes,
+
+139
+00:11:47,040 --> 00:11:51,280
+interactions with basal ganglia, and  connections involving the cerebellum.
+
+140
+00:11:51,280 --> 00:11:54,960
+Motor output reaches skeletal muscle  through motor neurons, but control is
+
+141
+00:11:54,960 --> 00:11:59,760
+distributed across several interacting  systems. Feedback, sensory information,
+
+142
+00:11:59,760 --> 00:12:05,200
+and the physiological state of participating  neurons affect the result. At the cellular level,
+
+143
+00:12:05,200 --> 00:12:10,160
+whether an input excites, inhibits, or  changes the timing of a response depends on
+
+144
+00:12:10,160 --> 00:12:17,280
+ionic conductances and reversal potentials. Those  are the mechanisms we will develop in detail.
+
+145
+00:12:17,280 --> 00:12:21,360
+Nauta and Feirtag's article provides a  classic account of brain organization
+
+146
+00:12:21,360 --> 00:12:27,200
+and is part of the assigned reading. Read the  anatomical figures actively. Trace a pathway,
+
+147
+00:12:27,200 --> 00:12:31,120
+identify its major relays, and compare  the explanation in the text with what the
+
+148
+00:12:31,120 --> 00:12:36,000
+arrows actually show. Its value here  is the organizational framework. You
+
+149
+00:12:36,000 --> 00:12:42,640
+should come away able to place a cellular  experiment within a region and a pathway.
+
+150
+00:12:42,640 --> 00:12:46,560
+Primary papers let us examine the connection  between a scientific claim and the evidence
+
+151
+00:12:46,560 --> 00:12:51,440
+used to support it. Begin by identifying  the question, preparation, manipulation,
+
+152
+00:12:51,440 --> 00:12:56,160
+and measurement. Then ask what was directly  observed and what required a model or additional
+
+153
+00:12:56,160 --> 00:13:02,560
+assumptions. The next examples preview ideas we  will learn: voltage-gated currents, subthreshold
+
+154
+00:13:02,560 --> 00:13:09,600
+oscillations, current-voltage relations, and  the way cellular mechanisms influence circuits.
+
+155
+00:13:09,600 --> 00:13:14,160
+This study asks how different voltage-gated  potassium currents contribute to membrane
+
+156
+00:13:14,160 --> 00:13:18,800
+potential oscillations in hippocampal  interneurons. The abstract describes
+
+157
+00:13:18,800 --> 00:13:22,800
+patch recordings that separate currents  by their kinetics and pharmacology,
+
+158
+00:13:22,800 --> 00:13:27,600
+followed by a single-compartment model to  investigate their functional consequences.
+
+159
+00:13:28,480 --> 00:13:34,080
+The title explicitly identifies this work  as a computational model. Rubin and Terman
+
+160
+00:13:34,080 --> 00:13:39,120
+examine how high-frequency stimulation could  alter pathological rhythmicity and thalamic
+
+161
+00:13:39,120 --> 00:13:44,080
+relay behavior. The proposed mechanism is more  subtle than simply suppressing all activity:
+
+162
+00:13:44,080 --> 00:13:47,680
+a change in the pattern of inhibition  can improve responses in the modeled
+
+163
+00:13:47,680 --> 00:13:53,200
+relay cell. Later in the course, phase-plane  analysis and low-threshold calcium currents
+
+164
+00:13:53,200 --> 00:13:58,720
+will make that reasoning accessible. For  now, notice the scientific structure.
+
+165
+00:13:58,720 --> 00:14:03,680
+This example connects molecular organization  to electrical function. The abstract reports
+
+166
+00:14:03,680 --> 00:14:07,600
+complexes between calcium channels and  large-conductance calcium-activated
+
+167
+00:14:07,600 --> 00:14:11,760
+potassium channels. Calcium entering  near a potassium channel can create a
+
+168
+00:14:11,760 --> 00:14:15,760
+highly local signal that activates an  outward current rapidly. That outward
+
+169
+00:14:15,760 --> 00:14:20,400
+current can oppose depolarization and  affect firing or transmitter release.
+
+170
+00:14:21,280 --> 00:14:25,520
+The final paper preview concerns persistent  sodium current in inspiratory neurons of the
+
+171
+00:14:25,520 --> 00:14:30,560
+pre-Bötzinger complex. The abstract describes  slow voltage ramps and pharmacology used to
+
+172
+00:14:30,560 --> 00:14:36,480
+isolate a persistent inward current, then relates  its properties to models of bursting. A key idea
+
+173
+00:14:36,480 --> 00:14:41,760
+is a nonmonotonic current-voltage relation,  including a region of negative slope. We will
+
+174
+00:14:41,760 --> 00:14:47,440
+learn why the slope of a current-voltage curve  matters for stability and regenerative behavior.
+
+175
+00:14:48,240 --> 00:14:52,720
+Use the current Blackboard course pages and  syllabus for administrative information,
+
+176
+00:14:52,720 --> 00:14:57,120
+assigned readings, and deadlines. For  studying, keep the slides, textbook,
+
+177
+00:14:57,120 --> 00:15:01,040
+and your own notes together. When a  diagram or equation is unfamiliar,
+
+178
+00:15:01,040 --> 00:15:07,040
+write down a specific question about a variable,  unit, mechanism, or inference. Those precise
+
+179
+00:15:07,040 --> 00:15:11,840
+questions are much easier to resolve than a  general feeling that a topic is difficult.
+
+180
+00:15:11,840 --> 00:15:18,960
+Our aim is to build a connected understanding that  you can use in later lectures and primary papers.
+
+181
+00:15:18,960 --> 00:15:23,680
+Understanding grows through practice. Work  through the problems, draw the graphs yourself,
+
+182
+00:15:23,680 --> 00:15:27,920
+and explain the reasoning to another person.  Collaboration is particularly useful when
+
+183
+00:15:27,920 --> 00:15:32,080
+you compare approaches and identify  where an assumption enters an argument;
+
+184
+00:15:32,080 --> 00:15:36,480
+follow the current course policies for  submitted work. After this introduction,
+
+185
+00:15:36,480 --> 00:15:41,280
+you should be able to explain why dynamic  biological phenomena call for quantitative
+
+186
+00:15:41,280 --> 00:15:46,320
+models, place cellular mechanisms within  larger circuits. In the next lecture we
+
+187
+00:15:46,320 --> 00:15:51,200
+begin developing the graphical and temporal  language needed to analyze those mechanisms.

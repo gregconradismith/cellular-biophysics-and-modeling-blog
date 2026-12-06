@@ -1,0 +1,1336 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:41,010
+Welcome to Lecture 8 of NSCI/APSC 351,
+Cellular Biophysics and Modeling.
+
+13
+00:00:41,030 --> 00:00:45,290
+We have used phase diagrams to understand
+voltage dynamics at fixed applied
+
+14
+00:00:45,310 --> 00:00:50,000
+current. Now we ask how the long-term
+behavior changes as a parameter varies.
+
+15
+00:00:50,020 --> 00:00:54,500
+A smoothly changing parameter can cause a
+stable state to disappear or exchange
+
+16
+00:00:54,520 --> 00:00:56,040
+stability with another state.
+
+17
+00:00:56,540 --> 00:01:01,250
+The illustration begins with an equation
+whose phase diagram has no zero crossing
+
+18
+00:01:01,270 --> 00:01:03,410
+at the displayed parameter value.
+
+19
+00:01:03,430 --> 00:01:07,760
+We will connect this absence of
+equilibrium to a larger family of phase
+diagrams
+
+20
+00:01:07,780 --> 00:01:09,910
+and to its bifurcation diagram.
+
+21
+00:01:11,400 --> 00:01:12,900
+A steady state, fixed point,
+
+22
+00:01:12,920 --> 00:01:16,660
+or equilibrium is a value at which the
+right-hand side of an autonomous
+
+23
+00:01:16,680 --> 00:01:18,600
+differential equation is zero.
+
+24
+00:01:18,620 --> 00:01:22,640
+Bifurcation theory studies qualitative
+changes in such states and their stability
+
+25
+00:01:22,660 --> 00:01:26,380
+as parameters vary. A small change in a
+parameter usually shifts a stable
+
+26
+00:01:26,400 --> 00:01:27,620
+equilibrium a little.
+
+27
+00:01:28,240 --> 00:01:31,160
+Near a critical parameter value, however,
+
+28
+00:01:31,210 --> 00:01:34,530
+the number of equilibria or their
+stability can change.
+
+29
+00:01:34,550 --> 00:01:38,430
+The parameter itself can vary smoothly
+even when the set of possible long-term
+
+30
+00:01:38,450 --> 00:01:43,590
+outcomes changes qualitatively. A
+bifurcation diagram plots the equilibrium
+states
+
+31
+00:01:43,610 --> 00:01:44,940
+against the parameter.
+
+32
+00:01:46,560 --> 00:01:48,780
+We will study folds, pitchforks,
+
+33
+00:01:48,800 --> 00:01:51,930
+and transcritical bifurcations in scalar
+equations.
+
+34
+00:01:51,950 --> 00:01:56,150
+A fold joins a stable and an unstable
+branch that meet and disappear.
+
+35
+00:01:56,170 --> 00:02:00,040
+A pitchfork involves a central branch and
+a symmetric pair of additional branches.
+
+36
+00:02:00,520 --> 00:02:04,100
+A transcritical bifurcation involves two
+intersecting branches that exchange
+
+37
+00:02:04,120 --> 00:02:05,010
+stability.
+
+38
+00:02:05,540 --> 00:02:09,090
+The fold is especially important for the
+membrane examples because it persists
+
+39
+00:02:09,110 --> 00:02:12,520
+under small changes in the equation,
+although its location moves.
+
+40
+00:02:12,540 --> 00:02:15,090
+The other two elementary forms require
+additional structure,
+
+41
+00:02:15,110 --> 00:02:17,490
+such as symmetry or a constraint
+preserving a branch.
+
+42
+00:02:17,510 --> 00:02:19,370
+We begin with the fold.
+
+43
+00:02:20,930 --> 00:02:25,660
+Consider d y by d t equals y squared minus
+two y plus mu.
+
+44
+00:02:25,830 --> 00:02:27,760
+Here y changes with time,
+
+45
+00:02:27,780 --> 00:02:31,310
+while mu is a fixed parameter for each
+member of the family.
+
+46
+00:02:31,330 --> 00:02:34,780
+Set the derivative to zero and apply the
+quadratic formula.
+
+47
+00:02:35,160 --> 00:02:39,780
+The steady values are one plus or minus
+the square root of one minus mu.
+
+48
+00:02:39,800 --> 00:02:43,380
+For mu less than one there are two
+distinct real equilibria.
+
+49
+00:02:43,400 --> 00:02:46,900
+At mu equal to one they coincide at y
+equal to one.
+
+50
+00:02:46,920 --> 00:02:50,020
+For mu greater than one there is no real
+equilibrium.
+
+51
+00:02:50,040 --> 00:02:52,690
+The critical parameter value is therefore
+one.
+
+52
+00:02:54,190 --> 00:02:58,210
+Changing mu translates the entire
+upward-opening parabola vertically.
+
+53
+00:02:58,230 --> 00:03:03,080
+Its minimum remains at y equal to one, and
+its minimum value is mu minus one.
+
+54
+00:03:03,100 --> 00:03:03,960
+For mu below one,
+
+55
+00:03:03,980 --> 00:03:08,320
+the minimum is negative and the curve
+crosses the horizontal axis twice.
+
+56
+00:03:08,340 --> 00:03:09,210
+At mu equal to one,
+
+57
+00:03:09,230 --> 00:03:10,990
+the minimum just touches the axis.
+
+58
+00:03:11,580 --> 00:03:14,090
+Above one the curve is positive
+everywhere.
+
+59
+00:03:14,110 --> 00:03:18,090
+You can locate the bifurcation without
+solving the full time-dependent equation:
+
+60
+00:03:18,110 --> 00:03:22,160
+find where a zero of the right-hand side
+becomes tangent to the horizontal axis.
+
+61
+00:03:22,180 --> 00:03:25,590
+At this point both f and its derivative
+with respect to y vanish.
+
+62
+00:03:27,130 --> 00:03:29,020
+Well below the critical value,
+
+63
+00:03:29,040 --> 00:03:32,130
+the lower intersection has negative slope
+and is attracting.
+
+64
+00:03:32,250 --> 00:03:35,060
+The upper intersection has positive slope
+and is repelling.
+
+65
+00:03:35,280 --> 00:03:38,190
+Below the lower equilibrium, the
+derivative is positive,
+
+66
+00:03:38,210 --> 00:03:41,610
+so solutions increase toward it. Between
+the two equilibria,
+
+67
+00:03:41,630 --> 00:03:43,280
+the derivative is negative,
+
+68
+00:03:43,300 --> 00:03:45,980
+so solutions decrease toward the lower
+one.
+
+69
+00:03:46,430 --> 00:03:47,790
+Above the upper equilibrium,
+
+70
+00:03:47,810 --> 00:03:51,320
+the derivative is positive and solutions
+move away to larger y.
+
+71
+00:03:51,340 --> 00:03:54,950
+A trajectory starting exactly at either
+equilibrium remains constant in the
+
+72
+00:03:54,970 --> 00:03:59,220
+deterministic model. The unstable
+equilibrium separates attraction to the
+lower
+
+73
+00:03:59,240 --> 00:04:00,490
+state from upward escape.
+
+74
+00:04:01,990 --> 00:04:04,550
+As mu increases toward one from below,
+
+75
+00:04:04,740 --> 00:04:07,240
+the two equilibria move closer together.
+
+76
+00:04:07,340 --> 00:04:12,000
+Their values are one minus and one plus
+the square root of one minus mu.
+
+77
+00:04:12,300 --> 00:04:15,490
+Differentiating the right-hand side gives
+two y minus two.
+
+78
+00:04:15,510 --> 00:04:19,700
+At the attracting equilibrium this becomes
+minus two times the square root of one
+
+79
+00:04:19,720 --> 00:04:20,410
+minus mu.
+
+80
+00:04:21,060 --> 00:04:23,800
+Its magnitude approaches zero near the
+fold,
+
+81
+00:04:23,820 --> 00:04:26,990
+so the local exponential relaxation
+becomes slower.
+
+82
+00:04:27,120 --> 00:04:30,630
+The linearized time constant is one
+divided by that magnitude,
+
+83
+00:04:30,650 --> 00:04:32,990
+in the equation's time units.
+
+84
+00:04:33,080 --> 00:04:35,660
+The local relaxation slows as the fold is
+approached.
+
+85
+00:04:37,060 --> 00:04:40,900
+For mu greater than one, the parabola lies
+entirely above zero,
+
+86
+00:04:40,920 --> 00:04:45,360
+so y increases for every initial value. No
+equilibrium remains.
+
+87
+00:04:45,380 --> 00:04:46,320
+Just above the fold,
+
+88
+00:04:46,340 --> 00:04:49,740
+the derivative can still be small near y
+equal to one,
+
+89
+00:04:49,910 --> 00:04:53,590
+creating a slow passage through the region
+where the two equilibria used to be.
+
+90
+00:04:54,170 --> 00:04:59,190
+Exactly at mu equal to one, the equation
+is d y by d t equals y minus one,
+
+91
+00:04:59,210 --> 00:05:03,610
+all squared. The equilibrium attracts from
+below and repels from above.
+
+92
+00:05:05,150 --> 00:05:08,660
+Imagine rotating each phase line
+vertically and placing it at its
+corresponding
+
+93
+00:05:08,680 --> 00:05:12,970
+horizontal value of mu. Filled points
+trace the attracting branch,
+
+94
+00:05:12,990 --> 00:05:15,120
+and open points trace the repelling
+branch.
+
+95
+00:05:15,140 --> 00:05:19,610
+Joining these points produces the
+fold-shaped equilibrium curve on the
+right.
+
+96
+00:05:19,630 --> 00:05:23,240
+The lower solid branch and upper dotted
+branch meet at mu equal to one.
+
+97
+00:05:23,780 --> 00:05:24,970
+For a fixed parameter,
+
+98
+00:05:24,990 --> 00:05:28,480
+actual dynamics move vertically according
+to the associated phase line.
+
+99
+00:05:29,920 --> 00:05:32,570
+A fold can open to the left or to the
+right,
+
+100
+00:05:32,840 --> 00:05:37,430
+and its stable branch can be above or
+below the unstable branch.
+
+101
+00:05:37,450 --> 00:05:41,870
+Replacing the parameter with its negative
+reflects the diagram horizontally.
+
+102
+00:05:41,890 --> 00:05:45,400
+Replacing the dependent variable with its
+negative reflects it vertically,
+
+103
+00:05:45,420 --> 00:05:49,310
+with the transformed differential equation
+determining the corresponding arrows.
+
+104
+00:05:49,960 --> 00:05:53,450
+Neither reflection changes the defining
+event: two equilibria,
+
+105
+00:05:53,470 --> 00:05:57,830
+one stable and one unstable away from
+criticality, meet and disappear.
+
+106
+00:05:57,850 --> 00:06:01,390
+Identify the fold by its meeting stable
+and unstable branches.
+
+107
+00:06:02,950 --> 00:06:07,140
+For these folds, begin on the attracting
+branch and move the parameter toward the
+
+108
+00:06:07,160 --> 00:06:09,390
+point where that attractor disappears.
+
+109
+00:06:09,410 --> 00:06:12,920
+The side supporting the attracting branch
+is called precritical;
+
+110
+00:06:12,940 --> 00:06:16,620
+beyond its disappearance is postcritical.
+In one orientation,
+
+111
+00:06:16,660 --> 00:06:19,410
+increasing the parameter moves toward the
+fold.
+
+112
+00:06:19,430 --> 00:06:21,110
+In the reflected orientation,
+
+113
+00:06:21,130 --> 00:06:23,200
+decreasing the parameter does so.
+
+114
+00:06:23,680 --> 00:06:27,350
+State which attractor you are following
+and how the parameter is changing before
+
+115
+00:06:27,370 --> 00:06:29,400
+assigning these words to the two regimes.
+
+116
+00:06:31,050 --> 00:06:36,020
+This sketch shows a fold with its
+attracting branch above its repelling
+branch.
+
+117
+00:06:36,160 --> 00:06:40,760
+The horizontal axis is the parameter and
+the vertical axis is the steady-state
+
+118
+00:06:40,960 --> 00:06:44,830
+value. The vertical phase line at each
+parameter contains all possible state
+
+119
+00:06:44,850 --> 00:06:45,510
+values.
+
+120
+00:06:46,030 --> 00:06:47,760
+To make a prediction about such a point,
+
+121
+00:06:47,870 --> 00:06:51,670
+hold the parameter fixed and ask whether
+the derivative is positive or negative
+
+122
+00:06:51,740 --> 00:06:55,780
+there. The solid and dotted branches
+provide boundaries where that sign
+changes.
+
+123
+00:06:55,800 --> 00:06:59,380
+The next slide adds the phase-line arrows
+that are implicit in this sketch.
+
+124
+00:07:01,030 --> 00:07:03,060
+On the side with two equilibria,
+
+125
+00:07:03,090 --> 00:07:06,490
+the arrows point toward the upper solid
+branch and away from the lower dotted
+
+126
+00:07:06,510 --> 00:07:10,640
+branch. Above the stable branch, the
+derivative is negative.
+
+127
+00:07:10,830 --> 00:07:12,500
+Between the branches it is positive.
+
+128
+00:07:12,870 --> 00:07:15,280
+Below the unstable branch it is negative
+again.
+
+129
+00:07:15,730 --> 00:07:19,880
+On the other side of the critical
+parameter there is no zero crossing,
+
+130
+00:07:19,930 --> 00:07:22,650
+and the arrows point downward throughout
+this local drawing.
+
+131
+00:07:22,730 --> 00:07:25,690
+If the stable state disappears during a
+parameter change,
+
+132
+00:07:25,710 --> 00:07:27,920
+a trajectory must leave that region.
+
+133
+00:07:29,490 --> 00:07:33,430
+The displayed equation, d y by d t equals
+mu minus y squared,
+
+134
+00:07:33,800 --> 00:07:37,450
+illustrates the opposite orientation from
+our first example.
+
+135
+00:07:37,470 --> 00:07:41,970
+Its equilibria are plus and minus the
+square root of mu when mu is positive.
+
+136
+00:07:41,990 --> 00:07:45,990
+The positive equilibrium is stable because
+the derivative with respect to y is
+
+137
+00:07:46,300 --> 00:07:46,790
+minus two y.
+
+138
+00:07:47,440 --> 00:07:51,970
+The negative equilibrium is unstable. At
+mu equal to zero the branches meet,
+
+139
+00:07:51,990 --> 00:07:55,730
+and for negative mu there are no
+equilibria. At the displayed value,
+
+140
+00:07:55,750 --> 00:07:58,810
+minus zero-point-nine, the derivative is
+negative everywhere.
+
+141
+00:07:59,450 --> 00:08:00,710
+The time courses therefore decrease,
+
+142
+00:08:01,780 --> 00:08:05,770
+consistent with the phase diagram and the
+absence of equilibrium branches there.
+
+143
+00:08:08,350 --> 00:08:14,020
+Now consider d y by d t equals mu y minus
+y cubed. Unlike the fold example,
+
+144
+00:08:14,040 --> 00:08:18,550
+y equal to zero is an equilibrium for
+every parameter value because the
+right-hand
+
+145
+00:08:18,570 --> 00:08:20,780
+side contains a factor of y.
+
+146
+00:08:20,870 --> 00:08:25,080
+The equation also has reflection symmetry:
+changing the sign of y changes the sign
+
+147
+00:08:25,100 --> 00:08:26,220
+of the derivative.
+
+148
+00:08:26,860 --> 00:08:30,780
+Nonzero equilibria therefore occur in
+positive and negative pairs.
+
+149
+00:08:30,820 --> 00:08:34,840
+We can find them by factoring the
+steady-state equation as y times mu minus
+y
+
+150
+00:08:34,970 --> 00:08:39,690
+squared. This gives y equal to zero and,
+when mu is positive,
+
+151
+00:08:39,710 --> 00:08:42,550
+the additional values plus and minus the
+square root of mu.
+
+152
+00:08:44,050 --> 00:08:48,680
+Differentiate mu y minus y cubed with
+respect to y to obtain mu minus three y
+
+153
+00:08:48,700 --> 00:08:52,410
+squared. At the zero equilibrium the
+derivative is mu,
+
+154
+00:08:52,430 --> 00:08:55,980
+so zero attracts for negative mu and
+repels for positive mu.
+
+155
+00:08:56,560 --> 00:08:58,500
+At either nonzero equilibrium,
+
+156
+00:08:58,580 --> 00:09:02,110
+substituting y squared equal to mu gives
+minus two mu,
+
+157
+00:09:02,620 --> 00:09:05,090
+which is negative when those branches
+exist.
+
+158
+00:09:05,120 --> 00:09:08,720
+Thus two stable states appear as the
+central state loses stability.
+
+159
+00:09:09,260 --> 00:09:10,530
+At mu equal to zero,
+
+160
+00:09:10,550 --> 00:09:14,880
+the equation is minus y cubed: positive
+states decrease and negative states
+
+161
+00:09:14,900 --> 00:09:16,960
+increase, so zero remains attracting,
+
+162
+00:09:16,980 --> 00:09:19,150
+with nonexponential relaxation.
+
+163
+00:09:20,780 --> 00:09:26,230
+Reverse the sign of the cubic term: d y by
+d t equals mu y plus y cubed.
+
+164
+00:09:26,290 --> 00:09:29,150
+The equilibria are zero and, for negative
+mu,
+
+165
+00:09:29,170 --> 00:09:31,620
+plus and minus the square root of minus
+mu.
+
+166
+00:09:31,820 --> 00:09:34,310
+The derivative is mu plus three y squared.
+
+167
+00:09:34,840 --> 00:09:37,990
+At the nonzero equilibria it equals minus
+two mu,
+
+168
+00:09:38,010 --> 00:09:42,200
+which is positive because mu is negative.
+Those two branches are unstable,
+
+169
+00:09:42,220 --> 00:09:45,900
+while the central branch is stable before
+it loses stability at zero.
+
+170
+00:09:46,130 --> 00:09:49,980
+At criticality, y cubed points away from
+zero on both sides.
+
+171
+00:09:51,520 --> 00:09:55,270
+The four drawings include horizontal
+reflections. In each case,
+
+172
+00:09:55,290 --> 00:09:57,850
+locate the solid segment of the central
+branch.
+
+173
+00:09:57,870 --> 00:10:01,910
+Following that stable state toward the
+branch intersection identifies the
+
+174
+00:10:02,610 --> 00:10:06,070
+precritical side. The new branches can lie
+either to the left or to the right
+
+175
+00:10:06,090 --> 00:10:07,920
+depending on the parameter convention.
+
+176
+00:10:08,430 --> 00:10:10,020
+For a supercritical pitchfork,
+
+177
+00:10:10,040 --> 00:10:14,360
+the pair of stable branches lies beyond
+loss of stability of the central state.
+
+178
+00:10:14,460 --> 00:10:15,820
+For a subcritical pitchfork,
+
+179
+00:10:15,840 --> 00:10:19,630
+the pair of unstable branches lies on the
+side where the central state is still
+
+180
+00:10:19,650 --> 00:10:23,080
+stable. The branch stabilities determine
+the classification.
+
+181
+00:10:24,460 --> 00:10:26,940
+The two upper diagrams are supercritical,
+
+182
+00:10:26,960 --> 00:10:28,910
+and the lower two are subcritical.
+
+183
+00:10:29,090 --> 00:10:32,750
+Reflecting the parameter axis does not
+exchange these classifications.
+
+184
+00:10:32,770 --> 00:10:36,350
+Reversing time, however, reverses every
+phase-line arrow,
+
+185
+00:10:36,370 --> 00:10:40,590
+exchanging attractors and repellers;
+combined with a parameter reflection,
+
+186
+00:10:40,610 --> 00:10:42,750
+it connects the two cubic normal forms.
+
+187
+00:10:44,110 --> 00:10:47,600
+Exact pitchfork structure also depends on
+the equation's symmetry.
+
+188
+00:10:48,120 --> 00:10:52,320
+A small constant term that breaks the
+symmetry usually unfolds the pitchfork
+into
+
+189
+00:10:52,340 --> 00:10:54,340
+a different arrangement involving a fold.
+
+190
+00:10:55,880 --> 00:11:00,810
+The next family is d y by d t equals mu y
+minus y squared.
+
+191
+00:11:00,970 --> 00:11:05,760
+Set the derivative to zero and factor to
+get y times mu minus y.
+
+192
+00:11:05,780 --> 00:11:09,810
+The two equilibrium branches are y equal
+to zero and y equal to mu.
+
+193
+00:11:10,390 --> 00:11:14,610
+Unlike a fold, both branches exist on both
+sides of the critical parameter;
+
+194
+00:11:14,830 --> 00:11:18,820
+unlike a pitchfork, there is no symmetric
+pair of additional branches.
+
+195
+00:11:19,020 --> 00:11:21,320
+They intersect at mu equal to zero.
+
+196
+00:11:22,240 --> 00:11:26,240
+The recorded screencast constructs this
+example by plotting phase diagrams first
+
+197
+00:11:26,260 --> 00:11:29,820
+and then carrying their equilibria into
+the parameter-versus-state plane.
+
+198
+00:11:30,290 --> 00:11:31,990
+We will follow that same reasoning.
+
+199
+00:11:33,530 --> 00:11:36,640
+The derivative with respect to y is mu
+minus two y.
+
+200
+00:11:37,320 --> 00:11:39,390
+On the zero branch it equals mu;
+
+201
+00:11:39,410 --> 00:11:43,760
+on the branch y equal to mu it equals
+minus mu. For negative mu,
+
+202
+00:11:43,780 --> 00:11:47,830
+zero is stable and the negative nonzero
+equilibrium is unstable.
+
+203
+00:11:47,850 --> 00:11:53,060
+For positive mu, zero is unstable and the
+positive nonzero equilibrium is stable.
+
+204
+00:11:53,440 --> 00:11:56,730
+The two branches exchange stability at
+their intersection.
+
+205
+00:11:56,750 --> 00:12:00,580
+At mu equal to zero, the equation becomes
+minus y squared.
+
+206
+00:12:00,600 --> 00:12:05,160
+Flow is leftward on both sides: zero
+attracts from the right and repels from
+the
+
+207
+00:12:05,180 --> 00:12:05,660
+left.
+
+208
+00:12:07,310 --> 00:12:10,660
+All four drawings show the same crossing
+and exchange of stability under
+
+209
+00:12:10,680 --> 00:12:15,140
+reflections. Precritical and postcritical
+are defined relative to the branch being
+
+210
+00:12:15,160 --> 00:12:17,510
+followed and the direction of parameter
+change.
+
+211
+00:12:19,980 --> 00:12:24,330
+The turtle spinal motoneuron was studied
+with tetrodotoxin suppressing fast sodium
+
+212
+00:12:24,350 --> 00:12:28,970
+spikes and serotonin promoting plateau
+behavior. In the upper trace,
+
+213
+00:12:28,990 --> 00:12:33,140
+a brief depolarizing pulse initiates a
+sustained high-voltage plateau,
+
+214
+00:12:33,160 --> 00:12:35,680
+and a hyperpolarizing pulse terminates it.
+
+215
+00:12:36,330 --> 00:12:40,150
+The repeated small test pulses in the
+lower trace produce smaller voltage
+
+216
+00:12:40,170 --> 00:12:42,420
+deflections during the plateau than at
+rest,
+
+217
+00:12:42,500 --> 00:12:45,160
+indicating lower local input resistance
+there.
+
+218
+00:12:45,180 --> 00:12:48,920
+The caption attributes the experiment to
+Hounsgaard and Kiehn.
+
+219
+00:12:49,360 --> 00:12:52,980
+We will use it to connect current balance,
+stable branches,
+
+220
+00:12:53,130 --> 00:12:54,020
+and switching.
+
+221
+00:12:55,400 --> 00:13:00,090
+The diagram locates an alpha motoneuron in
+the spinal cord and its axon projecting
+
+222
+00:13:00,110 --> 00:13:04,760
+to skeletal muscle. Sensory afferents and
+interneurons supply inputs within the
+
+223
+00:13:04,790 --> 00:13:09,060
+spinal circuit. The arrow locates the
+alpha motoneuron soma used in the next
+
+224
+00:13:09,080 --> 00:13:10,010
+recording.
+
+225
+00:13:10,430 --> 00:13:15,400
+This anatomical context matters when
+interpreting sustained activity: an
+intrinsic
+
+226
+00:13:15,420 --> 00:13:20,360
+plateau in a motoneuron can prolong its
+output after a brief initiating input.
+
+227
+00:13:21,860 --> 00:13:25,210
+Before the positive pulse, firing is
+sparse. Afterward,
+
+228
+00:13:25,230 --> 00:13:29,080
+the cell fires repeatedly at roughly forty
+spikes per second until a negative
+
+229
+00:13:29,100 --> 00:13:31,440
+pulse returns it to the low-activity
+state.
+
+230
+00:13:32,750 --> 00:13:36,590
+The same baseline applied current can
+therefore coexist with different observed
+
+231
+00:13:36,720 --> 00:13:38,680
+activity depending on prior stimulation.
+
+232
+00:13:40,210 --> 00:13:44,180
+The overlay uses phase lines to illustrate
+a low stable voltage,
+
+233
+00:13:44,200 --> 00:13:49,190
+a high stable voltage, and an unstable
+boundary between their basins.
+
+234
+00:13:49,210 --> 00:13:53,180
+The dashed horizontal line marks the
+action-potential threshold.
+
+235
+00:13:53,200 --> 00:13:57,180
+A positive pulse can push the slow voltage
+across its basin boundary;
+
+236
+00:13:57,200 --> 00:13:59,780
+a negative pulse can move it back.
+
+237
+00:14:00,270 --> 00:14:02,050
+In the threshold screencast,
+
+238
+00:14:02,130 --> 00:14:06,730
+varying a brief pulse's amplitude reveals
+either a graded peak response or a much
+
+239
+00:14:06,750 --> 00:14:10,050
+sharper transition with substantial
+changes in latency.
+
+240
+00:14:11,550 --> 00:14:16,060
+At A, the applied pulse is inward in the
+convention that positive applied current
+
+241
+00:14:16,080 --> 00:14:20,820
+depolarizes the membrane. Once the plateau
+is sustained after that pulse ends,
+
+242
+00:14:20,840 --> 00:14:25,240
+inward and outward ionic contributions
+balance at the high voltage.
+
+243
+00:14:25,260 --> 00:14:26,860
+In the calcium-plus-leak model,
+
+244
+00:14:26,880 --> 00:14:30,730
+inward calcium current balances outward
+leak current at the plateau.
+
+245
+00:14:31,260 --> 00:14:36,410
+At B, the trace is in the down state after
+the terminating pulse. For C,
+
+246
+00:14:36,450 --> 00:14:40,840
+the larger voltage deflections below the
+plateau indicate higher local resistance
+
+247
+00:14:40,860 --> 00:14:44,670
+in the down state. Without
+serotonin-supported calcium current,
+
+248
+00:14:44,690 --> 00:14:47,440
+the upper stable state is eliminated in
+this model.
+
+249
+00:14:48,970 --> 00:14:52,620
+The calcium current and leak sum to a
+nonmonotone total current.
+
+250
+00:14:53,100 --> 00:14:56,900
+Reflecting that total current and dividing
+by capacitance produces the voltage
+
+251
+00:14:57,110 --> 00:14:59,770
+phase diagram at zero applied current.
+
+252
+00:14:59,790 --> 00:15:04,220
+Its three zero crossings give low and high
+attracting voltages separated by an
+
+253
+00:15:04,240 --> 00:15:05,470
+unstable threshold.
+
+254
+00:15:06,000 --> 00:15:09,790
+The time courses in this illustrative
+model approach the high state faster
+because
+
+255
+00:15:09,810 --> 00:15:12,550
+the positive total-current slope is larger
+there.
+
+256
+00:15:12,570 --> 00:15:16,930
+The appropriate local relaxation time is
+capacitance divided by that differential
+
+257
+00:15:16,950 --> 00:15:18,590
+slope. For current density,
+
+258
+00:15:18,610 --> 00:15:22,770
+use capacitance per area and slope
+conductance per area consistently.
+
+259
+00:15:24,270 --> 00:15:27,570
+Applied current shifts the voltage phase
+diagram vertically.
+
+260
+00:15:27,590 --> 00:15:30,640
+Over an intermediate range, three
+equilibria coexist;
+
+261
+00:15:30,680 --> 00:15:33,200
+outside that range only one remains.
+
+262
+00:15:33,300 --> 00:15:37,530
+The corresponding bifurcation diagram has
+two solid attracting branches connected
+
+263
+00:15:37,550 --> 00:15:39,230
+by a dotted repelling branch,
+
+264
+00:15:39,250 --> 00:15:42,250
+with a fold at each end of the bistable
+interval.
+
+265
+00:15:42,900 --> 00:15:46,090
+The left fold is approximately minus
+six-point-four in the displayed
+
+266
+00:15:46,110 --> 00:15:49,870
+current-density units. The right fold is
+approximately plus one,
+
+267
+00:15:49,890 --> 00:15:54,350
+consistent with the plotted axis and the
+three equilibria at zero applied current.
+
+268
+00:15:54,430 --> 00:15:57,240
+The critical values depend on the chosen
+model parameters.
+
+269
+00:15:58,860 --> 00:16:00,110
+At each labeled epoch,
+
+270
+00:16:00,150 --> 00:16:03,380
+compare the imposed current with the
+vertical phase line at the same location
+on
+
+271
+00:16:03,400 --> 00:16:08,420
+the bifurcation diagram. A sufficiently
+positive pulse removes the low equilibrium
+
+272
+00:16:08,440 --> 00:16:10,720
+and moves voltage toward the upper branch.
+
+273
+00:16:10,740 --> 00:16:14,420
+A smaller pulse can leave the low basin
+intact and fail to switch the cell.
+
+274
+00:16:15,040 --> 00:16:15,980
+When the pulse ends,
+
+275
+00:16:16,000 --> 00:16:19,730
+the cell remains in the upper state if its
+voltage is in the upper basin.
+
+276
+00:16:20,250 --> 00:16:24,470
+A sufficiently negative pulse removes the
+high equilibrium and drives the reverse
+
+277
+00:16:24,490 --> 00:16:28,770
+switch. Applied-current steps change the
+parameter immediately while membrane
+
+278
+00:16:28,790 --> 00:16:32,310
+voltage remains continuous. This connects
+stimulus, state,
+
+279
+00:16:32,330 --> 00:16:35,370
+and history in one geometric account of
+bistability.

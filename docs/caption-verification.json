@@ -1,0 +1,204 @@
+{
+  "status": "passed",
+  "tracks": 24,
+  "all_canonical_text_exact": true,
+  "all_timing_ranges_valid": true,
+  "published_on_youtube": true,
+  "method": "Canonical manuscripts aligned to the exact preserved production audio, with YouTube full-audio alignment for Lectures 1 and 20B. Three brief cues were joined to neighboring acoustic spans for readability.",
+  "lectures": [
+    {
+      "lecture": "1",
+      "cues": 187,
+      "srt_sha256": "79e7eab0815bdfce39e0aa555842ad061377d1be6e9229b6ba4910c5c0f04647",
+      "canonical_text_exact": true,
+      "method": "YouTube full-audio alignment, downloaded SBV",
+      "last_end_seconds": 951.2,
+      "duration_seconds": 951.64
+    },
+    {
+      "lecture": "2",
+      "cues": 322,
+      "srt_sha256": "25578814cccb879c0f952fe7f9540f95a38c79bf79085932c77b7fdb2562ab82",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1178.04,
+      "duration_seconds": 1178.47
+    },
+    {
+      "lecture": "3",
+      "cues": 647,
+      "srt_sha256": "07359e1c35cbc83361e3384170e594b7034c2463c50d69ebcd38bd2af553bde1",
+      "canonical_text_exact": true,
+      "last_end_seconds": 2372.47,
+      "duration_seconds": 2375.9
+    },
+    {
+      "lecture": "4",
+      "cues": 402,
+      "srt_sha256": "bbf1a88b8c7308401df180ecbd7644d779df096617d9f3bce62cdc9940cdf2b8",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1505.9,
+      "duration_seconds": 1506.25
+    },
+    {
+      "lecture": "5",
+      "cues": 333,
+      "srt_sha256": "2d3872ecf20386505ad323250235fa7150d1fb406bfa588904427319f75f030b",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1211.95,
+      "duration_seconds": 1212.45
+    },
+    {
+      "lecture": "6",
+      "cues": 263,
+      "srt_sha256": "1f24796d5cb26d9b9b7873b5c745a8b7346cadf15539257c17679b00032ac3fc",
+      "canonical_text_exact": true,
+      "last_end_seconds": 990.5300000000001,
+      "duration_seconds": 990.88
+    },
+    {
+      "lecture": "7",
+      "cues": 367,
+      "srt_sha256": "1deee329fde8da951002bdd439b5218a050f0ffa8b86a96675fff2b64795cae8",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1355.95,
+      "duration_seconds": 1356.3
+    },
+    {
+      "lecture": "8",
+      "cues": 279,
+      "srt_sha256": "c86cc994fa81aea2dce1c83d02e7671d06448ac5bb19c452db5d0bffbf38159a",
+      "canonical_text_exact": true,
+      "last_end_seconds": 995.37,
+      "duration_seconds": 998.84
+    },
+    {
+      "lecture": "9",
+      "cues": 547,
+      "srt_sha256": "78e46d4b27178ea3a0b2fd1160551c209c807981da754e7f87e4bbe64ff37f99",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1988.7700000000002,
+      "duration_seconds": 1989.13
+    },
+    {
+      "lecture": "10",
+      "cues": 363,
+      "srt_sha256": "818ee2f9eb583c4360b2d2e98f98fa48592e8bc557d594cf159cb95219e23f35",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1300.1299999999999,
+      "duration_seconds": 1300.48
+    },
+    {
+      "lecture": "11",
+      "cues": 312,
+      "srt_sha256": "5a3c3c6b51373067d00c67ab769dd80865c1481645454c2f210240c5dfbc837d",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1130.79,
+      "duration_seconds": 1131.16
+    },
+    {
+      "lecture": "12",
+      "cues": 272,
+      "srt_sha256": "a54a3b17dd6ac421a0b7a5b2dcc99d295f79c6ae8d72714205b0d6efd7b639e9",
+      "canonical_text_exact": true,
+      "last_end_seconds": 979.25,
+      "duration_seconds": 979.75
+    },
+    {
+      "lecture": "13",
+      "cues": 487,
+      "srt_sha256": "ae944ff63bc9207d3a6019babd922fea94260d1b4572bbe63b169b91e9a9507c",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1740.2900000000002,
+      "duration_seconds": 1740.79
+    },
+    {
+      "lecture": "14",
+      "cues": 370,
+      "srt_sha256": "47642aed2d7939dd5fdb2b9681adb4a3e37070f36a02deea5d524058c59cdaa8",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1319.57,
+      "duration_seconds": 1319.94
+    },
+    {
+      "lecture": "15",
+      "cues": 450,
+      "srt_sha256": "b37b26533500c0fe684dfef5ab0e507e566e74e7584218329be8e98436ac3ec5",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1652.8799999999999,
+      "duration_seconds": 1653.29
+    },
+    {
+      "lecture": "16",
+      "cues": 358,
+      "srt_sha256": "3dec96fc61d0bd5d977ebbd38fc212c2657b826af63e613017dfff6417201c35",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1296.51,
+      "duration_seconds": 1296.92
+    },
+    {
+      "lecture": "17A",
+      "cues": 206,
+      "srt_sha256": "ab48eb03568e56655f14cb21701fa646f1af00bd34c4bbae4873647754451c47",
+      "canonical_text_exact": true,
+      "last_end_seconds": 777.13,
+      "duration_seconds": 777.63
+    },
+    {
+      "lecture": "17B",
+      "cues": 226,
+      "srt_sha256": "4f65b76870e48903808399e554ebaccbe109f987be75e57fc0c9c5cce01ef5e4",
+      "canonical_text_exact": true,
+      "last_end_seconds": 853.53,
+      "duration_seconds": 860.03
+    },
+    {
+      "lecture": "18",
+      "cues": 354,
+      "srt_sha256": "841442039012b8d1633abc7f7f6445f8753fb99373c8f5d3be7a1012b7c62e53",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1298.55,
+      "duration_seconds": 1299.05
+    },
+    {
+      "lecture": "19A",
+      "cues": 243,
+      "srt_sha256": "d1d91cd97b03d1c5e45179c8d95654b0a9923b0d1bc70c52e5e0f965a7ef8938",
+      "canonical_text_exact": true,
+      "last_end_seconds": 902.29,
+      "duration_seconds": 902.79
+    },
+    {
+      "lecture": "19B",
+      "cues": 304,
+      "srt_sha256": "f77255b949bf43f94834454bf1cb6d214e1e7026e9154752ba38a2cacbf40f3d",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1087.34,
+      "duration_seconds": 1087.73
+    },
+    {
+      "lecture": "20A",
+      "cues": 362,
+      "srt_sha256": "f7a0fd0aabb704be3bfb513423e4d4cca9d595d822c7ded31327c45152276006",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1245.9599999999998,
+      "duration_seconds": 1246.39
+    },
+    {
+      "lecture": "20B",
+      "cues": 318,
+      "srt_sha256": "e56106d4983f9c2e74b1c2879799fb2927dae27be9ab9cbaae6ed58c4d1fe6c8",
+      "canonical_text_exact": true,
+      "method": "YouTube full-audio alignment, downloaded SBV",
+      "last_end_seconds": 1517.12,
+      "duration_seconds": 1517.48
+    },
+    {
+      "lecture": "21",
+      "cues": 385,
+      "srt_sha256": "ee419943588f8ec869b3f0ba9bc1a9b36f174ac44fbf17bce886e0186aaf543f",
+      "canonical_text_exact": true,
+      "last_end_seconds": 1405.6299999999999,
+      "duration_seconds": 1406.0
+    }
+  ]
+}

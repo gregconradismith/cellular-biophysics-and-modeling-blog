@@ -1,0 +1,1872 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:39,980
+Our focus today will be to review the
+firing properties of different
+physiological
+
+13
+00:00:40,000 --> 00:00:42,140
+classes of cortical neurons.
+
+14
+00:00:42,160 --> 00:00:45,590
+This will be followed by analysis of the
+connections among excitatory and
+
+15
+00:00:45,610 --> 00:00:47,100
+inhibitory cells in cortex,
+
+16
+00:00:47,120 --> 00:00:51,150
+and how inhibition can influence the
+timing of activity in cortical neuron
+
+17
+00:00:51,170 --> 00:00:52,530
+population responses.
+
+18
+00:00:53,180 --> 00:00:56,530
+Because this is our final lecture - and an
+asynchronous lecture at that - the
+
+19
+00:00:56,840 --> 00:00:58,430
+narration is purposefully brief.
+
+20
+00:00:58,450 --> 00:01:02,680
+I recommend pausing the recording whenever
+you need more time to examine a figure
+
+21
+00:01:02,700 --> 00:01:04,400
+or fully digest my comments.
+
+22
+00:01:06,070 --> 00:01:10,430
+This introductory slide lists the names of
+four more-or-less well-established
+
+23
+00:01:10,450 --> 00:01:14,360
+classes of cortical neurons: regular
+spiking, fast spiking,
+
+24
+00:01:14,510 --> 00:01:17,000
+intrinsic bursting, and chattering.
+
+25
+00:01:17,120 --> 00:01:20,000
+The examples come from cat primary visual
+cortex.
+
+26
+00:01:20,100 --> 00:01:23,890
+The classification is based on the
+neurons' firing properties in response to
+
+27
+00:01:23,910 --> 00:01:25,990
+sustained depolarizing current.
+
+28
+00:01:26,370 --> 00:01:30,250
+It is important to note that this is a
+physiological classification of cortical
+
+29
+00:01:30,270 --> 00:01:34,540
+neurons. My understanding is that there is
+some correspondence to morphology - as
+
+30
+00:01:34,560 --> 00:01:38,670
+we saw for X and Y type thalamocortical
+relay neurons - but we will not explore
+
+31
+00:01:38,690 --> 00:01:39,240
+this.
+
+32
+00:01:39,760 --> 00:01:41,840
+As I show you the next several slides,
+
+33
+00:01:41,860 --> 00:01:45,910
+compare the traces - the voltage response
+to depolarizing current steps - and
+
+34
+00:01:45,930 --> 00:01:48,610
+consider the spacing of spikes, the
+presence of bursts,
+
+35
+00:01:48,630 --> 00:01:51,020
+and the shape of individual action
+potentials.
+
+36
+00:01:52,560 --> 00:01:56,580
+This neuron responds to a depolarizing
+current pulse with a train of spikes,
+
+37
+00:01:56,600 --> 00:01:59,910
+but notice that the intervals between
+successive spikes become longer throughout
+
+38
+00:01:59,930 --> 00:02:04,150
+the pulse. This decrease in instantaneous
+firing rate is referred to as
+
+39
+00:02:04,170 --> 00:02:06,050
+spike-frequency adaptation.
+
+40
+00:02:06,430 --> 00:02:11,360
+The phenomenon is so common that it is
+considered the normal or "regular"
+response
+
+41
+00:02:11,380 --> 00:02:14,640
+of a cortical neuron to depolarization.
+
+42
+00:02:14,820 --> 00:02:20,400
+Regular-spiking neurons are often
+pyramidal or spiny stellate cells
+(excitatory,
+
+43
+00:02:20,420 --> 00:02:21,520
+glutamatergic).
+
+44
+00:02:22,020 --> 00:02:25,940
+The ionic basis of spike frequency
+adaptation cannot be identified from these
+
+45
+00:02:25,960 --> 00:02:30,230
+current-clamp traces alone, but as we have
+discussed in prior lectures,
+
+46
+00:02:30,250 --> 00:02:34,680
+one possible mechanism of spike frequency
+adaptation is the recruitment of an
+
+47
+00:02:34,700 --> 00:02:39,190
+outward potassium current with each action
+potential via calcium influx activating
+
+48
+00:02:39,210 --> 00:02:41,600
+a calcium-dependent potassium current.
+
+49
+00:02:42,250 --> 00:02:46,420
+However, other channel dynamics can
+produce adaptation, for example,
+
+50
+00:02:46,440 --> 00:02:51,060
+if depolarization causes the slow
+reduction of an inward ionic current.
+
+51
+00:02:51,170 --> 00:02:55,480
+The lower plots show an average regular
+spiking cell action potential and the rate
+
+52
+00:02:55,500 --> 00:02:57,710
+of change of voltage during the action
+potential.
+
+53
+00:02:59,360 --> 00:03:03,750
+This slide shows the response of a
+different class of cortical neuron
+referred to
+
+54
+00:03:03,770 --> 00:03:09,200
+as "fast spiking". In comparison with the
+regularly spiking cell of the previous
+
+55
+00:03:09,300 --> 00:03:12,640
+slide, the action potentials in this
+fast-spiking neuron's response to
+
+56
+00:03:12,660 --> 00:03:16,630
+depolarization are closely spaced and
+remain closely spaced during sustained
+
+57
+00:03:16,680 --> 00:03:17,640
+current injection.
+
+58
+00:03:18,110 --> 00:03:22,220
+The representative action potential is
+also brief in comparison to the action
+
+59
+00:03:22,240 --> 00:03:25,140
+potential of the previously shown regular
+spiking cell.
+
+60
+00:03:25,160 --> 00:03:29,350
+These are characteristic features of the
+fast-spiking cortical neurons.
+
+61
+00:03:29,370 --> 00:03:33,280
+Brief spikes and rapid recovery can
+support high firing rates.
+
+62
+00:03:33,780 --> 00:03:38,600
+One possible ionic mechanism is faster
+than normal potassium-channel activation
+
+63
+00:03:38,670 --> 00:03:40,990
+and rapid sodium-channel recovery,
+
+64
+00:03:41,080 --> 00:03:45,350
+but establishing that this is the case
+would require voltage clamp recordings.
+
+65
+00:03:45,440 --> 00:03:47,700
+Many fast-spiking cortical neurons are
+inhibitory,
+
+66
+00:03:47,720 --> 00:03:50,270
+but inhibitory neurons are extremely
+diverse.
+
+67
+00:03:50,740 --> 00:03:54,820
+An interesting question is whether there
+is some logic to this observation that
+
+68
+00:03:54,840 --> 00:03:58,390
+inhibitory neurons are so often
+fast-spiking.
+
+69
+00:03:58,550 --> 00:03:59,260
+What do you think?
+
+70
+00:04:00,760 --> 00:04:02,800
+For this intrinsically bursting neuron,
+
+71
+00:04:02,820 --> 00:04:07,000
+a depolarizing current step produces an
+initial cluster of closely spaced spikes,
+
+72
+00:04:07,020 --> 00:04:08,990
+followed by more separated spikes.
+
+73
+00:04:09,010 --> 00:04:12,950
+The label intrinsically bursting describes
+that observed response.
+
+74
+00:04:12,970 --> 00:04:15,690
+The name intrinsically bursting can be
+confusing.
+
+75
+00:04:15,710 --> 00:04:18,530
+Intrinsic refers to the cell’s own
+membrane mechanisms,
+
+76
+00:04:18,550 --> 00:04:21,570
+not to spontaneous rhythmic bursting
+without stimulation.
+
+77
+00:04:22,190 --> 00:04:25,500
+These neurons are primed to produce an
+initial burst in response to
+
+78
+00:04:25,520 --> 00:04:30,180
+depolarization. That resembles the burst
+response of a thalamic reticular cell,
+
+79
+00:04:30,200 --> 00:04:34,080
+but the firing pattern alone does not
+establish the same ionic mechanism.
+
+80
+00:04:35,580 --> 00:04:40,460
+The fourth physiological class of cortical
+neuron is "chattering cells."
+
+81
+00:04:40,480 --> 00:04:44,870
+Chattering cells produce repeated brief
+bursts of action potentials during
+
+82
+00:04:44,890 --> 00:04:49,110
+sustained depolarization. Within a burst,
+spikes are close together,
+
+83
+00:04:49,130 --> 00:04:51,620
+and there are only a couple of spikes per
+burst.
+
+84
+00:04:52,000 --> 00:04:56,140
+The paper about chattering cells by Gray
+and McCormick connects these superficial
+
+85
+00:04:56,160 --> 00:05:00,040
+pyramidal neurons with gamma-frequency
+activity in visual cortex.
+
+86
+00:05:00,060 --> 00:05:01,420
+According to these authors,
+
+87
+00:05:01,440 --> 00:05:05,300
+the intrinsic rhythmic responses make them
+candidates for contributing to a
+
+88
+00:05:05,320 --> 00:05:06,220
+network rhythm.
+
+89
+00:05:06,760 --> 00:05:10,590
+Given the purported role of gamma
+oscillations in perception, attention,
+
+90
+00:05:10,610 --> 00:05:14,110
+synaptic plasticity, memory, and even
+consciousness,
+
+91
+00:05:14,130 --> 00:05:17,250
+this is an intriguing - if bold -
+hypothesis.
+
+92
+00:05:17,270 --> 00:05:21,230
+I would just give one caveat here: a
+neuron that can burst rhythmically under
+
+93
+00:05:21,250 --> 00:05:24,930
+current injection need not serve as the
+pacemaker in an intact circuit.
+
+94
+00:05:25,550 --> 00:05:29,260
+Network bursting can occur without any
+neuron being an intrinsic burster or
+
+95
+00:05:29,280 --> 00:05:32,060
+pacemaker. Furthermore, as we will see
+later,
+
+96
+00:05:32,080 --> 00:05:36,280
+there is evidence that inhibitory synaptic
+input may organize cortical rhythms in
+
+97
+00:05:36,300 --> 00:05:39,420
+the gamma frequency range. Although not
+shown here,
+
+98
+00:05:39,440 --> 00:05:43,280
+it is well-known that highly irregular
+individual responses can coexist with
+
+99
+00:05:43,300 --> 00:05:45,200
+rhythmic population activity.
+
+100
+00:05:46,700 --> 00:05:49,280
+This study by Oswald et al.
+
+101
+00:05:49,300 --> 00:05:53,600
+focuses on measured connections between
+neurons in auditory cortex.
+
+102
+00:05:53,760 --> 00:05:57,250
+The investigators made simultaneous
+recordings from pyramidal cells and
+
+103
+00:05:57,270 --> 00:06:01,690
+fast-spiking interneurons. They asked how
+connection patterns and synaptic
+
+104
+00:06:02,250 --> 00:06:05,370
+properties depended on the spatial
+arrangement of the cells within auditory
+
+105
+00:06:05,390 --> 00:06:06,060
+cortex.
+
+106
+00:06:06,530 --> 00:06:10,450
+The recordings shown in this paper
+distinguish reciprocal pairs of neurons,
+
+107
+00:06:10,470 --> 00:06:15,120
+connected in both directions, from pairs
+of neurons lacking that reciprocity.
+
+108
+00:06:15,190 --> 00:06:19,340
+The paper also reports that the recorded
+neurons exhibit differences in a slow
+
+109
+00:06:19,360 --> 00:06:23,630
+inhibitory component mediated by
+metabotropic GABA B receptors.
+
+110
+00:06:25,280 --> 00:06:29,510
+This slide summarizes these results on
+connections between neurons in auditory
+
+111
+00:06:29,530 --> 00:06:33,070
+cortex. The green cell is a fast-spiking
+interneuron.
+
+112
+00:06:33,090 --> 00:06:36,380
+The red and blue cells are regular-spiking
+pyramidal neurons.
+
+113
+00:06:36,400 --> 00:06:39,790
+Panel B compares their responses to
+injected current.
+
+114
+00:06:40,370 --> 00:06:42,330
+Panel C tests synaptic connections.
+
+115
+00:06:42,350 --> 00:06:47,020
+Stimulating the interneuron (shown in
+green) produces inhibitory responses in
+both
+
+116
+00:06:47,040 --> 00:06:48,380
+pyramidal cells.
+
+117
+00:06:49,030 --> 00:06:52,620
+Stimulating the red pyramidal cell
+produces excitation in the interneuron.
+
+118
+00:06:53,460 --> 00:06:54,370
+On the other hand,
+
+119
+00:06:54,390 --> 00:06:58,460
+stimulating the blue pyramidal cell does
+not produce a detected excitatory
+
+120
+00:06:58,480 --> 00:07:01,200
+response in that interneuron under these
+conditions.
+
+121
+00:07:01,820 --> 00:07:05,800
+This is what is meant by "one
+pyramidal-interneuron pair is reciprocal,
+
+122
+00:07:05,830 --> 00:07:10,450
+while the other is not." Multi-electrode
+stimulation and recording establish the
+
+123
+00:07:10,470 --> 00:07:12,630
+functional connections between cells,
+
+124
+00:07:12,760 --> 00:07:16,570
+while the location and morphology of the
+neurons are established after the fact by
+
+125
+00:07:16,620 --> 00:07:19,510
+filling cells with a dye and staining the
+brain tissue.
+
+126
+00:07:21,000 --> 00:07:25,280
+An extremely important question concerns
+the relationship between neurotransmitter
+
+127
+00:07:25,300 --> 00:07:30,160
+types and firing properties of various
+types of neurons whose somata and
+dendrites
+
+128
+00:07:30,180 --> 00:07:33,280
+are typically located in particular
+cortical layers.
+
+129
+00:07:33,300 --> 00:07:37,610
+One might ask: to what extent are there
+general principles of circuit organization
+
+130
+00:07:37,630 --> 00:07:38,820
+in cortical tissue?
+
+131
+00:07:39,320 --> 00:07:43,870
+The figure below is reproduced from a
+paper discussing how inhibitory
+interneurons
+
+132
+00:07:43,890 --> 00:07:47,370
+contact different regions of the pyramidal
+neuron shown in red.
+
+133
+00:07:47,790 --> 00:07:51,930
+Dendrite-targeting interneurons act on
+regions that receive and integrate
+synaptic
+
+134
+00:07:51,950 --> 00:07:55,400
+input. Basket cells contact the region
+around the cell body.
+
+135
+00:07:55,420 --> 00:07:58,400
+Axo-axonic cells contact the axon initial
+segment,
+
+136
+00:07:58,420 --> 00:08:01,130
+where action potentials normally begin.
+
+137
+00:08:01,710 --> 00:08:06,350
+Note that local circuit inhibition does
+more than reduce the number of spikes of a
+
+138
+00:08:07,040 --> 00:08:10,640
+postsynaptic neuron. By changing when a
+neuron can respond to its excitatory
+
+139
+00:08:10,660 --> 00:08:15,220
+inputs, inhibition can help organize the
+timing of spiking activity in individual
+
+140
+00:08:15,240 --> 00:08:17,640
+neurons and across networks of neurons.
+
+141
+00:08:18,090 --> 00:08:22,150
+To understand that timing, we need to ask
+which interneurons are involved,
+
+142
+00:08:22,390 --> 00:08:23,990
+where their synapses act,
+
+143
+00:08:24,010 --> 00:08:26,930
+and how their effects change during
+repeated activity.
+
+144
+00:08:28,500 --> 00:08:30,620
+We will not dwell on this figure in
+detail,
+
+145
+00:08:30,640 --> 00:08:34,200
+but I am showing it so you can get a sense
+of the complexity of the microcircuit
+
+146
+00:08:34,220 --> 00:08:37,410
+located in the hippocampal region called
+CA3.
+
+147
+00:08:37,470 --> 00:08:40,780
+Red elements indicate excitatory cells and
+pathways,
+
+148
+00:08:40,830 --> 00:08:44,120
+while blue elements indicate inhibitory
+cells and pathways.
+
+149
+00:08:44,190 --> 00:08:47,390
+The horizontal bands identify different
+anatomical layers.
+
+150
+00:08:47,920 --> 00:08:50,940
+If you trace one pyramidal cell through
+the diagram,
+
+151
+00:08:50,960 --> 00:08:55,030
+you will see different interneurons
+contact its cell body, axonal region,
+
+152
+00:08:55,050 --> 00:08:59,490
+or dendrites. The dashed circles represent
+connections with regions outside of
+
+153
+00:08:59,510 --> 00:09:00,770
+hippocampal CA3.
+
+154
+00:09:02,350 --> 00:09:06,820
+This diagram of a neocortical microcircuit
+emphasizes organization across cortical
+
+155
+00:09:06,840 --> 00:09:11,400
+layers. Pyramidal neurons in different
+layers send outputs to different targets,
+
+156
+00:09:11,500 --> 00:09:15,160
+while interneuron classes differ in the
+compartments and layers they contact.
+
+157
+00:09:15,800 --> 00:09:18,510
+The phrase cortical column ought to be
+mentioned here.
+
+158
+00:09:18,530 --> 00:09:20,360
+The term is used in different ways.
+
+159
+00:09:20,980 --> 00:09:24,990
+Functional cortical columns - already
+discussed in the context of Hubel and
+
+160
+00:09:25,470 --> 00:09:29,440
+Wiesel's work - group neurons with related
+response properties such as orientation
+
+161
+00:09:29,510 --> 00:09:31,770
+selectivity or ocular dominance.
+
+162
+00:09:31,850 --> 00:09:34,270
+Anatomical cortical columns are different.
+
+163
+00:09:34,850 --> 00:09:39,480
+This term describes radial organization of
+neuron cell bodies and dendrites across
+
+164
+00:09:39,500 --> 00:09:43,920
+cortical depth, especially if that
+columnar and layered anatomical structure
+
+165
+00:09:43,940 --> 00:09:47,480
+appears to repeat as you move laterally
+through the cortical tissue.
+
+166
+00:09:47,650 --> 00:09:51,380
+Notice that the vertical pathways interact
+with horizontal connections,
+
+167
+00:09:51,400 --> 00:09:53,430
+both short-range and long-range.
+
+168
+00:09:55,040 --> 00:09:59,430
+Rat barrel cortex gives us an anatomical
+setting in which sensory input and local
+
+169
+00:09:59,450 --> 00:10:02,550
+circuitry can be related. In this sensory
+system,
+
+170
+00:10:02,570 --> 00:10:06,760
+individual whiskers are associated with
+recognizable structures in cortical layer
+
+171
+00:10:06,780 --> 00:10:09,300
+four, which are referred to as barrels.
+
+172
+00:10:09,860 --> 00:10:11,780
+A barrel is a layer-four structure;
+
+173
+00:10:11,920 --> 00:10:16,240
+the cortical column associated with it
+extends through layers above and below.
+
+174
+00:10:16,260 --> 00:10:20,030
+The lower-left panel shows thalamic
+pathways entering the cortex,
+
+175
+00:10:20,130 --> 00:10:24,360
+while the lower-right panel places primary
+somatosensory cortex within a larger
+
+176
+00:10:24,400 --> 00:10:26,120
+network of cortical connections.
+
+177
+00:10:26,490 --> 00:10:31,430
+The next slide focuses on Barry Connors'
+studies of local inhibitory circuits in
+
+178
+00:10:31,450 --> 00:10:33,550
+layer four of barrel cortex.
+
+179
+00:10:34,980 --> 00:10:37,980
+You may have already seen this slide in
+the second video assigned during
+
+180
+00:10:38,010 --> 00:10:42,410
+Thanksgiving week, which was a
+presentation by Barry Connors. As I
+recall,
+
+181
+00:10:42,430 --> 00:10:45,280
+the first video was a seminar by Murray
+Sherman.
+
+182
+00:10:45,300 --> 00:10:48,950
+The circuit shown here is more easily
+understood than the microcircuits that
+were
+
+183
+00:10:48,970 --> 00:10:49,920
+shown earlier.
+
+184
+00:10:50,320 --> 00:10:55,150
+In this figure, Connors distinguishes
+regular-spiking excitatory neurons from
+two
+
+185
+00:10:55,170 --> 00:11:00,970
+inhibitory populations: fast-spiking cells
+and low-threshold-spiking cells.
+
+186
+00:11:01,930 --> 00:11:05,700
+Thalamocortical and corticothalamic cells
+and projections are also shown.
+
+187
+00:11:05,720 --> 00:11:09,300
+If you trace the connections around the
+central regular-spiking cell,
+
+188
+00:11:09,320 --> 00:11:11,980
+you will see that excitation recruits
+interneurons,
+
+189
+00:11:12,000 --> 00:11:14,210
+and these interneurons return inhibition.
+
+190
+00:11:14,590 --> 00:11:19,140
+The zigzag links represent electrical
+coupling mediated by gap junctions within
+
+191
+00:11:19,160 --> 00:11:23,440
+the inhibitory populations. The small
+circles and bars are, of course,
+
+192
+00:11:23,460 --> 00:11:26,140
+meant to represent chemical synapses.
+
+193
+00:11:26,340 --> 00:11:30,670
+There is no agreed upon way to indicate
+excitatory and inhibitory synapses in
+
+194
+00:11:30,690 --> 00:11:32,120
+pictures of this kind.
+
+195
+00:11:32,620 --> 00:11:36,530
+But if you look carefully at the wiring of
+the microcircuit you should be able to
+
+196
+00:11:36,550 --> 00:11:40,520
+determine which chemical synapses are
+excitatory and which are inhibitory.
+
+197
+00:11:42,040 --> 00:11:46,490
+The intrinsic firing properties of layer 4
+neurons in rat barrel cortex are
+
+198
+00:11:46,510 --> 00:11:49,030
+similar to what we discussed at the
+beginning of the lecture.
+
+199
+00:11:49,050 --> 00:11:53,320
+Panel A compares responses of
+regular-spiking, fast-spiking,
+
+200
+00:11:53,340 --> 00:11:58,020
+and low-threshold-spiking cells to
+depolarizing current steps.
+
+201
+00:11:58,040 --> 00:12:01,090
+These LTS cells are inhibitory
+interneurons,
+
+202
+00:12:01,110 --> 00:12:04,440
+a different population from the
+intrinsically bursting pyramidal cells
+shown
+
+203
+00:12:04,460 --> 00:12:05,270
+earlier.
+
+204
+00:12:05,920 --> 00:12:09,740
+Panel B is a detail - it expands the
+voltage after a spike,
+
+205
+00:12:09,760 --> 00:12:13,850
+showing differences in
+after-hyperpolarization (often abbreviated
+AHP).
+
+206
+00:12:13,910 --> 00:12:18,730
+In panel C, depolarizing current step
+amplitudes were adjusted to give an
+initial
+
+207
+00:12:18,750 --> 00:12:20,660
+firing frequency near one hundred hertz.
+
+208
+00:12:20,980 --> 00:12:25,850
+The regular-spiking and
+low-threshold-spiking populations then
+slow substantially.
+
+209
+00:12:26,430 --> 00:12:30,390
+This is the phenomenon of spike-frequency
+adaptation we discussed earlier.
+
+210
+00:12:30,410 --> 00:12:33,970
+The fast-spiking population maintains a
+much steadier frequency;
+
+211
+00:12:33,990 --> 00:12:36,400
+it does not adapt nearly as much.
+
+212
+00:12:37,780 --> 00:12:39,870
+In the recordings on this slide,
+
+213
+00:12:39,980 --> 00:12:44,520
+fast-spiking cells appear on the left and
+low-threshold-spiking cells on the
+
+214
+00:12:44,540 --> 00:12:45,850
+right. In panel B,
+
+215
+00:12:45,870 --> 00:12:50,430
+current is applied to cell one while the
+voltage dynamics are recorded from both
+
+216
+00:12:50,450 --> 00:12:55,040
+cells. Notice that hyperpolarizing cell
+one also hyperpolarizes cell two.
+
+217
+00:12:55,690 --> 00:13:00,720
+Depolarizing cell one produces a slower
+voltage change and small spike-related
+
+218
+00:13:00,740 --> 00:13:02,440
+deflections in cell two.
+
+219
+00:13:02,620 --> 00:13:06,540
+Those responses are clear evidence of
+electrical coupling between the recorded
+
+220
+00:13:06,560 --> 00:13:07,140
+cells.
+
+221
+00:13:08,640 --> 00:13:12,950
+The responses shown here are excitatory
+postsynaptic potentials recorded in a
+
+222
+00:13:12,970 --> 00:13:18,540
+fast-spiking cell (on the left) and an LTS
+cell (on the right). In both cases,
+
+223
+00:13:18,560 --> 00:13:23,100
+a regular-spiking presynaptic neuron is
+stimulated with injected current so that
+
+224
+00:13:23,120 --> 00:13:26,810
+it delivers eight spikes at forty hertz to
+the FS or LTS cell.
+
+225
+00:13:27,310 --> 00:13:32,720
+On the left, excitation of a fast-spiking
+cell begins strongly and then decreases.
+
+226
+00:13:32,890 --> 00:13:36,420
+This is referred to as short-term synaptic
+depression. On the right,
+
+227
+00:13:36,440 --> 00:13:40,520
+excitation of a low-threshold-spiking cell
+grows during the train.
+
+228
+00:13:40,690 --> 00:13:42,520
+This is synaptic facilitation.
+
+229
+00:13:43,060 --> 00:13:46,650
+Overlap between responses also raises the
+voltage envelope,
+
+230
+00:13:46,710 --> 00:13:50,990
+so quantified amplitudes are used to
+assess the change in individual responses.
+
+231
+00:13:52,490 --> 00:13:55,170
+Let's return to the rat barrel cortex
+circuit diagram,
+
+232
+00:13:55,190 --> 00:13:58,060
+which now includes a legend for synaptic
+dynamics.
+
+233
+00:13:58,200 --> 00:14:01,010
+Black pathways show strongly depressing
+connections.
+
+234
+00:14:01,160 --> 00:14:04,960
+Gray pathways show facilitating or weakly
+depressing connections.
+
+235
+00:14:05,100 --> 00:14:08,460
+The different terminal symbols distinguish
+excitation from inhibition.
+
+236
+00:14:08,840 --> 00:14:12,870
+The important point is that in rat barrel
+cortical columns many aspects of the
+
+237
+00:14:12,890 --> 00:14:15,890
+neuronal circuitry are to some degree
+understood.
+
+238
+00:14:16,040 --> 00:14:18,220
+There are multiple physiological cell
+types,
+
+239
+00:14:18,240 --> 00:14:20,900
+chemical transmission and electrical
+coupling,
+
+240
+00:14:20,920 --> 00:14:23,570
+and two types of short-term synaptic
+plasticity.
+
+241
+00:14:23,950 --> 00:14:27,620
+I hope it is clear at this point why
+neuroscientists will sometimes use
+
+242
+00:14:27,640 --> 00:14:32,110
+Hodgkin-Huxley-style conductance based
+modeling to simulate the complexity of
+
+243
+00:14:32,130 --> 00:14:33,980
+these microcircuits. As for me,
+
+244
+00:14:34,000 --> 00:14:38,360
+I do not see how one could make any
+prediction about the microcircuits'
+dynamics
+
+245
+00:14:38,380 --> 00:14:40,880
+without a realistic mathematical model.
+
+246
+00:14:42,380 --> 00:14:46,690
+Panel A illustrates a model neuron
+receiving a weak sinusoidal current
+together
+
+247
+00:14:46,710 --> 00:14:49,310
+with a much larger noisy input.
+
+248
+00:14:49,430 --> 00:14:53,040
+The raster shows repeated realizations of
+this noisy response.
+
+249
+00:14:53,260 --> 00:14:55,350
+Although individual spike times are
+irregular,
+
+250
+00:14:55,370 --> 00:14:59,160
+averaging across realizations reveals a
+firing rate that changes with the
+
+251
+00:14:59,180 --> 00:15:00,320
+sinusoidal input.
+
+252
+00:15:00,950 --> 00:15:04,880
+We can also interpret this as an
+equivalent population of neurons receiving
+the
+
+253
+00:15:04,900 --> 00:15:07,440
+same oscillatory component and independent
+noise.
+
+254
+00:15:07,460 --> 00:15:12,890
+Panel B shows experimental data: spike
+counts as a function of gamma phase for
+
+255
+00:15:12,910 --> 00:15:16,100
+hippocampal CA1 place cells in freely
+moving rats.
+
+256
+00:15:16,650 --> 00:15:18,710
+The phase dependence is modest,
+
+257
+00:15:18,960 --> 00:15:22,910
+but it provides another example of
+rhythmic modulation coexisting with
+irregular
+
+258
+00:15:22,930 --> 00:15:27,770
+individual spikes. These simulations show
+that irregularly spiking neurons can
+
+259
+00:15:27,790 --> 00:15:30,730
+nevertheless exhibit a rhythmic population
+response.
+
+260
+00:15:31,310 --> 00:15:34,770
+Population rhythmicity, precise synchrony
+of spike times,
+
+261
+00:15:34,820 --> 00:15:39,370
+and reliable participation on every cycle
+are distinct properties of network
+
+262
+00:15:39,390 --> 00:15:41,780
+responses that may sometimes coexist,
+
+263
+00:15:41,800 --> 00:15:45,280
+but these different aspects of neural
+synchrony do not have to agree.
+
+264
+00:15:46,780 --> 00:15:50,840
+In the network simulations of a cortical
+inhibitory network shown here,
+
+265
+00:15:50,860 --> 00:15:53,610
+neurons are arranged in a one-dimensional
+array.
+
+266
+00:15:53,630 --> 00:15:57,370
+In panel A on the left, inhibitory
+connections are predominantly local.
+
+267
+00:15:57,390 --> 00:16:01,630
+Below are shown the voltage of a single
+neuron and the population firing rate.
+
+268
+00:16:02,210 --> 00:16:05,470
+This rate summarizes the population’s
+spike output;
+
+269
+00:16:05,490 --> 00:16:08,670
+it is a different measurement from the
+local field potential.
+
+270
+00:16:08,880 --> 00:16:12,030
+Panel B shows what happens when some local
+connections are replaced by
+
+271
+00:16:12,210 --> 00:16:16,820
+longer-range inhibitory connections: the
+raster develops vertical structure and
+
+272
+00:16:16,840 --> 00:16:20,280
+the population rate becomes strongly
+rhythmic. Nevertheless,
+
+273
+00:16:20,300 --> 00:16:22,610
+individual neurons spike irregularly.
+
+274
+00:16:23,240 --> 00:16:27,550
+Note that the observation made in this
+simulation - that inhibition can lead to
+
+275
+00:16:27,570 --> 00:16:31,780
+synchronization - runs counter to what we
+observed in our discussion of central
+
+276
+00:16:31,800 --> 00:16:36,170
+pattern generators composed of mutually
+inhibitory burst-capable cells.
+
+277
+00:16:36,220 --> 00:16:40,850
+In that case we saw inhibition leading to
+anti-phase synchronization with escape
+
+278
+00:16:40,870 --> 00:16:42,180
+or release dynamics.
+
+279
+00:16:42,830 --> 00:16:46,800
+These simulations involve many inhibitory
+spiking neurons,
+
+280
+00:16:46,820 --> 00:16:50,770
+whereas our earlier central pattern
+generators involved a small circuit of
+
+281
+00:16:50,790 --> 00:16:55,600
+burst-capable cells. The effect of
+inhibition depends on the cellular
+dynamics,
+
+282
+00:16:55,620 --> 00:16:58,490
+synaptic interactions, and network
+connectivity.
+
+283
+00:17:00,030 --> 00:17:04,010
+This table was discussed early in the unit
+- in the context of power spectral
+
+284
+00:17:04,030 --> 00:17:09,460
+analysis of EEGs. The table organizes
+brain rhythms into theta, alpha, beta,
+
+285
+00:17:09,480 --> 00:17:11,680
+and gamma frequency bands.
+
+286
+00:17:12,330 --> 00:17:16,450
+Each frequency range is associated with
+certain anatomical settings,
+
+287
+00:17:16,590 --> 00:17:20,530
+and various functions or capabilities of
+our brains such as memory,
+
+288
+00:17:20,550 --> 00:17:22,960
+attention, sensory gating, and so on.
+
+289
+00:17:23,120 --> 00:17:26,460
+These are broad associations and they are
+well documented.
+
+290
+00:17:26,960 --> 00:17:30,630
+However, in the context of cortical
+inhibitory networks that we have been
+
+291
+00:17:30,650 --> 00:17:35,570
+discussing, power spectral analyses
+definitely need to be extended and
+refined.
+
+292
+00:17:37,190 --> 00:17:40,760
+This slide shows several ways that
+neuronal oscillation and cortical function
+can
+
+293
+00:17:40,780 --> 00:17:45,180
+be analyzed - the first one being power
+spectral analysis of the EEG or local
+
+294
+00:17:45,200 --> 00:17:50,540
+field potentials. Additional concepts (and
+response measures) include coherence,
+
+295
+00:17:50,560 --> 00:17:54,760
+correlation (as a measure of synchrony)
+and something called phase synchrony.
+
+296
+00:17:55,160 --> 00:17:58,250
+All of these measurements are often
+grouped under the broader concept of
+
+297
+00:17:58,270 --> 00:18:02,440
+synchrony, but each quantifies a different
+aspect of network response and answers
+
+298
+00:18:02,460 --> 00:18:07,020
+different questions. A power spectrum
+describes how signal power is distributed
+
+299
+00:18:07,040 --> 00:18:12,520
+across frequencies. Coherence is a
+normalized frequency-specific relation
+between
+
+300
+00:18:12,540 --> 00:18:15,830
+two signals, based on their cross-spectrum
+and individual spectra.
+
+301
+00:18:16,330 --> 00:18:20,060
+Spike correlation describes how spike
+timing covaries across cells or across
+
+302
+00:18:20,080 --> 00:18:24,400
+temporal lags. Phase synchrony describes
+consistency in relative phase.
+
+303
+00:18:24,420 --> 00:18:26,800
+It focuses on timing rather than
+amplitude,
+
+304
+00:18:26,820 --> 00:18:30,460
+although estimating phase becomes
+unreliable when the underlying oscillatory
+
+305
+00:18:30,480 --> 00:18:31,960
+signal is weak or noisy.
+
+306
+00:18:33,560 --> 00:18:38,290
+This slide attempts to communicate the
+perceived importance of neural
+oscillations
+
+307
+00:18:38,350 --> 00:18:41,850
+and synchrony for the function of cortical
+networks.
+
+308
+00:18:41,960 --> 00:18:46,420
+The three colored groups represent groups
+of interacting neuronal populations.
+
+309
+00:18:46,570 --> 00:18:50,770
+The waveforms schematically describe
+rhythmic changes in their activity or
+
+310
+00:18:50,790 --> 00:18:53,580
+excitability. Vertical marks indicate
+spikes,
+
+311
+00:18:53,600 --> 00:18:57,100
+and the arrows show when those spikes
+reach another population.
+
+312
+00:18:57,750 --> 00:19:01,580
+The idea is that input arriving during a
+more excitable phase can be more
+
+313
+00:19:01,600 --> 00:19:05,440
+effective than the same input arriving
+during a less excitable phase.
+
+314
+00:19:05,470 --> 00:19:09,780
+Thus relative timing of spikes with
+respect to the gamma oscillation can
+influence
+
+315
+00:19:09,800 --> 00:19:13,740
+neuronal communication without requiring a
+change in the number of incoming
+
+316
+00:19:13,760 --> 00:19:14,400
+spikes.
+
+317
+00:19:14,900 --> 00:19:19,390
+This is a hypothesis - a proposed
+mechanism that is illustrated
+schematically.
+
+318
+00:19:19,550 --> 00:19:23,250
+Nevertheless, neuroscientists have given a
+lot of thought to the question of how
+
+319
+00:19:23,270 --> 00:19:28,460
+inhibitory interneurons might generate
+gamma oscillations and synchrony and,
+
+320
+00:19:28,480 --> 00:19:32,510
+thereby, "gate" the long-range
+communication of cortical neurons.
+
+321
+00:19:34,090 --> 00:19:38,020
+This colorful slide summarizes one
+viewpoint on these issues.
+
+322
+00:19:38,300 --> 00:19:41,940
+Consider the upper inhibitory cell and the
+pyramidal cells beneath it.
+
+323
+00:19:41,960 --> 00:19:46,220
+Rhythmic inhibition creates alternating
+periods of stronger suppression and
+
+324
+00:19:46,300 --> 00:19:47,920
+greater opportunity to fire.
+
+325
+00:19:47,940 --> 00:19:51,540
+Shared timing can align outputs from
+several cells.
+
+326
+00:19:52,030 --> 00:19:55,720
+The lower part of the diagram shows how
+that coordinated input might influence
+
+327
+00:19:55,740 --> 00:19:58,400
+another circuit. Depending on relative
+timing,
+
+328
+00:19:58,420 --> 00:20:02,130
+inputs can sum more effectively or
+encounter inhibition.
+
+329
+00:20:02,190 --> 00:20:04,760
+The labels describe several possible
+consequences,
+
+330
+00:20:04,780 --> 00:20:07,620
+including changes in gain, response
+variability,
+
+331
+00:20:07,640 --> 00:20:09,570
+and sensitivity to input timing.
+
+332
+00:20:10,070 --> 00:20:14,150
+How can we distinguish rhythmic activity
+within one recording from coordinated
+
+333
+00:20:14,170 --> 00:20:18,470
+timing between recordings? Autocorrelation
+addresses the first question;
+
+334
+00:20:18,490 --> 00:20:20,920
+cross-correlation addresses the second.
+
+335
+00:20:21,110 --> 00:20:24,080
+Cross-correlation can help assess
+long-range coordination,
+
+336
+00:20:24,100 --> 00:20:27,290
+although it does not by itself establish
+information transfer.
+
+337
+00:20:28,860 --> 00:20:33,140
+Autocorrelation compares a signal with a
+time-shifted copy of itself.
+
+338
+00:20:33,160 --> 00:20:37,790
+In the equation, multiply the signal S at
+time t by the signal at time t minus a
+
+339
+00:20:37,810 --> 00:20:41,980
+time delay tau, then average over time.
+For a spike train,
+
+340
+00:20:42,000 --> 00:20:45,960
+we can instead think about counting spike
+pairs separated by each lag.
+
+341
+00:20:46,520 --> 00:20:50,880
+At zero lag, every spike pairs with itself
+unless that contribution is explicitly
+
+342
+00:20:50,900 --> 00:20:52,830
+removed (often it is).
+
+343
+00:20:52,850 --> 00:20:56,600
+A central peak alone therefore does not
+establish rhythmicity.
+
+344
+00:20:56,780 --> 00:20:59,020
+Compare the two autocorrelation plots.
+
+345
+00:20:59,040 --> 00:21:01,730
+The rhythmic example on the right has
+repeated side peaks,
+
+346
+00:21:01,750 --> 00:21:04,700
+corresponding to preferred separations
+between spikes.
+
+347
+00:21:04,880 --> 00:21:06,470
+Their spacing estimates a period.
+
+348
+00:21:08,000 --> 00:21:10,950
+Cross-correlation compares two different
+signals.
+
+349
+00:21:11,050 --> 00:21:15,450
+The equation averages the signal from
+neuron A at time t multiplied by the
+signal
+
+350
+00:21:15,470 --> 00:21:20,180
+from neuron B at time t minus tau. With
+this particular convention,
+
+351
+00:21:20,200 --> 00:21:24,370
+a positive lag means a spike in neuron B
+precedes a spike in neuron A.
+
+352
+00:21:24,870 --> 00:21:26,700
+Other conventions reverse the sign,
+
+353
+00:21:26,720 --> 00:21:30,530
+so it is important to read the figure
+caption carefully. In any case,
+
+354
+00:21:30,550 --> 00:21:35,110
+the rhythmic example on the right has a
+narrow central peak with additional side
+
+355
+00:21:35,130 --> 00:21:37,820
+structure. This indicates coordinated
+timing,
+
+356
+00:21:37,840 --> 00:21:41,400
+but it does not necessarily imply a direct
+synaptic connection.
+
+357
+00:21:41,890 --> 00:21:44,760
+Shared input, common stimulus locking,
+
+358
+00:21:44,780 --> 00:21:47,830
+and a population rhythm can all produce
+correlations.
+
+359
+00:21:49,330 --> 00:21:53,660
+This final figure shows how
+cross-correlation can give important
+information about
+
+360
+00:21:53,680 --> 00:21:58,450
+cortical networks. The left diagram
+emphasizes local interactions among
+pyramidal
+
+361
+00:21:58,470 --> 00:22:02,780
+neurons and inhibitory interneurons,
+including electrical coupling.
+
+362
+00:22:02,800 --> 00:22:04,160
+As we have discussed,
+
+363
+00:22:04,180 --> 00:22:08,420
+the idea is that local inhibitory timing
+can help organize a rhythm within a
+
+364
+00:22:08,690 --> 00:22:08,900
+region.
+
+365
+00:22:09,290 --> 00:22:13,390
+The right diagram asks a different
+question: how is timing coordinated
+between
+
+366
+00:22:13,410 --> 00:22:15,400
+hemispheres? In this experiment,
+
+367
+00:22:15,420 --> 00:22:19,690
+recordings were made in cat visual cortex
+with the corpus callosum intact and
+
+368
+00:22:19,780 --> 00:22:22,890
+after it was sectioned. In the experiment
+summarized here,
+
+369
+00:22:22,910 --> 00:22:26,740
+sectioning the corpus callosum abolished
+synchronization between the hemispheres
+
+370
+00:22:26,760 --> 00:22:30,010
+while leaving synchronization within each
+hemisphere intact.
+
+371
+00:22:30,410 --> 00:22:33,840
+This result supports a role for callosal
+connections in coordinating
+
+372
+00:22:34,670 --> 00:22:35,080
+interhemispheric timing.
+
+373
+00:22:41,620 --> 00:22:45,510
+This slide is meant to remind you of how
+much you have learned this semester.
+
+374
+00:22:45,530 --> 00:22:48,040
+It was certainly a pleasure for me to
+guide you through the many levels of
+
+375
+00:22:48,060 --> 00:22:52,530
+explanation developed across the course:
+membrane transport and ion channels,
+
+376
+00:22:52,690 --> 00:22:57,030
+differential equations, excitability and
+bursting, synaptic interactions,
+
+377
+00:22:57,050 --> 00:22:59,280
+sensory processing, and network rhythms.
+
+378
+00:23:00,930 --> 00:23:05,000
+These books offer different routes for
+further exploration of the mathematical
+and
+
+379
+00:23:05,020 --> 00:23:07,680
+biophysical ideas behind the course.
+
+380
+00:23:07,930 --> 00:23:11,340
+Some emphasize single-neuron computation,
+others dynamical systems,
+
+381
+00:23:11,360 --> 00:23:13,740
+network models, or broader physical
+principles.
+
+382
+00:23:13,760 --> 00:23:17,330
+I would also recommend "The Synaptic
+Organization of the Brain" by Gordon
+
+383
+00:23:17,350 --> 00:23:19,650
+Shepherd. I'll see you in a few days.
+
+384
+00:23:20,250 --> 00:23:24,230
+Enjoy the process of consolidating your
+learning as you prepare for the final
+
+385
+00:23:24,250 --> 00:23:25,630
+exam. And good luck!

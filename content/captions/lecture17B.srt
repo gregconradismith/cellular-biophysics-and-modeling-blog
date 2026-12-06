@@ -1,0 +1,1094 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:41,820
+Lecture 17B connects thalamocortical relay
+cells and inhibitory reticular cells
+
+13
+00:00:41,840 --> 00:00:46,010
+into a network. We will follow the
+reciprocal loop that supports spindle
+
+14
+00:00:46,030 --> 00:00:50,080
+oscillations, compare experimental
+recordings with model mechanisms,
+
+15
+00:00:50,190 --> 00:00:54,340
+and examine how changing inhibition
+produces a slower rhythm in isolated
+thalamic
+
+16
+00:00:54,360 --> 00:00:55,130
+tissue.
+
+17
+00:00:55,780 --> 00:01:00,280
+The cellular link is the low-threshold
+calcium current and the recovery of its
+
+18
+00:01:00,300 --> 00:01:02,510
+availability during hyperpolarization.
+
+19
+00:01:04,010 --> 00:01:08,980
+The image locates the thalamus beneath the
+neocortex. Major visual, auditory,
+
+20
+00:01:09,000 --> 00:01:13,480
+and somatosensory pathways pass through
+thalamic nuclei on their way to cortex.
+
+21
+00:01:13,520 --> 00:01:17,660
+The slide identifies olfaction as the
+exception to this initial sensory relay
+
+22
+00:01:17,680 --> 00:01:18,230
+pattern.
+
+23
+00:01:18,760 --> 00:01:22,700
+We will focus on how the cellular and
+network state of the thalamus changes the
+
+24
+00:01:22,720 --> 00:01:25,130
+response transmitted through these
+pathways.
+
+25
+00:01:26,670 --> 00:01:31,570
+The cortical map marks primary
+somatosensory cortex as S one,
+
+26
+00:01:31,700 --> 00:01:36,420
+primary auditory cortex as A one, and
+primary visual cortex as V one.
+
+27
+00:01:36,440 --> 00:01:40,710
+Motor and association regions occupy other
+parts of the map.
+
+28
+00:01:40,730 --> 00:01:45,360
+Locate these three sensory targets before
+matching them to the thalamic nuclei on
+
+29
+00:01:45,420 --> 00:01:46,410
+the next slide.
+
+30
+00:01:46,980 --> 00:01:51,120
+The anatomical connections organize which
+signals reach which cortical areas.
+
+31
+00:01:52,770 --> 00:01:55,680
+Follow the projection arrows from the
+labeled nuclei.
+
+32
+00:01:55,840 --> 00:01:59,860
+The lateral geniculate projects to V one,
+the medial geniculate to A one,
+
+33
+00:01:59,880 --> 00:02:04,810
+and the ventral posterior nuclei to
+somatosensory cortex.
+
+34
+00:02:04,990 --> 00:02:07,270
+Other labeled regions project toward
+motor, prefrontal,
+
+35
+00:02:07,290 --> 00:02:08,980
+and posterior association areas.
+
+36
+00:02:09,360 --> 00:02:13,410
+The diagram connects the organization of
+thalamic nuclei with the functional
+
+37
+00:02:13,430 --> 00:02:15,650
+divisions in the preceding cortical map.
+
+38
+00:02:17,080 --> 00:02:21,000
+The transparent outer structure represents
+the thalamic reticular nucleus.
+
+39
+00:02:21,160 --> 00:02:24,520
+The labeled relay nuclei have distinct
+cortical connections,
+
+40
+00:02:24,770 --> 00:02:28,420
+while the reticular nucleus participates
+in inhibitory regulation of relay
+
+41
+00:02:28,860 --> 00:02:32,420
+activity. Follow the visual and auditory
+pathways near the lateral and medial
+
+42
+00:02:32,440 --> 00:02:36,850
+geniculate nuclei, then locate the
+reticular structure around the relay
+regions.
+
+43
+00:02:37,490 --> 00:02:40,870
+The next circuit diagram makes the
+feedback connections explicit.
+
+44
+00:02:42,450 --> 00:02:46,860
+Thalamocortical relay cells are excitatory
+glutamatergic neurons.
+
+45
+00:02:47,750 --> 00:02:51,720
+Reticular nucleus cells and local
+interneurons are inhibitory GABAergic
+neurons.
+
+46
+00:02:51,890 --> 00:02:55,180
+Relay axons project to cortex and provide
+collaterals to the reticular nucleus,
+
+47
+00:02:56,020 --> 00:02:58,580
+which sends inhibition back to relay
+cells.
+
+48
+00:02:58,750 --> 00:03:02,570
+Cortical feedback is itself excitatory and
+can recruit both relay cells and
+
+49
+00:03:02,590 --> 00:03:04,510
+inhibitory reticular circuitry.
+
+50
+00:03:05,070 --> 00:03:08,980
+Follow the direct and indirect routes
+before deciding their combined effect on a
+
+51
+00:03:09,000 --> 00:03:09,730
+relay cell.
+
+52
+00:03:11,310 --> 00:03:14,900
+Compare the two response examples. At the
+chosen starting voltage,
+
+53
+00:03:14,920 --> 00:03:18,450
+the reticular cell at the left has
+available T current and bursts after
+
+54
+00:03:18,470 --> 00:03:23,500
+depolarization. The relay cell at the
+right first receives a hyperpolarizing
+pulse
+
+55
+00:03:23,520 --> 00:03:24,960
+and bursts on release.
+
+56
+00:03:25,140 --> 00:03:29,370
+The lower diagrams relate these responses
+to voltage and availability nullclines.
+
+57
+00:03:29,890 --> 00:03:33,950
+T-current availability depends on voltage
+history and time;
+
+58
+00:03:34,120 --> 00:03:38,750
+follow how hyperpolarization changes h
+before the later depolarizing event.
+
+59
+00:03:40,130 --> 00:03:44,190
+The relay cell excites the reticular cell
+through AMPA receptors.
+
+60
+00:03:44,210 --> 00:03:49,050
+The reticular cell inhibits the relay cell
+through GABA-A and GABA-B receptors and
+
+61
+00:03:49,170 --> 00:03:52,730
+also participates in inhibitory
+connections among reticular cells.
+
+62
+00:03:53,380 --> 00:03:56,820
+The two phase planes at the right
+represent the different resting states and
+
+63
+00:03:56,880 --> 00:03:59,470
+T-current availability of the modeled cell
+types.
+
+64
+00:04:00,120 --> 00:04:03,710
+Combine the synaptic loop with the
+low-threshold responses from the preceding
+
+65
+00:04:03,730 --> 00:04:04,550
+slide.
+
+66
+00:04:05,950 --> 00:04:09,980
+The three paired-recording examples
+compare the effect of a reticular burst on
+a
+
+67
+00:04:10,000 --> 00:04:11,650
+relay cell. At minus seventy-two
+millivolts,
+
+68
+00:04:11,890 --> 00:04:14,930
+inhibition is followed by a rebound burst.
+
+69
+00:04:14,950 --> 00:04:19,720
+Depolarizing the relay cell to minus
+sixty-nine removes that rebound response
+in
+
+70
+00:04:19,740 --> 00:04:21,000
+the illustrated pair.
+
+71
+00:04:21,510 --> 00:04:24,550
+With further depolarization into tonic
+firing,
+
+72
+00:04:24,570 --> 00:04:28,210
+the inhibitory input produces a pause in
+the spike train.
+
+73
+00:04:28,230 --> 00:04:32,130
+Explain the difference using T-current
+availability and the relay cell’s starting
+
+74
+00:04:32,150 --> 00:04:32,590
+state.
+
+75
+00:04:34,170 --> 00:04:38,950
+The perigeniculate nucleus is the visual
+part of the reticular thalamic system and
+
+76
+00:04:38,970 --> 00:04:43,250
+provides inhibition to geniculate relay
+neurons. In the middle example,
+
+77
+00:04:43,270 --> 00:04:48,160
+a lower-frequency presynaptic train evokes
+inhibitory postsynaptic potentials.
+
+78
+00:04:48,180 --> 00:04:49,360
+In the right example,
+
+79
+00:04:49,380 --> 00:04:53,670
+a high-frequency presynaptic burst
+produces inhibition followed by a
+low-threshold
+
+80
+00:04:53,690 --> 00:04:55,470
+calcium event in the relay cell.
+
+81
+00:04:56,070 --> 00:05:00,160
+Compare the six spikes spread over time
+with the six spikes concentrated in a
+
+82
+00:05:00,180 --> 00:05:00,740
+burst.
+
+83
+00:05:02,270 --> 00:05:07,280
+The left diagram follows inhibition from a
+perigeniculate cell to a relay cell.
+
+84
+00:05:07,390 --> 00:05:10,820
+The right diagram follows excitation from
+a relay cell back to the perigeniculate
+
+85
+00:05:11,550 --> 00:05:16,220
+cell. The tonic firing records below show
+relatively small postsynaptic responses
+
+86
+00:05:16,240 --> 00:05:18,440
+to individual presynaptic spikes.
+
+87
+00:05:18,810 --> 00:05:22,920
+Keep the direction and sign of each
+connection clear before comparing the
+
+88
+00:05:22,940 --> 00:05:25,600
+burst-mediated responses on the following
+slides.
+
+89
+00:05:27,130 --> 00:05:28,140
+In the left column,
+
+90
+00:05:28,160 --> 00:05:32,460
+compare a tonic reticular train with a
+reticular burst and the inhibitory
+response
+
+91
+00:05:32,480 --> 00:05:35,000
+they evoke in the relay cell. In the right
+column,
+
+92
+00:05:35,020 --> 00:05:38,990
+compare tonic relay-cell firing with a
+rebound burst and the excitatory response
+
+93
+00:05:39,010 --> 00:05:40,280
+in the reticular cell.
+
+94
+00:05:40,840 --> 00:05:44,670
+The number and timing of spikes within a
+presynaptic event change the postsynaptic
+
+95
+00:05:44,690 --> 00:05:49,100
+response, while the postsynaptic membrane
+state determines whether a low-threshold
+
+96
+00:05:49,120 --> 00:05:50,170
+event is recruited.
+
+97
+00:05:51,750 --> 00:05:55,660
+The left pair shows inhibition from the
+reticular neuron followed by a relay-cell
+
+98
+00:05:55,680 --> 00:06:00,690
+rebound burst. The right pair follows the
+return direction: a relay burst evokes a
+
+99
+00:06:00,710 --> 00:06:04,690
+barrage of excitatory postsynaptic
+potentials in the reticular cell,
+
+100
+00:06:04,710 --> 00:06:06,720
+which can burst and send back inhibition.
+
+101
+00:06:07,600 --> 00:06:10,770
+Trace the labeled EPSPs and the return
+IPSP.
+
+102
+00:06:11,400 --> 00:06:15,170
+Low-threshold current availability and
+firing mode are part of the explanation of
+
+103
+00:06:15,190 --> 00:06:16,630
+the full circuit response.
+
+104
+00:06:18,210 --> 00:06:19,470
+Before the marked change,
+
+105
+00:06:19,490 --> 00:06:23,020
+the two-cell model produces rhythmic
+reticular and relay bursts.
+
+106
+00:06:23,500 --> 00:06:27,080
+At the arrow, reticular potassium leak
+conductance increases,
+
+107
+00:06:27,100 --> 00:06:31,640
+hyperpolarizing that cell, while relay
+potassium leak conductance decreases,
+
+108
+00:06:31,660 --> 00:06:33,900
+depolarizing the relay cell.
+
+109
+00:06:34,000 --> 00:06:37,590
+The spontaneous bursting rhythm is
+suppressed in the displayed traces.
+
+110
+00:06:38,120 --> 00:06:42,670
+The example connects arousal-like changes
+in membrane conductance to a change in
+
+111
+00:06:42,690 --> 00:06:44,430
+the network’s spontaneous activity.
+
+112
+00:06:45,900 --> 00:06:50,040
+The left diagram places multiple recording
+electrodes along the geniculate slice.
+
+113
+00:06:50,060 --> 00:06:53,320
+The traces at the right show spindle
+sequences at these different sites.
+
+114
+00:06:54,040 --> 00:06:57,930
+Compare when each sequence begins, when
+its amplitude becomes largest,
+
+115
+00:06:57,950 --> 00:06:58,840
+and when it ends.
+
+116
+00:06:59,320 --> 00:07:03,230
+A spindle contains repeated population
+bursts with an envelope that grows and
+
+117
+00:07:03,250 --> 00:07:03,960
+declines.
+
+118
+00:07:04,470 --> 00:07:08,130
+The delays across sites provide
+information about how the activity travels
+through
+
+119
+00:07:08,150 --> 00:07:08,690
+the tissue.
+
+120
+00:07:10,130 --> 00:07:14,160
+The companion recording shows propagating
+spindle oscillations in isolated
+
+121
+00:07:14,180 --> 00:07:18,880
+visual-thalamus tissue. Follow the
+activity at spatially separated recording
+sites
+
+122
+00:07:18,900 --> 00:07:20,990
+and identify which site leads.
+
+123
+00:07:21,010 --> 00:07:24,660
+Then compare that sequence with the
+electrode arrangement on the preceding
+slide.
+
+124
+00:07:25,220 --> 00:07:28,870
+The source’s question asks how the wave
+spreads across the preparation.
+
+125
+00:07:30,520 --> 00:07:34,510
+The companion intracellular recording
+follows a geniculate relay cell during a
+
+126
+00:07:34,530 --> 00:07:39,070
+spindle sequence. Identify the
+hyperpolarizing synaptic events and the
+
+127
+00:07:39,090 --> 00:07:42,810
+low-threshold rebound events that recruit
+bursts of fast spikes.
+
+128
+00:07:42,830 --> 00:07:47,170
+Relate the cell’s voltage trajectory to
+the T-current recovery and release
+
+129
+00:07:47,330 --> 00:07:51,530
+mechanism studied earlier. Compare the
+individual cellular response with the
+
+130
+00:07:51,550 --> 00:07:53,330
+repeated population events.
+
+131
+00:07:54,830 --> 00:07:59,060
+The next companion recording follows a
+GABAergic perigeniculate neuron during
+
+132
+00:07:59,080 --> 00:08:03,860
+spindle activity. Look for excitatory
+input from relay cells and the reticular
+
+133
+00:08:03,880 --> 00:08:06,180
+burst that can send inhibition back to
+them.
+
+134
+00:08:06,200 --> 00:08:10,360
+Use this recording together with the
+preceding relay-cell example to explain
+
+135
+00:08:10,540 --> 00:08:14,200
+successive passages around the
+excitatory-inhibitory feedback loop.
+
+136
+00:08:15,650 --> 00:08:19,470
+The figure shows a sagittal ferret
+geniculate slice and simultaneous
+multiunit
+
+137
+00:08:19,950 --> 00:08:22,730
+recordings from spatially separated sites.
+
+138
+00:08:22,750 --> 00:08:26,950
+The source notes describe a spindle
+beginning dorsally and spreading
+ventrally.
+
+139
+00:08:26,970 --> 00:08:31,060
+Compare the timing of the burst envelopes
+across traces rather than assuming that
+
+140
+00:08:31,080 --> 00:08:32,720
+every site starts together.
+
+141
+00:08:33,320 --> 00:08:37,410
+Relate those delays to the electrode
+positions and the travel arrow on the
+tissue
+
+142
+00:08:37,430 --> 00:08:37,700
+diagram.
+
+143
+00:08:39,200 --> 00:08:44,420
+The central inset arranges reticular cells
+and relay cells along a one-dimensional
+
+144
+00:08:44,440 --> 00:08:47,630
+network with localized synaptic
+projections.
+
+145
+00:08:47,650 --> 00:08:51,570
+The upper plot represents reticular
+membrane potential across position,
+
+146
+00:08:51,590 --> 00:08:55,340
+and the lower plot represents relay
+potential across position.
+
+147
+00:08:55,360 --> 00:08:58,260
+This is the initial frame of the companion
+simulation.
+
+148
+00:08:58,910 --> 00:09:00,740
+As you use that simulation,
+
+149
+00:09:00,850 --> 00:09:04,730
+follow how local reciprocal interactions
+recruit neighboring positions and
+
+150
+00:09:04,750 --> 00:09:06,320
+generate a traveling pattern.
+
+151
+00:09:07,700 --> 00:09:12,270
+The two color plots summarize the model
+over both space and time.
+
+152
+00:09:12,290 --> 00:09:16,850
+Position runs horizontally, and time runs
+downward as marked at the left.
+
+153
+00:09:16,870 --> 00:09:21,090
+The reticular population is shown in the
+left panel and the relay population in
+
+154
+00:09:21,110 --> 00:09:25,560
+the right. The sloping bands show
+successive recruitment of neighboring
+positions.
+
+155
+00:09:26,170 --> 00:09:30,040
+Compare their slopes and repeated bands
+with the delayed experimental spindle
+
+156
+00:09:30,060 --> 00:09:30,820
+sequences.
+
+157
+00:09:32,320 --> 00:09:36,540
+The linked companion videos introduce
+absence seizures and their associated
+
+158
+00:09:36,560 --> 00:09:41,140
+electrical recordings. Observe the brief
+interruption of ongoing behavior and
+
+159
+00:09:41,160 --> 00:09:43,210
+compare it with the EEG pattern.
+
+160
+00:09:43,320 --> 00:09:46,810
+The next slides identify the features
+emphasized in this lecture,
+
+161
+00:09:46,940 --> 00:09:50,670
+then return to the thalamic circuit to
+examine a slower network rhythm produced
+
+162
+00:09:50,690 --> 00:09:52,800
+experimentally by changing inhibition.
+
+163
+00:09:54,390 --> 00:09:59,360
+The diagram highlights a brief
+interruption of awareness, staring or
+blinking,
+
+164
+00:09:59,380 --> 00:10:02,140
+and possible small automatic movements.
+
+165
+00:10:02,290 --> 00:10:07,340
+The lower EEG marks the beginning and end
+of a generalized spike-wave episode.
+
+166
+00:10:07,360 --> 00:10:11,280
+The slide identifies the characteristic
+rhythm near three cycles per second.
+
+167
+00:10:11,820 --> 00:10:15,410
+Compare the time of the behavioral
+interruption with the organized electrical
+
+168
+00:10:15,430 --> 00:10:17,300
+activity during the marked interval.
+
+169
+00:10:18,850 --> 00:10:22,890
+The slide describes untreated childhood
+absence epilepsy: effective
+
+170
+00:10:22,910 --> 00:10:27,700
+hyperventilation commonly provokes
+generalized spike-wave activity and an
+absence
+
+171
+00:10:27,720 --> 00:10:30,480
+episode. Within that specified setting,
+
+172
+00:10:30,500 --> 00:10:35,000
+no generalized spike-wave after effective
+three-minute hyperventilation argues
+
+173
+00:10:35,020 --> 00:10:37,540
+strongly against childhood absence
+epilepsy.
+
+174
+00:10:38,120 --> 00:10:42,510
+Compare the multichannel EEG at the left
+with the waveform examples at the right,
+
+175
+00:10:43,020 --> 00:10:46,830
+distinguishing spikes, sharp waves, and
+spike-wave complexes.
+
+176
+00:10:47,000 --> 00:10:50,060
+Read the shared time scale before
+comparing their durations.
+
+177
+00:10:51,670 --> 00:10:54,250
+Return to the relay-reticular loop.
+
+178
+00:10:54,270 --> 00:10:59,060
+Reticular inhibition acts through both
+GABA-A and GABA-B receptors,
+
+179
+00:10:59,080 --> 00:11:04,160
+while relay-cell excitation recruits
+reticular cells through AMPA receptors.
+
+180
+00:11:04,180 --> 00:11:08,000
+The accompanying phase planes connect this
+circuit to T-current availability.
+
+181
+00:11:08,560 --> 00:11:12,970
+We will now change the inhibitory pathways
+experimentally and ask how the time
+
+182
+00:11:12,990 --> 00:11:17,040
+course of relay-cell inhibition changes
+the rhythm generated by the network.
+
+183
+00:11:18,570 --> 00:11:22,480
+The upper circuit and traces illustrate a
+spindle rhythm supported by reticular
+
+184
+00:11:22,500 --> 00:11:26,530
+inhibition and relay-cell rebound. The
+lower example applies bicuculline,
+
+185
+00:11:27,280 --> 00:11:32,330
+blocking GABA-A receptors. The source
+diagram emphasizes the resulting slower
+
+186
+00:11:32,350 --> 00:11:36,240
+oscillation and the contribution of
+GABA-B-mediated inhibition.
+
+187
+00:11:36,260 --> 00:11:41,010
+Compare both the larger groups of spikes
+within a burst and the longer interval
+
+188
+00:11:41,030 --> 00:11:42,660
+separating population events.
+
+189
+00:11:44,280 --> 00:11:47,890
+The source preparation is isolated ferret
+visual thalamus.
+
+190
+00:11:47,910 --> 00:11:52,950
+Reducing GABA-A inhibition increases
+reticular bursting and recruits prolonged
+
+191
+00:11:52,970 --> 00:11:56,620
+GABA-B-mediated inhibitory responses in
+relay cells.
+
+192
+00:11:56,640 --> 00:12:00,780
+That longer inhibition permits T current
+to recover and supports a slower,
+
+193
+00:12:00,840 --> 00:12:02,690
+more synchronized rebound rhythm.
+
+194
+00:12:03,230 --> 00:12:06,580
+Follow the successive steps from the
+receptor manipulation to the changed
+
+195
+00:12:06,600 --> 00:12:10,010
+inhibitory waveform, then to the altered
+network cycle.
+
+196
+00:12:11,580 --> 00:12:15,320
+The relay-cell records compare control
+spindle activity with the slower rhythm
+
+197
+00:12:15,340 --> 00:12:19,850
+after bicuculline. The slide gives
+approximately six to ten hertz for the
+spindle
+
+198
+00:12:19,870 --> 00:12:22,750
+example and two to four hertz for the
+slower oscillation.
+
+199
+00:12:22,770 --> 00:12:27,110
+The expanded records below compare the
+shorter control IPSPs with the prolonged
+
+200
+00:12:27,430 --> 00:12:30,080
+inhibitory events after GABA-A block.
+
+201
+00:12:30,630 --> 00:12:34,240
+Relate the longer recovery interval to
+T-current availability and the rebound
+
+202
+00:12:34,260 --> 00:12:35,380
+burst that follows.
+
+203
+00:12:36,920 --> 00:12:40,340
+The reticular-cell recordings compare
+control, bicuculline,
+
+204
+00:12:40,360 --> 00:12:41,730
+and bicuculline plus saclofen.
+
+205
+00:12:43,080 --> 00:12:47,130
+GABA-A block increases the number of
+spikes in reticular bursts.
+
+206
+00:12:47,310 --> 00:12:52,050
+Those stronger bursts recruit the slow
+GABA-B-mediated inhibition of relay cells.
+
+207
+00:12:52,690 --> 00:12:56,130
+Adding the GABA-B antagonist stops the
+slow network rhythm.
+
+208
+00:12:57,010 --> 00:13:00,950
+The lower stimulation example tests the
+reticular cell’s capacity to fire when
+
+209
+00:13:00,970 --> 00:13:01,900
+stimulated.
+
+210
+00:13:02,430 --> 00:13:06,380
+Use these comparisons to follow the
+pathway from reticular discharge to the
+
+211
+00:13:06,400 --> 00:13:07,920
+relay-cell rebound cycle.
+
+212
+00:13:09,460 --> 00:13:13,720
+The left set of recordings blocks GABA-B
+receptors to isolate the GABA-A
+
+213
+00:13:13,800 --> 00:13:18,350
+component. The middle set blocks GABA-A
+receptors to isolate GABA-B.
+
+214
+00:13:18,910 --> 00:13:22,010
+Each set compares responses at different
+membrane voltages.
+
+215
+00:13:22,510 --> 00:13:27,070
+The lower-right plot summarizes response
+amplitude as a function of voltage.
+
+216
+00:13:27,490 --> 00:13:32,730
+The two components reverse at different
+potentials: the chloride-associated GABA-A
+
+217
+00:13:32,790 --> 00:13:36,480
+response and the potassium-associated
+GABA-B response.
+
+218
+00:13:36,500 --> 00:13:41,980
+This connects the network pharmacology to
+the synaptic driving-force analysis in
+
+219
+00:13:42,000 --> 00:13:43,030
+Lecture 17A.
+
+220
+00:13:44,560 --> 00:13:48,750
+The final scientific figure displays
+thalamic recordings from selected surgical
+
+221
+00:13:48,770 --> 00:13:52,020
+patients with several treatment-resistant
+conditions.
+
+222
+00:13:52,040 --> 00:13:56,150
+The source notes identify the Jeanmonod
+study and describe a proposed shared
+
+223
+00:13:56,170 --> 00:13:59,640
+physiological interpretation of the
+bursting.
+
+224
+00:13:59,830 --> 00:14:03,250
+Compare the recording locations and burst
+patterns across the labeled examples.
+
+225
+00:14:03,760 --> 00:14:08,670
+The source’s discussion question asks what
+additional controls or evidence would
+
+226
+00:14:08,690 --> 00:14:13,530
+distinguish a shared causal mechanism from
+a shared physiological correlate.

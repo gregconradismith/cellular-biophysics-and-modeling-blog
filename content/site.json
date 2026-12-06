@@ -7,9 +7,29 @@
   "book_url": "https://doi.org/10.1017/9780511793905",
   "evergreen_url": "https://gregconradismith.github.io/cellular-biophysics-and-modeling/",
   "units": [
-    {"id": 1, "title": "Cellular Biophysics and Membrane Models", "description": "Compartmental models, characteristic times, equilibrium potentials, membrane currents, and scalar bifurcations."},
-    {"id": 2, "title": "Excitability and Dynamical Systems", "description": "Voltage-clamp recording, Hodgkin–Huxley and Morris–Lecar models, phase-plane analysis, excitability, and bursting."},
-    {"id": 3, "title": "Bursting, Networks, and Systems Neuroscience", "description": "Synaptic currents, synchronization, thalamic networks, sensory systems, and cortical oscillations."}
+    {
+      "id": 1,
+      "title": "Cellular Biophysics and Membrane Models",
+      "description": "Compartmental models, characteristic times, equilibrium potentials, membrane currents, and scalar bifurcations."
+    },
+    {
+      "id": 2,
+      "title": "Excitability and Dynamical Systems",
+      "description": "Voltage-clamp recording, Hodgkin–Huxley and Morris–Lecar models, phase-plane analysis, excitability, and bursting."
+    },
+    {
+      "id": 3,
+      "title": "Bursting, Networks, and Systems Neuroscience",
+      "description": "Synaptic currents, synchronization, thalamic networks, sensory systems, and cortical oscillations."
+    }
   ],
-  "assigned_talks": {"id": "19C", "title": "Corticothalamic Interactions", "unit": 3, "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3726500_1?view=content&state=view"}
+  "assigned_talks": {
+    "id": "19C",
+    "title": "Corticothalamic Interactions",
+    "unit": 3,
+    "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3726500_1?view=content&state=view"
+  },
+  "term": "Fall 2026",
+  "syllabus_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3609072_1?view=content&state=view",
+  "calendar_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3609074_1?view=content&state=view"
 }

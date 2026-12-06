@@ -1,0 +1,1959 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:40,060
+Lecture 4 connects the exponential
+relaxation model with the electrical
+potential
+
+13
+00:00:40,080 --> 00:00:42,030
+across a cell membrane.
+
+14
+00:00:42,260 --> 00:00:45,640
+First we will review exponential
+relaxation and its time constant.
+
+15
+00:00:45,760 --> 00:00:48,660
+Then we will explain how selective
+permeability and ionic concentration
+
+16
+00:00:48,680 --> 00:00:52,510
+differences give rise to a Nernst
+equilibrium potential.
+
+17
+00:00:52,700 --> 00:00:55,790
+Finally we introduce the
+Goldman-Hodgkin-Katz voltage equation for
+several
+
+18
+00:00:55,810 --> 00:00:56,740
+permeant ions.
+
+19
+00:00:57,340 --> 00:01:01,190
+Keep the distinction between an
+equilibrium potential for one ion and a
+resting
+
+20
+00:01:01,210 --> 00:01:04,850
+membrane potential determined by several
+processes in mind throughout.
+
+21
+00:01:06,450 --> 00:01:10,620
+Our first task is to connect a phase
+diagram, a differential equation,
+
+22
+00:01:10,640 --> 00:01:12,690
+and a family of relaxation curves.
+
+23
+00:01:12,930 --> 00:01:16,630
+The calcium experiment then gives us a
+setting in which to separate response
+
+24
+00:01:16,650 --> 00:01:18,660
+amplitude from recovery time.
+
+25
+00:01:18,770 --> 00:01:22,400
+The second part introduces membrane
+voltage and its sign convention,
+
+26
+00:01:22,420 --> 00:01:24,280
+followed by Nernst calculations.
+
+27
+00:01:24,680 --> 00:01:28,630
+We end by asking why a real resting
+membrane potential can depart from a
+
+28
+00:01:28,650 --> 00:01:33,640
+potassium-only prediction. These are
+connected ideas: a steady state is a
+balance
+
+29
+00:01:33,660 --> 00:01:37,690
+of rates, and changing a rate or a
+permeability changes the conditions under
+which
+
+30
+00:01:37,740 --> 00:01:39,020
+that balance occurs.
+
+31
+00:01:40,670 --> 00:01:45,990
+The model assumes constant calcium influx
+j and an efflux rate proportional to
+
+32
+00:01:46,010 --> 00:01:52,200
+concentration, k times c. Thus d c by d t
+equals j minus k c.
+
+33
+00:01:52,350 --> 00:01:56,830
+Setting the rate to zero gives the steady
+concentration j divided by k.
+
+34
+00:01:57,290 --> 00:01:58,720
+On the phase diagram,
+
+35
+00:01:58,740 --> 00:02:03,440
+concentrations below that value have a
+positive rate and move upward;
+
+36
+00:02:03,460 --> 00:02:06,030
+concentrations above it have a negative
+rate and move downward.
+
+37
+00:02:06,050 --> 00:02:09,730
+The solution is the steady value plus the
+initial deviation multiplied by
+
+38
+00:02:09,750 --> 00:02:11,470
+exponential minus k t.
+
+39
+00:02:11,930 --> 00:02:16,710
+The graph of rate versus concentration and
+the graph of concentration versus time
+
+40
+00:02:16,730 --> 00:02:19,130
+describe the same model from different
+viewpoints.
+
+41
+00:02:20,560 --> 00:02:25,310
+The study concerns cultured cortical
+neurons from a mouse model carrying the
+G93A
+
+42
+00:02:25,330 --> 00:02:30,840
+substitution in SOD1. G93A means glycine
+is replaced by alanine.
+
+43
+00:02:30,860 --> 00:02:34,710
+A brief voltage manipulation opens
+voltage-gated calcium channels,
+
+44
+00:02:34,730 --> 00:02:38,460
+increases calcium entry, and raises
+cytosolic calcium.
+
+45
+00:02:38,480 --> 00:02:41,580
+The following recovery can be compared
+with our simple model.
+
+46
+00:02:42,140 --> 00:02:46,560
+We will use the calcium transient to study
+influx and efflux in the compartment
+
+47
+00:02:46,580 --> 00:02:47,050
+model.
+
+48
+00:02:48,580 --> 00:02:53,530
+The control trace shows cytosolic calcium
+before and after a one-point-five-second
+
+49
+00:02:53,550 --> 00:02:57,830
+depolarization. Its fitted recovery time
+constant is about eight-point-three
+
+50
+00:02:57,850 --> 00:03:02,240
+seconds. Calcium entry during the pulse is
+rapid relative to the subsequent
+
+51
+00:03:02,300 --> 00:03:06,470
+recovery, which motivates treating the
+post-pulse peak as an initial condition
+for
+
+52
+00:03:06,490 --> 00:03:07,710
+a relaxation model.
+
+53
+00:03:08,170 --> 00:03:13,100
+The diagram labels plasma membrane calcium
+ATPase as one relevant removal
+
+54
+00:03:13,120 --> 00:03:13,810
+mechanism.
+
+55
+00:03:15,360 --> 00:03:20,010
+Time zero for the recovery model is the
+end of the brief calcium influx.
+
+56
+00:03:20,150 --> 00:03:24,130
+The concentration c zero is then above the
+baseline steady state.
+
+57
+00:03:24,340 --> 00:03:28,290
+Afterward, influx returns to its
+background value and the deviation relaxes
+
+58
+00:03:28,360 --> 00:03:31,170
+exponentially. This separates two
+questions.
+
+59
+00:03:31,280 --> 00:03:33,900
+What determines the size of the peak
+reached during the pulse?
+
+60
+00:03:34,550 --> 00:03:38,790
+What determines the fractional rate at
+which the post-pulse deviation disappears?
+
+61
+00:03:40,420 --> 00:03:43,550
+These overlaid traces show a hypothetical
+comparison.
+
+62
+00:03:43,650 --> 00:03:44,920
+They begin with similar peaks,
+
+63
+00:03:44,940 --> 00:03:48,650
+but the blue trace returns toward baseline
+faster than the green control.
+
+64
+00:03:48,670 --> 00:03:52,970
+Within a single-exponential recovery
+model, that means a smaller time constant,
+
+65
+00:03:52,990 --> 00:03:55,870
+or a larger effective fractional clearance
+rate k.
+
+66
+00:03:56,320 --> 00:04:00,860
+The slope depends on both the deviation
+from baseline and the rate constant.
+
+67
+00:04:01,030 --> 00:04:04,540
+Compare the fraction of the deviation
+remaining after the same elapsed time to
+
+68
+00:04:04,720 --> 00:04:06,940
+identify a genuine difference in recovery
+rate.
+
+69
+00:04:08,320 --> 00:04:12,620
+The blue hypothetical trace now decays
+more slowly from a similar peak.
+
+70
+00:04:12,640 --> 00:04:16,830
+Its deviation from baseline remains a
+larger fraction of the initial deviation
+at
+
+71
+00:04:16,850 --> 00:04:20,940
+later times. The simple model would
+represent that difference with a larger
+time
+
+72
+00:04:20,980 --> 00:04:23,010
+constant, equivalently a smaller k.
+
+73
+00:04:24,590 --> 00:04:28,300
+Here the experimental-colored trace has a
+smaller peak,
+
+74
+00:04:28,320 --> 00:04:31,340
+while its apparent recovery shape is
+otherwise similar.
+
+75
+00:04:31,360 --> 00:04:35,960
+A smaller peak after the same stimulation
+is consistent with a smaller net calcium
+
+76
+00:04:35,980 --> 00:04:40,020
+load. The comparison reminds us to
+separate the amplitude established during
+
+77
+00:04:40,390 --> 00:04:43,450
+stimulation from the fractional recovery
+rate measured afterward.
+
+78
+00:04:45,100 --> 00:04:47,850
+Now the blue trace begins at a larger
+peak.
+
+79
+00:04:47,870 --> 00:04:50,930
+If both deviations decay with the same
+time constant,
+
+80
+00:04:50,950 --> 00:04:55,200
+the blue trace will initially fall more
+steeply in absolute concentration units
+
+81
+00:04:55,220 --> 00:04:57,600
+simply because it has farther to fall.
+
+82
+00:04:57,620 --> 00:05:01,540
+The absolute slope depends on the size of
+the deviation as well as its fractional
+
+83
+00:05:01,560 --> 00:05:02,320
+rate constant.
+
+84
+00:05:02,930 --> 00:05:06,840
+Divide each deviation from baseline by its
+own initial deviation to compare
+
+85
+00:05:06,860 --> 00:05:10,360
+normalized recovery. If the normalized
+curves coincide,
+
+86
+00:05:10,380 --> 00:05:14,620
+the same k can describe both, despite
+their different peak sizes.
+
+87
+00:05:14,680 --> 00:05:18,030
+This is the distinction that will be
+important for interpreting the actual
+data.
+
+88
+00:05:19,640 --> 00:05:23,150
+The overlay highlights a larger blue
+response that converges toward the same
+
+89
+00:05:23,170 --> 00:05:27,310
+baseline. Use the earlier hypothetical
+cases as a checklist.
+
+90
+00:05:27,330 --> 00:05:30,280
+Is the peak different? Is the baseline
+different?
+
+91
+00:05:30,420 --> 00:05:32,080
+Does the fractional recovery change,
+
+92
+00:05:32,100 --> 00:05:36,120
+or does the absolute slope merely reflect
+a different initial deviation?
+
+93
+00:05:36,140 --> 00:05:38,460
+These are separate parameters in the
+model.
+
+94
+00:05:38,980 --> 00:05:44,620
+We now turn from schematic comparisons to
+the measured control and G93A responses.
+
+95
+00:05:46,220 --> 00:05:50,680
+The experimental panels show a larger
+calcium response in G93A neurons,
+
+96
+00:05:50,700 --> 00:05:54,450
+with fitted recovery time constants of
+about eight-point-three seconds in control
+
+97
+00:05:54,470 --> 00:05:58,560
+and eight-point-two seconds in G93A.
+Within the simple recovery model,
+
+98
+00:05:58,580 --> 00:06:01,810
+the time constants support similar
+effective fractional clearance,
+
+99
+00:06:01,830 --> 00:06:05,550
+while the larger response is consistent
+with greater net calcium entry during the
+
+100
+00:06:05,570 --> 00:06:06,120
+pulse.
+
+101
+00:06:06,730 --> 00:06:10,500
+The shaded area measures the time integral
+of the calcium elevation.
+
+102
+00:06:11,870 --> 00:06:16,470
+The larger response and similar recovery
+time constant correspond to increased
+
+103
+00:06:16,490 --> 00:06:19,850
+calcium influx and a similar efflux rate
+constant.
+
+104
+00:06:19,870 --> 00:06:24,330
+The paper investigates N-type channel
+expression and function to support a more
+
+105
+00:06:24,350 --> 00:06:25,850
+specific interpretation.
+
+106
+00:06:27,230 --> 00:06:31,990
+For pure exponential decay, write d x by d
+t equals minus k x,
+
+107
+00:06:32,110 --> 00:06:36,820
+with k positive. The explicit minus sign
+and positive parameter make the direction
+
+108
+00:06:36,840 --> 00:06:39,050
+of change clear for a positive x.
+
+109
+00:06:39,070 --> 00:06:42,540
+The solution is x zero times exponential
+minus k t,
+
+110
+00:06:42,560 --> 00:06:45,920
+satisfying both the differential equation
+and the initial value.
+
+111
+00:06:46,500 --> 00:06:49,870
+If x zero is zero, the solution remains
+zero.
+
+112
+00:06:50,000 --> 00:06:55,150
+The physical dimension of k is inverse
+time so that k t is dimensionless.
+
+113
+00:06:55,170 --> 00:06:59,020
+A parameter's sign convention is part of
+the model definition and must be stated
+
+114
+00:06:59,040 --> 00:07:00,600
+before interpreting it.
+
+115
+00:07:02,130 --> 00:07:05,540
+For a nonzero exponential decay toward
+zero,
+
+116
+00:07:05,570 --> 00:07:08,920
+the half-life is the time needed for the
+quantity to become one half of its
+
+117
+00:07:08,940 --> 00:07:13,300
+initial value. Successive intervals of the
+same length halve the remaining amount
+
+118
+00:07:13,570 --> 00:07:17,860
+again. An ideal exponential approaches
+zero asymptotically.
+
+119
+00:07:18,360 --> 00:07:20,820
+For relaxation toward a nonzero baseline,
+
+120
+00:07:20,850 --> 00:07:24,050
+apply the half-life calculation to the
+deviation from baseline.
+
+121
+00:07:25,550 --> 00:07:30,740
+Substitute the half-life into x equals x
+zero exponential minus k t and set the
+
+122
+00:07:30,760 --> 00:07:36,480
+result equal to x zero over two. For
+nonzero x zero, cancel that factor.
+
+123
+00:07:36,720 --> 00:07:40,820
+Taking natural logarithms gives minus k
+times the half-life equals natural log of
+
+124
+00:07:40,840 --> 00:07:41,520
+one half.
+
+125
+00:07:41,920 --> 00:07:44,960
+Since that logarithm is minus natural log
+two,
+
+126
+00:07:44,980 --> 00:07:47,420
+the half-life is natural log two divided
+by k.
+
+127
+00:07:47,670 --> 00:07:51,410
+The result has units of time. Notice that
+the initial amplitude cancels,
+
+128
+00:07:51,430 --> 00:07:54,570
+so the same decay rate gives the same
+half-life for any nonzero starting
+
+129
+00:07:54,590 --> 00:07:55,390
+amplitude.
+
+130
+00:07:56,850 --> 00:08:01,120
+For a positive exponential decay
+considered from zero to arbitrarily late
+time,
+
+131
+00:08:01,140 --> 00:08:05,570
+the range is x zero and the largest
+absolute derivative is k times x zero at
+the
+
+132
+00:08:05,590 --> 00:08:07,700
+start. Their ratio is one over k.
+
+133
+00:08:08,820 --> 00:08:12,970
+Thus the characteristic time defined in
+Lecture 2 equals the exponential time
+
+134
+00:08:13,180 --> 00:08:14,920
+constant in this particular case.
+
+135
+00:08:15,560 --> 00:08:19,490
+The steepest tangent reaches zero after
+that interval,
+
+136
+00:08:19,510 --> 00:08:22,610
+while the actual exponential is still at
+one over e of its starting value.
+
+137
+00:08:22,630 --> 00:08:26,800
+If the domain is truncated to a finite
+interval, its measured range changes,
+
+138
+00:08:26,820 --> 00:08:30,610
+so specify the domain when using the
+range-over-slope definition.
+
+139
+00:08:32,190 --> 00:08:36,560
+After one time constant, an exponential
+decay retains one over e,
+
+140
+00:08:36,580 --> 00:08:39,090
+about thirty-seven percent, of its
+previous value.
+
+141
+00:08:39,110 --> 00:08:43,410
+The same statement holds starting from any
+point along the exponential: advance by
+
+142
+00:08:43,460 --> 00:08:47,090
+one time constant and the current value is
+divided by e.
+
+143
+00:08:47,110 --> 00:08:49,520
+The curve has a constant fractional decay
+rate.
+
+144
+00:08:49,950 --> 00:08:54,810
+For relaxation, it is the deviation from
+the steady value that is divided by e.
+
+145
+00:08:54,830 --> 00:08:59,110
+A time constant is longer than a half-life
+by the factor one over natural log two.
+
+146
+00:09:00,610 --> 00:09:06,520
+The equation d x by d t equals j minus k x
+can also be written as minus x minus x
+
+147
+00:09:06,540 --> 00:09:08,120
+infinity divided by tau.
+
+148
+00:09:08,140 --> 00:09:14,140
+Expanding the second expression gives
+minus x over tau plus x infinity over tau.
+
+149
+00:09:14,290 --> 00:09:19,100
+The equations agree when k equals one over
+tau and j equals x infinity over tau.
+
+150
+00:09:19,590 --> 00:09:22,790
+Equivalently, x infinity is j over k.
+
+151
+00:09:22,810 --> 00:09:26,350
+The first form highlights influx and a
+proportional efflux rate.
+
+152
+00:09:26,370 --> 00:09:29,590
+The second highlights the steady value and
+recovery time.
+
+153
+00:09:29,610 --> 00:09:33,220
+The two forms describe the same dynamics
+and emphasize different parameters.
+
+154
+00:09:34,870 --> 00:09:37,840
+Subtract the steady value from the
+solution.
+
+155
+00:09:37,860 --> 00:09:42,980
+The result is the initial deviation
+multiplied by exponential minus t over
+tau.
+
+156
+00:09:43,000 --> 00:09:45,580
+If the initial value is above the steady
+state,
+
+157
+00:09:45,600 --> 00:09:49,450
+that deviation is positive and decreases
+toward zero. If it is below,
+
+158
+00:09:49,470 --> 00:09:54,450
+the deviation is negative and increases
+toward zero while its magnitude decreases.
+
+159
+00:09:54,970 --> 00:10:00,070
+In both cases the magnitude is reduced by
+the same factor over one time constant.
+
+160
+00:10:00,210 --> 00:10:03,330
+Saying simply that x decays would be
+misleading in the second case,
+
+161
+00:10:03,350 --> 00:10:05,280
+because x itself rises.
+
+162
+00:10:05,300 --> 00:10:07,750
+It is the deviation that relaxes.
+
+163
+00:10:09,200 --> 00:10:13,430
+We now turn to electrical equilibrium for
+an ion across a membrane.
+
+164
+00:10:13,450 --> 00:10:17,280
+The Nernst potential is the membrane
+voltage at which the electrical and
+chemical
+
+165
+00:10:17,320 --> 00:10:19,820
+tendencies for that ion's movement
+balance,
+
+166
+00:10:19,840 --> 00:10:24,200
+giving no net passive flux of that
+species. The approximate potassium,
+
+167
+00:10:24,220 --> 00:10:27,920
+sodium, chloride, and calcium values shown
+on the slide provide useful
+
+168
+00:10:27,940 --> 00:10:28,830
+orientation.
+
+169
+00:10:29,480 --> 00:10:33,910
+Their signs and magnitudes arise from
+concentration ratios, valences,
+
+170
+00:10:33,930 --> 00:10:37,010
+and temperature, which we will examine
+step by step.
+
+171
+00:10:38,470 --> 00:10:42,600
+The extracellular space is assigned a
+reference potential of zero.
+
+172
+00:10:42,740 --> 00:10:46,680
+The cytoplasm is shown near minus
+sixty-five millivolts relative to that
+
+173
+00:10:46,900 --> 00:10:51,150
+reference. The endoplasmic reticulum is
+also drawn near minus sixty-five
+
+174
+00:10:51,170 --> 00:10:55,880
+millivolts, so its potential difference
+relative to the cytoplasm is approximately
+
+175
+00:10:55,930 --> 00:10:57,330
+zero in this schematic.
+
+176
+00:10:57,860 --> 00:11:02,290
+The mitochondrial matrix is near minus two
+hundred fifty millivolts relative to
+
+177
+00:11:02,310 --> 00:11:07,150
+outside, giving about minus one hundred
+eighty-five millivolts relative to the
+
+178
+00:11:07,170 --> 00:11:11,180
+cytoplasm. Always subtract the potentials
+on the two sides of the membrane of
+
+179
+00:11:11,200 --> 00:11:11,990
+interest.
+
+180
+00:11:13,570 --> 00:11:17,320
+The lipid bilayer strongly limits the
+passage of dissolved ions,
+
+181
+00:11:17,350 --> 00:11:20,980
+while membrane proteins provide selective
+pathways and active transport.
+
+182
+00:11:21,000 --> 00:11:24,380
+Pumps and transporters maintain
+concentration differences;
+
+183
+00:11:24,510 --> 00:11:28,440
+selective passive permeability helps
+determine the voltage that develops across
+
+184
+00:11:28,460 --> 00:11:31,110
+the membrane. These are complementary
+roles.
+
+185
+00:11:31,760 --> 00:11:34,700
+Conversely, once ions can cross
+selectively,
+
+186
+00:11:34,720 --> 00:11:38,840
+a small separation of charge can create an
+electrical force opposing further net
+
+187
+00:11:38,860 --> 00:11:39,470
+movement.
+
+188
+00:11:40,860 --> 00:11:45,420
+We define membrane voltage as the inside
+electrical potential minus the outside
+
+189
+00:11:45,440 --> 00:11:49,280
+potential. A negative value means that the
+inside is at lower electrical
+
+190
+00:11:49,360 --> 00:11:54,060
+potential. The drawing emphasizes
+uncompensated charges close to the two
+sides of
+
+191
+00:11:54,080 --> 00:11:58,540
+the insulating membrane. The bulk
+intracellular and extracellular solutions
+can
+
+192
+00:11:58,560 --> 00:12:00,690
+remain nearly electrically neutral.
+
+193
+00:12:01,210 --> 00:12:05,780
+A small fraction of the ions redistributes
+to establish the membrane voltage.
+
+194
+00:12:05,800 --> 00:12:09,350
+This charge-storage picture will lead
+directly to the membrane-capacitor term in
+
+195
+00:12:09,370 --> 00:12:10,840
+the current-balance equation.
+
+196
+00:12:12,490 --> 00:12:17,100
+Initially, two compartments contain
+different concentrations of potassium
+chloride
+
+197
+00:12:17,120 --> 00:12:19,250
+but no voltage difference.
+
+198
+00:12:19,440 --> 00:12:23,660
+Imagine making the separating membrane
+permeable to potassium while chloride
+
+199
+00:12:23,680 --> 00:12:26,390
+remains unable to cross.
+
+200
+00:12:26,410 --> 00:12:29,370
+Potassium initially moves down its
+concentration gradient.
+
+201
+00:12:29,560 --> 00:12:33,520
+Charge separation develops because
+chloride cannot accompany the net
+potassium
+
+202
+00:12:33,590 --> 00:12:37,970
+movement. The emerging electrical force
+opposes further net potassium diffusion.
+
+203
+00:12:38,410 --> 00:12:42,140
+At equilibrium the two tendencies balance.
+At equilibrium,
+
+204
+00:12:42,160 --> 00:12:45,510
+the opposing microscopic movements of ions
+balance.
+
+205
+00:12:45,530 --> 00:12:48,950
+The concentration gradient and voltage
+jointly determine that balance.
+
+206
+00:12:50,520 --> 00:12:54,500
+For potassium, the equilibrium potential
+is R T divided by z F,
+
+207
+00:12:54,960 --> 00:12:58,700
+times the natural logarithm of the outside
+concentration divided by the inside
+
+208
+00:12:58,720 --> 00:13:03,210
+concentration. R is the gas constant, T
+the absolute temperature,
+
+209
+00:13:03,230 --> 00:13:08,290
+F Faraday's constant, and z the ion's
+signed valence. For potassium,
+
+210
+00:13:08,310 --> 00:13:09,680
+z is positive one.
+
+211
+00:13:10,180 --> 00:13:13,500
+Because potassium is usually more
+concentrated inside,
+
+212
+00:13:13,970 --> 00:13:17,690
+the logarithm is negative and the
+equilibrium potential is negative.
+
+213
+00:13:17,710 --> 00:13:20,400
+This sign agrees with the thought
+experiment.
+
+214
+00:13:20,420 --> 00:13:25,290
+The formula uses the same
+inside-minus-outside voltage convention as
+the rest of
+
+215
+00:13:25,310 --> 00:13:26,190
+the course.
+
+216
+00:13:27,570 --> 00:13:31,550
+The table gives the concentrations used in
+these calculations.
+
+217
+00:13:31,570 --> 00:13:35,730
+Potassium is higher inside; sodium and
+calcium are higher outside.
+
+218
+00:13:35,750 --> 00:13:37,540
+Chloride is an anion,
+
+219
+00:13:37,560 --> 00:13:41,520
+so its negative valence reverses the sign
+associated with a given concentration
+
+220
+00:13:41,590 --> 00:13:42,620
+ratio.
+
+221
+00:13:43,120 --> 00:13:46,080
+For calcium, the valence is positive two,
+
+222
+00:13:46,100 --> 00:13:50,890
+which halves the voltage factor relative
+to a monovalent cation at the same ratio.
+
+223
+00:13:51,070 --> 00:13:54,870
+Before calculating, predict the sign from
+the concentration ratio and valence.
+
+224
+00:13:55,210 --> 00:13:58,760
+This simple check catches many
+inside-outside and sign errors.
+
+225
+00:14:00,350 --> 00:14:04,510
+Use four millimolar potassium outside and
+one hundred fifty-five millimolar
+
+226
+00:14:04,530 --> 00:14:07,880
+inside, with a temperature of three
+hundred ten kelvin.
+
+227
+00:14:07,970 --> 00:14:12,440
+Because both concentrations use the same
+units, their ratio is dimensionless.
+
+228
+00:14:12,570 --> 00:14:16,690
+R T divided by F has units of joules per
+coulomb, which are volts.
+
+229
+00:14:16,710 --> 00:14:18,730
+Temperature enters the equation in kelvin.
+
+230
+00:14:19,380 --> 00:14:23,290
+For monovalent potassium, divide by
+positive one for the valence.
+
+231
+00:14:23,310 --> 00:14:26,590
+We can now separate the calculation into a
+voltage factor and a dimensionless
+
+232
+00:14:26,610 --> 00:14:27,310
+logarithm.
+
+233
+00:14:28,930 --> 00:14:32,940
+The voltage factor is about zero point
+zero two six seven volts,
+
+234
+00:14:32,960 --> 00:14:37,400
+or twenty-six-point-seven millivolts. The
+concentration ratio,
+
+235
+00:14:37,420 --> 00:14:41,340
+four over one hundred fifty-five, is about
+zero point zero two five eight.
+
+236
+00:14:41,450 --> 00:14:46,060
+Its natural logarithm is negative, about
+minus three-point-six-six.
+
+237
+00:14:46,170 --> 00:14:50,300
+Multiplying gives an equilibrium potential
+close to minus ninety-eight millivolts.
+
+238
+00:14:50,800 --> 00:14:54,430
+The slide's rounded arithmetic is
+consistent with that scale.
+
+239
+00:14:54,450 --> 00:14:58,680
+The negative sign matters physically: an
+inside-negative electrical tendency is
+
+240
+00:14:58,700 --> 00:15:03,410
+needed to oppose potassium's tendency to
+leave the higher-concentration interior.
+
+241
+00:15:04,780 --> 00:15:09,600
+Avogadro’s constant is approximately
+six-point-zero-two times ten to the
+
+242
+00:15:09,960 --> 00:15:14,140
+twenty-third per mole. Multiplying that
+number by Boltzmann's constant gives the
+
+243
+00:15:14,180 --> 00:15:19,580
+gas constant R. Multiplying it by
+elementary charge gives Faraday's constant
+F,
+
+244
+00:15:19,600 --> 00:15:23,050
+the magnitude of charge per mole of
+monovalent elementary charges.
+
+245
+00:15:23,700 --> 00:15:28,770
+Thus R T over F has dimensions of energy
+divided by charge, or voltage.
+
+246
+00:15:28,960 --> 00:15:32,470
+Keeping the units visible makes the Nernst
+equation easier to audit and prevents
+
+247
+00:15:32,490 --> 00:15:35,400
+errors of a thousand when converting volts
+to millivolts.
+
+248
+00:15:36,800 --> 00:15:39,540
+At ordinary room temperature,
+
+249
+00:15:39,560 --> 00:15:42,680
+R T over F is approximately twenty-five
+millivolts.
+
+250
+00:15:42,700 --> 00:15:46,960
+Near physiological temperature it is
+closer to twenty-seven millivolts.
+
+251
+00:15:46,980 --> 00:15:50,060
+The table also gives the factor for a
+base-ten logarithm,
+
+252
+00:15:50,190 --> 00:15:53,800
+which is about two-point-three-zero-three
+times larger.
+
+253
+00:15:53,820 --> 00:15:57,260
+At room temperature that is roughly
+fifty-eight to fifty-nine millivolts per
+
+254
+00:15:57,840 --> 00:16:00,520
+tenfold concentration ratio for a
+monovalent ion.
+
+255
+00:16:01,080 --> 00:16:03,420
+Be explicit about the logarithm base.
+
+256
+00:16:03,480 --> 00:16:06,290
+A natural logarithm uses the smaller
+voltage factor;
+
+257
+00:16:06,310 --> 00:16:08,470
+a common logarithm uses the larger one.
+
+258
+00:16:09,990 --> 00:16:13,390
+The representative equilibrium potentials
+differ between twenty-one and
+
+259
+00:16:13,410 --> 00:16:17,690
+thirty-seven degrees Celsius because the
+factor R T over F increases with absolute
+
+260
+00:16:17,710 --> 00:16:20,980
+temperature. Holding the concentration
+ratio fixed,
+
+261
+00:16:21,000 --> 00:16:24,870
+a negative equilibrium potential becomes
+somewhat more negative as temperature
+
+262
+00:16:24,900 --> 00:16:27,680
+increases, and a positive one becomes more
+positive.
+
+263
+00:16:28,240 --> 00:16:31,680
+This comparison isolates the equation's
+explicit temperature factor.
+
+264
+00:16:33,300 --> 00:16:37,630
+The rounded values are useful landmarks:
+potassium near minus ninety millivolts,
+
+265
+00:16:37,940 --> 00:16:41,020
+sodium near plus sixty, chloride near
+minus eighty-five,
+
+266
+00:16:41,040 --> 00:16:43,210
+and calcium near plus one hundred fifteen.
+
+267
+00:16:43,230 --> 00:16:46,430
+They help us judge signs and driving
+forces quickly.
+
+268
+00:16:47,070 --> 00:16:50,240
+Memorize the qualitative ordering together
+with the assumptions.
+
+269
+00:16:51,890 --> 00:16:55,130
+Selective permeability can create a
+membrane voltage,
+
+270
+00:16:55,160 --> 00:16:59,810
+and the Nernst potential identifies the
+voltage at which one permeant species has
+
+271
+00:16:59,830 --> 00:17:01,530
+zero net passive flux.
+
+272
+00:17:01,550 --> 00:17:03,590
+That definition is species specific.
+
+273
+00:17:04,070 --> 00:17:08,190
+The fact that potassium is often the
+dominant resting permeability explains why
+
+274
+00:17:08,210 --> 00:17:11,390
+resting voltage is commonly near its
+equilibrium potential,
+
+275
+00:17:11,410 --> 00:17:16,030
+but other ions and electrogenic transport
+can shift the actual value.
+
+276
+00:17:16,050 --> 00:17:19,490
+Keep R T over F as a convenient thermal
+voltage scale,
+
+277
+00:17:19,510 --> 00:17:21,650
+and keep the sign convention explicit.
+
+278
+00:17:23,150 --> 00:17:27,780
+This paper examines potassium channels and
+membrane potential in isolated human
+
+279
+00:17:27,800 --> 00:17:31,440
+articular chondrocytes, the cells of
+cartilage.
+
+280
+00:17:31,570 --> 00:17:36,140
+The example shows that membrane biophysics
+is relevant well beyond neurons.
+
+281
+00:17:36,240 --> 00:17:39,700
+The displayed summary identifies
+two-pore-domain potassium channels as
+
+282
+00:17:39,720 --> 00:17:43,380
+contributors to membrane potential in this
+preparation.
+
+283
+00:17:43,400 --> 00:17:46,970
+We will focus on the
+potassium-concentration experiment in the
+next figure.
+
+284
+00:17:47,490 --> 00:17:51,940
+The scientific question is whether
+changing extracellular potassium shifts
+voltage
+
+285
+00:17:51,960 --> 00:17:55,080
+in a way consistent with a strong
+potassium permeability.
+
+286
+00:17:56,730 --> 00:18:01,920
+The recording shows depolarization as
+extracellular potassium is increased in
+
+287
+00:18:01,940 --> 00:18:05,480
+steps, followed by recovery when the
+original solution returns.
+
+288
+00:18:05,630 --> 00:18:07,540
+In the plot to the right,
+
+289
+00:18:07,710 --> 00:18:12,020
+voltage is compared with potassium
+concentration on a logarithmic horizontal
+axis.
+
+290
+00:18:12,900 --> 00:18:16,790
+A potassium-dominated membrane is expected
+to shift toward a less negative
+
+291
+00:18:16,810 --> 00:18:20,950
+potassium equilibrium potential as the
+outside concentration rises.
+
+292
+00:18:21,540 --> 00:18:24,890
+Agreement with that prediction is
+described as Nernstian behavior.
+
+293
+00:18:26,350 --> 00:18:30,640
+The schematic compares ways of assembling
+a potassium-selective pore.
+
+294
+00:18:30,660 --> 00:18:35,040
+In familiar inward-rectifier and
+voltage-gated potassium channel families,
+
+295
+00:18:35,220 --> 00:18:38,580
+four subunits contribute pore-forming
+loops to one channel.
+
+296
+00:18:38,660 --> 00:18:40,300
+In the two-pore-domain family,
+
+297
+00:18:40,320 --> 00:18:44,860
+each subunit contributes two pore domains
+and two subunits form the channel.
+
+298
+00:18:44,880 --> 00:18:47,050
+Despite the different subunit
+organization,
+
+299
+00:18:47,070 --> 00:18:50,170
+the resulting structure provides a central
+selective pathway.
+
+300
+00:18:51,700 --> 00:18:53,890
+The monomer drawings compare two, four,
+
+301
+00:18:53,910 --> 00:18:56,060
+and six transmembrane-segment
+arrangements.
+
+302
+00:18:56,550 --> 00:19:00,210
+The six-segment layout includes a
+voltage-sensing region in voltage-gated
+
+303
+00:19:00,230 --> 00:19:03,550
+families, while two-pore-domain channels
+have a different architecture.
+
+304
+00:19:04,150 --> 00:19:07,950
+Inward rectification, voltage dependence,
+ligand regulation,
+
+305
+00:19:07,970 --> 00:19:11,200
+and mixed-ion selectivity differ across
+the families listed.
+
+306
+00:19:12,730 --> 00:19:17,300
+The general Nernst expression applies to
+each ion using its signed valence.
+
+307
+00:19:17,440 --> 00:19:20,550
+Calcium has positive two, chloride
+negative one,
+
+308
+00:19:20,570 --> 00:19:22,710
+and sodium and potassium positive one.
+
+309
+00:19:22,730 --> 00:19:26,740
+The reproduced table refers to mammalian
+skeletal muscle and includes assumptions
+
+310
+00:19:26,760 --> 00:19:27,980
+in its footnotes.
+
+311
+00:19:28,400 --> 00:19:32,500
+In particular, the chloride value is
+linked to an assumed resting voltage,
+
+312
+00:19:32,520 --> 00:19:36,210
+and the calcium estimate differs from our
+rounded classroom landmark.
+
+313
+00:19:36,310 --> 00:19:38,980
+Always connect a calculated potential with
+the concentrations,
+
+314
+00:19:39,000 --> 00:19:41,420
+valence, temperature, and preparation
+used.
+
+315
+00:19:43,070 --> 00:19:47,140
+Place a typical resting voltage near minus
+sixty-five millivolts alongside the
+
+316
+00:19:47,160 --> 00:19:51,860
+approximate equilibrium potentials. The
+resting voltage is above potassium's
+
+317
+00:19:51,880 --> 00:19:54,310
+equilibrium potential and below sodium's.
+
+318
+00:19:54,330 --> 00:19:58,840
+Opening potassium-selective channels at
+that voltage tends to drive outward
+
+319
+00:19:59,040 --> 00:20:01,120
+positive current and oppose
+depolarization.
+
+320
+00:20:01,140 --> 00:20:05,010
+Opening sodium-selective channels tends to
+drive inward positive current.
+
+321
+00:20:05,530 --> 00:20:10,530
+Chloride and calcium require their own
+valence and concentration information.
+
+322
+00:20:10,790 --> 00:20:14,670
+These comparisons anticipate the
+driving-force expression V minus E.
+
+323
+00:20:14,690 --> 00:20:18,730
+A cell can have zero total current while
+individual ionic currents are nonzero and
+
+324
+00:20:18,750 --> 00:20:20,030
+balance one another.
+
+325
+00:20:21,570 --> 00:20:25,720
+The diagram emphasizes a larger potassium
+permeability and a smaller sodium
+
+326
+00:20:25,740 --> 00:20:30,440
+permeability. Sodium shifts the resting
+voltage away from a purely potassium
+
+327
+00:20:30,460 --> 00:20:35,150
+equilibrium value. For a specified set of
+ionic concentrations and relative
+
+328
+00:20:35,170 --> 00:20:39,040
+permeabilities, a model can predict the
+zero-total-current voltage.
+
+329
+00:20:39,060 --> 00:20:43,500
+That is the role of the
+Goldman-Hodgkin-Katz voltage equation
+introduced next.
+
+330
+00:20:45,080 --> 00:20:49,200
+For the monovalent ions potassium, sodium,
+and chloride,
+
+331
+00:20:49,220 --> 00:20:53,860
+the GHK voltage is R T over F times a
+natural logarithm of two
+
+332
+00:20:53,880 --> 00:20:58,850
+permeability-weighted sums. The numerator
+contains outside potassium,
+
+333
+00:20:58,870 --> 00:21:01,460
+outside sodium, and inside chloride.
+
+334
+00:21:01,480 --> 00:21:05,410
+The denominator contains inside potassium,
+inside sodium,
+
+335
+00:21:05,430 --> 00:21:10,030
+and outside chloride. Chloride's placement
+is reversed because it is negatively
+
+336
+00:21:10,230 --> 00:21:10,810
+charged.
+
+337
+00:21:11,190 --> 00:21:15,960
+The formula is a zero-total-current result
+under the GHK model's assumptions,
+
+338
+00:21:16,090 --> 00:21:19,320
+including independent permeation and a
+constant electric field.
+
+339
+00:21:20,940 --> 00:21:24,870
+First consider when chloride can be
+omitted: either its contribution is
+
+340
+00:21:24,890 --> 00:21:28,870
+negligible, or it is at electrochemical
+equilibrium at the voltage being
+
+341
+00:21:28,890 --> 00:21:33,850
+considered. Next divide numerator and
+denominator by potassium permeability and
+
+342
+00:21:33,870 --> 00:21:38,140
+define alpha as sodium permeability
+divided by potassium permeability.
+
+343
+00:21:38,570 --> 00:21:42,520
+If alpha times intracellular sodium is
+small compared with intracellular
+
+344
+00:21:42,540 --> 00:21:46,620
+potassium, the denominator is
+approximately intracellular potassium.
+
+345
+00:21:47,540 --> 00:21:51,980
+The resulting voltage depends on outside
+potassium plus alpha times outside
+
+346
+00:21:52,000 --> 00:21:52,620
+sodium.
+
+347
+00:21:54,240 --> 00:21:58,550
+The approximate expression is R T over F
+times the natural logarithm of outside
+
+348
+00:21:58,570 --> 00:22:03,350
+potassium plus alpha times outside sodium,
+divided by inside potassium.
+
+349
+00:22:03,370 --> 00:22:05,190
+The denominator has been simplified,
+
+350
+00:22:05,210 --> 00:22:08,220
+but the sodium contribution in the
+numerator remains.
+
+351
+00:22:08,240 --> 00:22:09,750
+At low outside potassium,
+
+352
+00:22:09,770 --> 00:22:13,560
+the sodium concentration term can be
+appreciable even with a small sodium
+
+353
+00:22:13,580 --> 00:22:14,420
+permeability.
+
+354
+00:22:14,950 --> 00:22:19,460
+The products of permeability and
+concentration determine the sizes of the
+terms.
+
+355
+00:22:19,510 --> 00:22:23,080
+This will explain why the voltage can
+deviate strongly from a potassium-only
+
+356
+00:22:23,170 --> 00:22:25,280
+prediction at low outside potassium.
+
+357
+00:22:26,660 --> 00:22:30,450
+If outside potassium is much larger than
+alpha times outside sodium,
+
+358
+00:22:30,470 --> 00:22:33,290
+the sodium term in the numerator is
+negligible.
+
+359
+00:22:33,310 --> 00:22:35,330
+Under the other approximations already
+stated,
+
+360
+00:22:35,350 --> 00:22:38,530
+the voltage expression reduces to the
+potassium Nernst form.
+
+361
+00:22:38,550 --> 00:22:41,270
+The comparison is between terms in the
+equation.
+
+362
+00:22:41,640 --> 00:22:46,020
+Raising extracellular potassium moves the
+cell toward that regime and also makes
+
+363
+00:22:46,040 --> 00:22:48,630
+the potassium equilibrium potential less
+negative.
+
+364
+00:22:48,650 --> 00:22:53,120
+The approximation becomes useful when we
+want to explain a particular portion of a
+
+365
+00:22:53,140 --> 00:22:55,620
+voltage-versus-potassium graph.
+
+366
+00:22:56,990 --> 00:22:59,530
+As outside potassium decreases,
+
+367
+00:22:59,570 --> 00:23:03,890
+alpha times outside sodium can become
+comparable to it or larger.
+
+368
+00:23:03,910 --> 00:23:07,900
+The sodium contribution then prevents the
+numerator from following outside
+
+369
+00:23:07,920 --> 00:23:12,330
+potassium alone. Consequently, voltage
+departs from the straight Nernst
+prediction
+
+370
+00:23:12,350 --> 00:23:14,650
+on a semilogarithmic concentration plot.
+
+371
+00:23:15,230 --> 00:23:18,040
+Under this reduced expression with nonzero
+alpha,
+
+372
+00:23:18,130 --> 00:23:22,180
+taking outside potassium toward zero
+leaves a finite sodium-dependent
+numerator.
+
+373
+00:23:22,200 --> 00:23:26,280
+A pure potassium Nernst potential would
+instead continue becoming more negative.
+
+374
+00:23:27,780 --> 00:23:32,790
+The horizontal axis is logarithmic in
+outside potassium concentration.
+
+375
+00:23:32,810 --> 00:23:34,810
+With intracellular potassium fixed,
+
+376
+00:23:34,830 --> 00:23:39,230
+the potassium Nernst potential is
+proportional to the logarithm of outside
+
+377
+00:23:39,430 --> 00:23:41,010
+potassium plus a constant.
+
+378
+00:23:41,030 --> 00:23:45,260
+It is therefore a straight line on this
+semilogarithmic plot.
+
+379
+00:23:45,470 --> 00:23:49,710
+Converting from natural to base-ten
+logarithms multiplies R T over F by
+natural
+
+380
+00:23:49,760 --> 00:23:50,680
+log ten.
+
+381
+00:23:51,330 --> 00:23:55,230
+Near room temperature the resulting change
+is about fifty-eight millivolts for a
+
+382
+00:23:55,740 --> 00:23:57,260
+tenfold increase in concentration.
+
+383
+00:23:57,360 --> 00:24:00,160
+The slope is expressed in millivolts per
+decade,
+
+384
+00:24:00,180 --> 00:24:02,940
+meaning per tenfold change in
+concentration.
+
+385
+00:24:04,320 --> 00:24:08,670
+The solid voltage curve approaches the
+potassium Nernst line at high
+extracellular
+
+386
+00:24:08,690 --> 00:24:12,110
+potassium but bends away at lower
+concentrations.
+
+387
+00:24:12,130 --> 00:24:16,100
+The reduced GHK expression accounts for
+that behavior through the sodium term in
+
+388
+00:24:16,120 --> 00:24:16,930
+its numerator.
+
+389
+00:24:17,550 --> 00:24:21,380
+Notice the two complementary descriptions:
+an asymptotic potassium-dominated
+
+390
+00:24:21,400 --> 00:24:26,230
+regime and a regime in which a smaller
+permeability matters because of a
+favorable
+
+391
+00:24:26,250 --> 00:24:27,320
+concentration term.
+
+392
+00:24:28,920 --> 00:24:33,090
+We have distinguished three things: the
+concentration and voltage balance for one
+
+393
+00:24:33,110 --> 00:24:37,350
+ion, the zero-total-current voltage for
+several permeant ions,
+
+394
+00:24:37,450 --> 00:24:40,210
+and the time-dependent relaxation of a
+state variable.
+
+395
+00:24:40,230 --> 00:24:42,630
+The Nernst equation supplies the first;
+
+396
+00:24:42,730 --> 00:24:46,680
+the GHK voltage equation supplies a
+particular model of the second.
+
+397
+00:24:47,330 --> 00:24:51,060
+Dynamics will require a charge-balance
+equation and a membrane capacitance,
+
+398
+00:24:51,080 --> 00:24:54,440
+which we develop next. When using either
+equilibrium formula,
+
+399
+00:24:54,460 --> 00:24:58,460
+specify concentrations, valences,
+temperature, sign convention,
+
+400
+00:24:58,510 --> 00:25:00,530
+and assumptions about permeability.
+
+401
+00:25:00,670 --> 00:25:04,330
+Those details turn an equation from a
+memorized expression into a quantitative
+
+402
+00:25:04,350 --> 00:25:05,900
+biological explanation.

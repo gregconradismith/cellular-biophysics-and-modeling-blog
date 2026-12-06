@@ -1,0 +1,1596 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:40,980
+Lecture 5 derives an equation for membrane
+voltage from conservation of charge and
+
+13
+00:00:41,000 --> 00:00:45,640
+simple electrical properties. The membrane
+stores separated charge,
+
+14
+00:00:45,660 --> 00:00:50,160
+ions flow through channels, and an
+electrode can inject current.
+
+15
+00:00:50,300 --> 00:00:53,960
+Combining those processes gives
+capacitance times the voltage derivative
+equals
+
+16
+00:00:53,980 --> 00:00:56,280
+applied current minus ionic current.
+
+17
+00:00:56,820 --> 00:01:01,790
+For one passive potassium conductance,
+ionic current is g K times V minus E K.
+
+18
+00:01:02,750 --> 00:01:05,370
+We will connect that equation to an
+equivalent circuit,
+
+19
+00:01:05,390 --> 00:01:08,040
+a phase diagram, exponential relaxation,
+
+20
+00:01:08,060 --> 00:01:11,560
+and measurements of input resistance and
+membrane time constant.
+
+21
+00:01:13,090 --> 00:01:17,360
+The number of molecules and the volume of
+a uniform system both double when two
+
+22
+00:01:17,380 --> 00:01:21,420
+identical systems are combined. They are
+extensive quantities.
+
+23
+00:01:21,610 --> 00:01:25,490
+Concentration is their ratio, so it
+remains the same and is intensive.
+
+24
+00:01:25,510 --> 00:01:27,510
+This distinction will matter for
+membranes.
+
+25
+00:01:28,160 --> 00:01:31,910
+Total capacitance and total conductance
+generally increase with membrane area when
+
+26
+00:01:31,930 --> 00:01:33,270
+their densities are fixed.
+
+27
+00:01:33,890 --> 00:01:36,810
+Capacitance per area and conductance per
+area can remain unchanged.
+
+28
+00:01:37,570 --> 00:01:40,860
+Ratios can therefore have different size
+dependence from their components.
+
+29
+00:01:41,480 --> 00:01:45,180
+We will use that reasoning to explain why
+differently sized cells can have
+
+30
+00:01:45,200 --> 00:01:49,040
+different input resistances but similar
+membrane time constants.
+
+31
+00:01:50,580 --> 00:01:54,640
+Membrane voltage is inside minus outside
+electrical potential.
+
+32
+00:01:54,770 --> 00:01:56,510
+Starting from a negative resting value,
+
+33
+00:01:56,530 --> 00:01:58,970
+depolarization means an increase in
+voltage,
+
+34
+00:01:58,990 --> 00:02:03,150
+making the inside less negative.
+Hyperpolarization means a decrease,
+
+35
+00:02:03,170 --> 00:02:04,710
+making it more negative.
+
+36
+00:02:04,830 --> 00:02:08,570
+Positive charge entering the cell and
+negative charge leaving it both tend to
+
+37
+00:02:08,590 --> 00:02:09,550
+depolarize.
+
+38
+00:02:10,090 --> 00:02:14,660
+Positive charge leaving and negative
+charge entering tend to hyperpolarize.
+
+39
+00:02:14,860 --> 00:02:17,540
+Describe charge movement as well as ion
+movement,
+
+40
+00:02:17,560 --> 00:02:21,450
+because an inward flux of an anion has the
+opposite electrical effect from an
+
+41
+00:02:21,470 --> 00:02:22,680
+inward flux of a cation.
+
+42
+00:02:24,160 --> 00:02:25,550
+For ionic membrane current,
+
+43
+00:02:25,570 --> 00:02:28,450
+the convention is positive outward and
+negative inward.
+
+44
+00:02:28,470 --> 00:02:32,470
+A positive outward ionic current tends to
+lower membrane voltage.
+
+45
+00:02:32,660 --> 00:02:36,810
+Applied current uses the opposite
+directional convention: positive applied
+current
+
+46
+00:02:36,830 --> 00:02:40,790
+is inward and tends to raise voltage. The
+two columns show those cases.
+
+47
+00:02:40,810 --> 00:02:42,780
+Ask which current is being plotted.
+
+48
+00:02:43,300 --> 00:02:45,180
+In the charge-balance equation,
+
+49
+00:02:45,200 --> 00:02:48,860
+applied current enters with a plus sign
+and outward-positive ionic current with a
+
+50
+00:02:48,880 --> 00:02:53,370
+minus sign. Those signs encode the
+physical directions chosen in the
+diagrams.
+
+51
+00:02:55,020 --> 00:02:59,760
+The upper table follows cations: outward
+flux is outward positive current,
+
+52
+00:02:59,800 --> 00:03:03,910
+while inward flux is inward negative
+current. The lower table follows anions,
+
+53
+00:03:03,930 --> 00:03:07,950
+for which the electrical current direction
+is opposite the material flux.
+
+54
+00:03:07,970 --> 00:03:12,860
+Thus chloride entering a cell carries an
+outward-positive conventional current.
+
+55
+00:03:12,880 --> 00:03:15,960
+The arrows define the positive current
+directions.
+
+56
+00:03:17,500 --> 00:03:20,990
+We want a rule for how V changes with
+time. To obtain it,
+
+57
+00:03:21,160 --> 00:03:24,900
+specify the model's boundary and the
+processes that move or store charge.
+
+58
+00:03:24,920 --> 00:03:29,100
+A single-compartment model assumes one
+membrane voltage represents the cell,
+
+59
+00:03:29,120 --> 00:03:32,160
+omitting spatial differences along
+dendrites and axons.
+
+60
+00:03:32,180 --> 00:03:36,890
+Our first model also assumes constant
+passive conductances and fixed reversal
+
+61
+00:03:36,910 --> 00:03:37,860
+potentials.
+
+62
+00:03:38,350 --> 00:03:41,790
+These assumptions will produce a tractable
+equation whose predictions we can
+
+63
+00:03:41,810 --> 00:03:43,070
+understand completely.
+
+64
+00:03:44,710 --> 00:03:48,930
+Charge conservation gives applied current
+equal to ionic, or resistive,
+
+65
+00:03:48,950 --> 00:03:51,800
+current plus capacitive current.
+
+66
+00:03:51,900 --> 00:03:55,840
+The capacitive contribution represents a
+change in charge separation across the
+
+67
+00:03:55,860 --> 00:03:59,820
+membrane. The resistive contribution
+represents charge carried across through
+
+68
+00:04:00,150 --> 00:04:00,510
+channels.
+
+69
+00:04:01,100 --> 00:04:04,510
+Once we specify a relation between ionic
+current and voltage,
+
+70
+00:04:04,530 --> 00:04:06,300
+and between stored charge and voltage,
+
+71
+00:04:06,320 --> 00:04:10,110
+the conservation statement becomes a
+differential equation.
+
+72
+00:04:10,130 --> 00:04:13,950
+The rest of the derivation is choosing and
+combining those constitutive relations.
+
+73
+00:04:15,450 --> 00:04:19,780
+The circuit has a capacitor in parallel
+with a resistor and battery in series.
+
+74
+00:04:19,880 --> 00:04:23,570
+The capacitor represents the membrane's
+charge-storage property.
+
+75
+00:04:23,590 --> 00:04:26,170
+The resistor represents an available ionic
+pathway,
+
+76
+00:04:26,190 --> 00:04:29,840
+and the battery represents the reversal
+potential associated with the ionic
+
+77
+00:04:29,860 --> 00:04:30,510
+gradient.
+
+78
+00:04:31,030 --> 00:04:32,910
+In the absence of applied current,
+
+79
+00:04:32,930 --> 00:04:36,680
+the steady voltage equals the battery's
+reversal potential in this single-current
+
+80
+00:04:36,700 --> 00:04:40,730
+model. An equivalent circuit is a compact
+mathematical representation of
+
+81
+00:04:40,750 --> 00:04:42,090
+electrical behavior.
+
+82
+00:04:43,540 --> 00:04:47,720
+The current source represents an electrode
+imposing applied current.
+
+83
+00:04:47,740 --> 00:04:50,890
+It is drawn in parallel with the membrane
+pathways,
+
+84
+00:04:50,940 --> 00:04:53,320
+with positive current directed into the
+cell.
+
+85
+00:04:53,340 --> 00:04:57,720
+The diagram labels the intracellular and
+extracellular electrical nodes;
+
+86
+00:04:57,740 --> 00:05:01,800
+the original slide's lower label should be
+read as intracellular potential.
+
+87
+00:05:02,170 --> 00:05:06,270
+A resistor and its reversal-potential
+battery form the ionic branch,
+
+88
+00:05:06,600 --> 00:05:09,230
+and the capacitor forms the storage
+branch.
+
+89
+00:05:09,390 --> 00:05:12,130
+Because these branches connect the same
+two electrical nodes,
+
+90
+00:05:12,150 --> 00:05:15,230
+they share the same total membrane
+voltage.
+
+91
+00:05:15,390 --> 00:05:18,830
+Their currents must satisfy the balance
+imposed by charge conservation.
+
+92
+00:05:20,210 --> 00:05:22,480
+The battery sets a potential difference.
+
+93
+00:05:22,500 --> 00:05:24,500
+With the sign convention in this drawing,
+
+94
+00:05:24,690 --> 00:05:28,510
+E K equals the intracellular potential
+minus the potential at the intermediate
+
+95
+00:05:28,530 --> 00:05:30,240
+node between battery and resistor.
+
+96
+00:05:30,260 --> 00:05:34,710
+For a negative potassium reversal
+potential, that difference is negative.
+
+97
+00:05:34,730 --> 00:05:37,140
+Circuit symbols can be visually confusing,
+
+98
+00:05:37,160 --> 00:05:40,070
+so rely on the explicit equation and
+labeled nodes.
+
+99
+00:05:40,680 --> 00:05:44,850
+The battery captures the electromotive
+effect of a maintained ionic gradient.
+
+100
+00:05:44,950 --> 00:05:48,580
+The current in the branch still depends on
+the resistor and on how membrane
+
+101
+00:05:48,600 --> 00:05:51,210
+voltage differs from the reversal
+potential.
+
+102
+00:05:52,590 --> 00:05:56,310
+Ohm's law relates the voltage across the
+resistor to the current through it:
+
+103
+00:05:56,330 --> 00:05:59,400
+voltage equals current times resistance.
+Equivalently,
+
+104
+00:05:59,420 --> 00:06:02,170
+current equals conductance times voltage,
+
+105
+00:06:02,370 --> 00:06:04,880
+where conductance is one over resistance.
+
+106
+00:06:04,900 --> 00:06:08,530
+Here the resistor's voltage is the
+intermediate-node potential minus the
+
+107
+00:06:08,550 --> 00:06:10,050
+extracellular potential.
+
+108
+00:06:10,620 --> 00:06:14,630
+Keeping the node potentials explicit
+prevents us from mistakenly writing ionic
+
+109
+00:06:14,650 --> 00:06:18,630
+current as g times V when the correct
+driving force must include a reversal
+
+110
+00:06:18,650 --> 00:06:19,500
+potential.
+
+111
+00:06:20,960 --> 00:06:25,360
+With voltage on the vertical axis and
+current on the horizontal axis,
+
+112
+00:06:25,390 --> 00:06:30,140
+the slope is resistance. Exchange the axes
+and plot current versus voltage,
+
+113
+00:06:30,160 --> 00:06:34,240
+and the slope is conductance. These
+quantities are reciprocals,
+
+114
+00:06:34,260 --> 00:06:36,960
+but the units must be handled
+consistently.
+
+115
+00:06:36,980 --> 00:06:39,980
+Millivolts divided by nanoamps give
+megaohms,
+
+116
+00:06:40,000 --> 00:06:42,950
+while nanoamps divided by millivolts give
+microsiemens.
+
+117
+00:06:43,470 --> 00:06:47,270
+A steeper voltage-versus-current line
+means a larger resistance.
+
+118
+00:06:47,290 --> 00:06:51,110
+A steeper current-versus-voltage line
+means a larger conductance.
+
+119
+00:06:51,130 --> 00:06:55,250
+Always identify the axes before
+interpreting a steep or shallow
+physiological
+
+120
+00:06:55,270 --> 00:06:55,770
+plot.
+
+121
+00:06:57,270 --> 00:07:00,080
+Add the potential differences across the
+series elements.
+
+122
+00:07:00,180 --> 00:07:03,810
+Membrane voltage is the battery potential
+E K plus the resistor voltage.
+
+123
+00:07:03,830 --> 00:07:05,990
+Therefore the resistor voltage is V minus
+E K.
+
+124
+00:07:06,710 --> 00:07:11,970
+Multiply by g K to obtain the ionic
+current: I K equals g K times V minus E K.
+
+125
+00:07:12,500 --> 00:07:16,390
+The term V minus E K is the electrical
+driving force.
+
+126
+00:07:16,410 --> 00:07:20,670
+Current is zero when V equals E K,
+positive when V is above E K,
+
+127
+00:07:20,870 --> 00:07:22,560
+and negative when V is below E K.
+
+128
+00:07:23,090 --> 00:07:27,400
+The formula combines an available pathway
+with the electrochemical condition
+
+129
+00:07:27,420 --> 00:07:28,800
+driving flow through it.
+
+130
+00:07:30,450 --> 00:07:33,590
+The current-voltage relation is a straight
+line with slope g K.
+
+131
+00:07:33,970 --> 00:07:37,960
+Its horizontal-axis intercept is E K,
+where the current reverses.
+
+132
+00:07:37,980 --> 00:07:41,980
+For voltages above E K the potassium
+current is outward positive;
+
+133
+00:07:42,100 --> 00:07:44,220
+below E K it is inward negative.
+
+134
+00:07:44,800 --> 00:07:48,250
+The vertical-axis intercept is minus g K
+times E K,
+
+135
+00:07:48,620 --> 00:07:50,570
+which is positive when E K is negative.
+
+136
+00:07:51,210 --> 00:07:55,290
+A constant positive slope is the defining
+feature of this Ohmic model.
+
+137
+00:07:56,790 --> 00:08:01,630
+For a constant capacitance, the separated
+charge Q is C times V,
+
+138
+00:08:01,650 --> 00:08:03,840
+using a consistent signed convention.
+
+139
+00:08:04,040 --> 00:08:08,760
+Differentiating gives capacitive current
+equal to C times d V by d t.
+
+140
+00:08:08,780 --> 00:08:11,760
+Capacitance has units of charge per
+voltage, or farads.
+
+141
+00:08:11,780 --> 00:08:15,800
+It describes how much charge must be
+separated to produce a given voltage
+
+142
+00:08:15,820 --> 00:08:16,760
+difference.
+
+143
+00:08:17,140 --> 00:08:21,880
+A larger capacitance requires more charge
+to achieve the same voltage change.
+
+144
+00:08:22,140 --> 00:08:24,640
+Consequently, for a given net charging
+current,
+
+145
+00:08:24,660 --> 00:08:27,820
+a larger capacitance produces a smaller
+voltage derivative.
+
+146
+00:08:27,840 --> 00:08:31,890
+Stored charge causes voltage to respond
+gradually in the circuit.
+
+147
+00:08:33,530 --> 00:08:37,800
+Start with applied current equal to ionic
+current plus capacitive current.
+
+148
+00:08:38,030 --> 00:08:44,040
+Substitute g K times V minus E K for ionic
+current and C times d V by d t for
+
+149
+00:08:44,060 --> 00:08:49,860
+capacitive current. Rearranging gives C
+times d V by d t equals I applied minus g
+
+150
+00:08:49,970 --> 00:08:51,390
+K times V minus E K.
+
+151
+00:08:52,040 --> 00:08:54,400
+This is our passive membrane equation.
+
+152
+00:08:54,420 --> 00:08:58,890
+If inward applied current exceeds the
+outward ionic current, voltage rises.
+
+153
+00:08:58,910 --> 00:09:02,860
+If outward ionic current exceeds the
+applied current, voltage falls.
+
+154
+00:09:02,880 --> 00:09:06,650
+At steady state, applied current equals
+the potassium current.
+
+155
+00:09:08,150 --> 00:09:11,470
+Divide the equation by C and expand the
+ionic term.
+
+156
+00:09:11,490 --> 00:09:15,660
+The result is I applied plus g K E K, all
+divided by C,
+
+157
+00:09:15,680 --> 00:09:17,960
+minus g K over C times V.
+
+158
+00:09:18,240 --> 00:09:21,970
+This has the same linear mathematical form
+as the first compartment model.
+
+159
+00:09:21,990 --> 00:09:24,410
+The coefficient of V is inverse time.
+
+160
+00:09:25,060 --> 00:09:28,140
+Thus the membrane time constant is C
+divided by g K,
+
+161
+00:09:28,450 --> 00:09:31,210
+assuming both parameters are positive and
+constant.
+
+162
+00:09:31,230 --> 00:09:33,330
+Since resistance is one over conductance,
+
+163
+00:09:33,350 --> 00:09:35,640
+the same time constant can be written R C.
+
+164
+00:09:37,260 --> 00:09:42,980
+Plot d V by d t against V. The graph is a
+line with slope minus g K over C.
+
+165
+00:09:43,030 --> 00:09:47,110
+Where it crosses zero is the steady
+voltage. To the left of that crossing,
+
+166
+00:09:47,130 --> 00:09:48,680
+the derivative is positive,
+
+167
+00:09:48,700 --> 00:09:50,190
+so voltage moves rightward toward it.
+
+168
+00:09:50,810 --> 00:09:55,090
+To the right, the derivative is negative,
+so voltage moves leftward toward it.
+
+169
+00:09:55,190 --> 00:09:58,660
+The arrows point inward from both sides,
+establishing stability.
+
+170
+00:09:58,820 --> 00:10:03,560
+The horizontal axis is voltage and the
+vertical axis is its rate of change.
+
+171
+00:10:03,650 --> 00:10:07,660
+Its negative slope tells us how deviations
+from the steady voltage are corrected.
+
+172
+00:10:09,310 --> 00:10:11,410
+Set the derivative to zero.
+
+173
+00:10:11,430 --> 00:10:14,600
+Applied current must equal g K times V
+steady minus E K.
+
+174
+00:10:15,480 --> 00:10:19,780
+Divide by the conductance and rearrange: V
+steady equals E K plus I applied
+
+175
+00:10:19,800 --> 00:10:22,500
+divided by g K. With no applied current,
+
+176
+00:10:22,520 --> 00:10:23,850
+the steady voltage is E K.
+
+177
+00:10:24,500 --> 00:10:26,430
+Positive applied current moves it above E
+K,
+
+178
+00:10:27,480 --> 00:10:29,500
+and negative applied current moves it
+below E K.
+
+179
+00:10:30,930 --> 00:10:35,310
+This result assumes a constant passive
+conductance and fixed reversal potential.
+
+180
+00:10:36,810 --> 00:10:40,480
+Increasing applied current shifts the
+rate-versus-voltage line upward without
+
+181
+00:10:40,500 --> 00:10:44,740
+changing its slope. The zero crossing
+moves to a more depolarized voltage.
+
+182
+00:10:44,900 --> 00:10:48,540
+Decreasing applied current shifts it
+downward and moves the zero crossing to a
+
+183
+00:10:48,560 --> 00:10:53,190
+more hyperpolarized voltage. The membrane
+time constant remains C over g K as
+
+184
+00:10:53,210 --> 00:10:54,750
+applied current changes.
+
+185
+00:10:55,350 --> 00:10:59,150
+The steady value and the speed of approach
+are therefore controlled by related but
+
+186
+00:10:59,170 --> 00:11:00,990
+distinct parameter combinations.
+
+187
+00:11:02,420 --> 00:11:03,980
+For a constant applied current,
+
+188
+00:11:04,000 --> 00:11:08,870
+the voltage is the steady value plus the
+initial deviation times exponential minus
+
+189
+00:11:08,890 --> 00:11:14,110
+t over tau. Substituting tau equals C over
+g K and V steady equals E K plus I
+
+190
+00:11:14,130 --> 00:11:17,520
+applied over g K verifies the differential
+equation.
+
+191
+00:11:17,540 --> 00:11:20,150
+At time zero the expression returns V
+zero.
+
+192
+00:11:20,730 --> 00:11:23,070
+At long times it approaches V steady.
+
+193
+00:11:23,110 --> 00:11:26,630
+If the initial voltage is below that
+steady value, voltage rises;
+
+194
+00:11:26,650 --> 00:11:31,390
+if it is above, voltage falls. The signed
+deviation decays in both cases.
+
+195
+00:11:33,230 --> 00:11:33,640
+After each time constant,
+
+196
+00:11:33,660 --> 00:11:37,200
+its magnitude is reduced by a factor of e.
+
+197
+00:11:38,730 --> 00:11:41,680
+The current steps last fifty milliseconds.
+
+198
+00:11:41,860 --> 00:11:43,720
+During each constant-current segment,
+
+199
+00:11:43,740 --> 00:11:46,980
+voltage relaxes toward the corresponding
+steady value.
+
+200
+00:11:47,150 --> 00:11:51,770
+When current returns to zero, it relaxes
+toward the original resting value.
+
+201
+00:11:51,970 --> 00:12:00,100
+The displayed positive step is five
+nanoamps and the steady voltage shift is
+about fifteen millivolts, from minus
+sixty-five toward minus fifty.
+
+202
+00:12:00,470 --> 00:12:04,110
+Using those displayed values gives an
+input resistance near three megaohms.
+
+203
+00:12:04,970 --> 00:12:07,540
+The exact estimate depends on reaching the
+plateau.
+
+204
+00:12:09,070 --> 00:12:12,570
+The two cells receive comparable families
+of current steps,
+
+205
+00:12:12,610 --> 00:12:15,330
+but their voltage responses have different
+amplitudes.
+
+206
+00:12:15,350 --> 00:12:18,940
+Pause and decide which cell has the
+greater input resistance.
+
+207
+00:12:18,960 --> 00:12:22,400
+Use the steady voltage deflection divided
+by the current change.
+
+208
+00:12:22,420 --> 00:12:26,560
+Larger voltage deflection for the same
+current implies larger resistance.
+
+209
+00:12:28,060 --> 00:12:31,850
+The upper cell has the larger voltage
+responses and therefore the greater input
+
+210
+00:12:31,870 --> 00:12:35,900
+resistance. Its effective input
+conductance is smaller.
+
+211
+00:12:35,920 --> 00:12:38,900
+The lower cell shows smaller responses to
+comparable currents,
+
+212
+00:12:38,950 --> 00:12:41,790
+indicating a smaller resistance and larger
+conductance.
+
+213
+00:12:43,370 --> 00:12:48,200
+These panels compare pyramidal neurons
+from primary visual cortex and prefrontal
+
+214
+00:12:48,220 --> 00:12:53,200
+cortex. The original question conceals the
+small passive-response panels,
+
+215
+00:12:53,220 --> 00:12:57,740
+encouraging us to consider what
+information would be needed to compare
+input
+
+216
+00:12:57,760 --> 00:13:02,090
+resistance. Compare matched small current
+steps and their subthreshold voltage
+
+217
+00:13:02,110 --> 00:13:02,900
+deflections.
+
+218
+00:13:04,360 --> 00:13:08,230
+The revealed panels identify larger
+passive voltage deflections in the
+
+219
+00:13:08,250 --> 00:13:12,650
+visual-cortex example and smaller ones in
+the prefrontal example,
+
+220
+00:13:12,810 --> 00:13:16,070
+consistent with greater input resistance
+in the former under the illustrated
+
+221
+00:13:16,090 --> 00:13:20,860
+conditions. The firing curves and
+reconstructions provide additional
+context.
+
+222
+00:13:22,430 --> 00:13:26,620
+The study of cat lateral geniculate
+neurons provides another comparison
+between
+
+223
+00:13:26,640 --> 00:13:29,400
+physiological properties and morphology.
+
+224
+00:13:29,540 --> 00:13:34,140
+The slide shows X- and Y-cell
+reconstructions and a visual response
+whose timing
+
+225
+00:13:34,160 --> 00:13:36,290
+depends on the stimulus.
+
+226
+00:13:36,310 --> 00:13:39,940
+The anatomical and response examples
+establish that these are experimentally
+
+227
+00:13:39,960 --> 00:13:41,810
+distinguished populations.
+
+228
+00:13:42,350 --> 00:13:46,330
+The following figures let us ask whether
+their input resistances and membrane time
+
+229
+00:13:46,350 --> 00:13:48,110
+constants differ in the same way.
+
+230
+00:13:49,480 --> 00:13:53,940
+The schematic places the lateral
+geniculate nucleus between retinal
+pathways and
+
+231
+00:13:53,960 --> 00:13:57,690
+visual cortex, with the visual structures
+highlighted.
+
+232
+00:13:57,710 --> 00:14:01,320
+This situates the cellular comparison
+within a sensory circuit.
+
+233
+00:14:01,340 --> 00:14:05,020
+An input-resistance measurement in a
+geniculate neuron concerns its electrical
+
+234
+00:14:05,040 --> 00:14:07,310
+response to current at the recording site.
+
+235
+00:14:08,960 --> 00:14:12,890
+The histograms compare cell counts across
+input-resistance ranges.
+
+236
+00:14:12,950 --> 00:14:17,370
+In this sample, Y cells tend to have lower
+resistance than X cells.
+
+237
+00:14:17,460 --> 00:14:19,750
+Since conductance is reciprocal
+resistance,
+
+238
+00:14:19,770 --> 00:14:23,210
+the Y-cell group tends toward greater
+input conductance.
+
+239
+00:14:23,300 --> 00:14:27,750
+The next traces connect that population
+comparison to the size of current-evoked
+
+240
+00:14:27,770 --> 00:14:29,060
+voltage responses.
+
+241
+00:14:30,710 --> 00:14:35,490
+Again compare matched current-step
+families and the resulting voltage
+deflections.
+
+242
+00:14:35,510 --> 00:14:37,800
+The upper traces have larger steady
+changes,
+
+243
+00:14:37,820 --> 00:14:39,860
+suggesting higher input resistance,
+
+244
+00:14:39,880 --> 00:14:43,120
+while the lower traces suggest lower
+resistance.
+
+245
+00:14:43,280 --> 00:14:46,640
+Predict how the same data would appear if
+current rather than voltage were placed
+
+246
+00:14:46,660 --> 00:14:47,840
+on the vertical axis.
+
+247
+00:14:48,290 --> 00:14:52,170
+The larger-resistance cell would have a
+shallower current-versus-voltage relation
+
+248
+00:14:52,190 --> 00:14:54,350
+because its conductance is smaller.
+
+249
+00:14:54,470 --> 00:14:57,480
+This exercise connects two representations
+of the same measurement.
+
+250
+00:14:59,000 --> 00:15:03,580
+The labels now identify the
+larger-response example as an X cell and
+the
+
+251
+00:15:03,600 --> 00:15:06,340
+smaller-response example as a Y cell.
+
+252
+00:15:06,360 --> 00:15:08,900
+This agrees with the resistance
+distributions.
+
+253
+00:15:08,920 --> 00:15:13,080
+We can now state the relationship
+consistently: higher input resistance
+means
+
+254
+00:15:13,110 --> 00:15:17,100
+lower input conductance, while lower
+resistance means higher conductance.
+
+255
+00:15:18,720 --> 00:15:21,810
+The left panel plots voltage change
+against applied current;
+
+256
+00:15:21,830 --> 00:15:23,290
+its slope is resistance.
+
+257
+00:15:23,310 --> 00:15:25,830
+The right presents the relation with
+current against voltage;
+
+258
+00:15:25,850 --> 00:15:29,590
+its slope is conductance. In the
+voltage-versus-current view,
+
+259
+00:15:29,610 --> 00:15:32,870
+X cells have the steeper relation. In the
+current-versus-voltage view,
+
+260
+00:15:32,890 --> 00:15:34,380
+they have the shallower relation.
+
+261
+00:15:36,030 --> 00:15:38,100
+Despite different voltage amplitudes,
+
+262
+00:15:38,130 --> 00:15:41,750
+the responses can have similar exponential
+approach times.
+
+263
+00:15:41,770 --> 00:15:46,210
+The annotations indicate time constants
+near ten milliseconds in both examples.
+
+264
+00:15:46,230 --> 00:15:50,500
+To compare tau, measure the fractional
+completion of each response or use the
+
+265
+00:15:50,520 --> 00:15:55,310
+initial tangent relative to its own total
+amplitude. In the simple model,
+
+266
+00:15:55,330 --> 00:15:57,210
+tau equals C divided by g.
+
+267
+00:15:57,860 --> 00:16:01,810
+Similar tau with different conductance
+corresponds to a compensating difference
+in
+
+268
+00:16:01,830 --> 00:16:02,770
+capacitance.
+
+269
+00:16:04,330 --> 00:16:09,140
+The histograms show broadly similar
+membrane time constants for X and Y cells,
+
+270
+00:16:09,270 --> 00:16:13,040
+with values clustered around roughly ten
+milliseconds in this sample.
+
+271
+00:16:13,060 --> 00:16:16,820
+Compare that with the clear displacement
+of their input-resistance distributions.
+
+272
+00:16:17,460 --> 00:16:21,540
+The two measurements constrain different
+parameter combinations: resistance is
+
+273
+00:16:21,560 --> 00:16:25,630
+inverse conductance, while tau is
+capacitance divided by conductance.
+
+274
+00:16:26,230 --> 00:16:30,270
+Combining them lets us estimate
+capacitance as tau divided by resistance.
+
+275
+00:16:31,780 --> 00:16:36,220
+A simple size argument explains how
+greater conductance can coexist with a
+similar
+
+276
+00:16:36,240 --> 00:16:40,880
+time constant. If membrane area increases
+while capacitance density and
+
+277
+00:16:40,900 --> 00:16:42,920
+conductance density remain fixed,
+
+278
+00:16:43,100 --> 00:16:46,260
+total C and total g both increase in
+proportion to area.
+
+279
+00:16:46,460 --> 00:16:50,700
+Their ratio stays constant, so tau is
+unchanged, while total resistance,
+
+280
+00:16:50,720 --> 00:16:52,370
+one over g, decreases.
+
+281
+00:16:52,980 --> 00:16:56,310
+The slide relates this to larger membrane
+area in Y cells.
+
+282
+00:16:57,850 --> 00:17:01,930
+Current is charge per time, capacitance is
+charge per voltage,
+
+283
+00:17:02,090 --> 00:17:05,780
+resistance is voltage per current, and
+conductance is current per voltage.
+
+284
+00:17:05,940 --> 00:17:09,740
+Their SI units are ampere, farad, ohm, and
+siemens, respectively.
+
+285
+00:17:09,920 --> 00:17:13,830
+These definitions let us audit each term
+in a membrane equation.
+
+286
+00:17:14,350 --> 00:17:19,150
+For example, capacitance times voltage
+derivative is charge per voltage times
+
+287
+00:17:19,170 --> 00:17:21,070
+voltage per time, giving current.
+
+288
+00:17:21,090 --> 00:17:24,820
+Conductance times a voltage difference
+also gives current.
+
+289
+00:17:25,030 --> 00:17:28,250
+Writing a model with inconsistent
+dimensions is a physical error.
+
+290
+00:17:29,830 --> 00:17:34,550
+Conductance is reciprocal resistance, so
+one siemens is one over an ohm.
+
+291
+00:17:34,570 --> 00:17:36,740
+The unit of conductance is the siemens.
+
+292
+00:17:36,760 --> 00:17:40,900
+In cellular recordings we often use
+microsiemens or nanosiemens rather than
+
+293
+00:17:40,920 --> 00:17:45,720
+siemens. A megaohm corresponds to one
+microsiemens when inverted.
+
+294
+00:17:45,880 --> 00:17:47,840
+Always invert the scale as well as the
+number.
+
+295
+00:17:48,350 --> 00:17:52,880
+For example, two megaohms corresponds to
+zero-point-five microsiemens.
+
+296
+00:17:54,530 --> 00:17:59,790
+Add the potassium current g K times V
+minus E K and the sodium current g N a
+times
+
+297
+00:17:59,810 --> 00:18:00,290
+V minus E N a.
+
+298
+00:18:02,110 --> 00:18:06,200
+Collecting terms gives total current equal
+to the sum of conductances times V,
+
+299
+00:18:06,220 --> 00:18:09,830
+minus the conductance-weighted sum of
+reversal potentials.
+
+300
+00:18:10,480 --> 00:18:12,980
+Define g leak as g K plus g N a,
+
+301
+00:18:13,360 --> 00:18:15,850
+and E leak as that weighted sum divided by
+g leak.
+
+302
+00:18:16,770 --> 00:18:19,390
+The total is then g leak times V minus E
+leak.
+
+303
+00:18:19,990 --> 00:18:23,660
+Both component currents are added using
+the same outward-positive convention.
+
+304
+00:18:24,310 --> 00:18:27,820
+The effective reversal lies between the
+two component reversals when both
+
+305
+00:18:27,840 --> 00:18:29,250
+conductances are positive.
+
+306
+00:18:30,860 --> 00:18:37,050
+Each term in C times d V by d t equals I
+applied minus g K times V minus E K must
+
+307
+00:18:37,070 --> 00:18:39,210
+have units of current. On the left,
+
+308
+00:18:39,230 --> 00:18:44,280
+charge per voltage multiplied by voltage
+per time becomes charge per time.
+
+309
+00:18:44,800 --> 00:18:47,760
+On the right, the driving force is a
+voltage difference,
+
+310
+00:18:47,780 --> 00:18:50,780
+so multiplying it by conductance also
+gives current.
+
+311
+00:18:50,800 --> 00:18:55,060
+Subtracting V and E K requires that both
+use the same voltage convention and
+
+312
+00:18:55,110 --> 00:18:55,700
+units.
+
+313
+00:18:57,200 --> 00:19:01,110
+The upper unit combination uses total
+capacitance, total conductance,
+
+314
+00:19:01,130 --> 00:19:05,120
+and total current: nanofarads times
+millivolts per millisecond give nanoamps,
+
+315
+00:19:05,950 --> 00:19:08,330
+as do microsiemens times millivolts.
+
+316
+00:19:08,350 --> 00:19:12,710
+Dividing the entire equation by membrane
+area gives a density formulation using
+
+317
+00:19:12,730 --> 00:19:16,650
+microfarads per square centimeter,
+millisiemens per square centimeter,
+
+318
+00:19:16,670 --> 00:19:18,580
+and microamps per square centimeter.
+
+319
+00:19:19,210 --> 00:19:23,080
+Use current density with capacitance and
+conductance per unit area.
+
+320
+00:19:23,130 --> 00:19:26,450
+When the same area divides both
+capacitance and conductance,
+
+321
+00:19:26,470 --> 00:19:29,000
+the ratio defining tau is unchanged.
+
+322
+00:19:29,050 --> 00:19:32,620
+This is the electrical version of the
+extensive-intensive distinction introduced
+
+323
+00:19:33,060 --> 00:19:33,440
+earlier.
+
+324
+00:19:34,940 --> 00:19:39,090
+With a capacitance density of one
+microfarad per square centimeter and
+conductance
+
+325
+00:19:39,110 --> 00:19:42,660
+density of zero-point-one millisiemens per
+square centimeter,
+
+326
+00:19:42,680 --> 00:19:47,530
+their ratio is ten milliseconds. For this
+illustrative potassium-only model,
+
+327
+00:19:47,620 --> 00:19:49,420
+E K is minus ninety millivolts.
+
+328
+00:19:49,440 --> 00:19:53,990
+Applied current density shifts the steady
+voltage by current density divided by
+
+329
+00:19:54,010 --> 00:19:57,350
+conductance density, while the time
+constant stays fixed.
+
+330
+00:19:57,720 --> 00:20:01,680
+We now have a complete chain from charge
+conservation to a circuit,
+
+331
+00:20:01,700 --> 00:20:06,710
+a differential equation, a phase diagram,
+and measurable response properties.
+
+332
+00:20:06,730 --> 00:20:10,660
+The next lecture examines currents whose
+voltage dependence departs from a
+
+333
+00:20:10,860 --> 00:20:11,950
+straight Ohmic line.

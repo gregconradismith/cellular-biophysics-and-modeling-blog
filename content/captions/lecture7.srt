@@ -1,0 +1,1793 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:40,840
+Lecture 7 asks how voltage-dependent ionic
+currents can create qualitatively new
+
+13
+00:00:40,860 --> 00:00:45,280
+membrane behavior. We will build
+current-voltage curves from conductance
+and
+
+14
+00:00:45,300 --> 00:00:49,490
+driving force, distinguish regenerative
+from restorative current responses,
+
+15
+00:00:49,510 --> 00:00:55,010
+and explain how two stable membrane
+voltages can coexist in a simple model.
+
+16
+00:00:55,210 --> 00:00:57,530
+Experimental examples include thalamic
+neurons, motoneurons,
+
+17
+00:00:58,250 --> 00:01:00,240
+and cortical and striatal recordings.
+
+18
+00:01:01,650 --> 00:01:06,920
+A useful model of a voltage-dependent
+current is g of V times V minus E.
+
+19
+00:01:06,940 --> 00:01:09,510
+The conductance can change sharply over a
+voltage range,
+
+20
+00:01:09,570 --> 00:01:13,630
+while the driving force changes linearly
+with voltage and reverses at E.
+
+21
+00:01:13,650 --> 00:01:16,800
+The same activation pattern can produce
+very different currents depending on where
+
+22
+00:01:16,820 --> 00:01:19,320
+E lies relative to the activation range.
+
+23
+00:01:19,850 --> 00:01:24,040
+In particular, opening a channel during
+depolarization can produce either a larger
+
+24
+00:01:24,060 --> 00:01:26,690
+inward current or a larger outward
+current.
+
+25
+00:01:28,280 --> 00:01:30,850
+The upper sigmoid increases with voltage,
+
+26
+00:01:30,940 --> 00:01:34,210
+representing a conductance activated by
+depolarization.
+
+27
+00:01:34,360 --> 00:01:37,110
+The lower sigmoid decreases with voltage,
+
+28
+00:01:37,130 --> 00:01:40,390
+representing channels or permeation
+pathways made more available by
+
+29
+00:01:40,480 --> 00:01:45,090
+hyperpolarization. The maximum conductance
+sets the vertical scale.
+
+30
+00:01:45,470 --> 00:01:49,600
+The midpoint voltage sets where the
+conductance is half its maximum,
+
+31
+00:01:49,630 --> 00:01:53,990
+and the voltage-scale parameter controls
+the steepness of the transition.
+
+32
+00:01:54,180 --> 00:01:58,080
+These curves describe steady voltage
+dependence in the approximation being
+used.
+
+33
+00:01:59,700 --> 00:02:04,890
+Multiply the depolarization-activated
+calcium conductance by V minus E calcium.
+
+34
+00:02:05,760 --> 00:02:08,550
+Well below activation, conductance and
+current are small.
+
+35
+00:02:08,570 --> 00:02:12,150
+As voltage rises through the activation
+range while remaining below calcium
+
+36
+00:02:12,410 --> 00:02:16,550
+reversal, more channels are available and
+the current becomes increasingly inward.
+
+37
+00:02:16,930 --> 00:02:18,980
+At sufficiently positive voltages,
+
+38
+00:02:19,000 --> 00:02:23,810
+activation is nearly saturated and the
+driving force brings current back toward
+
+39
+00:02:23,830 --> 00:02:25,270
+zero at E calcium.
+
+40
+00:02:25,290 --> 00:02:28,830
+The correct reversal in the calcium
+driving force is E calcium.
+
+41
+00:02:28,850 --> 00:02:32,320
+The inward-current minimum follows from
+the interaction of activation and driving
+
+42
+00:02:32,340 --> 00:02:32,950
+force.
+
+43
+00:02:34,600 --> 00:02:38,290
+For a depolarization-activated potassium
+conductance,
+
+44
+00:02:38,410 --> 00:02:42,450
+the reversal potential lies below the
+activation range in this example.
+
+45
+00:02:42,470 --> 00:02:45,300
+By the time conductance becomes
+appreciable,
+
+46
+00:02:45,320 --> 00:02:47,530
+V minus E potassium is positive.
+
+47
+00:02:47,730 --> 00:02:50,500
+Increasing activation then increases
+outward current,
+
+48
+00:02:50,520 --> 00:02:54,390
+opposing further depolarization. The curve
+is outward rectifying,
+
+49
+00:02:54,410 --> 00:02:59,380
+but its mechanism differs from the
+fixed-permeability GHK potassium example
+shown
+
+50
+00:02:59,400 --> 00:03:00,660
+for comparison.
+
+51
+00:03:01,190 --> 00:03:04,330
+One arises from voltage-dependent channel
+availability;
+
+52
+00:03:04,450 --> 00:03:08,140
+the other from the electrodiffusion law
+under a concentration asymmetry.
+
+53
+00:03:09,700 --> 00:03:13,720
+Suppose instead that depolarization blocks
+a potassium pathway.
+
+54
+00:03:13,740 --> 00:03:17,680
+The effective conductance is large at
+negative voltages and becomes small as
+
+55
+00:03:17,730 --> 00:03:21,930
+voltage increases. The curve can be
+modeled with a decreasing sigmoid,
+
+56
+00:03:21,950 --> 00:03:25,510
+while the annotations distinguish blocked
+from unblocked states.
+
+57
+00:03:25,530 --> 00:03:26,580
+For an inward rectifier,
+
+58
+00:03:26,600 --> 00:03:29,560
+voltage-dependent pore block can be the
+relevant mechanism.
+
+59
+00:03:31,210 --> 00:03:35,550
+Multiply the decreasing potassium
+conductance by V minus E potassium.
+
+60
+00:03:35,690 --> 00:03:39,960
+Below E potassium, the driving force is
+negative and the available conductance
+
+61
+00:03:40,020 --> 00:03:44,300
+supports inward current. Above E
+potassium, the current is initially
+outward,
+
+62
+00:03:44,320 --> 00:03:47,640
+but it can decline as depolarization
+reduces conductance.
+
+63
+00:03:48,120 --> 00:03:52,070
+That declining outward branch has negative
+differential slope and can contribute
+
+64
+00:03:52,090 --> 00:03:55,100
+to regenerative behavior in the
+appropriate voltage interval.
+
+65
+00:03:55,120 --> 00:03:58,070
+The current changes sign at its reversal,
+
+66
+00:03:58,090 --> 00:04:01,340
+and its local response to voltage depends
+on which branch is being considered.
+
+67
+00:04:02,990 --> 00:04:06,480
+Keep a conductance that is more available
+at negative voltages but move the
+
+68
+00:04:06,500 --> 00:04:08,490
+reversal potential toward zero.
+
+69
+00:04:08,510 --> 00:04:12,480
+The available current is then inward over
+much of the negative physiological
+
+70
+00:04:12,500 --> 00:04:16,660
+voltage range. Hyperpolarization recruits
+a depolarizing influence,
+
+71
+00:04:16,680 --> 00:04:19,120
+tending to oppose the original
+perturbation.
+
+72
+00:04:19,260 --> 00:04:23,040
+This is the logic of a restorative sag
+current in the illustrated approximation.
+
+73
+00:04:24,410 --> 00:04:28,680
+The highlighted physiological ranges show
+why familiar currents are often called
+
+74
+00:04:28,700 --> 00:04:33,930
+inward or outward. The calcium and sag
+currents are inward over the marked
+ranges,
+
+75
+00:04:33,950 --> 00:04:37,230
+while the voltage-gated potassium current
+is outward.
+
+76
+00:04:37,250 --> 00:04:41,210
+The inward-rectifier potassium current can
+carry either sign depending on voltage
+
+77
+00:04:41,230 --> 00:04:42,800
+relative to E potassium.
+
+78
+00:04:43,330 --> 00:04:46,550
+These names are shorthand tied to an
+operating range.
+
+79
+00:04:46,570 --> 00:04:49,310
+A reversal potential separates inward and
+outward flow,
+
+80
+00:04:49,330 --> 00:04:51,940
+and moving beyond that range can change
+the sign.
+
+81
+00:04:52,420 --> 00:04:56,580
+Always return to the actual
+current-voltage curve when the shorthand
+is ambiguous.
+
+82
+00:04:58,070 --> 00:05:02,110
+A current is locally regenerative when its
+response to a voltage perturbation
+
+83
+00:05:02,130 --> 00:05:05,300
+reinforces that perturbation through
+current balance.
+
+84
+00:05:05,320 --> 00:05:07,240
+For an instantaneous current,
+
+85
+00:05:07,260 --> 00:05:11,460
+a negative differential slope is the
+signature: depolarization makes
+
+86
+00:05:11,480 --> 00:05:15,010
+outward-positive current more negative,
+favoring further depolarization.
+
+87
+00:05:15,030 --> 00:05:17,610
+A positive slope is restorative.
+
+88
+00:05:17,770 --> 00:05:20,050
+Different branches of the same current can
+have different roles.
+
+89
+00:05:20,670 --> 00:05:24,390
+Negative differential conductance refers
+to a negatively sloped region of the
+
+90
+00:05:24,410 --> 00:05:28,460
+current-voltage relation. Total membrane
+stability also depends on the slopes of
+
+91
+00:05:28,480 --> 00:05:30,560
+all other currents, including leak.
+
+92
+00:05:32,140 --> 00:05:35,650
+Differentiate I equals g of V times V
+minus E.
+
+93
+00:05:35,670 --> 00:05:39,690
+The differential slope is g of V plus g
+prime of V times V minus E.
+
+94
+00:05:39,990 --> 00:05:43,590
+The first term is nonnegative for an
+ordinary conducting pathway.
+
+95
+00:05:43,680 --> 00:05:47,240
+The second can be negative and large
+enough in magnitude to make the total
+slope
+
+96
+00:05:47,270 --> 00:05:47,940
+negative.
+
+97
+00:05:48,530 --> 00:05:51,250
+For depolarization-activated inward
+current,
+
+98
+00:05:51,270 --> 00:05:54,140
+g prime is positive while the driving
+force is negative,
+
+99
+00:05:54,240 --> 00:05:57,640
+providing regenerative feedback. For a
+blocked outward current,
+
+100
+00:05:57,660 --> 00:06:00,770
+g prime can be negative while the driving
+force is positive,
+
+101
+00:06:00,800 --> 00:06:03,160
+producing another negative-slope region.
+
+102
+00:06:03,180 --> 00:06:06,840
+The product rule explains the changing
+current slope in both examples.
+
+103
+00:06:08,480 --> 00:06:13,470
+Bistability means that two stable
+long-term states coexist under the same
+fixed
+
+104
+00:06:13,490 --> 00:06:18,630
+conditions. Which one is reached depends
+on initial state or prior stimulation.
+
+105
+00:06:18,650 --> 00:06:20,570
+In a scalar voltage model,
+
+106
+00:06:20,690 --> 00:06:24,820
+two stable equilibria are separated by an
+unstable equilibrium that forms a
+
+107
+00:06:24,840 --> 00:06:27,100
+threshold between their basins of
+attraction.
+
+108
+00:06:27,620 --> 00:06:30,850
+A transient current pulse can move voltage
+across that boundary,
+
+109
+00:06:30,870 --> 00:06:35,100
+after which the cell remains in a
+different state even when the pulse ends.
+
+110
+00:06:35,120 --> 00:06:38,800
+This is different from a passive membrane
+merely relaxing toward one equilibrium
+
+111
+00:06:38,820 --> 00:06:40,240
+after every disturbance.
+
+112
+00:06:41,860 --> 00:06:45,000
+Our first example is a thalamocortical
+relay neuron.
+
+113
+00:06:45,020 --> 00:06:48,420
+We will connect a recording with two
+sustained voltage levels to a model
+
+114
+00:06:48,540 --> 00:06:52,430
+containing an inward window calcium
+current and an outward leak.
+
+115
+00:06:54,050 --> 00:06:59,180
+The thalamus lies between major sensory
+pathways and cortex and participates in
+
+116
+00:06:59,310 --> 00:07:04,380
+reciprocal circuits. A cellular recording
+from a thalamic relay neuron can reveal
+
+117
+00:07:04,510 --> 00:07:08,700
+membrane properties that matter for how
+inputs are transmitted, suppressed,
+
+118
+00:07:08,740 --> 00:07:11,190
+or converted into different firing
+patterns.
+
+119
+00:07:12,720 --> 00:07:16,010
+The pathway illustration places the
+recording in the ventral posteromedial
+
+120
+00:07:16,770 --> 00:07:20,250
+thalamic relay associated with facial
+somatosensation.
+
+121
+00:07:20,270 --> 00:07:24,620
+Signals pass through a sequence of
+brainstem and thalamic stations toward
+cortex,
+
+122
+00:07:24,640 --> 00:07:29,340
+with additional feedback and local
+interactions omitted from the simplified
+route.
+
+123
+00:07:29,940 --> 00:07:34,740
+It lets us ask a focused cellular
+question: under the stated conditions,
+
+124
+00:07:34,780 --> 00:07:38,810
+can a brief current perturbation switch
+the membrane between persistent voltage
+
+125
+00:07:38,950 --> 00:07:39,360
+levels?
+
+126
+00:07:40,860 --> 00:07:45,050
+The voltage trace switches between a level
+near minus sixty millivolts and a more
+
+127
+00:07:45,070 --> 00:07:49,670
+hyperpolarized level after brief current
+pulses. When the pulse ends,
+
+128
+00:07:49,880 --> 00:07:52,030
+voltage remains near the newly selected
+level.
+
+129
+00:07:52,050 --> 00:07:55,920
+Asking for the resting membrane potential
+therefore requires attention to history
+
+130
+00:07:55,940 --> 00:07:57,150
+and conditions.
+
+131
+00:07:57,700 --> 00:08:01,950
+The recording suggests two persistent
+states at the same baseline applied
+current.
+
+132
+00:08:03,360 --> 00:08:07,890
+The displayed article discusses a window
+component of T-type calcium current.
+
+133
+00:08:07,910 --> 00:08:12,030
+A window current can remain available over
+a voltage range where activation and
+
+134
+00:08:12,050 --> 00:08:16,420
+inactivation overlap, supporting a small
+sustained inward current.
+
+135
+00:08:16,440 --> 00:08:17,970
+Combined with outward leak,
+
+136
+00:08:18,120 --> 00:08:21,650
+such a current can produce multiple
+zero-total-current voltages.
+
+137
+00:08:23,150 --> 00:08:27,040
+The upper-right graph plots the absolute
+magnitude of the inward window current
+
+138
+00:08:27,060 --> 00:08:31,280
+alongside outward leak. Intersections
+therefore mark equal magnitudes with
+
+139
+00:08:31,300 --> 00:08:34,680
+opposite current signs, so total signed
+current is zero.
+
+140
+00:08:34,700 --> 00:08:37,400
+A larger leak can leave one intersection,
+
+141
+00:08:37,550 --> 00:08:40,280
+while a smaller leak permits three in the
+schematic.
+
+142
+00:08:40,380 --> 00:08:43,720
+The lower panel shows the resulting signed
+net-current relations.
+
+143
+00:08:44,170 --> 00:08:48,550
+The recording is shown with the
+hyperpolarization-activated current
+blocked by Z D seven two eight eight,
+
+144
+00:08:50,640 --> 00:08:53,710
+which is an important experimental
+condition when interpreting the switching
+
+145
+00:08:53,730 --> 00:08:54,460
+mechanism.
+
+146
+00:08:55,940 --> 00:09:01,310
+Add the signed calcium window current and
+leak to obtain total ionic current.
+
+147
+00:09:01,330 --> 00:09:06,060
+For voltage dynamics, reflect that curve
+vertically and divide by capacitance,
+
+148
+00:09:06,240 --> 00:09:09,940
+then add I applied over C. With zero
+applied current,
+
+149
+00:09:09,960 --> 00:09:14,410
+the three zero crossings can become two
+stable equilibria separated by an unstable
+
+150
+00:09:14,430 --> 00:09:14,990
+one.
+
+151
+00:09:15,640 --> 00:09:18,930
+Increasing applied current shifts the
+phase diagram upward,
+
+152
+00:09:18,960 --> 00:09:21,860
+while negative applied current shifts it
+downward.
+
+153
+00:09:21,880 --> 00:09:25,630
+The geometry predicts which equilibria
+survive during a pulse and which basin
+
+154
+00:09:25,650 --> 00:09:30,120
+voltage occupies afterward. The shape of
+the total ionic current determines the
+
+155
+00:09:30,140 --> 00:09:30,980
+equilibria.
+
+156
+00:09:32,510 --> 00:09:36,220
+The cartoon follows the system through
+five epochs: baseline,
+
+157
+00:09:36,250 --> 00:09:40,390
+a depolarizing pulse, baseline again, a
+hyperpolarizing pulse,
+
+158
+00:09:40,410 --> 00:09:44,580
+and baseline again. The baseline phase
+line has two attracting equilibria and an
+
+159
+00:09:44,600 --> 00:09:48,160
+intervening repeller. During a strong
+enough depolarizing pulse,
+
+160
+00:09:48,340 --> 00:09:50,210
+voltage moves into the upper state's
+basin.
+
+161
+00:09:50,860 --> 00:09:51,930
+When the pulse ends,
+
+162
+00:09:51,950 --> 00:09:55,510
+the original phase line returns but the
+state is now attracted upward.
+
+163
+00:09:55,530 --> 00:10:00,260
+A sufficiently strong and long
+hyperpolarizing pulse reverses the switch.
+
+164
+00:10:00,460 --> 00:10:03,360
+Voltage remains continuous across an ideal
+current step;
+
+165
+00:10:03,380 --> 00:10:06,880
+what changes instantaneously is the vector
+field governing its derivative.
+
+166
+00:10:08,400 --> 00:10:12,600
+The second example concerns spinal alpha
+motoneurons and sustained firing
+
+167
+00:10:12,620 --> 00:10:14,360
+associated with plateau potentials.
+
+168
+00:10:14,380 --> 00:10:19,180
+A plateau is a maintained depolarized
+membrane state that can support continued
+
+169
+00:10:19,200 --> 00:10:20,980
+spikes after a brief stimulus.
+
+170
+00:10:21,000 --> 00:10:24,480
+The following slides connect the
+persistent depolarized voltage with a
+bistable
+
+171
+00:10:24,820 --> 00:10:26,270
+current-balance model.
+
+172
+00:10:27,920 --> 00:10:32,010
+The schematic places alpha motoneurons at
+the output of spinal circuitry,
+
+173
+00:10:32,140 --> 00:10:34,850
+connecting central inputs to skeletal
+muscle.
+
+174
+00:10:34,870 --> 00:10:37,960
+Sensory afferents and interneurons provide
+some of their inputs,
+
+175
+00:10:37,980 --> 00:10:40,070
+while descending pathways add others.
+
+176
+00:10:40,090 --> 00:10:42,410
+The recording that follows is from the
+soma.
+
+177
+00:10:43,910 --> 00:10:48,680
+The depolarizing current pulse is short,
+but the firing continues after it ends.
+
+178
+00:10:48,700 --> 00:10:52,280
+A later hyperpolarizing pulse terminates
+the sustained activity.
+
+179
+00:10:52,410 --> 00:10:56,440
+Compare the two traces: the upper is
+voltage, the lower the imposed current.
+
+180
+00:10:56,570 --> 00:10:59,800
+Their different durations are the evidence
+for persistence beyond the input.
+
+181
+00:11:00,370 --> 00:11:04,510
+The caption attributes the sustained
+discharge to an underlying plateau
+potential.
+
+182
+00:11:06,010 --> 00:11:09,220
+Before the trigger, the illustrated neuron
+fires only occasionally;
+
+183
+00:11:09,350 --> 00:11:12,130
+during the sustained episode its rate is
+much higher,
+
+184
+00:11:12,150 --> 00:11:14,840
+marked around forty spikes per second.
+
+185
+00:11:14,860 --> 00:11:18,030
+After the terminating pulse it again fires
+rarely.
+
+186
+00:11:18,050 --> 00:11:21,980
+The baseline applied stimulus is the same
+before and during much of the episode,
+
+187
+00:11:22,000 --> 00:11:23,980
+but the state differs because of history.
+
+188
+00:11:24,480 --> 00:11:28,600
+The broader principle is that a static
+input-output curve can miss history
+
+189
+00:11:28,760 --> 00:11:32,430
+dependence when a system has more than one
+stable long-term behavior under the
+
+190
+00:11:32,450 --> 00:11:34,050
+same input conditions.
+
+191
+00:11:35,510 --> 00:11:39,620
+The displayed paper and caption describe
+sustained shifts in excitability under
+
+192
+00:11:39,640 --> 00:11:44,760
+particular cat preparations. The TTX
+recording reveals a serotonin-induced
+plateau
+
+193
+00:11:44,780 --> 00:11:48,530
+that can be initiated and terminated by
+current pulses.
+
+194
+00:11:48,550 --> 00:11:52,300
+That separation supports the idea that the
+sustained depolarizing state and the
+
+195
+00:11:52,320 --> 00:11:55,090
+individual spikes are distinct mechanisms.
+
+196
+00:11:56,740 --> 00:12:01,480
+The repeated trials show depolarizing
+pulses initiating self-sustained firing
+and
+
+197
+00:12:01,500 --> 00:12:03,520
+hyperpolarizing pulses ending it.
+
+198
+00:12:03,790 --> 00:12:08,080
+Repetition makes the relationship between
+intervention and response easier to
+
+199
+00:12:08,100 --> 00:12:10,670
+assess than a single spontaneous
+transition.
+
+200
+00:12:10,800 --> 00:12:15,120
+The model we build next tests a possible
+balance between a voltage-dependent
+
+201
+00:12:15,140 --> 00:12:18,000
+inward calcium current and an outward
+leak.
+
+202
+00:12:18,650 --> 00:12:23,260
+It predicts a stable low voltage, a stable
+high voltage,
+
+203
+00:12:23,280 --> 00:12:24,780
+and a threshold between their basins.
+
+204
+00:12:26,280 --> 00:12:29,640
+The calcium current is inward over a broad
+voltage range,
+
+205
+00:12:29,660 --> 00:12:32,210
+while leak is an increasing
+outward-positive line.
+
+206
+00:12:32,260 --> 00:12:33,670
+To find zero total current,
+
+207
+00:12:33,690 --> 00:12:37,200
+look for points where the calcium current
+equals minus leak.
+
+208
+00:12:37,320 --> 00:12:41,480
+The dashed negative-leak line therefore
+intersects the calcium curve at the
+
+209
+00:12:41,500 --> 00:12:45,090
+candidate equilibria. There can be three
+intersections.
+
+210
+00:12:45,520 --> 00:12:50,440
+Equivalently, add the two signed currents
+and find three crossings of zero.
+
+211
+00:12:50,460 --> 00:12:54,040
+This graphical construction avoids trying
+to solve a complicated sigmoid equation
+
+212
+00:12:54,060 --> 00:12:54,980
+explicitly.
+
+213
+00:12:56,450 --> 00:13:00,530
+The phase line has arrows toward the low
+and high equilibria and away from the
+
+214
+00:13:00,550 --> 00:13:05,510
+middle one. Initial voltages below the
+middle threshold approach the low state;
+
+215
+00:13:05,720 --> 00:13:08,030
+initial voltages above it approach the
+high state.
+
+216
+00:13:08,440 --> 00:13:12,440
+A trajectory exactly at the unstable
+equilibrium remains there in the ideal
+
+217
+00:13:12,460 --> 00:13:17,320
+deterministic equation, but a small
+displacement selects one basin or the
+other.
+
+218
+00:13:17,340 --> 00:13:20,440
+Their direction is fixed by the sign of
+the voltage derivative.
+
+219
+00:13:20,460 --> 00:13:23,870
+This is the geometric meaning of the two
+stable basins shown here.
+
+220
+00:13:25,520 --> 00:13:29,850
+The arrows and filled circles describe the
+reduced model's slow voltage states,
+
+221
+00:13:29,950 --> 00:13:33,350
+while the dashed horizontal level marks an
+action-potential threshold in the
+
+222
+00:13:33,370 --> 00:13:38,810
+experimental trace. A brief depolarizing
+pulse can select the upper plateau,
+
+223
+00:13:38,910 --> 00:13:42,490
+and a hyperpolarizing pulse can return the
+cell to its lower state.
+
+224
+00:13:42,870 --> 00:13:47,460
+The threshold screencast compares a graded
+peak response with a sharper transition
+
+225
+00:13:47,480 --> 00:13:51,790
+from no spike to a nearly full-sized spike
+as pulse amplitude changes.
+
+226
+00:13:51,850 --> 00:13:53,240
+In the sharper case,
+
+227
+00:13:53,380 --> 00:13:56,770
+latency can change substantially even
+while peak height changes little.
+
+228
+00:13:58,320 --> 00:14:02,670
+Our third example concerns up and down
+activity in cortex and striatum.
+
+229
+00:14:02,850 --> 00:14:06,270
+These recordings bring network input into
+the picture more strongly.
+
+230
+00:14:06,290 --> 00:14:10,670
+A neuron can alternate between voltage
+levels because of changing synaptic drive,
+
+231
+00:14:10,880 --> 00:14:13,070
+intrinsic nonlinearities, or both.
+
+232
+00:14:13,090 --> 00:14:17,180
+We will examine a minimal
+inward-rectifier-plus-leak model and ask
+what features
+
+233
+00:14:17,430 --> 00:14:18,360
+it explains.
+
+234
+00:14:19,880 --> 00:14:23,860
+The brain schematic locates neocortex and
+corpus striatum.
+
+235
+00:14:23,880 --> 00:14:27,560
+Cortical projections provide major input
+to striatal neurons,
+
+236
+00:14:27,580 --> 00:14:30,940
+whose activity influences larger basal
+ganglia circuits.
+
+237
+00:14:32,520 --> 00:14:36,270
+The highlighted route connects cortical
+activity to striatal and downstream
+
+238
+00:14:36,290 --> 00:14:40,550
+motor-related circuitry. Our cellular
+question remains how striatal membrane
+
+239
+00:14:40,570 --> 00:14:44,830
+properties shape the response to a given
+synaptic input within this broader
+
+240
+00:14:44,850 --> 00:14:45,410
+circuit.
+
+241
+00:14:46,910 --> 00:14:50,750
+The drawing traces a loop from cortex to
+striatum, to thalamus,
+
+242
+00:14:50,770 --> 00:14:52,210
+and back to cortex.
+
+243
+00:14:52,230 --> 00:14:56,100
+A feedback loop can influence the timing
+and pattern of inputs received by its
+
+244
+00:14:56,120 --> 00:15:00,120
+cells, while each cell's voltage
+dependence influences how those inputs are
+
+245
+00:15:00,140 --> 00:15:01,000
+transformed.
+
+246
+00:15:02,500 --> 00:15:06,510
+The next examples compare cortical and
+striatal voltage recordings.
+
+247
+00:15:06,650 --> 00:15:10,010
+Their relative timing and distributions
+describe an activity pattern involving
+
+248
+00:15:10,030 --> 00:15:14,030
+connected systems. Look first at the
+voltage levels, fluctuations,
+
+249
+00:15:14,050 --> 00:15:14,960
+and spikes.
+
+250
+00:15:16,490 --> 00:15:21,240
+The traces spend appreciable time near a
+more hyperpolarized down level and a more
+
+251
+00:15:21,260 --> 00:15:25,230
+depolarized up level. Their histograms
+have two prominent regions,
+
+252
+00:15:25,250 --> 00:15:27,900
+and spikes occur more readily during some
+up episodes.
+
+253
+00:15:27,920 --> 00:15:31,750
+This is evidence for two-state activity
+under the recording conditions.
+
+254
+00:15:33,400 --> 00:15:37,150
+The black inward-rectifier current has a
+peak in its outward branch and then
+
+255
+00:15:37,170 --> 00:15:40,750
+declines toward small values as
+depolarization limits conductance.
+
+256
+00:15:40,770 --> 00:15:45,440
+Adding the gray leak line can produce the
+blue total-current curve with three zero
+
+257
+00:15:45,460 --> 00:15:49,540
+crossings. In this model the low stable
+state is on the high-conductance branch,
+
+258
+00:15:49,560 --> 00:15:51,700
+where the inward rectifier is available.
+
+259
+00:15:52,230 --> 00:15:55,640
+The upper stable state lies closer to the
+leak reversal,
+
+260
+00:15:55,720 --> 00:15:57,490
+where that conductance is reduced.
+
+261
+00:15:57,510 --> 00:16:01,370
+The middle crossing has negative
+differential total-current slope and is
+unstable
+
+262
+00:16:01,390 --> 00:16:03,210
+in the scalar current-balance model.
+
+263
+00:16:03,800 --> 00:16:07,810
+This arrangement differs quantitatively
+from calcium-plus-leak bistability.
+
+264
+00:16:09,340 --> 00:16:14,090
+The current-pulse responses differ
+depending on which state the cell starts
+in and
+
+265
+00:16:14,110 --> 00:16:17,830
+which direction the pulse moves voltage.
+To infer input resistance,
+
+266
+00:16:17,850 --> 00:16:22,280
+compare the voltage response to a known
+small current perturbation within the same
+
+267
+00:16:22,300 --> 00:16:25,280
+local regime. For the same small applied
+current,
+
+268
+00:16:25,300 --> 00:16:29,840
+a larger voltage deflection corresponds to
+higher input resistance.
+
+269
+00:16:30,460 --> 00:16:34,570
+The arrows emphasize the different
+amplitudes of hyperpolarizing responses
+from
+
+270
+00:16:34,590 --> 00:16:35,470
+the two levels.
+
+271
+00:16:37,120 --> 00:16:38,450
+Starting in the down state,
+
+272
+00:16:38,530 --> 00:16:42,750
+the illustrated response to
+hyperpolarizing input is smaller than the
+response to
+
+273
+00:16:42,770 --> 00:16:45,050
+a sufficiently depolarizing input.
+
+274
+00:16:45,180 --> 00:16:49,730
+This is consistent with inward
+rectification: the hyperpolarized side has
+greater
+
+275
+00:16:49,750 --> 00:16:54,870
+effective conductance, while
+depolarization can reduce that conductance
+and permit
+
+276
+00:16:54,890 --> 00:16:56,050
+a larger voltage shift.
+
+277
+00:16:57,630 --> 00:17:02,070
+The inward-rectifier-plus-leak model
+predicts relatively low resistance in its
+
+278
+00:17:03,130 --> 00:17:04,870
+down state and higher resistance in its up
+state.
+
+279
+00:17:05,590 --> 00:17:08,500
+For comparable small imposed current
+fluctuations,
+
+280
+00:17:08,520 --> 00:17:12,050
+the higher-resistance state produces
+larger voltage fluctuations.
+
+281
+00:17:13,580 --> 00:17:14,650
+On a stable branch,
+
+282
+00:17:14,670 --> 00:17:19,050
+a small change in applied current shifts
+the equilibrium voltage by approximately
+
+283
+00:17:19,070 --> 00:17:23,450
+that current change divided by the
+differential ionic-current slope.
+
+284
+00:17:23,580 --> 00:17:27,780
+The corresponding phase-diagram slope is
+negative and proportional to minus that
+
+285
+00:17:27,800 --> 00:17:28,720
+conductance.
+
+286
+00:17:29,250 --> 00:17:31,420
+In the inward-rectifier model,
+
+287
+00:17:31,520 --> 00:17:35,200
+the upper branch is shallower in magnitude
+and thus more sensitive to small
+
+288
+00:17:35,220 --> 00:17:39,180
+current changes. The lower branch is
+steeper and less sensitive.
+
+289
+00:17:40,680 --> 00:17:44,450
+The same vertical shift of the phase
+diagram creates a small horizontal
+
+290
+00:17:44,470 --> 00:17:48,720
+displacement of the low equilibrium and a
+larger displacement of the high
+
+291
+00:17:48,740 --> 00:17:53,390
+equilibrium. That geometry predicts larger
+voltage responses in the up state for
+
+292
+00:17:53,410 --> 00:17:56,370
+equal small current perturbations in this
+model.
+
+293
+00:17:56,470 --> 00:17:58,450
+The trace sketch illustrates the idea.
+
+294
+00:18:00,950 --> 00:18:05,180
+Both current combinations can produce an
+N-shaped total current-voltage relation
+
+295
+00:18:05,200 --> 00:18:08,180
+and two stable voltages separated by an
+unstable one.
+
+296
+00:18:08,200 --> 00:18:11,280
+Their operating voltages and branch slopes
+differ.
+
+297
+00:18:11,300 --> 00:18:15,930
+In calcium-plus-leak bistability, the
+depolarized state has substantial
+available
+
+298
+00:18:15,950 --> 00:18:20,520
+calcium conductance. In
+inward-rectifier-plus-leak bistability,
+
+299
+00:18:20,540 --> 00:18:24,640
+the depolarized state can have less
+available inward-rectifier conductance.
+
+300
+00:18:25,140 --> 00:18:28,390
+The two models have different responses to
+small inputs.
+
+301
+00:18:28,530 --> 00:18:32,210
+Quantitative slope measurements provide
+additional information that a simple count
+
+302
+00:18:32,230 --> 00:18:33,750
+of steady states would miss.
+
+303
+00:18:35,130 --> 00:18:37,890
+For the calcium-plus-leak model shown
+here,
+
+304
+00:18:37,950 --> 00:18:41,810
+the lower stable branch has smaller
+differential conductance than the upper
+stable
+
+305
+00:18:41,830 --> 00:18:46,060
+branch. Comparable small current
+fluctuations therefore cause larger
+voltage
+
+306
+00:18:46,090 --> 00:18:47,750
+shifts in the down state than in the up
+state.
+
+307
+00:18:48,360 --> 00:18:51,340
+The accompanying traces are illustrative
+of that prediction.
+
+308
+00:18:51,870 --> 00:18:55,730
+The relevant conductance is the local
+slope of the total current-voltage curve.
+
+309
+00:18:57,110 --> 00:19:01,250
+The inward-rectifier-plus-leak model
+reverses that branch comparison.
+
+310
+00:19:01,270 --> 00:19:05,060
+The low state has a stronger
+inward-rectifier contribution and a larger
+
+311
+00:19:05,080 --> 00:19:09,330
+differential conductance, while the high
+state is dominated more by leak.
+
+312
+00:19:09,350 --> 00:19:13,330
+The same small change in applied current
+then produces a larger voltage shift near
+
+313
+00:19:13,350 --> 00:19:14,130
+the upper state.
+
+314
+00:19:16,770 --> 00:19:19,570
+Return to the calcium and leak currents.
+
+315
+00:19:19,590 --> 00:19:23,090
+Their signed sum is zero at three
+candidate steady voltages.
+
+316
+00:19:23,110 --> 00:19:26,290
+V theta marks the calcium activation
+midpoint,
+
+317
+00:19:26,310 --> 00:19:30,470
+and V threshold marks the unstable
+equilibrium between basins.
+
+318
+00:19:30,560 --> 00:19:34,040
+The arrows indicate equal and opposite
+current contributions at equilibrium.
+
+319
+00:19:34,570 --> 00:19:38,640
+A low state near the leak reversal can
+coexist with a high state below the
+calcium
+
+320
+00:19:38,660 --> 00:19:41,860
+reversal when the current strengths and
+activation range allow it.
+
+321
+00:19:43,480 --> 00:19:47,520
+Reflect the total current-voltage curve
+and divide by capacitance.
+
+322
+00:19:47,540 --> 00:19:51,530
+The low and high zero crossings have
+negative phase-diagram slopes and attract
+
+323
+00:19:51,550 --> 00:19:55,930
+nearby solutions. The middle crossing has
+positive slope and repels them.
+
+324
+00:19:55,950 --> 00:20:00,530
+At exactly the unstable equilibrium, the
+deterministic model remains there,
+
+325
+00:20:00,630 --> 00:20:03,900
+but any small perturbation grows toward
+one of the stable states.
+
+326
+00:20:04,500 --> 00:20:07,770
+This gives a sharp basin boundary for the
+autonomous scalar model.
+
+327
+00:20:09,290 --> 00:20:12,840
+The time courses approach the high state
+faster than the low state in this
+
+328
+00:20:12,860 --> 00:20:16,950
+example. Near a stable equilibrium,
+linearize the voltage equation.
+
+329
+00:20:16,970 --> 00:20:20,230
+If the total ionic-current slope there is
+g differential,
+
+330
+00:20:20,250 --> 00:20:25,620
+the perturbation obeys approximately d
+delta V by d t equals minus g differential
+
+331
+00:20:25,640 --> 00:20:27,000
+over C times delta V.
+
+332
+00:20:27,610 --> 00:20:31,060
+The local time constant is C over g
+differential.
+
+333
+00:20:31,190 --> 00:20:35,210
+Initial values close to the unstable
+threshold can also linger because the
+voltage
+
+334
+00:20:35,230 --> 00:20:37,260
+derivative is initially small.
+
+335
+00:20:38,640 --> 00:20:42,520
+The blue and gray traces receive pulses
+with the same timing but different
+
+336
+00:20:42,540 --> 00:20:46,910
+amplitudes. The stronger depolarizing
+pulse switches the blue trajectory into
+the
+
+337
+00:20:46,930 --> 00:20:51,570
+high state's basin; the weaker one does
+not, and its trajectory returns low.
+
+338
+00:20:52,050 --> 00:20:55,810
+A later strong hyperpolarizing pulse
+brings the blue trajectory back.
+
+339
+00:20:56,290 --> 00:20:59,920
+The example illustrates basin selection
+and history dependence.
+
+340
+00:21:00,470 --> 00:21:04,460
+Pulse duration matters as well as
+amplitude because a finite pulse must move
+the
+
+341
+00:21:04,480 --> 00:21:07,650
+state far enough before the original
+vector field returns.
+
+342
+00:21:09,060 --> 00:21:13,330
+Shifting the phase diagram upward or
+downward can cause a stable and unstable
+
+343
+00:21:13,350 --> 00:21:17,080
+equilibrium to approach, merge, and
+disappear.
+
+344
+00:21:17,190 --> 00:21:18,760
+Beyond that critical applied current,
+
+345
+00:21:18,780 --> 00:21:21,710
+only one attractor remains in the
+illustrated range.
+
+346
+00:21:21,910 --> 00:21:23,810
+This is a fold bifurcation.
+
+347
+00:21:23,920 --> 00:21:27,190
+Compare the evolving voltage with the
+basin boundary after the pulse ends.
+
+348
+00:21:28,810 --> 00:21:33,440
+The horizontal axis is applied current
+density and the vertical axis is steady
+
+349
+00:21:33,460 --> 00:21:38,180
+voltage. Solid branches are stable and the
+dashed middle branch is unstable.
+
+350
+00:21:38,740 --> 00:21:42,500
+The diagram shows two stable states at
+zero applied current,
+
+351
+00:21:42,540 --> 00:21:45,140
+so the interval of bistability must
+include zero.
+
+352
+00:21:45,720 --> 00:21:47,590
+The right fold lies at positive current,
+
+353
+00:21:47,650 --> 00:21:50,530
+about plus one microampere per square
+centimeter.
+
+354
+00:21:50,610 --> 00:21:52,860
+The left fold is near minus
+six-point-four.
+
+355
+00:21:52,990 --> 00:21:56,470
+The branch slope describes voltage
+sensitivity to applied current density,
+
+356
+00:21:56,490 --> 00:21:58,290
+with units of resistance times area,
+
+357
+00:21:58,310 --> 00:22:01,010
+and differs from an ordinary
+current-voltage slope.
+
+358
+00:22:02,590 --> 00:22:04,920
+Follow the labeled epochs on both plots.
+
+359
+00:22:04,940 --> 00:22:09,220
+A current step moves horizontally on the
+bifurcation diagram because the imposed
+
+360
+00:22:09,240 --> 00:22:12,510
+current changes while capacitor voltage
+stays continuous.
+
+361
+00:22:12,730 --> 00:22:16,080
+During the pulse, voltage evolves
+vertically at that fixed current.
+
+362
+00:22:16,580 --> 00:22:18,170
+When the current returns to baseline,
+
+363
+00:22:18,190 --> 00:22:22,670
+the point moves horizontally back and then
+relaxes within the basin selected by
+
+364
+00:22:22,690 --> 00:22:25,930
+its current voltage. This links a phase
+diagram,
+
+365
+00:22:25,950 --> 00:22:29,940
+a steady-state bifurcation diagram, and a
+measured time course.
+
+366
+00:22:29,960 --> 00:22:32,990
+The next lecture develops folds,
+pitchforks,
+
+367
+00:22:33,080 --> 00:22:35,950
+and transcritical bifurcations more
+systematically.

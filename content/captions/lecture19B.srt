@@ -1,0 +1,1468 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:41,600
+Lecture 19B connects drivers and
+modulators in the thalamus with receptive
+fields,
+
+13
+00:00:41,760 --> 00:00:44,850
+cortical maps, and hippocampal spatial
+coding.
+
+14
+00:00:44,870 --> 00:00:48,540
+We begin with the organization of visual
+input and feedback.
+
+15
+00:00:48,670 --> 00:00:51,500
+Then we compare center-surround responses,
+orientation tuning,
+
+16
+00:00:51,520 --> 00:00:54,760
+and the response of a population to a
+spatial stimulus.
+
+17
+00:00:55,340 --> 00:00:59,370
+Finally, place cells and grid cells extend
+the receptive-field idea to an animal’s
+
+18
+00:00:59,390 --> 00:01:03,680
+location, while theta phase precession and
+replay bring precise spike timing back
+
+19
+00:01:03,700 --> 00:01:04,990
+into the discussion.
+
+20
+00:01:06,540 --> 00:01:10,410
+The companion rotating-silhouette
+demonstration can support two perceived
+
+21
+00:01:10,430 --> 00:01:14,400
+directions of rotation. Compare that
+ambiguity with the mirror exercise from
+the
+
+22
+00:01:14,420 --> 00:01:18,540
+preceding lecture: you can see a partner’s
+eyes shift between fixation points,
+
+23
+00:01:18,560 --> 00:01:21,550
+yet have difficulty seeing your own
+saccades in a mirror.
+
+24
+00:01:22,200 --> 00:01:25,930
+These examples motivate the lecture’s
+question about how sensory signals and
+
+25
+00:01:25,950 --> 00:01:29,010
+ongoing brain processes combine to produce
+a percept.
+
+26
+00:01:29,570 --> 00:01:33,380
+We will now approach that question through
+the anatomy and synaptic physiology of
+
+27
+00:01:33,400 --> 00:01:34,690
+the visual thalamus.
+
+28
+00:01:36,070 --> 00:01:40,360
+The slide lists retinal input as roughly
+ten to twenty percent of the relay’s
+
+29
+00:01:40,380 --> 00:01:42,730
+inputs, cortical input as forty percent,
+
+30
+00:01:42,870 --> 00:01:44,820
+and brainstem input as thirty percent,
+
+31
+00:01:44,840 --> 00:01:48,740
+with inhibition from local interneurons
+and reticular cells.
+
+32
+00:01:48,780 --> 00:01:52,440
+Retinal information reaches visual cortex
+through relay-cell spikes,
+
+33
+00:01:52,460 --> 00:01:55,650
+but many influences on those relay cells
+originate elsewhere.
+
+34
+00:01:56,180 --> 00:02:00,230
+The recorded lecture calls simple input
+counting an anatomical democracy,
+
+35
+00:02:00,350 --> 00:02:03,810
+then asks what changes if some synapses
+are much stronger than others.
+
+36
+00:02:04,550 --> 00:02:08,190
+That leads to a functional distinction
+between information-bearing drivers and
+
+37
+00:02:08,300 --> 00:02:10,230
+pathways that modulate its transmission.
+
+38
+00:02:11,850 --> 00:02:14,080
+Start with the solid green retinal
+pathway.
+
+39
+00:02:14,100 --> 00:02:17,410
+It excites relay cells through ionotropic
+glutamate receptors,
+
+40
+00:02:17,430 --> 00:02:20,560
+and relay cells carry output toward visual
+cortex.
+
+41
+00:02:20,580 --> 00:02:24,360
+Their collaterals also recruit inhibitory
+reticular cells.
+
+42
+00:02:24,380 --> 00:02:28,950
+Red GABAergic pathways return inhibition
+through receptors with fast GABA-A and
+
+43
+00:02:28,970 --> 00:02:30,790
+slower GABA-B actions.
+
+44
+00:02:31,320 --> 00:02:36,150
+The brainstem pathway and descending
+layer-six cortical pathway are drawn as
+
+45
+00:02:36,170 --> 00:02:41,030
+modulators. Follow their contacts with
+relay cells and inhibitory cells.
+
+46
+00:02:41,050 --> 00:02:45,120
+A longer-lasting change in conductance can
+shift membrane voltage and the
+
+47
+00:02:45,450 --> 00:02:48,250
+availability of voltage-gated currents,
+
+48
+00:02:48,390 --> 00:02:51,940
+including the T current that determines
+whether a later input evokes a
+
+49
+00:02:51,960 --> 00:02:53,210
+low-threshold burst.
+
+50
+00:02:53,830 --> 00:02:57,620
+Connect the circuit signs to the
+current-balance and receptor mechanisms
+from the
+
+51
+00:02:57,640 --> 00:02:58,130
+primer.
+
+52
+00:02:59,580 --> 00:03:03,080
+The driver and modulator examples both
+release glutamate,
+
+53
+00:03:03,130 --> 00:03:06,120
+but their synaptic organization differs.
+
+54
+00:03:06,320 --> 00:03:11,200
+Driver contacts are relatively proximal
+and produce large excitatory responses;
+
+55
+00:03:11,220 --> 00:03:15,500
+the illustrated modulatory contacts are
+more distal and recruit metabotropic as
+
+56
+00:03:15,520 --> 00:03:18,240
+well as ionotropic receptors.
+
+57
+00:03:18,260 --> 00:03:22,530
+The driver is labeled depressing:
+successive closely spaced presynaptic
+events
+
+58
+00:03:22,550 --> 00:03:24,230
+produce smaller responses.
+
+59
+00:03:24,770 --> 00:03:29,660
+The modulator is labeled facilitating: the
+responses grow during a train.
+
+60
+00:03:29,790 --> 00:03:33,210
+Distinguish those changes in the
+individual synaptic responses from
+temporal
+
+61
+00:03:33,230 --> 00:03:37,960
+summation. Membrane voltage can remain
+elevated between events because
+capacitance
+
+62
+00:03:37,980 --> 00:03:40,700
+makes it relax more slowly than a brief
+current pulse.
+
+63
+00:03:41,270 --> 00:03:44,830
+Thus successive potentials can overlap
+even before we ask whether each new
+
+64
+00:03:44,850 --> 00:03:46,850
+synaptic event is larger or smaller.
+
+65
+00:03:48,350 --> 00:03:52,520
+Compare the table’s anatomical and
+physiological criteria together.
+
+66
+00:03:52,690 --> 00:03:56,370
+Drivers have large excitatory postsynaptic
+potentials,
+
+67
+00:03:56,390 --> 00:04:00,720
+large terminals with multiple contacts,
+relatively few synapses,
+
+68
+00:04:00,740 --> 00:04:05,510
+and thicker axons. Modulators have smaller
+responses, smaller terminals,
+
+69
+00:04:05,530 --> 00:04:08,380
+more numerous synapses, and thinner axons.
+
+70
+00:04:08,550 --> 00:04:11,800
+The transmitter and projection rows extend
+the comparison.
+
+71
+00:04:11,950 --> 00:04:15,240
+This is the framework developed in the
+assigned Sherman material.
+
+72
+00:04:15,800 --> 00:04:19,610
+Use it to connect the source of a pathway
+with the receptor actions and synaptic
+
+73
+00:04:19,630 --> 00:04:22,120
+properties that shape its effect on a
+relay cell.
+
+74
+00:04:23,650 --> 00:04:27,530
+The first-order relay at the left receives
+its driver from below cortex,
+
+75
+00:04:27,550 --> 00:04:29,800
+as the L G N receives retinal input.
+
+76
+00:04:29,820 --> 00:04:33,760
+It projects to a cortical recipient area
+and receives modulatory feedback from
+
+77
+00:04:33,780 --> 00:04:34,820
+layer six.
+
+78
+00:04:35,310 --> 00:04:36,810
+In the higher-order pathway,
+
+79
+00:04:36,830 --> 00:04:41,150
+a driver descends from layer five of one
+cortical area to a thalamic relay,
+
+80
+00:04:41,170 --> 00:04:42,370
+then reaches another cortical area.
+
+81
+00:04:42,520 --> 00:04:46,370
+Layer-six feedback remains a separate
+modulatory connection.
+
+82
+00:04:46,520 --> 00:04:50,020
+Trace each green driver and each purple
+dashed modulator.
+
+83
+00:04:50,670 --> 00:04:53,540
+The lecture presents this as a framework
+for communication through a
+
+84
+00:04:53,560 --> 00:04:58,650
+cortex-thalamus-cortex route, alongside
+direct connections between cortical areas.
+
+85
+00:05:00,170 --> 00:05:03,510
+We now move to receptive fields and
+cortical maps.
+
+86
+00:05:03,530 --> 00:05:08,010
+A receptive field asks how stimulation at
+different positions changes the activity
+
+87
+00:05:08,030 --> 00:05:09,330
+of one recorded neuron.
+
+88
+00:05:09,350 --> 00:05:13,160
+A sensory map asks how locations in the
+sensory periphery relate to the
+
+89
+00:05:13,180 --> 00:05:15,880
+organization of responses across the
+nervous system.
+
+90
+00:05:16,400 --> 00:05:19,530
+We will begin with touch, carry the same
+questions into vision,
+
+91
+00:05:20,200 --> 00:05:23,910
+and then compare spatial receptive fields
+in the hippocampal system.
+
+92
+00:05:25,560 --> 00:05:30,580
+The drawing at the right maps regions of
+the body onto somatosensory cortex.
+
+93
+00:05:30,660 --> 00:05:32,050
+The exaggerated hands, lips,
+
+94
+00:05:32,070 --> 00:05:36,220
+and tongue indicate the large cortical
+representation of regions with high
+sensory
+
+95
+00:05:36,240 --> 00:05:38,720
+acuity. At the left, compare the smaller,
+
+96
+00:05:38,740 --> 00:05:43,100
+more finely distributed receptive fields
+in the hand with the larger receptive
+
+97
+00:05:43,120 --> 00:05:44,140
+fields in the foot.
+
+98
+00:05:44,670 --> 00:05:49,290
+The somatosensory pathway carries these
+signals through thalamic relays to cortex.
+
+99
+00:05:49,310 --> 00:05:53,200
+The map links the location of stimulation
+with the location of responsive neurons,
+
+100
+00:05:53,310 --> 00:05:57,330
+while receptive-field size affects how
+finely nearby stimuli can be
+distinguished.
+
+101
+00:05:58,850 --> 00:06:02,070
+The shaded intervals mark stimulation.
+
+102
+00:06:02,090 --> 00:06:06,030
+Touching the center increases the recorded
+cortical neuron’s spike rate.
+
+103
+00:06:06,050 --> 00:06:08,150
+Touching the surrounding region decreases
+it,
+
+104
+00:06:08,170 --> 00:06:11,550
+while stimulation farther away produces
+little change.
+
+105
+00:06:11,570 --> 00:06:15,030
+Little response means little change from
+the neuron’s background activity.
+
+106
+00:06:15,050 --> 00:06:18,770
+A nonzero background rate permits both
+increases and decreases to carry
+
+107
+00:06:18,790 --> 00:06:19,790
+information.
+
+108
+00:06:20,330 --> 00:06:24,240
+Now change perspectives: another neuron
+may have its center where this neuron has
+
+109
+00:06:24,260 --> 00:06:28,880
+its surround. One skin location therefore
+excites some neurons and suppresses
+
+110
+00:06:28,900 --> 00:06:33,220
+others. The recorded lecture also connects
+sensation to movement: when you
+
+111
+00:06:33,240 --> 00:06:35,120
+identify a texture with your eyes closed,
+
+112
+00:06:35,140 --> 00:06:37,150
+you naturally move your fingers across it.
+
+113
+00:06:37,670 --> 00:06:41,280
+The animal’s exploration and the resulting
+sensory signal belong in the same
+
+114
+00:06:41,300 --> 00:06:42,500
+account of the task.
+
+115
+00:06:44,150 --> 00:06:48,540
+The left plot summarizes the
+center-surround response: a central
+increase in
+
+116
+00:06:48,560 --> 00:06:52,120
+activity and flanking decreases relative
+to baseline.
+
+117
+00:06:52,240 --> 00:06:55,920
+The circuit at the right gives a mechanism
+for that organization.
+
+118
+00:06:56,100 --> 00:06:58,250
+Local stimulation excites the central
+pathway,
+
+119
+00:06:58,270 --> 00:07:02,470
+and inhibitory interneurons reduce
+activity in neighboring pathways.
+
+120
+00:07:02,670 --> 00:07:05,850
+Follow the excitatory route and the
+lateral inhibitory connections.
+
+121
+00:07:06,450 --> 00:07:10,010
+The signs beside the output show the
+resulting increase in the center and
+
+122
+00:07:10,030 --> 00:07:11,430
+decreases on either side.
+
+123
+00:07:11,460 --> 00:07:16,400
+This local circuit connects the
+receptive-field description to synaptic
+excitation
+
+124
+00:07:16,420 --> 00:07:17,430
+and inhibition.
+
+125
+00:07:19,050 --> 00:07:23,020
+Follow the colored projections from the
+two eyes through the optic chiasm to the L
+
+126
+00:07:23,700 --> 00:07:27,990
+G N and visual cortex. Nasal retinal
+fibers cross at the chiasm,
+
+127
+00:07:28,010 --> 00:07:30,890
+while temporal retinal fibers remain on
+the same side.
+
+128
+00:07:30,930 --> 00:07:34,820
+The arrangement brings information about
+one side of visual space to the opposite
+
+129
+00:07:34,840 --> 00:07:35,980
+cerebral hemisphere.
+
+130
+00:07:36,520 --> 00:07:41,270
+The insets also show segregation by eye in
+geniculate layers and ocular-dominance
+
+131
+00:07:41,290 --> 00:07:43,490
+organization in visual cortex.
+
+132
+00:07:43,520 --> 00:07:47,840
+Keep the position in visual space distinct
+from which eye provides the signal as
+
+133
+00:07:47,860 --> 00:07:49,370
+you trace the pathways.
+
+134
+00:07:50,850 --> 00:07:53,500
+The yellow bars indicate light
+presentation.
+
+135
+00:07:53,520 --> 00:07:57,000
+A central spot increases the on-center
+cell’s firing.
+
+136
+00:07:57,020 --> 00:08:01,410
+A peripheral spot or an annulus
+illuminating the surround suppresses it.
+
+137
+00:08:01,430 --> 00:08:05,500
+With diffuse illumination, center and
+surround contributions oppose one another
+
+138
+00:08:05,600 --> 00:08:07,760
+and the sustained response is much
+smaller.
+
+139
+00:08:08,340 --> 00:08:10,870
+Compare each stimulus with its spike
+train,
+
+140
+00:08:10,940 --> 00:08:14,270
+including activity before stimulation and
+after the light ends.
+
+141
+00:08:14,320 --> 00:08:18,190
+The receptive field is a region in visual
+space whose illumination changes this
+
+142
+00:08:18,210 --> 00:08:22,110
+neuron’s activity; the response depends on
+where the contrast falls within that
+
+143
+00:08:22,130 --> 00:08:22,710
+region.
+
+144
+00:08:24,080 --> 00:08:28,200
+The red surface is a narrow positive
+Gaussian representing the center.
+
+145
+00:08:28,660 --> 00:08:32,140
+The yellow surface is a broader Gaussian
+representing the surround.
+
+146
+00:08:33,060 --> 00:08:37,140
+Subtracting the surround gives the blue
+difference-of-Gaussians profile,
+
+147
+00:08:37,160 --> 00:08:40,140
+with a positive central peak and a
+negative surrounding region.
+
+148
+00:08:41,060 --> 00:08:43,980
+The lower plot gives a one-dimensional
+cross-section through the same
+
+149
+00:08:44,000 --> 00:08:45,130
+construction.
+
+150
+00:08:45,640 --> 00:08:50,310
+Follow red minus yellow to blue at the
+center, at the flanks, and far away.
+
+151
+00:08:50,430 --> 00:08:53,470
+This gives us a simple mathematical
+description of how stimulus position
+
+152
+00:08:53,490 --> 00:08:56,610
+contributes positively or negatively to a
+response.
+
+153
+00:08:58,190 --> 00:09:02,210
+Read each column from the upper contrast
+profile to the lower product.
+
+154
+00:09:02,230 --> 00:09:06,330
+A bright central spot overlaps the
+positive part of the receptive field and
+
+155
+00:09:06,560 --> 00:09:10,530
+contributes positively. A bright surround
+overlaps its negative part and
+
+156
+00:09:10,550 --> 00:09:14,430
+contributes negatively. A broad bright bar
+overlaps both.
+
+157
+00:09:15,000 --> 00:09:19,490
+Add the contributions across position to
+obtain the predicted change in response.
+
+158
+00:09:20,020 --> 00:09:21,510
+As the slide states,
+
+159
+00:09:21,570 --> 00:09:25,410
+uniform brightening cancels in this
+balanced spatial model.
+
+160
+00:09:25,510 --> 00:09:29,410
+The calculation makes the center-surround
+idea explicit: the same amount of light
+
+161
+00:09:29,430 --> 00:09:32,620
+has a different effect depending on where
+it falls relative to the recorded
+
+162
+00:09:32,640 --> 00:09:34,080
+neuron’s receptive field.
+
+163
+00:09:35,610 --> 00:09:39,560
+The records at the left compare responses
+to bars presented at different
+
+164
+00:09:39,580 --> 00:09:44,340
+orientations. The tuning curve at the
+lower right summarizes the largest
+response
+
+165
+00:09:44,360 --> 00:09:48,980
+near a preferred orientation and weaker
+responses as the bar rotates away.
+
+166
+00:09:49,480 --> 00:09:53,760
+The upper-right drawing shows how an
+arrangement of center-surround inputs can
+
+167
+00:09:53,780 --> 00:09:58,460
+contribute to an elongated receptive field
+with alternating response regions.
+
+168
+00:09:58,480 --> 00:10:02,510
+This was the central idea in the Hubel and
+Wiesel account discussed in the
+
+169
+00:10:02,530 --> 00:10:07,270
+recording. Compare the location-dependent
+center-surround description with the
+
+170
+00:10:07,290 --> 00:10:11,900
+additional dependence on orientation that
+appears at this cortical stage.
+
+171
+00:10:13,550 --> 00:10:16,470
+There are two experiments to distinguish.
+In the first,
+
+172
+00:10:16,700 --> 00:10:21,100
+hold the electrode at one neuron and vary
+the stimulus location to map that cell’s
+
+173
+00:10:21,160 --> 00:10:23,390
+receptive field. In the second,
+
+174
+00:10:23,500 --> 00:10:27,130
+fix the stimulus and compare many neurons
+with receptive fields centered at
+
+175
+00:10:27,160 --> 00:10:28,360
+different locations.
+
+176
+00:10:28,980 --> 00:10:30,120
+For a point stimulus,
+
+177
+00:10:30,140 --> 00:10:33,690
+the second experiment can also produce a
+center-surround pattern across the
+
+178
+00:10:33,710 --> 00:10:36,140
+population. For the broad bar drawn here,
+
+179
+00:10:36,160 --> 00:10:39,170
+add the contributions from all its
+illuminated positions.
+
+180
+00:10:39,190 --> 00:10:41,370
+Responses near the edges differ strongly,
+
+181
+00:10:41,390 --> 00:10:44,950
+while center and surround contributions
+can largely cancel within a uniformly
+
+182
+00:10:44,970 --> 00:10:46,200
+illuminated region.
+
+183
+00:10:46,850 --> 00:10:50,760
+The lecture connects this contrast
+sensitivity to reading a book in very
+different
+
+184
+00:10:50,780 --> 00:10:54,380
+illumination: light adaptation changes the
+operating state,
+
+185
+00:10:54,500 --> 00:10:57,630
+while the boundaries between ink and page
+remain informative.
+
+186
+00:10:59,280 --> 00:11:02,210
+Now the bar represents a stimulus over
+time.
+
+187
+00:11:02,300 --> 00:11:05,180
+The labeled output begins with a large
+onset response,
+
+188
+00:11:05,200 --> 00:11:07,210
+relaxes toward a sustained response,
+
+189
+00:11:07,290 --> 00:11:09,210
+and changes again when stimulation ends.
+
+190
+00:11:09,310 --> 00:11:13,540
+Follow the marked time-out dip and the
+after-discharge as the system returns
+
+191
+00:11:13,560 --> 00:11:15,010
+toward its earlier state.
+
+192
+00:11:15,390 --> 00:11:19,180
+The recorded lecture uses this sketch to
+connect sensory responses with
+
+193
+00:11:19,200 --> 00:11:24,220
+adaptation: a sudden change can produce a
+transient response that declines even
+
+194
+00:11:24,240 --> 00:11:25,930
+while the stimulus continues.
+
+195
+00:11:25,950 --> 00:11:30,410
+Keep the temporal axis here distinct from
+the spatial axis on the preceding slide.
+
+196
+00:11:32,060 --> 00:11:35,920
+Return to the cortical recordings from
+waking, sleep, and waking again.
+
+197
+00:11:35,940 --> 00:11:39,870
+The visual-stimulation bars align the
+responses with the light. During waking,
+
+198
+00:11:39,890 --> 00:11:42,920
+the rate rises sharply at onset, declines
+during the stimulus,
+
+199
+00:11:42,940 --> 00:11:45,920
+and briefly falls below its earlier level
+at offset.
+
+200
+00:11:45,940 --> 00:11:48,990
+The red annotations trace those features.
+
+201
+00:11:49,570 --> 00:11:54,560
+During synchronized sleep, the visual
+stimulus changes the response much less.
+
+202
+00:11:54,620 --> 00:11:57,860
+The same experiment therefore illustrates
+both state-dependent sensory
+
+203
+00:11:57,880 --> 00:12:01,950
+transmission and the time course of
+adaptation within a response.
+
+204
+00:12:02,490 --> 00:12:06,710
+Compare those two questions using the EEG
+state and the stimulus-aligned
+
+205
+00:12:06,730 --> 00:12:07,410
+histograms.
+
+206
+00:12:08,950 --> 00:12:13,440
+The upper-left model uses a
+center-surround filter followed by
+rectification.
+
+207
+00:12:13,570 --> 00:12:18,140
+The next uses an elongated
+orientation-selective filter and a
+nonlinear output
+
+208
+00:12:18,160 --> 00:12:23,380
+function. The complex-cell model combines
+two phase-shifted filters after squaring
+
+209
+00:12:23,400 --> 00:12:25,500
+their outputs. In that example,
+
+210
+00:12:25,520 --> 00:12:29,750
+different spatial phases of a similarly
+oriented stimulus can produce a strong
+
+211
+00:12:29,940 --> 00:12:30,720
+response.
+
+212
+00:12:31,220 --> 00:12:36,090
+Follow the filter, nonlinear
+transformation, and summation in each
+diagram.
+
+213
+00:12:36,110 --> 00:12:39,800
+The graph at the right compares predicted
+responses during natural visual
+
+214
+00:12:39,820 --> 00:12:44,090
+stimulation. The assigned reading asks how
+well these models explain the early
+
+215
+00:12:44,110 --> 00:12:47,930
+visual system and which response features
+require a richer description.
+
+216
+00:12:49,400 --> 00:12:53,940
+The final section extends the
+receptive-field idea to place cells, grid
+cells,
+
+217
+00:12:53,960 --> 00:12:55,440
+and related spatial signals.
+
+218
+00:12:55,460 --> 00:12:59,600
+The diagrams locate the hippocampus and
+entorhinal cortex.
+
+219
+00:13:00,100 --> 00:13:04,180
+Instead of moving a spot across the retina
+or touching different skin locations,
+
+220
+00:13:04,200 --> 00:13:07,750
+let an awake animal move through an
+environment while recording a neuron.
+
+221
+00:13:08,400 --> 00:13:13,150
+We can then ask how its firing depends on
+the animal’s position, direction,
+
+222
+00:13:13,170 --> 00:13:15,330
+or relation to environmental boundaries.
+
+223
+00:13:16,710 --> 00:13:20,050
+The gray path follows a rat exploring an
+enclosure.
+
+224
+00:13:20,070 --> 00:13:23,590
+The highlighted dots mark positions where
+one hippocampal neuron fires,
+
+225
+00:13:23,610 --> 00:13:27,550
+concentrated in a particular region. That
+region is its place field.
+
+226
+00:13:27,570 --> 00:13:30,970
+Other neurons can have place fields
+elsewhere in the same enclosure.
+
+227
+00:13:31,620 --> 00:13:34,520
+The electrode records a unit while the
+animal moves,
+
+228
+00:13:34,540 --> 00:13:38,330
+and the spatial plot aligns each spike
+with the animal’s location.
+
+229
+00:13:38,350 --> 00:13:42,440
+This gives the receptive-field idea a new
+variable: position in the environment.
+
+230
+00:13:44,090 --> 00:13:48,220
+The black dots mark the rat’s head
+positions as it runs repeated laps around
+a
+
+231
+00:13:48,240 --> 00:13:53,680
+triangular track. The colored dots mark
+spikes from seven C A one place cells,
+
+232
+00:13:53,700 --> 00:13:55,520
+using a different color for each neuron.
+
+233
+00:13:56,100 --> 00:14:00,260
+Follow one color around the track and
+locate the region where it is
+concentrated.
+
+234
+00:14:00,390 --> 00:14:01,540
+Then compare another cell.
+
+235
+00:14:02,000 --> 00:14:04,220
+The neurons have different preferred
+locations,
+
+236
+00:14:04,240 --> 00:14:07,100
+so the active population changes as the
+rat moves.
+
+237
+00:14:07,120 --> 00:14:11,410
+The source describes repeated clockwise
+laps with food stops along the arms,
+
+238
+00:14:11,590 --> 00:14:14,900
+giving a common behavioral path for the
+simultaneous recordings.
+
+239
+00:14:16,470 --> 00:14:18,560
+The path again covers the enclosure,
+
+240
+00:14:18,580 --> 00:14:22,440
+but one cell now fires at several
+locations arranged in a hexagonal pattern.
+
+241
+00:14:22,670 --> 00:14:25,960
+This is a grid cell in medial entorhinal
+cortex.
+
+242
+00:14:26,520 --> 00:14:30,360
+Compare its repeated firing locations with
+the single localized place field on the
+
+243
+00:14:30,380 --> 00:14:31,570
+preceding example.
+
+244
+00:14:32,100 --> 00:14:36,770
+The slide describes grid cells with
+similar spacing and orientation but
+different
+
+245
+00:14:36,790 --> 00:14:41,110
+spatial phases, so their firing locations
+are shifted relative to one another.
+
+246
+00:14:41,340 --> 00:14:45,720
+Follow the repeated field centers and the
+hexagonal arrangement drawn over the
+
+247
+00:14:45,740 --> 00:14:46,440
+path.
+
+248
+00:14:48,090 --> 00:14:49,830
+Compare the four panels.
+
+249
+00:14:49,850 --> 00:14:53,040
+The place cell fires mainly in one region
+of the enclosure.
+
+250
+00:14:53,060 --> 00:14:55,360
+The head-direction cell has a preferred
+heading,
+
+251
+00:14:55,380 --> 00:14:57,440
+summarized by a polar firing-rate plot.
+
+252
+00:14:57,460 --> 00:15:01,460
+The grid cell fires at multiple spatially
+repeated locations.
+
+253
+00:15:01,480 --> 00:15:03,910
+The border cell is active near one wall.
+
+254
+00:15:04,430 --> 00:15:09,180
+In the spatial plots, black shows the
+animal’s path and red marks spikes.
+
+255
+00:15:09,200 --> 00:15:12,910
+These cells describe different variables
+of the same moving animal: location,
+
+256
+00:15:12,930 --> 00:15:15,370
+direction, repeated spatial position,
+
+257
+00:15:15,390 --> 00:15:16,850
+and proximity to a boundary.
+
+258
+00:15:18,390 --> 00:15:20,640
+The upper row stretches the enclosure.
+
+259
+00:15:20,680 --> 00:15:24,360
+The blue field stays near the left wall,
+the red field near the right wall,
+
+260
+00:15:24,380 --> 00:15:26,150
+and the green field elongates.
+
+261
+00:15:26,880 --> 00:15:30,880
+The middle row illustrates rate remapping:
+field positions remain similar,
+
+262
+00:15:31,070 --> 00:15:35,090
+while the firing rates of different cells
+change in box B and return in box A.
+
+263
+00:15:35,690 --> 00:15:38,180
+The lower row illustrates global
+remapping,
+
+264
+00:15:38,220 --> 00:15:41,870
+where field locations and which cells are
+active can change more extensively
+
+265
+00:15:41,910 --> 00:15:46,340
+between environments. Follow each cell’s
+color across a row before comparing the
+
+266
+00:15:46,360 --> 00:15:47,630
+three transformations.
+
+267
+00:15:49,010 --> 00:15:53,850
+The source box gives names to those three
+changes: place-field deformation,
+
+268
+00:15:53,970 --> 00:15:56,470
+rate remapping, and global place
+remapping.
+
+269
+00:15:56,490 --> 00:16:01,640
+Deformation relates spatial fields to
+altered environmental geometry.
+
+270
+00:16:01,660 --> 00:16:06,190
+Rate remapping changes activity levels
+without a corresponding relocation of the
+
+271
+00:16:06,210 --> 00:16:06,840
+fields.
+
+272
+00:16:07,390 --> 00:16:10,930
+Global remapping reorganizes the
+place-cell map more extensively.
+
+273
+00:16:11,510 --> 00:16:15,740
+The box also discusses how grid patterns
+can shift or deform with environmental
+
+274
+00:16:15,760 --> 00:16:20,620
+changes. Use these definitions to describe
+which measured property changed in an
+
+275
+00:16:20,640 --> 00:16:23,340
+experiment: the position of a field, the
+rate within it,
+
+276
+00:16:23,360 --> 00:16:25,450
+or the organization of the map.
+
+277
+00:16:27,080 --> 00:16:29,650
+As the rat crosses the red and blue place
+fields,
+
+278
+00:16:29,670 --> 00:16:33,250
+each colored raster marks spikes from the
+corresponding cell.
+
+279
+00:16:33,270 --> 00:16:36,200
+The black wave is the hippocampal theta
+field oscillation.
+
+280
+00:16:36,220 --> 00:16:40,850
+Follow the dotted guides from successive
+red spike bursts to the wave: the first
+
+281
+00:16:40,870 --> 00:16:45,040
+spikes occur at progressively earlier
+phases as the rat moves through that
+field.
+
+282
+00:16:45,630 --> 00:16:47,920
+This is phase precession. In the overlap,
+
+283
+00:16:47,940 --> 00:16:51,390
+the blue cell is entering its field while
+the red cell is leaving its field,
+
+284
+00:16:51,410 --> 00:16:54,740
+so their spikes occupy different phases of
+the same theta cycle.
+
+285
+00:16:55,300 --> 00:16:59,140
+The figure links spatial position with
+spike timing relative to a population
+
+286
+00:16:59,170 --> 00:16:59,780
+rhythm.
+
+287
+00:17:01,400 --> 00:17:05,330
+Compare panel A during movement with panel
+B during rest or sleep.
+
+288
+00:17:05,420 --> 00:17:08,260
+The scale changes from one second to one
+hundred milliseconds.
+
+289
+00:17:08,280 --> 00:17:10,320
+In the sharp-wave-ripple example,
+
+290
+00:17:10,340 --> 00:17:13,850
+the red and blue cells fire in a
+compressed sequence related to their
+earlier
+
+291
+00:17:13,870 --> 00:17:18,290
+activity during movement. The recorded
+lecture also discusses reverse replay.
+
+292
+00:17:18,790 --> 00:17:22,360
+The slide proposes a role for replay in
+memory consolidation.
+
+293
+00:17:22,560 --> 00:17:26,180
+Connect the place-field ordering during
+behavior with the sequence of spikes in
+
+294
+00:17:26,200 --> 00:17:29,630
+the shorter event, keeping the two time
+scales explicit.
+
+295
+00:17:31,050 --> 00:17:34,140
+The final caption brings the two examples
+together.
+
+296
+00:17:34,240 --> 00:17:38,110
+Theta phase relates spikes to progress
+through overlapping place fields during
+
+297
+00:17:38,130 --> 00:17:42,600
+movement. Sharp-wave ripples can contain
+compressed reactivation of an earlier
+
+298
+00:17:42,620 --> 00:17:44,290
+sequence during rest or sleep.
+
+299
+00:17:44,310 --> 00:17:48,480
+The lecture connects those observations
+with episodic memory: remembering an
+
+300
+00:17:48,500 --> 00:17:52,480
+ordered experience includes relationships
+between places and events.
+
+301
+00:17:53,130 --> 00:17:57,340
+Its memory-palace example makes the
+connection concrete by imagining
+information
+
+302
+00:17:57,360 --> 00:18:00,190
+stored along a route through familiar
+rooms.
+
+303
+00:18:00,210 --> 00:18:03,480
+The closing scientific question is how
+spatial firing patterns,
+
+304
+00:18:03,500 --> 00:18:07,340
+precise spike phases, and replay
+contribute together to learning and
+memory.

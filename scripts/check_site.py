@@ -63,8 +63,14 @@ for lecture,record in zip(lectures,imports):
         assert f'&amp;t={section["start_seconds"]}s' in text
         assert section['start_seconds']<record['duration_seconds']
     assert lecture['slides_url'] in text and lecture['youtube_id'] in text
+    caption=ROOT/'content/captions'/f'{stem}.srt'
+    assert (OUT/'downloads'/f'{stem}.srt').read_bytes()==caption.read_bytes()
+    assert f'downloads/{stem}.srt' in text and 'Student PDFs · Blackboard' in text
+    assert 'separate repository access' in text
+    assert 'Fall 2026' in text
     assert lecture['slides_pages']==len(sections)-1
-    for reading in resources[identifier]['core_readings']+resources[identifier]['recommended_readings']:
+    for reading in resources[identifier]['core_readings']+resources[identifier]['recommended_readings']+resources[identifier].get('optional_resources',[])+resources[identifier].get('additional_originals',[]):
+        if not reading.get('pdf_url'):continue
         assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text
         if reading.get('doi_url'):assert escape(reading['doi_url']) in text

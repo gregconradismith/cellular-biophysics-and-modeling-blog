@@ -2,31 +2,29 @@
 
 Updated 5 December 2026.
 
-## Completed expansion
+The public NSCI/APSC 351 blog has 24 permanent lecture study pages, with embedded current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. Lecture 19C remains the existing assigned Sherman and Connors talks in Blackboard.
 
-All 24 current narrated lectures now have permanent study pages: embedded YouTube video and direct watch link, exact production-slide PDF in the existing private course companion, core/required-summary and recommended reading lists with DOI/private PDF links, complete canonical narration in 998 timestamped sections and exact TXT downloads. Lecture 3 retains its original pilot URL. The existing Lecture 19C Sherman and Connors talks remain linked through Blackboard.
+## Current PDF access and reading audit
 
-The menu now uses the shared Hemingway course-blog format: Home, Unit 1, Unit 2, Unit 3 and Resources, with uppercase links, slash separators, desktop dropdowns and a mobile toggle. Unit dropdowns open individual lecture pages. This follows Greg's explicit request to use the menu bar and private reading links the same way as his other course blogs.
+Greg chose both PDF routes. Student PDFs and assignment instructions use each lecture's Blackboard document, with existing course access. Individual PDF links also open the existing private GitHub companion, requiring separate repository access. The repository currently has no nonowner collaborators or teams; no permissions were changed. An enrolled-student account test was not performed, so do not claim that GitHub student access was verified.
 
-The 36-route site includes the combined readings bibliography, video library, unit directories, models/games, search across all narration, course update, RSS, sitemap and 404 page. README.md describes editable source and build/deployment steps. The importer verifies each canonical manuscript against its current publication hash and pairs every section with the actual with-opening timeline; offsets are not assumed to be uniform.
+All 24 live Blackboard lecture documents were audited. content/resources.json now preserves required/optional categories, reading summaries, annotated copies and unannotated originals from those documents. Forty-seven missing PDFs (70,317,754 bytes) were added to the existing private companion; all 164 PDF targets exist in its published tree. New PDF bytes matched both local SHA-256 and remote Git blob hashes. Payload commit: a5739ceb27ac78a7a8cc03150c6e14921721cdae; final private index commit: ba8c2961eb67d0ff614605aa4300163147a098a6. See docs/pdf-access-verification.json and the companion's docs/course-blog-pdf-audit-2026-12-05.json.
 
-## Source fidelity and access
+Review item: the Lecture 4 Blackboard item labelled Clapham (2002), Signalling Through Ion Channels, contains Choe (2002), Potassium channel structures. The actual Blackboard download matches the local PDF. The public bibliography states both; the original Blackboard item remains for Greg's decision.
 
-Canonical narration wording and scientific spelling are unchanged. No new explanatory caveats or assigned readings were invented. Core reading groups come from the existing course pages and current source maps. Required-summary labels for 20A and 21 follow the course reading guides; full articles are recommended. 20B recommendations do not assign new required reading. DOI matches were checked from PDF title pages or publisher/PubMed title records; mismatched Crossref results were rejected. Current assignment instructions and highlighted selections remain in Blackboard.
+Home now links directly to the verified live Fall 2026 syllabus and calendar. The About page describes all 24 transcripts. Do not republish the local syllabus source's conflicting term label.
 
-The public repository contains citations, URLs and selected narration, not reading/slide PDFs or production media. All PDF links target the existing private cellular-biophysics-and-modeling-private companion. Existing permissions remain necessary. The instructor repository and evergreen public course site are unchanged.
+## Captions and permanent links
 
-## Private PDF publication
+All 24 YouTube descriptions and Blackboard lecture entries have their permanent study-page links. Blackboard changes were verified after reload; YouTube saves were confirmed in Studio. Lectures 20A and 20B share one Blackboard document with separate study-page links. Lecture 21 uses a separate added link block, preserving its existing reading guide.
 
-Private companion commit: 20cbf5ee52477b5ea1fb066b99099381fa4d94c7. Added 65 PDFs, 311601741 bytes: all 24 production slide decks, primer chapters/preface, required summaries and missing recommended readings. Existing archive PDFs are reused. The additions live under docs/wp-content/uploads/2026/12/; per-lecture indexes are docs/_materials/course-blog-lecture-*.md. The private source manifest records origin paths and SHA-256 values.
+All 24 corrected English caption tracks are published. Public watch-page checks verified canonical captions on Lectures 1, 2 and 20B. Caption text is exactly the approved canonical manuscript, including the authorship/AI disclosure and Let's begin; scientific spelling remains canonical. No narration, audio, video or pronunciation was changed. Most caption timing uses preserved acoustic word anchors bound to the exact production WAV hashes; Lectures 1 and 20B use YouTube full-audio alignment. Three brief cues were joined to neighboring acoustic spans for readability and republished. SRT sources are content/captions/. docs/caption-verification.json records their fingerprints. The private instructor source commit dab3158d2cab6fd018a43203c870b37204db9ebd contains the full alignment provenance and rebuild helper; its course-blog-captions-2026-12-05 release preserves the additional timestamp inputs.
 
-Verified every new PDF's local SHA-256 and remote Git blob SHA/size, and all 120 individual PDF link targets against the authenticated remote tree. Private repository visibility remains private; local/tracking/live main match. See docs/private-pdf-verification.json. No private Pages hosting or access grants were added.
+## Build, verify, publish
 
-## Validation and publication
+Edit content/lectures.json, content/resources.json, Markdown pages and shared templates; captions are source files under content/captions/. Build with scripts/build.py and validate with scripts/check_site.py using the pinned requirements. All 36 routes, 24 studies, 998 transcript sections, 24 exact narration downloads and 24 caption downloads pass local checks. No reading PDFs, private instructor history, assessments, voice references or production media are published here.
 
-All-page validation passes: 36 routes, 2993 local HTML references, 24 unique current videos, 24 full study pages, 998 exact manuscript sections and timestamp links, exact canonical downloads, source asset fingerprints, XML feeds and no public PDFs. The browser review confirmed desktop keyboard dropdowns and a 390-pixel mobile menu leading from Unit 2 to Lecture 9; Lecture 21 showed required summaries and optional full-paper links. See docs/browser-review-expanded.json.
+Push main, require the Pages workflow to succeed, then compare every live output file with dist/. Source sync alone is not live publication. Record this audit's live and browser checks in docs/live-verification-access-captions.json and docs/browser-review-access-captions.json once observed. Stop any local preview server created for this task.
 
-Expanded publication verified: source commit 13845c5ace0aba1d7d0f5d399ffbd11da6f5180e; workflow 47586909810 completed both build and deploy successfully. All 90 live files returned HTTP 200 and matched the checked local build byte for byte. Live Lecture 21 displayed the required summaries, DOI links and private PDF links. Its slide PDF rendered in the authenticated GitHub browser session. Live search for homoclinic returned five results with Lecture 14 first and Lecture 15 also present. See docs/live-verification-expanded.json; docs/live-verification.json retains the earlier pilot evidence. A subsequent evidence-only commit must also complete its workflow before final handoff. Source sync alone is not deployment verification.
-
-Public site: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
+Site: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
 Repository: https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog

@@ -1,0 +1,1005 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:40,760
+Lecture 17A develops the currents that
+couple neurons to one another.
+
+13
+00:00:40,780 --> 00:00:44,330
+We begin with electrical coupling through
+gap junctions,
+
+14
+00:00:44,350 --> 00:00:48,880
+then follow chemical transmission from
+transmitter release to a postsynaptic
+
+15
+00:00:48,900 --> 00:00:53,540
+conductance. We will connect synaptic
+reversal potential, receptor kinetics,
+
+16
+00:00:53,560 --> 00:00:57,260
+and current balance to the timing of
+activity in coupled neurons.
+
+17
+00:00:58,900 --> 00:01:02,570
+The companion metronome demonstration
+illustrates how interacting oscillators
+can
+
+18
+00:01:02,590 --> 00:01:05,570
+establish a coordinated phase
+relationship.
+
+19
+00:01:05,590 --> 00:01:08,440
+Compare the timing of individual pendulums
+and the collective motion.
+
+20
+00:01:08,460 --> 00:01:12,430
+Carry that question into the neuronal
+examples: how does coupling change the
+phase
+
+21
+00:01:12,450 --> 00:01:16,280
+of an oscillator, and what pattern do the
+coupled units eventually produce?
+
+22
+00:01:17,930 --> 00:01:20,720
+The circuit at the right includes
+electrical synapses,
+
+23
+00:01:20,990 --> 00:01:24,390
+drawn with the zigzag symbol, and
+inhibitory chemical synapses,
+
+24
+00:01:24,410 --> 00:01:26,960
+drawn with a line ending in a filled
+circle.
+
+25
+00:01:26,980 --> 00:01:30,950
+Identify examples of each in the
+stomatogastric network.
+
+26
+00:01:30,970 --> 00:01:35,630
+We will model their currents differently:
+gap junctions couple intracellular
+
+27
+00:01:35,650 --> 00:01:39,940
+voltages directly, while chemical
+transmission changes postsynaptic
+conductance
+
+28
+00:01:40,110 --> 00:01:41,360
+through receptor activation.
+
+29
+00:01:42,840 --> 00:01:47,130
+The displayed gap-junction current is
+proportional to V two minus V one.
+
+30
+00:01:47,150 --> 00:01:50,090
+It enters the two membrane equations with
+opposite effects.
+
+31
+00:01:50,570 --> 00:01:51,830
+To solve the exercise,
+
+32
+00:01:51,850 --> 00:01:56,560
+subtract the second voltage equation from
+the first and define W as V one minus V
+
+33
+00:01:56,580 --> 00:01:57,100
+two.
+
+34
+00:01:57,630 --> 00:02:00,380
+The common leak reversal terms cancel,
+
+35
+00:02:00,400 --> 00:02:05,330
+leaving C d W over d t equal to minus the
+quantity g L plus twice g C,
+
+36
+00:02:05,480 --> 00:02:11,220
+multiplied by W. Thus W decays
+exponentially with time constant C divided
+by g L
+
+37
+00:02:11,400 --> 00:02:12,650
+plus twice g C.
+
+38
+00:02:13,580 --> 00:02:16,730
+Increasing coupling makes these
+passive-cell voltages equalize faster.
+
+39
+00:02:18,380 --> 00:02:22,540
+Both panels begin with uncoupled
+Morris–Lecar oscillators whose spikes are
+out of
+
+40
+00:02:22,610 --> 00:02:26,690
+phase. Coupling starts at the vertical
+line at one hundred milliseconds.
+
+41
+00:02:26,710 --> 00:02:27,830
+In the upper panel,
+
+42
+00:02:27,900 --> 00:02:32,060
+the larger gap-junction conductance brings
+the red and green spikes into phase.
+
+43
+00:02:32,180 --> 00:02:33,000
+In the lower panel,
+
+44
+00:02:33,020 --> 00:02:36,440
+weaker coupling establishes an alternating
+phase relationship.
+
+45
+00:02:36,970 --> 00:02:40,940
+Compare the timing after coupling with the
+timing before it.
+
+46
+00:02:40,960 --> 00:02:44,420
+The same form of electrical connection
+supports different patterns in these model
+
+47
+00:02:44,530 --> 00:02:45,350
+examples.
+
+48
+00:02:47,000 --> 00:02:51,500
+Chemical transmission acts through
+postsynaptic receptors and the
+conductances
+
+49
+00:02:51,520 --> 00:02:56,470
+they regulate. The receptor type and its
+permeant ions help determine the
+
+50
+00:02:56,490 --> 00:02:59,370
+current’s reversal potential. At a given
+voltage,
+
+51
+00:02:59,390 --> 00:03:01,820
+the effect also depends on the driving
+force.
+
+52
+00:03:02,340 --> 00:03:06,880
+A synaptic gating variable describes how
+receptor activation changes conductance
+
+53
+00:03:06,900 --> 00:03:11,530
+over time, linking the transmitter signal
+to the postsynaptic membrane equation.
+
+54
+00:03:13,180 --> 00:03:15,290
+Follow the sequence from top to bottom.
+
+55
+00:03:15,310 --> 00:03:20,010
+A presynaptic action potential opens
+voltage-gated calcium channels.
+
+56
+00:03:20,130 --> 00:03:23,970
+Calcium influx promotes vesicle release
+into the synaptic cleft.
+
+57
+00:03:24,140 --> 00:03:26,170
+Transmitter binds postsynaptic receptors,
+
+58
+00:03:26,190 --> 00:03:28,410
+changing the postsynaptic conductance.
+
+59
+00:03:28,500 --> 00:03:32,280
+The resulting current equals conductance g
+of t multiplied by the driving force,
+
+60
+00:03:32,300 --> 00:03:33,400
+V minus E syn.
+
+61
+00:03:34,030 --> 00:03:38,440
+Both factors matter: the same activated
+conductance produces different currents at
+
+62
+00:03:38,460 --> 00:03:40,000
+different membrane voltages.
+
+63
+00:03:41,480 --> 00:03:44,800
+The three drawings separate the stages. At
+the left,
+
+64
+00:03:44,870 --> 00:03:48,980
+an action potential causes calcium entry
+into the terminal. In the middle,
+
+65
+00:03:49,000 --> 00:03:52,780
+calcium promotes vesicle fusion and
+transmitter release. At the right,
+
+66
+00:03:52,800 --> 00:03:56,810
+transmitter opens postsynaptic channels;
+in the example shown,
+
+67
+00:03:56,960 --> 00:03:58,940
+sodium enters the postsynaptic cell.
+
+68
+00:03:58,960 --> 00:04:02,100
+The drawing also shows recycling of
+vesicle components.
+
+69
+00:04:02,710 --> 00:04:06,760
+Keep the presynaptic calcium entry
+distinct from the postsynaptic ionic
+current.
+
+70
+00:04:08,340 --> 00:04:13,990
+AMPA and GABA-A are ionotropic receptors:
+transmitter binding opens the receptor’s
+
+71
+00:04:14,010 --> 00:04:19,570
+own ion channel. GABA-B is metabotropic:
+it acts through G-protein signaling that
+
+72
+00:04:19,590 --> 00:04:21,580
+changes other ion channels.
+
+73
+00:04:21,840 --> 00:04:26,700
+Postsynaptic GABA-B signaling can activate
+GIRK potassium channels.
+
+74
+00:04:26,900 --> 00:04:31,780
+Presynaptic GABA-B signaling can reduce
+calcium entry and transmitter release.
+
+75
+00:04:32,330 --> 00:04:36,640
+Follow which membrane contains the
+receptor and which channel ultimately
+changes
+
+76
+00:04:36,660 --> 00:04:37,700
+its conductance.
+
+77
+00:04:39,320 --> 00:04:41,310
+Compare the three columns.
+
+78
+00:04:41,460 --> 00:04:44,970
+AMPA receptors respond to glutamate and
+commonly conduct sodium and potassium,
+
+79
+00:04:44,990 --> 00:04:47,330
+with reversal near zero millivolts.
+
+80
+00:04:48,190 --> 00:04:51,100
+GABA-A receptors conduct chloride and
+bicarbonate,
+
+81
+00:04:51,120 --> 00:04:53,810
+so their reversal depends on the ionic
+gradients.
+
+82
+00:04:55,330 --> 00:04:59,820
+GABA-B signaling can activate a potassium
+conductance whose reversal is near E K.
+
+83
+00:05:00,350 --> 00:05:03,840
+The slide also compares their
+characteristic response times,
+
+84
+00:05:04,030 --> 00:05:07,660
+from a few milliseconds to hundreds of
+milliseconds or seconds.
+
+85
+00:05:09,260 --> 00:05:13,330
+The two plots display the same three
+normalized conductance waveforms over
+
+86
+00:05:13,350 --> 00:05:18,250
+different time windows. In the fast view,
+AMPA rises and decays quickly,
+
+87
+00:05:18,270 --> 00:05:22,910
+GABA-A lasts longer, and GABA-B is still
+building.
+
+88
+00:05:23,080 --> 00:05:26,250
+The full view reveals the much slower
+GABA-B response.
+
+89
+00:05:26,800 --> 00:05:29,860
+Each curve has been normalized to the same
+peak,
+
+90
+00:05:29,880 --> 00:05:32,140
+so use these plots to compare time course.
+
+91
+00:05:32,160 --> 00:05:36,770
+The rise and decay constants printed below
+specify the illustrated waveforms.
+
+92
+00:05:38,320 --> 00:05:42,650
+Both AMPA and NMDA are ionotropic
+glutamate receptors.
+
+93
+00:05:42,670 --> 00:05:46,050
+Conventional NMDA receptor activation also
+requires a coagonist,
+
+94
+00:05:46,800 --> 00:05:51,770
+glycine or D-serine. AMPA commonly
+conducts sodium and potassium;
+
+95
+00:05:51,840 --> 00:05:55,100
+NMDA also conducts calcium. At negative
+voltage,
+
+96
+00:05:55,120 --> 00:05:59,100
+extracellular magnesium strongly blocks
+NMDA current,
+
+97
+00:05:59,120 --> 00:06:01,690
+and depolarization relieves that block.
+
+98
+00:06:01,710 --> 00:06:06,170
+AMPA-mediated depolarization can therefore
+help recruit NMDA current.
+
+99
+00:06:06,690 --> 00:06:10,660
+The slide connects NMDA calcium entry with
+signaling that changes synaptic
+
+100
+00:06:10,680 --> 00:06:11,240
+strength.
+
+101
+00:06:12,780 --> 00:06:16,440
+Compare the blue AMPA curve with the red
+NMDA curve.
+
+102
+00:06:16,560 --> 00:06:19,110
+The left panel expands the first twenty
+milliseconds,
+
+103
+00:06:19,240 --> 00:06:22,890
+showing the fast AMPA transient and the
+slower NMDA buildup.
+
+104
+00:06:23,040 --> 00:06:26,680
+The right panel follows the full response
+over three hundred milliseconds.
+
+105
+00:06:26,840 --> 00:06:31,360
+The NMDA tail broadens the time window
+over which successive inputs can interact.
+
+106
+00:06:31,920 --> 00:06:36,100
+These normalized conductance curves
+compare receptor time courses;
+
+107
+00:06:36,120 --> 00:06:41,040
+voltage-dependent magnesium block is a
+separate part of NMDA current regulation.
+
+108
+00:06:42,440 --> 00:06:45,960
+The three current-voltage lines use the
+same conductance, one nanosiemens,
+
+109
+00:06:46,910 --> 00:06:49,970
+with different reversal potentials. At
+minus sixty-five millivolts,
+
+110
+00:06:50,770 --> 00:06:55,120
+AMPA with reversal at zero gives minus
+sixty-five picoamperes.
+
+111
+00:06:55,140 --> 00:06:59,750
+GABA-A with reversal at minus seventy-five
+gives plus ten picoamperes.
+
+112
+00:06:59,840 --> 00:07:03,850
+The potassium example with reversal at
+minus ninety-five gives plus thirty
+
+113
+00:07:03,870 --> 00:07:04,890
+picoamperes.
+
+114
+00:07:05,430 --> 00:07:08,880
+Each line crosses zero at its reversal
+potential.
+
+115
+00:07:09,030 --> 00:07:13,260
+Outward current is positive and is
+subtracted in the membrane current
+balance.
+
+116
+00:07:14,700 --> 00:07:19,160
+The left panel holds voltage fixed and
+records the postsynaptic current.
+
+117
+00:07:19,180 --> 00:07:22,870
+The right panel lets voltage respond under
+current clamp and records the
+
+118
+00:07:22,890 --> 00:07:28,460
+postsynaptic potential. The same
+conductance change participates in both
+examples.
+
+119
+00:07:28,710 --> 00:07:33,120
+In current clamp, capacitance and leak
+also shape the voltage response through
+the
+
+120
+00:07:33,140 --> 00:07:34,510
+displayed membrane equation.
+
+121
+00:07:35,010 --> 00:07:38,540
+Compare the brief current transient with
+the slower voltage return.
+
+122
+00:07:38,560 --> 00:07:42,600
+A postsynaptic current and a postsynaptic
+potential are different measurements of
+
+123
+00:07:42,620 --> 00:07:43,430
+the response.
+
+124
+00:07:44,950 --> 00:07:48,810
+For chloride, the negative valence gives
+the minus sign in the displayed Nernst
+
+125
+00:07:48,830 --> 00:07:53,670
+equation. The numerical example fixes
+extracellular chloride at one hundred
+thirty
+
+126
+00:07:53,690 --> 00:07:56,900
+millimolar and uses thirty-seven degrees
+Celsius.
+
+127
+00:07:56,950 --> 00:08:00,250
+Raising intracellular chloride from eight
+to sixteen millimolar shifts the
+
+128
+00:08:00,270 --> 00:08:03,870
+calculated chloride reversal from about
+minus seventy-four point five to minus
+
+129
+00:08:03,890 --> 00:08:05,430
+fifty-six millivolts.
+
+130
+00:08:06,070 --> 00:08:10,000
+That is a depolarizing shift of about
+eighteen point five millivolts.
+
+131
+00:08:10,060 --> 00:08:14,510
+The slide also notes bicarbonate
+permeability of GABA-A receptors and the
+effect
+
+132
+00:08:14,530 --> 00:08:17,530
+of recording solutions on intracellular
+chloride.
+
+133
+00:08:19,060 --> 00:08:22,960
+The table lists several transmitters and
+their receptor subtypes.
+
+134
+00:08:22,980 --> 00:08:26,690
+The plus and minus entries emphasize that
+a transmitter’s action depends on the
+
+135
+00:08:26,860 --> 00:08:30,190
+receptors and channels expressed by the
+postsynaptic cell.
+
+136
+00:08:30,210 --> 00:08:31,320
+In the neuron drawing,
+
+137
+00:08:31,340 --> 00:08:34,640
+excitatory and inhibitory inputs converge
+on the same target.
+
+138
+00:08:35,290 --> 00:08:39,440
+Connect each input to its conductance
+change, ionic driving force,
+
+139
+00:08:39,490 --> 00:08:42,810
+and contribution to current balance before
+deciding how it affects firing.
+
+140
+00:08:44,400 --> 00:08:48,170
+The handwritten scheme represents closed
+and open receptor states.
+
+141
+00:08:48,220 --> 00:08:52,100
+Transmitter promotes opening at a rate
+proportional to its concentration,
+
+142
+00:08:52,120 --> 00:08:55,930
+while beta describes closing. If r is the
+open fraction,
+
+143
+00:08:56,030 --> 00:09:00,250
+the opening term is alpha times
+transmitter concentration times one minus
+r,
+
+144
+00:09:00,360 --> 00:09:02,380
+and the closing term is beta times r.
+
+145
+00:09:02,910 --> 00:09:07,920
+The synaptic current is maximal
+conductance times r times V minus E syn.
+
+146
+00:09:08,830 --> 00:09:12,730
+Receptor state therefore links transmitter
+concentration to an ionic current.
+
+147
+00:09:14,380 --> 00:09:18,570
+The red box describes presynaptic voltage
+and the synaptic gate s.
+
+148
+00:09:18,960 --> 00:09:23,240
+The increasing sigmoid S of presynaptic
+voltage controls gate activation.
+
+149
+00:09:23,260 --> 00:09:26,310
+The green box uses that gate in the
+postsynaptic current,
+
+150
+00:09:26,440 --> 00:09:29,310
+with the postsynaptic voltage supplying
+the driving force.
+
+151
+00:09:29,730 --> 00:09:33,760
+The gate equation opens available channels
+at rate alpha S and closes open
+
+152
+00:09:33,780 --> 00:09:38,360
+channels at rate beta. Follow the
+connection from presynaptic voltage to s,
+
+153
+00:09:38,380 --> 00:09:40,820
+then from s to postsynaptic current
+balance.
+
+154
+00:09:42,440 --> 00:09:44,840
+For fixed presynaptic drive S zero,
+
+155
+00:09:45,070 --> 00:09:49,970
+collect the gate equation into a constant
+opening term minus alpha S zero plus
+
+156
+00:09:49,990 --> 00:09:55,620
+beta times s. The steady gate value is
+alpha S zero divided by alpha S zero plus
+
+157
+00:09:55,640 --> 00:09:59,890
+beta. Its approach has time constant one
+divided by that same sum.
+
+158
+00:10:00,390 --> 00:10:01,910
+When the drive ends,
+
+159
+00:10:01,930 --> 00:10:06,250
+S zero becomes zero and the gate decays
+with time constant one over beta.
+
+160
+00:10:06,270 --> 00:10:07,870
+In the printed example,
+
+161
+00:10:07,890 --> 00:10:12,320
+activation takes one millisecond and decay
+takes five milliseconds.
+
+162
+00:10:12,450 --> 00:10:15,370
+Match these two phases to the plotted gate
+response.
+
+163
+00:10:17,020 --> 00:10:19,740
+Compare the four receptor-mediated current
+traces.
+
+164
+00:10:20,230 --> 00:10:25,110
+The AMPA and NMDA examples are inward
+under the displayed recording conditions,
+
+165
+00:10:25,230 --> 00:10:28,470
+while the GABA-A and GABA-B examples are
+outward.
+
+166
+00:10:28,950 --> 00:10:34,630
+Read the time scale beside each: the NMDA
+and GABA-B responses last much longer.
+
+167
+00:10:35,190 --> 00:10:39,160
+The annotations identify the permeant ions
+and reversal potentials.
+
+168
+00:10:39,810 --> 00:10:43,880
+Interpret the current sign using the
+postsynaptic holding voltage relative to
+
+169
+00:10:43,900 --> 00:10:46,750
+reversal, as in the earlier
+current-voltage plot.
+
+170
+00:10:48,400 --> 00:10:52,650
+The left model pair uses fast excitation
+and shows in-phase firing.
+
+171
+00:10:52,770 --> 00:10:56,640
+The right pair uses slower excitation and
+shows anti-phase locking.
+
+172
+00:10:56,750 --> 00:11:00,330
+The lower plots track the interspike
+intervals as each pattern develops.
+
+173
+00:11:01,450 --> 00:11:04,970
+Compare both the voltage records and their
+timing trajectories.
+
+174
+00:11:05,350 --> 00:11:09,610
+In these examples, changing synaptic
+kinetics changes the phase relationship
+
+175
+00:11:09,630 --> 00:11:12,320
+established by the same excitatory
+coupling sign.
+
+176
+00:11:13,740 --> 00:11:17,070
+The voltage records now compare inhibitory
+coupling.
+
+177
+00:11:17,130 --> 00:11:20,230
+Fast inhibition produces the illustrated
+anti-phase pattern,
+
+178
+00:11:20,250 --> 00:11:24,600
+while slower inhibition produces in-phase
+synchrony for these model parameters.
+
+179
+00:11:24,620 --> 00:11:27,470
+Compare the timing of peaks in the two
+traces.
+
+180
+00:11:27,970 --> 00:11:30,940
+Together with the preceding excitation
+examples,
+
+181
+00:11:31,030 --> 00:11:35,090
+this shows why the cellular dynamics and
+the time course of synaptic action belong
+
+182
+00:11:35,430 --> 00:11:37,750
+in an explanation of network
+synchronization.
+
+183
+00:11:39,400 --> 00:11:43,630
+The linked course simulator lets you
+compare excitation and inhibition in a
+
+184
+00:11:43,650 --> 00:11:46,590
+network of FitzHugh–Nagumo-like cells.
+
+185
+00:11:46,610 --> 00:11:49,800
+The central panel displays the voltage
+nullclines and the recovery nullcline.
+
+186
+00:11:50,560 --> 00:11:53,350
+The right panel identifies which neurons
+are active,
+
+187
+00:11:53,370 --> 00:11:56,050
+and the lower panel shows their voltage
+traces.
+
+188
+00:11:56,630 --> 00:11:59,260
+Change the connection type and coupling
+strength,
+
+189
+00:11:59,320 --> 00:12:03,360
+then relate each timing pattern to the
+nullcline shifts and the activity of the
+
+190
+00:12:03,480 --> 00:12:04,560
+presynaptic neurons.
+
+191
+00:12:06,060 --> 00:12:09,950
+Place each oscillator’s phase on the unit
+circle and average the corresponding
+
+192
+00:12:09,970 --> 00:12:14,600
+unit vectors. The magnitude of that
+average is r. In the left diagram,
+
+193
+00:12:14,620 --> 00:12:18,640
+phases spread around the circle and their
+contributions largely cancel,
+
+194
+00:12:18,660 --> 00:12:20,790
+giving a small r. In the right diagram,
+
+195
+00:12:20,810 --> 00:12:22,960
+phases cluster and their vectors
+reinforce,
+
+196
+00:12:22,990 --> 00:12:24,000
+giving a larger r.
+
+197
+00:12:24,600 --> 00:12:28,640
+The traces below illustrate the
+accompanying difference in a summed
+population
+
+198
+00:12:28,660 --> 00:12:29,260
+signal.
+
+199
+00:12:30,800 --> 00:12:34,250
+The final linked simulator displays a
+population of oscillators,
+
+200
+00:12:34,320 --> 00:12:37,030
+their phase distribution, a timing raster,
+
+201
+00:12:37,050 --> 00:12:39,730
+and an averaged signal with its power
+spectrum.
+
+202
+00:12:39,900 --> 00:12:42,630
+Compare independent neurons with the
+lock-together condition.
+
+203
+00:12:42,650 --> 00:12:47,700
+Then change coupling or the spread of
+natural frequencies and follow how the
+phase
+
+204
+00:12:47,720 --> 00:12:49,940
+distribution and average signal respond.
+
+205
+00:12:50,530 --> 00:12:54,660
+This connects the timing relationships
+studied in small coupled networks with the
+
+206
+00:12:54,680 --> 00:12:57,130
+population-level signals in the next
+lectures.

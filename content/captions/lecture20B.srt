@@ -1,0 +1,1271 @@
+1
+00:00:00,240 --> 00:00:03,280
+Welcome to Cellular Biophysics and Modeling, a
+
+2
+00:00:03,280 --> 00:00:09,440
+required course in William & Mary’s undergraduate  Neuroscience Program. I’m Greg Conradi Smith.
+
+3
+00:00:09,440 --> 00:00:13,680
+I wrote the textbook Cellular Biophysics  and Modeling and created these slides,
+
+4
+00:00:13,680 --> 00:00:18,240
+drawing largely on figures from the book.  Generative AI prepared the initial narration
+
+5
+00:00:18,240 --> 00:00:23,200
+transcript from my course materials, and I  edited the transcript. The voice you hear is
+
+6
+00:00:23,200 --> 00:00:29,440
+an AI-generated version of my voice, and AI tools  helped synchronize the narration with the slides.
+
+7
+00:00:29,440 --> 00:00:33,920
+This lecture is copyright 2026 Greg Conradi Smith.
+
+8
+00:00:33,920 --> 00:00:36,240
+Let’s begin.
+
+9
+00:00:36,240 --> 00:00:40,320
+We will continue our discussion of receptive  fields and parallel visual pathways, but now
+
+10
+00:00:40,320 --> 00:00:46,640
+with an emphasis on comparative aspects of visual  neuroscience, color vision, and brain evolution.
+
+11
+00:00:46,640 --> 00:00:50,480
+In 1959, Jerry Lettvin and his  colleagues published a classic
+
+12
+00:00:50,480 --> 00:00:55,600
+neuroscience article titled "What the  frog's eye tells the frog's brain."
+
+13
+00:00:55,600 --> 00:00:59,200
+Lettvin and colleagues recorded  single optic-nerve fibers and
+
+14
+00:00:59,200 --> 00:01:03,760
+described four broad response classes  with different visual selectivities.
+
+15
+00:01:03,760 --> 00:01:08,560
+The retinal output already distinguished  features of the pattern and its changes.
+
+16
+00:01:08,560 --> 00:01:12,480
+The famous bug-detector language refers  to responses that made sense in relation
+
+17
+00:01:12,480 --> 00:01:17,120
+to small prey-like objects. It's a useful  way to remember the experimental question,
+
+18
+00:01:17,120 --> 00:01:21,920
+but the name is not evidence that a neuron  recognizes an insect as a semantic category.
+
+19
+00:01:21,920 --> 00:01:26,160
+We need the actual stimulus-response  tests: change the object's size,
+
+20
+00:01:26,160 --> 00:01:31,120
+motion and relationship to the background,  and see which properties account for firing.
+
+21
+00:01:31,120 --> 00:01:34,640
+This complicates the familiar story  in which the retina supplies only a
+
+22
+00:01:34,640 --> 00:01:39,280
+simple spatial filter and interesting  feature selectivity begins in cortex.
+
+23
+00:01:39,280 --> 00:01:44,160
+Feature-selective retinal circuits occur in  mammals too. The comparison is not a division
+
+24
+00:01:44,160 --> 00:01:48,400
+between complicated amphibian retinas  and uniformly simple mammalian retinas.
+
+25
+00:01:48,400 --> 00:01:51,040
+It tells us to investigate  retinal diversity directly,
+
+26
+00:01:51,040 --> 00:01:56,000
+in each species and cell type. Before  turning to a later controlled experiment,
+
+27
+00:01:56,000 --> 00:02:01,280
+let's consider the behavioral  observation that motivated this approach.
+
+28
+00:02:01,280 --> 00:02:05,760
+The quotation on this slide captures the  authors' behavioral starting point. A
+
+29
+00:02:05,760 --> 00:02:10,480
+visually hunting frog can respond strongly  to a small moving prey-like object while
+
+30
+00:02:10,480 --> 00:02:14,560
+showing little interest in a detailed  stationary photograph of its environment.
+
+31
+00:02:14,560 --> 00:02:17,440
+That motivates a different way to choose stimuli.
+
+32
+00:02:17,440 --> 00:02:20,880
+Instead of beginning with a convenient  laboratory pattern, ask which visual
+
+33
+00:02:20,880 --> 00:02:25,840
+distinctions matter to the animal's behavior.  Then test the signals that leave the retina.
+
+34
+00:02:25,840 --> 00:02:29,760
+This approach is often called neuroethology:  connecting nervous-system function with
+
+35
+00:02:29,760 --> 00:02:33,120
+biologically relevant behavior in  an evolutionary and comparative
+
+36
+00:02:33,120 --> 00:02:37,920
+setting. The goal isn't to assume that  every response has an obvious adaptive
+
+37
+00:02:37,920 --> 00:02:43,680
+explanation. It is to use the animal's tasks  to generate concrete experimental questions.
+
+38
+00:02:43,680 --> 00:02:47,920
+For example, how should a detector  respond when an object moves but
+
+39
+00:02:47,920 --> 00:02:52,960
+the background stays still? What if the  whole image moves together? What size,
+
+40
+00:02:52,960 --> 00:02:57,200
+contrast or boundary makes a difference?  Those questions lead directly to measurements
+
+41
+00:02:57,200 --> 00:03:02,400
+that a single static center-surround  description might fail to predict.
+
+42
+00:03:02,400 --> 00:03:06,800
+This is a later experiment in isolated  tiger salamander retina, not another panel
+
+43
+00:03:06,800 --> 00:03:13,280
+from the 1959 frog study. The traces show an  example object-motion-sensitive ganglion cell,
+
+44
+00:03:13,280 --> 00:03:16,960
+with firing rates averaged  over ten stimulus repeats.
+
+45
+00:03:16,960 --> 00:03:21,840
+Panel A defines an object region and a  surrounding background. In the global condition,
+
+46
+00:03:21,840 --> 00:03:26,720
+object and background move together. In  the differential condition, their motion
+
+47
+00:03:26,720 --> 00:03:32,480
+differs. In the local condition, the object  moves without the moving background pattern.
+
+48
+00:03:32,480 --> 00:03:35,920
+Here is the crucial control:  the object's trajectory is
+
+49
+00:03:35,920 --> 00:03:40,240
+the same across those conditions.  Before looking at the response,
+
+50
+00:03:40,240 --> 00:03:45,040
+ask whether a detector driven only by that  local trajectory should distinguish them.
+
+51
+00:03:45,040 --> 00:03:49,920
+The cell fires weakly during global motion  and much more during differential or local
+
+52
+00:03:49,920 --> 00:03:54,560
+motion. The surrounding motion changes  the response to the same object movement.
+
+53
+00:03:54,560 --> 00:04:00,000
+That is strong evidence for a context-dependent  computation. It supports an interpretation related
+
+54
+00:04:00,000 --> 00:04:05,280
+to detecting movement of an object relative  to its surroundings. These panels alone don't
+
+55
+00:04:05,280 --> 00:04:10,240
+uniquely locate the suppressive circuit or  prove a particular inhibitory connection.
+
+56
+00:04:10,240 --> 00:04:16,400
+But they give us exactly the kind of controlled  comparison that a circuit model must explain.
+
+57
+00:04:16,400 --> 00:04:20,320
+Across these vertebrate retinas, we  can recognize a common circuit plan.
+
+58
+00:04:20,320 --> 00:04:25,680
+Photoreceptors provide the input. Bipolar and  horizontal cells contribute to processing in the
+
+59
+00:04:25,680 --> 00:04:31,360
+outer retina. Bipolar outputs and amacrine-cell  interactions shape signals in the inner retina,
+
+60
+00:04:31,360 --> 00:04:34,720
+and ganglion cells send spikes toward the brain.
+
+61
+00:04:34,720 --> 00:04:40,000
+The outer and inner plexiform layers mark major  synaptic zones in these sections. Follow the
+
+62
+00:04:40,000 --> 00:04:45,520
+same broad processing stages across the labeled  species, while respecting the source scale bars.
+
+63
+00:04:45,520 --> 00:04:50,720
+Shared cell classes don't imply identical  circuits. Species differ in receptor complements,
+
+64
+00:04:50,720 --> 00:04:56,160
+cell numbers, proportions, local connections  and the spatial distribution of cell types. Even
+
+65
+00:04:56,160 --> 00:05:00,800
+within one cell type, anatomy and response  properties can vary with retinal location.
+
+66
+00:05:00,800 --> 00:05:05,120
+Baden, Euler and Berens emphasize this  comparative perspective. To understand
+
+67
+00:05:05,120 --> 00:05:07,760
+a retinal signal, we need to  know where it was measured,
+
+68
+00:05:07,760 --> 00:05:11,840
+which animal supplied it and which  stimuli and behaviors are relevant.
+
+69
+00:05:11,840 --> 00:05:15,360
+Let's make that spatial allocation  visible by looking at whole-retina
+
+70
+00:05:15,360 --> 00:05:20,080
+maps rather than treating every  patch of retina as equivalent.
+
+71
+00:05:20,080 --> 00:05:24,720
+The upper images suggest different visual  environments. The maps underneath compare
+
+72
+00:05:24,720 --> 00:05:28,320
+where ganglion-cell density is  elevated within each retina.
+
+73
+00:05:28,320 --> 00:05:33,440
+Notice the different patterns: a localized region  of high density, more than one specialized region,
+
+74
+00:05:33,440 --> 00:05:39,040
+or an extended visual streak. These arrangements  can support different sampling demands,
+
+75
+00:05:39,040 --> 00:05:43,760
+such as resolving a small part of the scene  or monitoring a broad horizon. That is an
+
+76
+00:05:43,760 --> 00:05:48,080
+interpretation to examine in relation  to the animal's ecology and behavior,
+
+77
+00:05:48,080 --> 00:05:51,520
+rather than an automatic  explanation of every contour.
+
+78
+00:05:51,520 --> 00:05:56,160
+Be careful about the coordinates.  The optics invert the visual field:
+
+79
+00:05:56,160 --> 00:06:01,840
+dorsal retina samples the lower field, and ventral  retina samples the upper field. A retinal map has
+
+80
+00:06:01,840 --> 00:06:06,240
+to be translated before we describe what region  of the world receives the denser sampling.
+
+81
+00:06:06,240 --> 00:06:11,760
+The white circles mark the optic-nerve heads.  The shading represents approximate elevations
+
+82
+00:06:11,760 --> 00:06:17,200
+relative to each retina's mean ganglion-cell  density, not one common absolute density scale
+
+83
+00:06:17,200 --> 00:06:22,000
+for all species. The maps are comparative  reconstructions from published measurements.
+
+84
+00:06:22,000 --> 00:06:27,440
+So a sample from one retinal patch is informative  about that patch. Generalizing it to the whole
+
+85
+00:06:27,440 --> 00:06:33,280
+retina, or to another animal, requires  evidence about this spatial variation.
+
+86
+00:06:33,280 --> 00:06:38,560
+The horizontal axis is retinal area, and the  vertical axis is the number of ganglion cells.
+
+87
+00:06:38,560 --> 00:06:44,000
+Both are logarithmic. Each point represents a  species in this literature-based comparison.
+
+88
+00:06:44,000 --> 00:06:49,600
+The dashed lines indicate constant mean  ganglion-cell density. If N is cell number,
+
+89
+00:06:49,600 --> 00:06:57,440
+A is area and rho is mean density, then N equals  rho times A. Taking logarithms gives log N equal
+
+90
+00:06:57,440 --> 00:07:03,680
+to log rho plus log A. A constant-density  line therefore has slope one on these axes.
+
+91
+00:07:03,680 --> 00:07:08,800
+Now fix retinal area and move vertically. A  higher point has more ganglion cells within
+
+92
+00:07:08,800 --> 00:07:14,160
+the same area, so its mean ganglion-cell  density is greater. Moving along one dashed
+
+93
+00:07:14,160 --> 00:07:18,720
+line changes total area and cell number  together while preserving the mean density.
+
+94
+00:07:18,720 --> 00:07:22,720
+The considerable spread at similar retinal  areas tells us that eye size alone doesn't
+
+95
+00:07:22,720 --> 00:07:26,880
+specify the number of retinal output  channels. But this is a non-exhaustive
+
+96
+00:07:26,880 --> 00:07:32,320
+sample of one hundred and five species selected  from available quantitative reports. The plot
+
+97
+00:07:32,320 --> 00:07:37,440
+doesn't directly measure acuity, intelligence or  the performance of every cell type. Its measured
+
+98
+00:07:37,440 --> 00:07:42,000
+quantities are area and cell number; behavioral  conclusions need additional information.
+
+99
+00:07:43,600 --> 00:07:47,120
+The comparison also extends  to the inputs. This diagram
+
+100
+00:07:47,120 --> 00:07:51,840
+summarizes photoreceptor complements  across vertebrate lineages: rods,
+
+101
+00:07:51,840 --> 00:07:56,320
+several spectral classes of cones,  amphibian blue rods and double cones.
+
+102
+00:07:56,320 --> 00:08:01,920
+Read the icons as receptor types that are  typically or maximally present in a lineage. They
+
+103
+00:08:01,920 --> 00:08:07,440
+do not show the proportions of rods and cones in  an individual retina. Nor does counting the icons
+
+104
+00:08:07,440 --> 00:08:12,080
+immediately tell us the number of color dimensions  an animal can discriminate behaviorally.
+
+105
+00:08:12,080 --> 00:08:16,880
+There are several evolutionary questions  here. Which opsin genes are related? Which
+
+106
+00:08:16,880 --> 00:08:23,040
+pigments have different spectral sensitivities?  Which receptor-cell specializations evolved?
+
+107
+00:08:23,040 --> 00:08:27,920
+And which comparisons does the downstream  circuitry make? Those questions are connected,
+
+108
+00:08:27,920 --> 00:08:34,240
+but a diagram of present-day receptor complements  cannot collapse them into one simple chronology.
+
+109
+00:08:34,240 --> 00:08:39,520
+Likewise, the nocturnal history of mammalian  ancestors is a useful context for thinking
+
+110
+00:08:39,520 --> 00:08:44,000
+about losses and specializations.  It doesn't mean that rod origins,
+
+111
+00:08:44,000 --> 00:08:48,320
+rod dominance and mammalian nocturnality  are the same evolutionary event.
+
+112
+00:08:48,320 --> 00:08:52,800
+The details get interesting quickly. Even  the claim that primates have three cone
+
+113
+00:08:52,800 --> 00:08:59,040
+classes needs qualifications about lineage and  genotype, which the next slide makes explicit.
+
+114
+00:08:59,040 --> 00:09:03,920
+The usual arrangement in humans, other apes  and Old World monkeys includes separate M
+
+115
+00:09:03,920 --> 00:09:10,480
+and L opsin genes, in addition to the S pigment.  That supports routine trichromacy in both sexes,
+
+116
+00:09:10,480 --> 00:09:15,120
+while allowing for inherited color-vision  deficiencies in particular individuals.
+
+117
+00:09:15,120 --> 00:09:18,080
+Many New World monkey lineages  have a different arrangement:
+
+118
+00:09:18,080 --> 00:09:24,080
+a single polymorphic X-linked M-or-L opsin  locus. A male typically carries one allele there,
+
+119
+00:09:24,080 --> 00:09:29,440
+giving one of those pigment classes plus the S  pigment. A female with suitably different alleles
+
+120
+00:09:29,440 --> 00:09:34,160
+on her two X chromosomes can have distinct  cone populations through random X-chromosome
+
+121
+00:09:34,160 --> 00:09:40,160
+inactivation, giving three spectral classes.  That doesn't make every female trichromatic.
+
+122
+00:09:40,160 --> 00:09:44,080
+Howler monkeys provide another case, with  a separate M-and-L arrangement supporting
+
+123
+00:09:44,080 --> 00:09:48,800
+routine trichromacy in both sexes and  an independent duplication history.
+
+124
+00:09:48,800 --> 00:09:51,440
+There is also a distinction  between a spectral label and
+
+125
+00:09:51,440 --> 00:09:56,640
+a gene family. Human M and L pigments  are both products of the LWS family;
+
+126
+00:09:56,640 --> 00:10:02,720
+a medium-wave label in another vertebrate lineage  need not identify that same evolutionary origin.
+
+127
+00:10:02,720 --> 00:10:08,160
+So receptor complement gives a mechanistic basis  for a prediction about color discrimination. To
+
+128
+00:10:08,160 --> 00:10:14,880
+demonstrate the animal's actual performance,  we still need a controlled behavioral test.
+
+129
+00:10:14,880 --> 00:10:19,920
+Here's the basic ambiguity. For monochromatic  light, the expected number of photons absorbed
+
+130
+00:10:19,920 --> 00:10:24,960
+by a receptor is incident photon number  multiplied by that receptor's spectral
+
+131
+00:10:24,960 --> 00:10:29,200
+sensitivity at the wavelength being  used. That's the expression on the slide.
+
+132
+00:10:29,200 --> 00:10:34,400
+A receptor's response therefore depends on  both wavelength and intensity. Fewer photons
+
+133
+00:10:34,400 --> 00:10:37,840
+at a more effective wavelength can give  the same absorption as more photons at a
+
+134
+00:10:37,840 --> 00:10:43,280
+less effective wavelength. The receptor's output  alone cannot tell us which combination occurred.
+
+135
+00:10:43,280 --> 00:10:47,280
+Comparing receptor classes with different  spectral sensitivities can resolve some of
+
+136
+00:10:47,280 --> 00:10:52,800
+that ambiguity. In the simple monochromatic  case, a ratio of their signals can remove a
+
+137
+00:10:52,800 --> 00:10:57,440
+common intensity factor. Natural spectra  require integrating over wavelength,
+
+138
+00:10:57,440 --> 00:11:01,200
+and different spectra can still  produce matching receptor signals.
+
+139
+00:11:01,200 --> 00:11:05,360
+This matters for dim-light claims.  Human vision becomes increasingly rod
+
+140
+00:11:05,360 --> 00:11:11,520
+dominated as illumination falls, and ordinary  cone-based color discrimination declines. That
+
+141
+00:11:11,520 --> 00:11:16,000
+does not establish a universal moonlight  boundary for color vision in every animal.
+
+142
+00:11:16,000 --> 00:11:19,680
+We need a task that separates color  information from brightness cues,
+
+143
+00:11:19,680 --> 00:11:24,400
+and we need to specify the  species and illumination.
+
+144
+00:11:24,400 --> 00:11:29,120
+The same comparative care applies when we  leave the retina and consider whole brains.
+
+145
+00:11:29,120 --> 00:11:33,920
+An elephant or whale can have a larger  brain than a human. Raw brain mass alone
+
+146
+00:11:33,920 --> 00:11:37,760
+doesn't isolate the neural resources  relevant to a particular behavior.
+
+147
+00:11:37,760 --> 00:11:42,960
+Here brain weight is plotted against body  weight on logarithmic axes. The colored
+
+148
+00:11:42,960 --> 00:11:49,040
+envelopes and labeled examples summarize broad  comparative patterns. To compare brain weights
+
+149
+00:11:49,040 --> 00:11:54,080
+at a fixed body weight, hold the horizontal  coordinate constant and move vertically.
+
+150
+00:11:54,080 --> 00:11:58,640
+An allometric relation can be written as  brain mass equal to a constant times body
+
+151
+00:11:58,640 --> 00:12:03,440
+mass raised to an exponent. On log  axes, that becomes a straight-line
+
+152
+00:12:03,440 --> 00:12:08,080
+relation whose slope is the exponent.  If that exponent differs from one,
+
+153
+00:12:08,080 --> 00:12:12,880
+a raw brain-to-body ratio itself  changes systematically with body size.
+
+154
+00:12:12,880 --> 00:12:18,000
+So a careful comparison asks relative to which  scaling relationship, within which group and for
+
+155
+00:12:18,000 --> 00:12:24,160
+which biological question? This figure motivates  those questions. It doesn't supply an intelligence
+
+156
+00:12:24,160 --> 00:12:28,960
+ranking or establish a causal explanation  for the position of any particular species.
+
+157
+00:12:28,960 --> 00:12:31,760
+Let's now compare organization and connectivity,
+
+158
+00:12:31,760 --> 00:12:35,200
+where we can make more specific  predictions about visual processing.
+
+159
+00:12:36,720 --> 00:12:40,720
+This is the generalized mammalian  diagram from Nauta and Feirtag that
+
+160
+00:12:40,720 --> 00:12:45,440
+we've used to organize sensory pathways.  It is schematic, so treat it as a guide
+
+161
+00:12:45,440 --> 00:12:49,280
+to routes and relationships rather  than the shape of one literal brain.
+
+162
+00:12:49,280 --> 00:12:54,560
+Find the retinal input and follow the optic  pathway. One major route reaches the lateral
+
+163
+00:12:54,560 --> 00:13:00,480
+geniculate nucleus and then visual cortex. Other  retinal projections reach midbrain structures,
+
+164
+00:13:00,480 --> 00:13:05,920
+including the superior colliculus, and participate  in additional routes and orienting circuits.
+
+165
+00:13:05,920 --> 00:13:10,400
+The familiar retina-to-thalamus-to-cortex  sequence is therefore part of a branching
+
+166
+00:13:10,400 --> 00:13:15,200
+system. Sensory input is distributed to  circuits that interact with one another
+
+167
+00:13:15,200 --> 00:13:18,480
+and contribute to different aspects of behavior.
+
+168
+00:13:18,480 --> 00:13:23,440
+The earlier receptive-field models help us  ask what signals are carried along a route.
+
+169
+00:13:23,440 --> 00:13:28,800
+The anatomy lets us ask where those signals  go and which other signals can influence them.
+
+170
+00:13:28,800 --> 00:13:32,800
+To compare mammals with birds, we'll  first make two selected ascending routes
+
+171
+00:13:32,800 --> 00:13:37,680
+explicit in a primate example. That gives  us defined structures and relays to compare,
+
+172
+00:13:37,680 --> 00:13:42,400
+instead of relying on the broad  appearance of the forebrain.
+
+173
+00:13:42,400 --> 00:13:47,360
+Pallium refers to a broad territory of the  telencephalon, the forebrain region that
+
+174
+00:13:47,360 --> 00:13:53,360
+forms the cerebral hemispheres. In mammals it  includes neocortex, hippocampal and olfactory
+
+175
+00:13:53,360 --> 00:13:59,840
+cortical regions, and pallial nuclei. Here we are  following selected routes into its cortical parts.
+
+176
+00:13:59,840 --> 00:14:05,520
+The upper route is geniculostriate: retina  to lateral geniculate nucleus, then V1,
+
+177
+00:14:05,520 --> 00:14:12,720
+then extrastriate cortex. The lower route is  tectopulvinar: retina to superior colliculus, then
+
+178
+00:14:12,720 --> 00:14:20,640
+pulvinar, then extrastriate cortex. Area MT is one  demonstrated cortical target of that second route.
+
+179
+00:14:20,640 --> 00:14:25,200
+Both illustrated routes pass through a  thalamic relay before reaching cortex.
+
+180
+00:14:25,200 --> 00:14:28,320
+The superior colliculus is  the mammalian optic tectum,
+
+181
+00:14:28,320 --> 00:14:33,440
+a midbrain structure. It is not another  name for the lateral geniculate nucleus.
+
+182
+00:14:33,440 --> 00:14:37,120
+The lower connection is more than  a convenient arrow in a diagram.
+
+183
+00:14:37,120 --> 00:14:41,120
+Berman and Wurtz physiologically  identified macaque pulvinar neurons
+
+184
+00:14:41,120 --> 00:14:45,440
+receiving superior-colliculus input  and projecting to MT. That supplies
+
+185
+00:14:45,440 --> 00:14:49,760
+evidence for a particular relay path,  with a particular species and target.
+
+186
+00:14:49,760 --> 00:14:54,400
+These are selected ascending routes.  The diagram omits extensive feedback,
+
+187
+00:14:54,400 --> 00:14:56,800
+other retinal targets and  additional routes that can
+
+188
+00:14:56,800 --> 00:15:01,840
+bypass V1. Uniform arrow sizes here  don't measure projection strengths.
+
+189
+00:15:01,840 --> 00:15:04,560
+Now compare the organizational problem in a bird:
+
+190
+00:15:04,560 --> 00:15:09,920
+how do retinal signals reach pallial  circuits, and which relays carry them?
+
+191
+00:15:09,920 --> 00:15:12,560
+This pigeon example again shows a direct retinal
+
+192
+00:15:12,560 --> 00:15:16,480
+route to a thalamic relay and a  route through the optic tectum.
+
+193
+00:15:16,480 --> 00:15:22,080
+Follow the thalamofugal route first:  retina, dorsal lateral geniculate complex,
+
+194
+00:15:22,080 --> 00:15:29,120
+then visual Wulst in the hyperpallium. The  diagram abbreviates the thalamic relay as G L d.
+
+195
+00:15:29,120 --> 00:15:31,120
+Now follow the tectofugal route:
+
+196
+00:15:31,120 --> 00:15:36,880
+retina, optic tectum, nucleus rotundus and  entopallium. The tectum is in the midbrain;
+
+197
+00:15:36,880 --> 00:15:42,880
+rotundus is the thalamic relay; entopallium is  a pallial target. That last destination is a
+
+198
+00:15:42,880 --> 00:15:47,120
+forebrain region, rather than a general  projection to the rest of the body.
+
+199
+00:15:47,120 --> 00:15:52,720
+Both routes contribute to a larger network.  Their participation in visual analysis and
+
+200
+00:15:52,720 --> 00:15:58,960
+behavior has to be studied through recordings,  connections and perturbations. A similar route
+
+201
+00:15:58,960 --> 00:16:04,000
+arrangement across groups invites comparative  hypotheses, but the drawing alone doesn't
+
+202
+00:16:04,000 --> 00:16:09,520
+establish a one-to-one evolutionary match between  every avian nucleus and a mammalian region.
+
+203
+00:16:09,520 --> 00:16:15,040
+We can now look across vertebrate groups  while keeping those limits in mind.
+
+204
+00:16:15,040 --> 00:16:19,120
+The upper schematic places visual  analysis and stimulus selection
+
+205
+00:16:19,120 --> 00:16:22,400
+in an interacting forebrain-midbrain system.
+
+206
+00:16:22,400 --> 00:16:28,000
+The lower panels compare the relative emphasis  of selected retinal routes in different groups.
+
+207
+00:16:28,000 --> 00:16:32,400
+In many fish and amphibian examples,  retinal projections to the tectum
+
+208
+00:16:32,400 --> 00:16:37,040
+are especially prominent. The pigeon  comparison emphasizes a substantial
+
+209
+00:16:37,040 --> 00:16:41,040
+tectofugal route alongside the  route to the Wulst. In primates,
+
+210
+00:16:41,040 --> 00:16:45,600
+the geniculostriate route is especially  important for detailed visual processing,
+
+211
+00:16:45,600 --> 00:16:50,720
+while collicular and associated circuits continue  to contribute to selection and orienting.
+
+212
+00:16:50,720 --> 00:16:54,800
+The source uses arrow widths schematically  to represent relative retinal projection
+
+213
+00:16:54,800 --> 00:16:58,560
+proportions. We shouldn't convert  the drawing into new numerical
+
+214
+00:16:58,560 --> 00:17:03,440
+estimates or treat one example as a complete  description of every species in its group.
+
+215
+00:17:03,440 --> 00:17:07,440
+Analyzing what is present and selecting  a location or object for priority are
+
+216
+00:17:07,440 --> 00:17:12,000
+interacting computations. A simple  assignment of one entire route to
+
+217
+00:17:12,000 --> 00:17:16,000
+perception and another entirely to  movement would miss that interaction.
+
+218
+00:17:16,000 --> 00:17:20,800
+This comparison also raises a broader  anatomical question. Birds can perform
+
+219
+00:17:20,800 --> 00:17:24,000
+sophisticated visual tasks,  yet much of their forebrain
+
+220
+00:17:24,000 --> 00:17:30,160
+looks different from mammalian neocortex.  How should we interpret that difference?
+
+221
+00:17:30,160 --> 00:17:34,240
+You may have heard someone explain a  behavior by invoking a reptilian brain,
+
+222
+00:17:34,240 --> 00:17:37,920
+an emotional mammalian brain  and a newer rational cortex.
+
+223
+00:17:37,920 --> 00:17:42,560
+That popular story is associated  with MacLean's triune-brain account.
+
+224
+00:17:42,560 --> 00:17:47,600
+The historical model proposed successive  reptilian, early mammalian and later mammalian
+
+225
+00:17:47,600 --> 00:17:53,360
+formations. In MacLean's account, the R-complex  was associated primarily with basal ganglia;
+
+226
+00:17:53,360 --> 00:17:58,720
+it was not simply the brainstem or cerebellum.  His proposed limbic and neomammalian formations
+
+227
+00:17:58,720 --> 00:18:03,360
+were also more complicated than a cartoon  that assigns all emotion to one box and all
+
+228
+00:18:03,360 --> 00:18:07,680
+reasoning to another. He described  interactions among the formations.
+
+229
+00:18:07,680 --> 00:18:12,560
+We should represent a historical theory  fairly before evaluating it. The important
+
+230
+00:18:12,560 --> 00:18:16,640
+question is whether whole anatomical  systems are adequately understood as
+
+231
+00:18:16,640 --> 00:18:21,440
+successive evolutionary additions with  those broad functional identities.
+
+232
+00:18:21,440 --> 00:18:25,200
+Here's one of the questions that makes  the story difficult. Where would the bird
+
+233
+00:18:25,200 --> 00:18:30,160
+fit? A modern bird is neither a preserved  human ancestor nor an intermediate stage
+
+234
+00:18:30,160 --> 00:18:34,960
+on a ladder toward us. Its brain has  its own evolutionary history. We need
+
+235
+00:18:34,960 --> 00:18:41,600
+comparative evidence that can account for both  shared ancestry and lineage-specific change.
+
+236
+00:18:41,600 --> 00:18:47,280
+The photographs compare a zebra finch and a  human. The main views use different scales;
+
+237
+00:18:47,280 --> 00:18:51,840
+the source also includes a small finch  inset at the scale of the human brain.
+
+238
+00:18:51,840 --> 00:18:56,320
+We cannot read a volume ratio from the  widths of the two large photographs.
+
+239
+00:18:56,320 --> 00:18:59,920
+The human cerebral surface is highly  folded, while the exposed songbird
+
+240
+00:18:59,920 --> 00:19:04,960
+surface appears much smoother. That is a real  anatomical contrast. But it doesn't tell us
+
+241
+00:19:04,960 --> 00:19:09,520
+which underlying territories are pallial or  what computations their circuits support.
+
+242
+00:19:09,520 --> 00:19:12,960
+For that, we need to examine  internal organization, development,
+
+243
+00:19:12,960 --> 00:19:18,400
+cell properties and connections. Much of the  avian pallium has a nuclear arrangement rather
+
+244
+00:19:18,400 --> 00:19:23,760
+than the mammalian six-layered neocortex.  Some avian territories also have laminar
+
+245
+00:19:23,760 --> 00:19:28,880
+or columnar organization. A smooth surface  therefore cannot be used as a shortcut for
+
+246
+00:19:28,880 --> 00:19:33,760
+concluding that the animal has little  pallium or only enlarged basal ganglia.
+
+247
+00:19:33,760 --> 00:19:36,160
+The next comparison shows  how the interpretation of
+
+248
+00:19:36,160 --> 00:19:41,680
+the same avian forebrain changed when that  additional evidence was brought to bear.
+
+249
+00:19:41,680 --> 00:19:45,360
+The two pigeon panels show different  classifications of the forebrain,
+
+250
+00:19:45,360 --> 00:19:50,240
+not an evolutionary transformation of the  pictured tissue. The macaque panel supplies
+
+251
+00:19:50,240 --> 00:19:55,440
+a mammalian comparison. Equal display  widths are not a common anatomical scale.
+
+252
+00:19:55,440 --> 00:20:00,560
+Historically, the nuclear appearance of much of  the avian forebrain encouraged its classification
+
+253
+00:20:00,560 --> 00:20:07,200
+as enlarged basal ganglia. That interpretation  influenced the names given to its regions. If
+
+254
+00:20:07,200 --> 00:20:13,120
+a name contains striatum, it's easy to carry a  basal-ganglia assumption into the next experiment.
+
+255
+00:20:13,120 --> 00:20:18,160
+Developmental, molecular, neurochemical  and connectional evidence instead supports
+
+256
+00:20:18,160 --> 00:20:22,960
+a large avian pallium with distinct  subpallial basal-ganglia territories.
+
+257
+00:20:22,960 --> 00:20:25,920
+Nuclear organization can occur within pallium.
+
+258
+00:20:25,920 --> 00:20:30,560
+That changes the questions we ask. We  can investigate how a pallial circuit
+
+259
+00:20:30,560 --> 00:20:33,520
+with a different arrangement  implements sensory processing,
+
+260
+00:20:33,520 --> 00:20:37,840
+learning or behavioral control. We don't  have to force every structure into a
+
+261
+00:20:37,840 --> 00:20:42,080
+hierarchy based on how much it resembles  the outer mammalian cortical sheet.
+
+262
+00:20:42,080 --> 00:20:47,040
+But shared pallial identity is still  a broad anatomical claim. It doesn't
+
+263
+00:20:47,040 --> 00:20:51,280
+automatically specify which particular  mammalian cortical area corresponds to
+
+264
+00:20:51,280 --> 00:20:57,200
+each avian nucleus. We need evidence at the  level of the comparison we want to make.
+
+265
+00:20:57,200 --> 00:21:02,160
+Here are two kinds of evidence behind the revised  interpretation. On the left, the adult pigeon
+
+266
+00:21:02,160 --> 00:21:08,240
+section shows dense tyrosine-hydroxylase-positive  innervation in striatum. This marker highlights a
+
+267
+00:21:08,240 --> 00:21:13,040
+particular chemical organization; it doesn't  label all basal-ganglia components equally.
+
+268
+00:21:13,040 --> 00:21:18,880
+On the right, the developing chicken section  comes from embryonic day ten. Dlx2 expression
+
+269
+00:21:18,880 --> 00:21:23,840
+identifies developing subpallial territory,  and Wnt7b contributes evidence about the
+
+270
+00:21:23,840 --> 00:21:27,920
+pallial-subpallial boundary in the source  panel. These are developmental measurements
+
+271
+00:21:27,920 --> 00:21:32,080
+that help interpret territories whose adult  cell arrangements may look unfamiliar.
+
+272
+00:21:32,080 --> 00:21:37,040
+The panels use different species, stages  and scale bars: two millimeters on the left
+
+273
+00:21:37,040 --> 00:21:42,480
+and half a millimeter on the right. We should  compare the biological organization they reveal,
+
+274
+00:21:42,480 --> 00:21:45,360
+not the apparent sizes of the displayed images.
+
+275
+00:21:45,360 --> 00:21:50,160
+The terminology reflects that evidence.  Neostriatum became nidopallium,
+
+276
+00:21:50,160 --> 00:21:54,320
+and hyperstriatum ventrale became  mesopallium. Those changes remove a
+
+277
+00:21:54,320 --> 00:21:58,640
+misleading implication that the named  pallial regions are simply striatum.
+
+278
+00:21:58,640 --> 00:22:03,920
+The distinction between pallial and pallidal  also matters: pallidal refers to pallidum,
+
+279
+00:22:03,920 --> 00:22:09,520
+a basal-ganglia component. Broad developmental  identity, adult regional correspondence and
+
+280
+00:22:09,520 --> 00:22:15,280
+similar computational function are related  questions that require different tests.
+
+281
+00:22:15,280 --> 00:22:19,600
+The three rows address different parts  of the evolutionary and functional story.
+
+282
+00:22:19,600 --> 00:22:22,960
+Developmental comparisons in chick  and mouse support shared pallial and
+
+283
+00:22:22,960 --> 00:22:26,000
+subpallial territories. That challenges a simple
+
+284
+00:22:26,000 --> 00:22:30,560
+account in which entire forebrain systems  appear as separate successive additions.
+
+285
+00:22:30,560 --> 00:22:36,400
+It doesn't establish a one-to-one correspondence  between every adult nucleus and cortical area.
+
+286
+00:22:36,400 --> 00:22:42,160
+Comparative single-cell studies in reptiles reveal  both conservation and diversification of cell-type
+
+287
+00:22:42,160 --> 00:22:47,680
+programs relevant to mammalian cortical evolution.  Living reptiles are comparison lineages,
+
+288
+00:22:47,680 --> 00:22:53,840
+not unchanged snapshots of our ancestors. Shared  programs can coexist with genuine innovations.
+
+289
+00:22:53,840 --> 00:22:58,960
+The human decision-making study addresses  a functional claim. Damage to amygdala
+
+290
+00:22:58,960 --> 00:23:04,080
+and damage to ventromedial prefrontal cortex  both impaired performance in a common task,
+
+291
+00:23:04,080 --> 00:23:09,200
+with distinct physiological consequences.  That supports interacting contributions
+
+292
+00:23:09,200 --> 00:23:12,560
+to decision-making rather than an  anatomical wall between emotion
+
+293
+00:23:12,560 --> 00:23:16,160
+and cognition. It doesn't make  the structures interchangeable.
+
+294
+00:23:16,160 --> 00:23:20,400
+No one row settles every detail  of MacLean's writings. Together,
+
+295
+00:23:20,400 --> 00:23:25,120
+these comparisons support an account in  which inherited systems continue to change,
+
+296
+00:23:25,120 --> 00:23:29,360
+specialize and interact across  lineages. We can recognize new
+
+297
+00:23:29,360 --> 00:23:35,600
+features without turning living animals into  successive rungs of a human-centered ladder.
+
+298
+00:23:35,600 --> 00:23:40,560
+Let's bring together three lessons from this  comparative tour of vision and brain evolution.
+
+299
+00:23:40,560 --> 00:23:45,600
+First, the retina does more than transmit an  image. The frog experiments and the salamander
+
+300
+00:23:45,600 --> 00:23:51,120
+object-motion experiment show feature-selective  signals in retinal output. A useful model must
+
+301
+00:23:51,120 --> 00:23:55,920
+explain which stimulus distinctions a  cell preserves, and which it suppresses.
+
+302
+00:23:55,920 --> 00:24:01,280
+Second, a shared retinal plan can support  different visual capacities. Receptor complements,
+
+303
+00:24:01,280 --> 00:24:06,400
+retinal sampling and neural comparisons all  matter. The principle of univariance explains
+
+304
+00:24:06,400 --> 00:24:11,680
+why a single receptor class cannot distinguish  wavelength from intensity; color discrimination
+
+305
+00:24:11,680 --> 00:24:16,720
+requires comparing signals from receptor  classes with different spectral sensitivities.
+
+306
+00:24:16,720 --> 00:24:22,560
+Claims about visual ability need a species, a  retinal location and a tested set of conditions.
+
+307
+00:24:22,560 --> 00:24:27,520
+Third, brain evolution involves shared  ancestry and lineage-specific change.
+
+308
+00:24:27,520 --> 00:24:31,360
+Comparing visual pathways and the avian  pallium shows why a mammalian-looking
+
+309
+00:24:31,360 --> 00:24:36,800
+outer cortical sheet is a poor stand-in for  anatomical identity or computational capacity.
+
+310
+00:24:36,800 --> 00:24:39,760
+Developmental, molecular and  connectional evidence helps us
+
+311
+00:24:39,760 --> 00:24:44,160
+test those comparisons without arranging  living species on a ladder toward humans.
+
+312
+00:24:44,160 --> 00:24:48,160
+Across both parts of Lecture twenty,  our method has been the same: describe a
+
+313
+00:24:48,160 --> 00:24:53,200
+response quantitatively, propose a mechanism, and  choose an experiment that distinguishes it from
+
+314
+00:24:53,200 --> 00:24:59,760
+alternatives. Then ask how far the conclusion  extends across cells, circuits and species.
+
+315
+00:25:00,640 --> 00:25:05,280
+As you read the next neuroscience  paper, try to identify the observation,
+
+316
+00:25:05,280 --> 00:25:07,840
+the proposed explanation and the comparison that
+
+317
+00:25:07,840 --> 00:25:12,960
+could reveal where that explanation fails.  Those questions turn an interesting response
+
+318
+00:25:12,960 --> 00:25:17,120
+into a testable account of how a nervous  system works. Thank you for listening.

@@ -4,7 +4,12 @@ The course brings together electrophysiology, mathematical modeling, and dynamic
 
 ## Syllabus and calendar
 
-The current syllabus, calendar, assignments, and class announcements are available in [Blackboard](https://blackboard.wm.edu/ultra/courses/_40085_1/outline). Use the current course documents for dates and assessment information.
+Current term: **Fall 2026**.
+
+- [Fall 2026 syllabus · Blackboard](https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3609072_1?view=content&state=view)
+- [Fall 2026 calendar · Blackboard](https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3609074_1?view=content&state=view)
+
+Assignments, announcements, and current course instructions remain in [Blackboard](https://blackboard.wm.edu/ultra/courses/_40085_1/outline).
 
 ## Textbook
 
@@ -14,9 +19,9 @@ The [existing online materials collection](https://gregconradismith.github.io/ce
 
 ## Using the lecture materials
 
-Start with the lecture recording, follow the relevant figures in the slides, and return to the assigned book chapters and research articles. Lecture 3 includes a searchable transcript with links to the corresponding points in the video.
+Start with the lecture recording, follow the relevant figures in the slides, and return to the assigned book chapters and research articles. All 24 narrated lectures include searchable transcripts with links to the corresponding points in the video.
 
-Slides and restricted readings are linked through the lecture’s Blackboard resources and require course access. Public citation and publisher links are listed on the readings page.
+Each lecture page links to slides, the YouTube video, required and recommended readings, and the approved narration TXT. Students can open PDFs through Blackboard using their course access. PDF links to the private GitHub companion are also retained for readers with separate repository access. Public DOI and publisher links are listed alongside the readings.
 
 ## Narration and authorship
 

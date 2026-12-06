@@ -1,0 +1,1556 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,020 --> 00:00:39,980
+In Lecture 2 we begin describing
+biological signals quantitatively.
+
+13
+00:00:40,020 --> 00:00:44,300
+We will compare postsynaptic potentials,
+estimate characteristic times,
+
+14
+00:00:44,390 --> 00:00:47,000
+and learn a precise language for the
+shapes of functions.
+
+15
+00:00:47,020 --> 00:00:50,040
+A central distinction is between a
+quantitative difference,
+
+16
+00:00:50,060 --> 00:00:52,980
+such as a larger amplitude, and a
+qualitative difference,
+
+17
+00:00:53,000 --> 00:00:55,170
+such as an additional phase of curvature.
+
+18
+00:00:55,820 --> 00:01:00,360
+These tools will help us read experimental
+traces and analyze models.
+
+19
+00:01:00,490 --> 00:01:04,210
+Keep asking what is on each axis, which
+interval is being considered,
+
+20
+00:01:04,280 --> 00:01:07,590
+and which features survive a change in the
+scale of the axes.
+
+21
+00:01:09,170 --> 00:01:13,490
+The presynaptic terminal releases
+neurotransmitter into a synaptic cleft.
+
+22
+00:01:13,620 --> 00:01:17,920
+Transmitter binds receptors on the
+postsynaptic membrane and changes ionic
+
+23
+00:01:17,940 --> 00:01:21,440
+conductances, either directly or through a
+signaling pathway.
+
+24
+00:01:21,460 --> 00:01:25,470
+Those conductance changes alter membrane
+current and therefore voltage.
+
+25
+00:01:25,490 --> 00:01:30,300
+Its shape can reflect several processes:
+release, receptor activation,
+
+26
+00:01:30,440 --> 00:01:33,070
+channel kinetics, and electrical filtering
+by the membrane.
+
+27
+00:01:34,650 --> 00:01:36,740
+In this schematic experiment,
+
+28
+00:01:36,760 --> 00:01:40,930
+one electrode stimulates the presynaptic
+neuron and another records voltage in the
+
+29
+00:01:40,950 --> 00:01:46,090
+postsynaptic neuron. The small upward
+deflection is an excitatory postsynaptic
+
+30
+00:01:46,110 --> 00:01:50,850
+potential, or EPSP. It depolarizes the
+membrane in this example and can increase
+
+31
+00:01:50,870 --> 00:01:52,650
+the probability of a spike.
+
+32
+00:01:52,810 --> 00:01:55,610
+The EPSP is a graded voltage response.
+
+33
+00:01:56,110 --> 00:02:00,910
+Later we will express synaptic current as
+a conductance times a driving force.
+
+34
+00:02:01,050 --> 00:02:04,630
+That description will explain why the
+voltage response depends on the
+postsynaptic
+
+35
+00:02:04,650 --> 00:02:06,920
+voltage as well as receptor activation.
+
+36
+00:02:08,460 --> 00:02:13,190
+The recording now shows a downward,
+hyperpolarizing postsynaptic response.
+
+37
+00:02:13,340 --> 00:02:15,500
+This is one familiar form of inhibition.
+
+38
+00:02:15,520 --> 00:02:19,050
+The relevant comparison includes the
+synaptic reversal potential,
+
+39
+00:02:19,070 --> 00:02:23,030
+the initial membrane voltage, and the
+effect on spike generation.
+
+40
+00:02:23,150 --> 00:02:26,470
+For this figure, identify the stimulus,
+the recording site,
+
+41
+00:02:26,490 --> 00:02:28,520
+and the sign of the voltage response.
+
+42
+00:02:29,080 --> 00:02:33,240
+We will develop the current-balance
+reasoning needed to generalize beyond the
+
+43
+00:02:33,260 --> 00:02:34,020
+schematic.
+
+44
+00:02:35,400 --> 00:02:39,470
+Two excitatory inputs arrive close enough
+in time that their voltage responses
+
+45
+00:02:39,490 --> 00:02:41,730
+overlap. In the drawing,
+
+46
+00:02:41,750 --> 00:02:46,600
+the combined depolarization reaches a
+threshold and a much larger action
+potential
+
+47
+00:02:46,620 --> 00:02:51,030
+follows. The graded postsynaptic response
+and the regenerative spike are different
+
+48
+00:02:51,050 --> 00:02:52,020
+phenomena.
+
+49
+00:02:52,560 --> 00:02:56,670
+Notice also that the resting level and
+threshold shown here are illustrative
+
+50
+00:02:56,690 --> 00:02:58,160
+values for this schematic.
+
+51
+00:02:59,660 --> 00:03:04,390
+These recordings compare membrane voltage
+during two maintained current steps.
+
+52
+00:03:04,510 --> 00:03:07,330
+The smaller step produces relatively
+sparse firing,
+
+53
+00:03:07,350 --> 00:03:10,610
+while the larger step produces a faster
+train of spikes.
+
+54
+00:03:10,630 --> 00:03:13,750
+The applied current is approximately
+constant during each step,
+
+55
+00:03:13,820 --> 00:03:15,400
+and the voltage changes over time.
+
+56
+00:03:16,050 --> 00:03:18,350
+Read the current and voltage scales
+separately,
+
+57
+00:03:18,370 --> 00:03:22,900
+and distinguish the spacing of spikes from
+the duration of an individual spike.
+
+58
+00:03:22,920 --> 00:03:26,920
+A later model will connect firing behavior
+to voltage-dependent currents;
+
+59
+00:03:26,940 --> 00:03:31,340
+for now the traces motivate careful
+descriptions of timing and waveform.
+
+60
+00:03:32,840 --> 00:03:36,910
+The anatomical drawing locates trigeminal
+and geniculate ganglia in relation to
+
+61
+00:03:36,930 --> 00:03:40,980
+cranial nerve pathways. The following
+recordings concern cultured neurons from
+
+62
+00:03:41,000 --> 00:03:45,610
+these populations. Our immediate purpose
+is to recognize that action potentials
+
+63
+00:03:45,630 --> 00:03:49,200
+can differ in their detailed shapes even
+though both count as spikes.
+
+64
+00:03:49,220 --> 00:03:53,900
+Those differences can reveal differences
+in underlying membrane mechanisms.
+
+65
+00:03:55,550 --> 00:03:59,140
+The upper traces show voltage during
+action potentials in trigeminal and
+
+66
+00:03:59,160 --> 00:04:03,310
+geniculate neurons. The lower traces show
+rates of voltage change.
+
+67
+00:04:03,410 --> 00:04:06,130
+The arrows draw attention to features of
+repolarization,
+
+68
+00:04:06,150 --> 00:04:08,200
+including a shoulder in one example.
+
+69
+00:04:08,610 --> 00:04:12,330
+A shoulder can be easier to identify as a
+change in the derivative than as a small
+
+70
+00:04:12,350 --> 00:04:14,250
+bend in the voltage trace.
+
+71
+00:04:14,270 --> 00:04:18,510
+The figure illustrates a general method:
+derivatives expose when a response is
+
+72
+00:04:18,630 --> 00:04:22,440
+rising or falling rapidly and whether the
+rate of change itself changes direction.
+
+73
+00:04:24,090 --> 00:04:27,790
+This slide places a striatal neuron in its
+circuit setting and shows its
+
+74
+00:04:28,060 --> 00:04:32,980
+morphology. Cortical stimulation can
+recruit synaptic input to the striatal
+cell;
+
+75
+00:04:33,180 --> 00:04:36,740
+direct current injection instead acts
+through the recording electrode.
+
+76
+00:04:36,940 --> 00:04:40,520
+Those are distinct experimental
+manipulations even if both can produce
+
+77
+00:04:40,690 --> 00:04:42,350
+depolarization and spikes.
+
+78
+00:04:43,000 --> 00:04:47,040
+Circuit stimulation includes presynaptic
+and synaptic processes,
+
+79
+00:04:47,140 --> 00:04:51,230
+while current injection more directly
+probes the cell's response to an imposed
+
+80
+00:04:51,250 --> 00:04:55,220
+current. The next slide compares these
+conditions and spontaneous activity.
+
+81
+00:04:56,750 --> 00:04:59,820
+The columns compare cortical stimulation,
+a current pulse,
+
+82
+00:04:59,840 --> 00:05:04,140
+and spontaneous activity. The upper row
+shows the broader voltage response,
+
+83
+00:05:04,160 --> 00:05:08,240
+while the lower row magnifies spike onset.
+Notice the different time scales.
+
+84
+00:05:09,030 --> 00:05:13,330
+The numbers beside the lower traces mark
+voltages associated with spike initiation
+
+85
+00:05:13,350 --> 00:05:14,490
+in these examples.
+
+86
+00:05:15,140 --> 00:05:18,490
+Similar-looking spikes can be embedded in
+very different slow voltage
+
+87
+00:05:18,510 --> 00:05:19,410
+trajectories.
+
+88
+00:05:20,850 --> 00:05:25,490
+The membrane potential alternates between
+relatively hyperpolarized down states
+
+89
+00:05:25,870 --> 00:05:27,600
+and depolarized up states,
+
+90
+00:05:27,620 --> 00:05:31,460
+with spikes occurring during parts of the
+depolarized episodes.
+
+91
+00:05:31,610 --> 00:05:35,330
+The marked levels near minus seventy-eight
+and minus fifty-four millivolts orient
+
+92
+00:05:35,350 --> 00:05:37,150
+us to this particular recording.
+
+93
+00:05:38,800 --> 00:05:42,710
+These five recordings show responses of
+identified neurons in a female cricket's
+
+94
+00:05:42,730 --> 00:05:47,120
+auditory pathway. A sound stimulus drives
+activity at the bottom,
+
+95
+00:05:47,140 --> 00:05:50,770
+while other cells show excitation,
+inhibition, delayed responses,
+
+96
+00:05:50,790 --> 00:05:52,390
+and different spike patterns.
+
+97
+00:05:52,410 --> 00:05:56,830
+Compare the timing of the blue cell's
+hyperpolarization with its later
+
+98
+00:05:56,850 --> 00:06:00,260
+depolarizing rebound and with responses in
+the other cells.
+
+99
+00:06:01,910 --> 00:06:05,780
+The diagram adds the proposed circuit
+organization beside the same response
+
+100
+00:06:05,800 --> 00:06:10,900
+traces. Excitatory and inhibitory
+interactions transform the auditory input
+before
+
+101
+00:06:10,920 --> 00:06:13,370
+the feature-selective output. In
+particular,
+
+102
+00:06:13,390 --> 00:06:17,660
+inhibition followed by a delayed response
+can contribute to a timing-sensitive
+
+103
+00:06:17,720 --> 00:06:19,960
+computation when combined with another
+input.
+
+104
+00:06:20,440 --> 00:06:24,290
+This is another reason to develop a
+language for response shape, latency,
+
+105
+00:06:24,310 --> 00:06:25,590
+and characteristic time.
+
+106
+00:06:27,050 --> 00:06:31,140
+An ionotropic receptor is itself an ion
+channel.
+
+107
+00:06:31,160 --> 00:06:33,580
+Ligand binding changes the channel's
+activity,
+
+108
+00:06:33,730 --> 00:06:35,890
+directly changing membrane conductance.
+
+109
+00:06:35,910 --> 00:06:40,360
+A metabotropic receptor acts through
+intracellular signaling that subsequently
+
+110
+00:06:40,380 --> 00:06:43,740
+regulates channels or other effectors. In
+the schematic,
+
+111
+00:06:43,760 --> 00:06:48,550
+the extra signaling steps separate
+receptor activation from the membrane
+current.
+
+112
+00:06:49,130 --> 00:06:52,630
+This distinction helps explain why the
+examples that follow have different timing
+
+113
+00:06:52,650 --> 00:06:53,370
+and shape.
+
+114
+00:06:54,830 --> 00:06:58,300
+The blue ionotropic response rises
+promptly and decays,
+
+115
+00:06:58,350 --> 00:07:00,940
+while the black metabotropic response has
+a slower,
+
+116
+00:07:00,960 --> 00:07:03,200
+more gradual onset and a broader peak.
+
+117
+00:07:03,680 --> 00:07:06,490
+Both are transient depolarizing responses.
+
+118
+00:07:06,510 --> 00:07:09,370
+They differ quantitatively in amplitude
+and duration,
+
+119
+00:07:09,390 --> 00:07:12,860
+and we will show that they also differ
+qualitatively in the sequence of curvature
+
+120
+00:07:13,120 --> 00:07:15,520
+changes. Start with the axis scales.
+
+121
+00:07:16,020 --> 00:07:20,110
+A curve that looks narrow on one plot may
+look broad after rescaling,
+
+122
+00:07:20,130 --> 00:07:23,650
+so visual comparisons require a clear
+statement of whether physical units or
+
+123
+00:07:23,670 --> 00:07:25,800
+normalized coordinates are being used.
+
+124
+00:07:27,440 --> 00:07:31,160
+One way to quantify duration is the full
+width at half maximum.
+
+125
+00:07:31,180 --> 00:07:34,790
+Measure the height of the response above
+its baseline, find half that height,
+
+126
+00:07:34,810 --> 00:07:38,220
+and measure the time between the rising
+and falling crossings.
+
+127
+00:07:38,240 --> 00:07:42,640
+In these examples, the marked widths are
+about five milliseconds and fifty-three
+
+128
+00:07:42,660 --> 00:07:43,620
+milliseconds.
+
+129
+00:07:44,000 --> 00:07:48,830
+This measure describes how long the
+response remains above a specified
+fraction of
+
+130
+00:07:48,850 --> 00:07:54,290
+its peak. The characteristic time
+introduced next uses the largest absolute
+rate
+
+131
+00:07:54,310 --> 00:07:57,950
+of change. The next definition,
+characteristic time,
+
+132
+00:07:57,970 --> 00:08:01,180
+answers a different question and can
+therefore give a very different number.
+
+133
+00:08:02,700 --> 00:08:07,460
+We want a time scale that captures how
+rapidly a signal can change relative to
+the
+
+134
+00:08:07,480 --> 00:08:08,880
+total size of its change.
+
+135
+00:08:08,900 --> 00:08:13,620
+A response with a brief sharp edge and a
+long tail can have a short characteristic
+
+136
+00:08:13,640 --> 00:08:16,160
+time even when its overall duration is
+long.
+
+137
+00:08:16,570 --> 00:08:21,550
+The definition compares a vertical range
+with a maximum absolute slope.
+
+138
+00:08:21,570 --> 00:08:25,530
+This construction is useful for voltage
+traces, chemical signals,
+
+139
+00:08:25,550 --> 00:08:26,950
+and other smooth functions,
+
+140
+00:08:26,970 --> 00:08:30,320
+provided we specify the interval and the
+measured signal clearly.
+
+141
+00:08:31,970 --> 00:08:33,940
+Let the signal be s of t.
+
+142
+00:08:34,040 --> 00:08:37,820
+Subtract its minimum from its maximum on
+the interval of interest to obtain its
+
+143
+00:08:37,840 --> 00:08:41,520
+range. Next find the largest magnitude of
+its derivative,
+
+144
+00:08:41,880 --> 00:08:44,300
+including either a rising or a falling
+segment.
+
+145
+00:08:44,320 --> 00:08:48,950
+The characteristic time is the range
+divided by that maximum absolute slope.
+
+146
+00:08:49,600 --> 00:08:54,490
+Signal units divided by signal units per
+time give time. Graphically,
+
+147
+00:08:54,510 --> 00:08:58,650
+take a tangent with the steepest absolute
+slope and ask how long it would take
+
+148
+00:08:58,740 --> 00:09:01,260
+that tangent to traverse the full vertical
+range.
+
+149
+00:09:02,910 --> 00:09:07,770
+For this ionotropic response, the steepest
+rise occurs near stimulus onset.
+
+150
+00:09:07,790 --> 00:09:11,910
+The tangent reaches the response's full
+vertical range over about zero point seven
+
+151
+00:09:11,930 --> 00:09:15,840
+milliseconds, which is the marked
+characteristic time.
+
+152
+00:09:16,050 --> 00:09:19,480
+Compare that with the five-millisecond
+half-maximum width discussed earlier.
+
+153
+00:09:19,980 --> 00:09:24,050
+There is no contradiction: one measure
+describes a rapid edge relative to the
+full
+
+154
+00:09:24,070 --> 00:09:28,130
+range, while the other measures the
+interval between two half-height
+crossings.
+
+155
+00:09:28,150 --> 00:09:31,880
+Identify which measure is appropriate
+before comparing the speed or duration of
+
+156
+00:09:31,900 --> 00:09:33,640
+two physiological responses.
+
+157
+00:09:35,200 --> 00:09:39,570
+The metabotropic response has its steepest
+rise after a delay.
+
+158
+00:09:39,590 --> 00:09:42,800
+Extending the tangent at that point across
+the full vertical range gives a
+
+159
+00:09:42,820 --> 00:09:46,230
+characteristic time of about twenty-four
+milliseconds.
+
+160
+00:09:46,250 --> 00:09:49,160
+The marked rectangle shows the horizontal
+interval associated with that
+
+161
+00:09:49,180 --> 00:09:49,910
+construction.
+
+162
+00:09:50,560 --> 00:09:55,510
+The ratio of range to maximum absolute
+slope separates the size of the signal
+from
+
+163
+00:09:55,530 --> 00:09:57,490
+the speed of its fastest change.
+
+164
+00:09:57,660 --> 00:10:01,630
+Comparing this value with the ionotropic
+example quantifies an important
+
+165
+00:10:01,650 --> 00:10:03,450
+difference between the responses.
+
+166
+00:10:04,820 --> 00:10:08,680
+Pause and estimate the characteristic time
+of the full waveform.
+
+167
+00:10:08,950 --> 00:10:11,680
+First identify its minimum and maximum,
+
+168
+00:10:11,860 --> 00:10:15,000
+then locate the steepest edge by absolute
+slope.
+
+169
+00:10:15,020 --> 00:10:19,100
+The narrow spike near ten milliseconds is
+important because its rise or fall is
+
+170
+00:10:19,120 --> 00:10:20,840
+much faster than the broad tail.
+
+171
+00:10:21,340 --> 00:10:26,270
+Draw a tangent there and compare its
+traversal time with the time-axis scale.
+
+172
+00:10:26,390 --> 00:10:29,270
+The vertical scale cancels in the
+range-to-slope ratio.
+
+173
+00:10:29,390 --> 00:10:33,130
+The narrow feature makes the
+characteristic time much shorter than the
+full
+
+174
+00:10:33,150 --> 00:10:34,480
+twenty-millisecond window.
+
+175
+00:10:36,130 --> 00:10:39,980
+This waveform contains a narrow early
+feature followed by a larger,
+
+176
+00:10:40,000 --> 00:10:43,800
+slower response. The total range comes
+from the full signal,
+
+177
+00:10:43,820 --> 00:10:47,860
+while the maximum absolute slope may occur
+at the narrow feature.
+
+178
+00:10:47,990 --> 00:10:51,140
+Identify the full range and the steepest
+slope as separate steps.
+
+179
+00:10:51,760 --> 00:10:56,320
+That is why simply taking the width of the
+largest peak can give the wrong answer.
+
+180
+00:10:56,440 --> 00:11:00,230
+Estimate the fastest tangent and its
+traversal of the full range using the
+
+181
+00:11:00,250 --> 00:11:05,540
+fifty-millisecond time axis. The example
+shows how a single signal can contain
+
+182
+00:11:05,560 --> 00:11:09,650
+several time scales, even when we
+summarize it with one characteristic time.
+
+183
+00:11:11,150 --> 00:11:15,070
+For a pure sinusoid, the characteristic
+time is proportional to its period.
+
+184
+00:11:15,180 --> 00:11:18,980
+To see this, write s of t as A times sine
+of omega t,
+
+185
+00:11:19,000 --> 00:11:23,470
+with positive amplitude A. Over a full
+cycle the range is two A,
+
+186
+00:11:24,000 --> 00:11:27,030
+and the largest absolute derivative is A
+times omega.
+
+187
+00:11:27,220 --> 00:11:29,290
+Their ratio is two divided by omega.
+
+188
+00:11:29,830 --> 00:11:32,830
+Since the period is two pi divided by
+omega,
+
+189
+00:11:32,850 --> 00:11:35,720
+the characteristic time is the period
+divided by pi.
+
+190
+00:11:35,740 --> 00:11:37,430
+The amplitude cancels.
+
+191
+00:11:38,810 --> 00:11:41,840
+The electrocardiogram repeats with a
+heartbeat period,
+
+192
+00:11:41,890 --> 00:11:45,640
+but its fastest changes occur during the
+sharp QRS complex.
+
+193
+00:11:45,660 --> 00:11:48,280
+The period measures the spacing of
+repeated cycles.
+
+194
+00:11:48,300 --> 00:11:52,010
+The characteristic time measures the
+traversal of the full signal range at its
+
+195
+00:11:52,290 --> 00:11:55,970
+largest absolute slope. It can therefore
+be much shorter than the interval between
+
+196
+00:11:55,990 --> 00:11:56,590
+beats.
+
+197
+00:11:58,240 --> 00:12:01,990
+Now we turn from time scales to the shapes
+of functions.
+
+198
+00:12:02,010 --> 00:12:05,120
+We will describe whether a function is
+positive or negative,
+
+199
+00:12:05,140 --> 00:12:09,600
+increasing or decreasing, and concave
+upward or downward.
+
+200
+00:12:09,620 --> 00:12:13,230
+Calculus expresses these observations
+through the signs of the function,
+
+201
+00:12:13,250 --> 00:12:15,970
+its first derivative, and its second
+derivative.
+
+202
+00:12:16,470 --> 00:12:21,120
+The point is to develop a language that
+works with both a graph and an equation.
+
+203
+00:12:21,260 --> 00:12:25,800
+Later, these same ideas will help us
+interpret current-voltage relations and
+the
+
+204
+00:12:25,840 --> 00:12:28,320
+right-hand sides of differential
+equations.
+
+205
+00:12:29,820 --> 00:12:34,750
+Rescale the horizontal and vertical axes
+so that the two peaks coincide.
+
+206
+00:12:34,920 --> 00:12:39,680
+This removes differences in peak amplitude
+and time to peak from the comparison.
+
+207
+00:12:39,700 --> 00:12:41,670
+The curves have different shapes.
+
+208
+00:12:41,690 --> 00:12:46,050
+The blue response begins by rising rapidly
+and then slowing as it approaches the
+
+209
+00:12:46,070 --> 00:12:50,310
+peak. The black response initially
+accelerates before its rise slows.
+
+210
+00:12:50,810 --> 00:12:53,240
+Those are different curvature sequences.
+
+211
+00:12:53,360 --> 00:12:57,440
+Rescaling by positive constants changes
+numerical slopes and times,
+
+212
+00:12:57,460 --> 00:13:01,300
+but it preserves the signs of derivatives
+at corresponding points.
+
+213
+00:13:01,420 --> 00:13:03,910
+That lets us separate scale from
+qualitative structure.
+
+214
+00:13:05,560 --> 00:13:10,840
+Both responses are positive after onset
+and first increase, then decrease.
+
+215
+00:13:11,170 --> 00:13:12,110
+For the blue curve,
+
+216
+00:13:12,130 --> 00:13:16,560
+the first derivative is initially positive
+and its second derivative negative: it
+
+217
+00:13:16,580 --> 00:13:19,650
+rises while slowing. After the peak, it
+falls,
+
+218
+00:13:19,670 --> 00:13:22,610
+first steepening and then flattening
+toward baseline.
+
+219
+00:13:23,150 --> 00:13:26,980
+The black curve has an additional early
+phase with positive first and second
+
+220
+00:13:27,000 --> 00:13:29,780
+derivatives: it rises while accelerating.
+
+221
+00:13:29,800 --> 00:13:33,040
+Its second derivative then changes sign
+before the peak.
+
+222
+00:13:33,060 --> 00:13:36,680
+The additional inflection distinguishes
+the two responses qualitatively.
+
+223
+00:13:37,160 --> 00:13:40,440
+An inflection point is where the curve
+changes concavity.
+
+224
+00:13:41,940 --> 00:13:45,520
+Consider y equals x plus one divided by x
+squared plus one.
+
+225
+00:13:45,540 --> 00:13:47,560
+The denominator is positive for every real
+x,
+
+226
+00:13:47,580 --> 00:13:50,210
+so the function is defined on the whole
+real line.
+
+227
+00:13:50,230 --> 00:13:54,540
+Its sign is determined by x plus one:
+negative below minus one and positive
+above
+
+228
+00:13:54,560 --> 00:13:55,270
+minus one.
+
+229
+00:13:55,650 --> 00:14:01,140
+The graph shows a local minimum at a
+negative x and a local maximum at a
+positive
+
+230
+00:14:01,460 --> 00:14:04,230
+x. Differentiate with the quotient rule.
+
+231
+00:14:04,250 --> 00:14:08,660
+The numerator of the first derivative
+simplifies to one minus two x minus x
+
+232
+00:14:08,690 --> 00:14:12,860
+squared, while the denominator is the
+positive square of x squared plus one.
+
+233
+00:14:14,440 --> 00:14:17,260
+Set the first-derivative numerator equal
+to zero.
+
+234
+00:14:17,520 --> 00:14:22,770
+The critical points are x equals minus one
+plus or minus the square root of two.
+
+235
+00:14:22,870 --> 00:14:27,090
+The derivative is negative outside these
+two roots and positive between them,
+
+236
+00:14:27,190 --> 00:14:28,910
+matching the decreasing, increasing,
+
+237
+00:14:28,930 --> 00:14:30,770
+decreasing sequence in the graph.
+
+238
+00:14:31,510 --> 00:14:34,610
+Differentiate again to locate curvature
+changes.
+
+239
+00:14:35,060 --> 00:14:39,440
+The second derivative has numerator two
+times the quantity x cubed plus three x
+
+240
+00:14:39,680 --> 00:14:44,120
+squared minus three x minus one, over a
+positive denominator.
+
+241
+00:14:44,500 --> 00:14:48,720
+Factor the cubic as x minus one times x
+squared plus four x plus one.
+
+242
+00:14:49,220 --> 00:14:52,280
+Its three roots, minus two minus square
+root three,
+
+243
+00:14:52,300 --> 00:14:55,040
+minus two plus square root three, and one,
+
+244
+00:14:55,060 --> 00:14:56,590
+divide the concavity intervals.
+
+245
+00:14:58,170 --> 00:15:02,340
+These shifted bell-shaped curves have the
+same overall qualitative sequence on the
+
+246
+00:15:02,360 --> 00:15:06,100
+entire real line: each rises to a single
+maximum and falls.
+
+247
+00:15:06,260 --> 00:15:09,340
+Restrict attention to nonnegative x, shown
+by the shaded region,
+
+248
+00:15:09,360 --> 00:15:11,430
+and the comparison changes.
+
+249
+00:15:11,950 --> 00:15:15,840
+The black curve is already descending
+throughout that restricted domain,
+
+250
+00:15:15,860 --> 00:15:18,630
+while the blue curve first rises and then
+falls.
+
+251
+00:15:18,650 --> 00:15:22,530
+A function is specified by its rule and
+domain together.
+
+252
+00:15:22,550 --> 00:15:25,910
+We assess qualitative similarity on the
+specified domain.
+
+253
+00:15:27,340 --> 00:15:31,320
+Use this exercise to practice reading
+graphs before calculating.
+
+254
+00:15:31,340 --> 00:15:34,480
+For each curve, move from left to right
+and describe its sign,
+
+255
+00:15:34,500 --> 00:15:38,320
+whether it rises or falls, and how its
+slope changes.
+
+256
+00:15:38,340 --> 00:15:42,360
+Then compare the ordered sequences. A
+complete comparison includes zeros,
+
+257
+00:15:42,380 --> 00:15:46,400
+turning points, and changes in concavity
+on the specified domain.
+
+258
+00:15:46,910 --> 00:15:49,540
+You can pause the video and make a sign
+table,
+
+259
+00:15:49,560 --> 00:15:52,660
+then use derivatives to check the features
+you identified visually.
+
+260
+00:15:54,250 --> 00:15:58,160
+In this course, two sufficiently smooth
+functions are qualitatively similar on
+
+261
+00:15:58,180 --> 00:16:01,640
+specified domains when their signs and the
+signs of their first and second
+
+262
+00:16:01,660 --> 00:16:05,940
+derivatives follow the same ordered
+sequence on intervals of positive length.
+
+263
+00:16:05,960 --> 00:16:08,740
+The boundaries can occur at different
+numerical values.
+
+264
+00:16:09,230 --> 00:16:13,370
+This definition is more detailed than
+simply saying that both curves rise or
+both
+
+265
+00:16:13,390 --> 00:16:16,550
+saturate. Visual inspection develops
+intuition,
+
+266
+00:16:16,570 --> 00:16:20,570
+while calculation establishes the sign
+pattern for an analytic formula.
+
+267
+00:16:20,590 --> 00:16:24,150
+State the domain and the level of
+comparison so another person knows exactly
+what
+
+268
+00:16:24,170 --> 00:16:25,370
+your claim means.
+
+269
+00:16:26,990 --> 00:16:31,460
+These curves differ in scale but share the
+same pattern on the nonnegative domain:
+
+270
+00:16:31,670 --> 00:16:35,100
+they are positive after zero, increasing,
+concave downward,
+
+271
+00:16:35,120 --> 00:16:36,840
+and approach a limiting value.
+
+272
+00:16:36,990 --> 00:16:40,100
+Each can be written as v x divided by x
+plus kappa,
+
+273
+00:16:40,120 --> 00:16:41,840
+with positive v and kappa.
+
+274
+00:16:42,460 --> 00:16:44,960
+The parameter v is the limiting height,
+
+275
+00:16:44,980 --> 00:16:48,230
+and kappa is the input producing half that
+height.
+
+276
+00:16:48,300 --> 00:16:53,230
+Divide the output by v and the input by
+kappa to obtain the common form x-hat
+
+277
+00:16:53,380 --> 00:16:55,940
+divided by one plus x-hat.
+
+278
+00:16:56,060 --> 00:16:59,190
+Positive axis rescaling therefore makes
+the members coincide.
+
+279
+00:17:00,650 --> 00:17:05,320
+The formula x divided by x plus two has a
+vertical asymptote at minus two and a
+
+280
+00:17:05,340 --> 00:17:10,680
+horizontal asymptote at one. Its natural
+real domain excludes minus two.
+
+281
+00:17:10,700 --> 00:17:15,060
+But a concentration-response model may
+deliberately restrict x to nonnegative
+
+282
+00:17:15,080 --> 00:17:15,750
+values.
+
+283
+00:17:16,280 --> 00:17:20,210
+On that domain the output begins at zero
+and approaches one from below,
+
+284
+00:17:20,230 --> 00:17:23,460
+so its range is zero inclusive to one
+exclusive.
+
+285
+00:17:23,480 --> 00:17:26,870
+The other branch of the hyperbola is
+irrelevant to that biological use.
+
+286
+00:17:28,430 --> 00:17:32,330
+For a simple reversible ligand-receptor
+model at steady state,
+
+287
+00:17:32,390 --> 00:17:36,740
+the bound receptor concentration is total
+receptor times free ligand concentration
+
+288
+00:17:36,760 --> 00:17:41,780
+divided by the dissociation constant plus
+free ligand concentration.
+
+289
+00:17:41,800 --> 00:17:43,460
+This is a hyperbolic function.
+
+290
+00:17:43,480 --> 00:17:46,260
+When free ligand equals the dissociation
+constant,
+
+291
+00:17:46,280 --> 00:17:47,850
+half the receptors are bound.
+
+292
+00:17:48,370 --> 00:17:53,370
+The free receptor concentration decreases
+with the complementary hyperbolic curve,
+
+293
+00:17:53,390 --> 00:17:57,080
+and free plus bound receptor remains equal
+to the conserved total.
+
+294
+00:17:58,730 --> 00:18:03,380
+The graph contrasts oxygen saturation
+curves for myoglobin and hemoglobin.
+
+295
+00:18:03,480 --> 00:18:05,200
+The myoglobin curve is hyperbolic,
+
+296
+00:18:05,220 --> 00:18:08,500
+whereas the hemoglobin curve has a
+sigmoidal, or S-shaped,
+
+297
+00:18:08,690 --> 00:18:11,130
+appearance on this linear input axis.
+
+298
+00:18:11,150 --> 00:18:15,470
+A sigmoidal curve has a region in which
+slope increases before it decreases.
+
+299
+00:18:16,120 --> 00:18:20,620
+This gives us a physiological setting for
+qualitative comparison and motivates
+
+300
+00:18:20,640 --> 00:18:22,660
+families with an adjustable exponent,
+
+301
+00:18:22,680 --> 00:18:24,140
+which we will examine next.
+
+302
+00:18:25,670 --> 00:18:30,480
+The logistic function is one divided by
+one plus the exponential of minus x.
+
+303
+00:18:30,500 --> 00:18:33,010
+It is positive and increasing on the whole
+real line,
+
+304
+00:18:33,050 --> 00:18:35,060
+approaches zero and one at opposite ends,
+
+305
+00:18:35,080 --> 00:18:37,730
+and passes through one half at x equals
+zero.
+
+306
+00:18:37,860 --> 00:18:40,900
+Its slope increases before zero and
+decreases afterward,
+
+307
+00:18:40,920 --> 00:18:42,560
+giving an inflection at zero.
+
+308
+00:18:43,060 --> 00:18:46,290
+That makes it sigmoidal on a linear x
+axis. Later,
+
+309
+00:18:46,310 --> 00:18:49,800
+similar functions will describe
+voltage-dependent channel activation.
+
+310
+00:18:50,050 --> 00:18:54,270
+Here it is an example of how an explicit
+formula determines a qualitative shape,
+
+311
+00:18:54,450 --> 00:18:56,960
+including asymptotes, monotonicity, and
+curvature.
+
+312
+00:18:58,540 --> 00:19:03,390
+A Hill function has the form v times x to
+the n divided by kappa to the n plus x
+
+313
+00:19:03,410 --> 00:19:07,560
+to the n, for nonnegative input and
+positive scale parameters.
+
+314
+00:19:07,580 --> 00:19:11,750
+At x equals kappa, the output is v over
+two for every positive n.
+
+315
+00:19:11,770 --> 00:19:14,770
+With n equal to one the curve is
+hyperbolic.
+
+316
+00:19:15,400 --> 00:19:19,770
+For the integer examples n equal to two or
+four,
+
+317
+00:19:19,790 --> 00:19:21,170
+it is sigmoidal on a linear concentration
+axis.
+
+318
+00:19:21,290 --> 00:19:24,030
+The right-hand plot uses a logarithmic
+input axis,
+
+319
+00:19:24,050 --> 00:19:28,480
+which changes apparent curvature: even the
+n-equals-one curve looks S-shaped
+
+320
+00:19:28,500 --> 00:19:32,850
+there. Always read the axis transformation
+before making a qualitative claim.
+
+321
+00:19:33,470 --> 00:19:37,220
+These distinctions will carry into our
+later analysis of channels and membrane
+
+322
+00:19:37,240 --> 00:19:38,040
+dynamics.

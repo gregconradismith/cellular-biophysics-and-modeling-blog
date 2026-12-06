@@ -1,0 +1,1273 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,150 --> 00:00:39,760
+Lecture 6 examines nonlinear
+current-voltage relations.
+
+13
+00:00:39,890 --> 00:00:42,960
+Many membrane currents have curved
+current-voltage relations.
+
+14
+00:00:42,980 --> 00:00:46,540
+We will distinguish nonlinearity caused by
+channel gating or block from
+
+15
+00:00:46,780 --> 00:00:49,900
+rectification predicted by the
+Goldman-Hodgkin-Katz theory even at fixed
+
+16
+00:00:49,920 --> 00:00:54,700
+permeability. Then we will connect
+current-voltage shape to voltage dynamics,
+
+17
+00:00:54,720 --> 00:00:57,330
+stability, and responses to injected
+current.
+
+18
+00:00:58,980 --> 00:01:04,470
+Point B marks the hyperpolarized voltage
+during a negative applied current pulse.
+
+19
+00:01:04,490 --> 00:01:05,700
+At a sustained plateau,
+
+20
+00:01:05,720 --> 00:01:09,630
+the outward-positive ionic current equals
+that negative applied current,
+
+21
+00:01:09,650 --> 00:01:12,970
+so the ionic current is inward. During the
+transition,
+
+22
+00:01:12,990 --> 00:01:15,630
+capacitive current also participates in
+the balance.
+
+23
+00:01:16,040 --> 00:01:20,410
+If the only passive conductance increases
+while its reversal potential stays
+
+24
+00:01:20,460 --> 00:01:25,130
+fixed, the zero-current resting voltage A
+remains at that reversal.
+
+25
+00:01:25,150 --> 00:01:29,210
+The time constant C becomes smaller if
+capacitance is unchanged,
+
+26
+00:01:29,230 --> 00:01:33,300
+and the magnitude of the steady voltage
+deflection from A to B decreases because
+
+27
+00:01:33,320 --> 00:01:35,430
+input resistance decreases.
+
+28
+00:01:37,080 --> 00:01:41,210
+The current-balance equation is
+capacitance times the voltage derivative
+equals
+
+29
+00:01:41,230 --> 00:01:44,010
+applied current minus ionic current.
+
+30
+00:01:44,130 --> 00:01:48,010
+The particular ionic law shown here is the
+Ohmic potassium expression.
+
+31
+00:01:48,220 --> 00:01:51,940
+Conservation of charge gives the
+current-balance equation for the chosen
+ionic
+
+32
+00:01:51,960 --> 00:01:53,020
+current relation.
+
+33
+00:01:53,540 --> 00:01:57,340
+We can replace it with a measured
+nonlinear current-voltage relation or a
+
+34
+00:01:57,360 --> 00:02:00,220
+permeation model and retain the same
+balance.
+
+35
+00:02:00,240 --> 00:02:03,800
+That distinction is useful: a constitutive
+assumption can change while the
+
+36
+00:02:03,820 --> 00:02:08,500
+conservation principle remains. The
+membrane capacitance converts the net
+charging
+
+37
+00:02:08,520 --> 00:02:10,690
+current into a rate of voltage change.
+
+38
+00:02:12,220 --> 00:02:15,710
+The Ohmic potassium current is g K times V
+minus E K.
+
+39
+00:02:16,560 --> 00:02:19,760
+It reverses at E K and has the same slope
+at every voltage.
+
+40
+00:02:19,780 --> 00:02:22,620
+Above E K it carries outward positive
+current;
+
+41
+00:02:23,040 --> 00:02:25,210
+below E K it carries inward negative
+current.
+
+42
+00:02:25,230 --> 00:02:26,940
+In the absence of applied current,
+
+43
+00:02:26,960 --> 00:02:29,640
+those signs push voltage back toward E K.
+
+44
+00:02:30,230 --> 00:02:34,020
+This simple relation is our reference case
+for deciding what changes when a
+
+45
+00:02:34,040 --> 00:02:35,310
+current rectifies.
+
+46
+00:02:36,850 --> 00:02:38,660
+For the linear passive membrane,
+
+47
+00:02:38,760 --> 00:02:43,210
+increasing applied current shifts the
+phase diagram upward and raises its steady
+
+48
+00:02:43,230 --> 00:02:45,830
+voltage. Negative applied current lowers
+it.
+
+49
+00:02:45,850 --> 00:02:47,660
+The parallel lines have the same slope,
+
+50
+00:02:47,680 --> 00:02:51,910
+so their relaxation time constants are
+equal when capacitance and conductance
+stay
+
+51
+00:02:51,930 --> 00:02:52,730
+fixed.
+
+52
+00:02:53,110 --> 00:02:58,440
+This produces the familiar relation V
+steady equals E K plus I applied over g K.
+
+53
+00:02:59,160 --> 00:03:02,730
+We will shortly replace the straight
+current-voltage line with a curved one.
+
+54
+00:03:04,380 --> 00:03:07,190
+With zero applied current and fixed
+reversal potential,
+
+55
+00:03:07,210 --> 00:03:10,480
+all three passive phase lines cross at the
+same steady voltage.
+
+56
+00:03:10,520 --> 00:03:14,120
+Their slopes differ. A larger conductance
+gives a more negative slope in the
+
+57
+00:03:14,140 --> 00:03:18,380
+voltage phase diagram, causing deviations
+to relax faster when capacitance is
+
+58
+00:03:18,400 --> 00:03:22,760
+fixed. A smaller conductance gives a
+shallower slope and slower relaxation.
+
+59
+00:03:23,410 --> 00:03:25,790
+At nonzero fixed applied current,
+
+60
+00:03:25,810 --> 00:03:30,250
+changing conductance also changes the
+steady displacement from reversal.
+
+61
+00:03:30,270 --> 00:03:31,570
+At zero applied current,
+
+62
+00:03:31,590 --> 00:03:35,320
+these lines cross the voltage axis at the
+same reversal potential.
+
+63
+00:03:36,760 --> 00:03:42,960
+The same cell is tested with
+hyperpolarizing current pulses in control
+conditions and in the presence of Z D
+seven two eight eight.
+
+64
+00:03:44,630 --> 00:03:47,350
+The drug condition produces larger voltage
+deflections,
+
+65
+00:03:47,370 --> 00:03:50,320
+so the effective input resistance is
+greater over this range.
+
+66
+00:03:50,340 --> 00:03:53,700
+The time-dependent sag is also reduced.
+
+67
+00:03:53,720 --> 00:03:57,850
+The larger hyperpolarizing responses
+correspond to reduced conductance.
+
+68
+00:03:59,350 --> 00:04:03,760
+The caption specifies
+three-hundred-millisecond pulses from
+minus three hundred
+
+69
+00:04:03,780 --> 00:04:07,260
+picoamps to zero, in fifty-picoamp
+increments,
+
+70
+00:04:07,280 --> 00:04:10,180
+with paired recordings from the same cell.
+
+71
+00:04:10,200 --> 00:04:13,790
+The endpoint voltage-current relation is
+steeper in the drug condition,
+
+72
+00:04:13,820 --> 00:04:15,860
+indicating greater input resistance.
+
+73
+00:04:15,880 --> 00:04:19,930
+Input conductance is the reciprocal of
+input resistance.
+
+74
+00:04:21,450 --> 00:04:25,820
+The potassium and sodium examples show
+currents that vary nonlinearly with
+
+75
+00:04:25,840 --> 00:04:30,420
+voltage. Channel activation and
+inactivation can make a current small in
+one
+
+76
+00:04:30,440 --> 00:04:33,490
+voltage range and large in another.
+
+77
+00:04:33,510 --> 00:04:37,810
+The sodium example includes an inward
+region followed by a return toward zero as
+
+78
+00:04:37,830 --> 00:04:42,240
+voltage increases. The changing curve
+slope quantifies the nonlinearity.
+
+79
+00:04:42,770 --> 00:04:46,040
+When discussing conductance, distinguish
+the chord quantity,
+
+80
+00:04:46,230 --> 00:04:48,160
+current divided by its driving force,
+
+81
+00:04:48,180 --> 00:04:50,900
+from the differential slope of the
+current-voltage curve.
+
+82
+00:04:51,460 --> 00:04:55,030
+The two conductance measures coincide for
+an Ohmic current.
+
+83
+00:04:56,560 --> 00:05:00,980
+The calcium current becomes more inward
+over part of the depolarizing voltage
+
+84
+00:05:01,000 --> 00:05:02,940
+range. In that interval,
+
+85
+00:05:02,960 --> 00:05:06,680
+increasing voltage makes the
+outward-positive current more negative.
+
+86
+00:05:06,860 --> 00:05:10,430
+Through current balance, that extra inward
+current tends to depolarize the
+
+87
+00:05:10,450 --> 00:05:13,310
+membrane further, giving positive
+feedback.
+
+88
+00:05:13,330 --> 00:05:15,580
+This is the regenerative part of the
+relation.
+
+89
+00:05:16,230 --> 00:05:17,880
+Beyond the inward-current minimum,
+
+90
+00:05:17,930 --> 00:05:22,190
+increasing voltage reduces the magnitude
+of inward current and eventually reaches
+
+91
+00:05:22,210 --> 00:05:25,970
+reversal. Saying that a current is inward
+is therefore different from saying that
+
+92
+00:05:25,990 --> 00:05:29,920
+it is regenerative: regeneration concerns
+how the current changes with voltage
+
+93
+00:05:30,030 --> 00:05:31,440
+over a particular interval.
+
+94
+00:05:32,940 --> 00:05:36,830
+These potassium current-voltage relations
+favor inward current over outward
+
+95
+00:05:36,850 --> 00:05:41,570
+current. Altering extracellular potassium
+moves the reversal potential and changes
+
+96
+00:05:41,590 --> 00:05:46,110
+the curves. Inward rectification means
+greater conductance on the inward-current
+
+97
+00:05:46,130 --> 00:05:48,820
+side of reversal. At voltages above E K,
+
+98
+00:05:49,120 --> 00:05:52,310
+an inward-rectifier channel can still
+carry outward current,
+
+99
+00:05:52,430 --> 00:05:53,920
+though it may be strongly limited.
+
+100
+00:05:55,570 --> 00:06:00,000
+Two mechanisms can produce nonlinear
+current-voltage relations.
+
+101
+00:06:00,130 --> 00:06:04,500
+Voltage-dependent channel gating changes
+the probability that a channel occupies a
+
+102
+00:06:04,670 --> 00:06:09,220
+conducting configuration.
+Voltage-dependent block changes how
+effectively an
+
+103
+00:06:09,240 --> 00:06:11,900
+otherwise available pore passes ions.
+
+104
+00:06:12,030 --> 00:06:14,600
+For inward-rectifier potassium channels,
+
+105
+00:06:14,620 --> 00:06:18,820
+intracellular magnesium and polyamines can
+limit outward flow.
+
+106
+00:06:19,020 --> 00:06:21,000
+For voltage-gated calcium channels,
+
+107
+00:06:21,020 --> 00:06:24,660
+voltage sensors and conformational changes
+regulate opening.
+
+108
+00:06:25,160 --> 00:06:28,910
+These examples show that a similar broad
+graphical description can arise from
+
+109
+00:06:28,930 --> 00:06:33,480
+different molecular mechanisms. Next we
+introduce the GHK permeation model for
+
+110
+00:06:33,500 --> 00:06:35,290
+nonlinear ionic currents.
+
+111
+00:06:36,830 --> 00:06:41,960
+GHK theory assumes a constant electric
+field within an idealized membrane and
+
+112
+00:06:41,980 --> 00:06:44,960
+independent permeation of ions.
+
+113
+00:06:45,150 --> 00:06:48,530
+Constant field means that electrical
+potential changes linearly with the
+
+114
+00:06:48,550 --> 00:06:50,590
+coordinate across the membrane,
+
+115
+00:06:50,610 --> 00:06:54,400
+because the field is minus its spatial
+derivative.
+
+116
+00:06:54,590 --> 00:06:58,040
+Independence means that the model neglects
+interactions among permeating ions.
+
+117
+00:06:58,620 --> 00:07:02,190
+Together with electrodiffusion and
+boundary concentrations,
+
+118
+00:07:02,210 --> 00:07:06,820
+they predict a nonlinear current-voltage
+relation even when permeability itself is
+
+119
+00:07:06,840 --> 00:07:11,260
+fixed. Such rectification must be
+distinguished from voltage-dependent
+changes in
+
+120
+00:07:11,280 --> 00:07:12,600
+channel availability.
+
+121
+00:07:14,180 --> 00:07:18,640
+The upper profile is the assumed linear
+electrical potential across the membrane.
+
+122
+00:07:18,660 --> 00:07:23,400
+The lower profile is an ion concentration
+distribution consistent with that field,
+
+123
+00:07:23,420 --> 00:07:26,560
+the boundary concentrations, and a steady
+flux.
+
+124
+00:07:26,580 --> 00:07:30,310
+The theory uses the imposed electrical
+profile to calculate concentration and
+
+125
+00:07:30,330 --> 00:07:31,060
+current.
+
+126
+00:07:32,640 --> 00:07:38,250
+The equation combines permeability,
+valence, membrane voltage, temperature,
+
+127
+00:07:38,290 --> 00:07:41,070
+and the concentrations on the two sides.
+
+128
+00:07:41,200 --> 00:07:45,790
+The exponential factor contains minus z
+times V divided by the thermal voltage,
+
+129
+00:07:45,810 --> 00:07:48,570
+where thermal voltage is R T over F.
+
+130
+00:07:48,730 --> 00:07:52,710
+Multiplying the molar flux density by z F
+converts it to conventional current
+
+131
+00:07:52,730 --> 00:07:53,780
+density.
+
+132
+00:07:54,310 --> 00:07:58,500
+The units are current per membrane area.
+At V equal to zero,
+
+133
+00:07:58,520 --> 00:08:02,150
+the displayed fraction has a removable
+zero-over-zero form;
+
+134
+00:08:02,190 --> 00:08:04,050
+the physical current has a finite limit.
+
+135
+00:08:05,620 --> 00:08:08,630
+Permeability has dimensions of length per
+time.
+
+136
+00:08:08,780 --> 00:08:12,490
+Multiplying by a concentration gives
+amount per area per time,
+
+137
+00:08:12,510 --> 00:08:15,150
+the dimensions of a material flux density.
+
+138
+00:08:15,270 --> 00:08:18,580
+The voltage ratio and exponential terms
+are dimensionless.
+
+139
+00:08:18,640 --> 00:08:24,170
+A further factor z F converts amount flux
+to charge flux, or current density.
+
+140
+00:08:24,190 --> 00:08:27,470
+Use consistent length and concentration
+units with the permeability.
+
+141
+00:08:27,920 --> 00:08:31,580
+Total current requires multiplying current
+density by membrane area.
+
+142
+00:08:32,960 --> 00:08:35,570
+For the representative sodium
+concentrations,
+
+143
+00:08:35,700 --> 00:08:37,890
+sodium is much higher outside than inside.
+
+144
+00:08:38,370 --> 00:08:43,010
+The GHK current is nonlinear but reverses
+at the sodium Nernst potential,
+
+145
+00:08:43,030 --> 00:08:47,330
+near positive sixty millivolts for the
+rounded example. To verify this,
+
+146
+00:08:47,450 --> 00:08:51,260
+set the current to zero and require the
+concentration numerator to vanish.
+
+147
+00:08:51,910 --> 00:08:55,740
+Rearranging the exponential relation and
+taking the natural logarithm gives E
+
+148
+00:08:55,760 --> 00:09:01,600
+sodium equal to R T over z F times log of
+outside over inside concentration.
+
+149
+00:09:01,720 --> 00:09:05,280
+The GHK current crosses zero at the Nernst
+potential for that ion.
+
+150
+00:09:06,820 --> 00:09:11,290
+Compare current magnitudes at similarly
+displaced voltages on either side of
+
+151
+00:09:11,310 --> 00:09:15,770
+sodium's reversal. The inward branch is
+steeper and carries a larger current
+
+152
+00:09:15,790 --> 00:09:20,890
+magnitude than the outward branch. In GHK
+theory with fixed permeability,
+
+153
+00:09:20,910 --> 00:09:24,570
+that asymmetry results from the
+concentration difference and the voltage
+
+154
+00:09:24,590 --> 00:09:29,760
+dependence of electrodiffusion.
+Permeability remains constant in this GHK
+example.
+
+155
+00:09:30,310 --> 00:09:34,280
+A nonlinear permeation law and a nonlinear
+gating law are distinct modeling
+
+156
+00:09:34,300 --> 00:09:34,980
+choices.
+
+157
+00:09:36,400 --> 00:09:41,070
+The piecewise-linear sketch summarizes
+inward rectification with a larger slope
+on
+
+158
+00:09:41,090 --> 00:09:45,470
+the inward-current side and a smaller
+slope on the outward-current side.
+
+159
+00:09:45,490 --> 00:09:49,380
+The piecewise-linear sketch approximates
+the smooth GHK curve.
+
+160
+00:09:49,400 --> 00:09:54,360
+In this example the overall
+current-voltage relation is concave
+downward.
+
+161
+00:09:54,860 --> 00:09:57,140
+Current still changes sign at its
+reversal,
+
+162
+00:09:57,160 --> 00:09:59,250
+and both branch slopes are positive.
+
+163
+00:09:59,870 --> 00:10:04,340
+These positive slopes will matter for
+stability: a membrane can rectify
+
+164
+00:10:04,430 --> 00:10:07,960
+substantially while retaining a restoring
+current response to voltage
+
+165
+00:10:07,980 --> 00:10:08,860
+perturbations.
+
+166
+00:10:10,450 --> 00:10:15,680
+Reducing extracellular sodium lowers the
+sodium equilibrium potential and weakens
+
+167
+00:10:15,700 --> 00:10:18,130
+the asymmetry of the GHK curve.
+
+168
+00:10:18,150 --> 00:10:21,510
+When inside and outside concentrations
+become equal,
+
+169
+00:10:21,580 --> 00:10:26,800
+reversal is at zero and the
+fixed-permeability GHK current becomes
+linear.
+
+170
+00:10:27,350 --> 00:10:30,070
+This is a useful limiting check on the
+formula.
+
+171
+00:10:31,610 --> 00:10:35,060
+For a positive-valence ion at strongly
+positive voltage,
+
+172
+00:10:35,140 --> 00:10:37,260
+the exponential factor becomes very small,
+
+173
+00:10:37,340 --> 00:10:41,440
+and the limiting current is proportional
+to intracellular concentration times
+
+174
+00:10:41,460 --> 00:10:43,650
+voltage. At strongly negative voltage,
+
+175
+00:10:43,670 --> 00:10:47,550
+the limiting slope is proportional to
+extracellular concentration.
+
+176
+00:10:48,200 --> 00:10:52,900
+The shared factor includes permeability, z
+squared, Faraday's constant,
+
+177
+00:10:52,920 --> 00:10:57,670
+and inverse thermal voltage, so both
+limiting slopes are positive. For sodium,
+
+178
+00:10:57,690 --> 00:11:02,440
+the larger outside concentration makes the
+negative-voltage inward branch steeper.
+
+179
+00:11:02,570 --> 00:11:05,560
+These limiting lines help us sketch the
+qualitative curve,
+
+180
+00:11:05,580 --> 00:11:08,460
+while the Nernst potential fixes its zero
+crossing.
+
+181
+00:11:09,990 --> 00:11:14,580
+Potassium has the opposite concentration
+asymmetry: intracellular concentration is
+
+182
+00:11:14,600 --> 00:11:17,320
+much larger than extracellular
+concentration.
+
+183
+00:11:17,340 --> 00:11:20,660
+The positive-voltage limiting slope is
+therefore much larger than the
+
+184
+00:11:20,680 --> 00:11:25,740
+negative-voltage limiting slope. The GHK
+potassium curve is outward rectifying and
+
+185
+00:11:25,760 --> 00:11:27,800
+convex upward in this example.
+
+186
+00:11:27,820 --> 00:11:31,690
+Its zero crossing is still the negative
+potassium Nernst potential.
+
+187
+00:11:32,280 --> 00:11:36,990
+Notice how the same theoretical equation
+gives inward rectification for one cation
+
+188
+00:11:37,160 --> 00:11:41,760
+and outward rectification for another
+solely because their concentration ratios
+
+189
+00:11:41,780 --> 00:11:46,340
+differ. Channel selectivity and
+permeability enter the parameters,
+
+190
+00:11:46,360 --> 00:11:50,200
+while the concentration asymmetry shapes
+this particular rectification.
+
+191
+00:11:51,850 --> 00:11:56,180
+The simplified sketch has a shallow inward
+branch and a steep outward branch.
+
+192
+00:11:56,200 --> 00:12:00,980
+A fixed-size positive displacement from
+reversal produces a larger outward current
+
+193
+00:12:01,090 --> 00:12:04,260
+than the inward current produced by a
+comparable negative displacement.
+
+194
+00:12:04,740 --> 00:12:08,260
+This is the functional sense in which
+current flows more readily outward.
+
+195
+00:12:08,640 --> 00:12:13,100
+The local slope varies continuously along
+the smooth GHK relation.
+
+196
+00:12:13,120 --> 00:12:17,270
+The sketch preserves the broad geometry
+needed to reason about current balance and
+
+197
+00:12:17,290 --> 00:12:18,690
+response amplitudes.
+
+198
+00:12:20,060 --> 00:12:21,660
+For a negative-valence ion,
+
+199
+00:12:21,680 --> 00:12:26,180
+the roles of inside and outside
+concentration in the limiting slopes are
+reversed
+
+200
+00:12:26,200 --> 00:12:29,320
+relative to a cation. At strongly positive
+voltage,
+
+201
+00:12:29,340 --> 00:12:33,440
+the chloride current's limiting slope is
+proportional to outside chloride;
+
+202
+00:12:33,460 --> 00:12:37,250
+at strongly negative voltage, it is
+proportional to inside chloride.
+
+203
+00:12:37,270 --> 00:12:40,750
+Both slopes remain positive because the
+prefactor involves z squared.
+
+204
+00:12:41,200 --> 00:12:44,890
+Remember that conventional current follows
+positive charge: inward chloride
+
+205
+00:12:44,910 --> 00:12:47,300
+movement carries outward-positive current.
+
+206
+00:12:47,320 --> 00:12:51,130
+Keeping the valence inside the exponential
+and the charge-to-flux conversion
+
+207
+00:12:51,150 --> 00:12:55,310
+prevents us from applying a cation
+argument to an anion with the wrong sign.
+
+208
+00:12:56,890 --> 00:13:00,540
+With potassium higher inside and chloride
+higher outside,
+
+209
+00:13:00,560 --> 00:13:03,310
+both GHK currents can be outward
+rectifying.
+
+210
+00:13:03,330 --> 00:13:05,540
+Outward chloride movement is negative
+current,
+
+211
+00:13:05,570 --> 00:13:08,430
+whereas outward potassium movement is
+positive current.
+
+212
+00:13:08,450 --> 00:13:11,860
+Outward-positive potassium current is
+carried by potassium leaving,
+
+213
+00:13:11,990 --> 00:13:15,230
+while outward-positive chloride current is
+carried by chloride entering.
+
+214
+00:13:15,880 --> 00:13:20,450
+Both tend to hyperpolarize the membrane
+when they dominate the net current.
+
+215
+00:13:20,590 --> 00:13:24,150
+This comparison is a strong reminder to
+distinguish ionic flux,
+
+216
+00:13:24,170 --> 00:13:27,100
+conventional current, and the voltage
+effect of that current.
+
+217
+00:13:28,630 --> 00:13:30,710
+With no applied current,
+
+218
+00:13:30,730 --> 00:13:35,320
+d V by d t equals minus ionic current
+divided by positive capacitance.
+
+219
+00:13:35,340 --> 00:13:36,580
+To obtain the phase diagram,
+
+220
+00:13:36,600 --> 00:13:40,720
+reflect the current-voltage relation
+vertically and rescale its height.
+
+221
+00:13:40,740 --> 00:13:43,980
+The positive slope of the GHK current
+becomes a negative slope of the
+
+222
+00:13:44,000 --> 00:13:45,690
+rate-versus-voltage curve.
+
+223
+00:13:46,340 --> 00:13:51,790
+Its zero remains at E K, and arrows point
+toward that point from both sides.
+
+224
+00:13:51,900 --> 00:13:55,710
+The positive ionic-current slope
+corresponds to a stable steady voltage.
+
+225
+00:13:57,330 --> 00:14:01,470
+Applied current shifts the voltage phase
+diagram vertically, moving its zero.
+
+226
+00:14:01,770 --> 00:14:06,370
+The correct equilibrium condition for a
+nonlinear GHK current is I potassium
+
+227
+00:14:06,390 --> 00:14:10,760
+evaluated at V steady equals I applied.
+For a GHK curve,
+
+228
+00:14:10,780 --> 00:14:15,020
+solve the nonlinear balance or approximate
+it locally with a slope conductance.
+
+229
+00:14:15,640 --> 00:14:17,300
+Near the steady voltage,
+
+230
+00:14:17,360 --> 00:14:21,100
+the local relaxation time is capacitance
+divided by the differential current
+
+231
+00:14:21,120 --> 00:14:21,530
+slope.
+
+232
+00:14:22,910 --> 00:14:24,870
+For an outward-rectifying current,
+
+233
+00:14:24,960 --> 00:14:29,250
+positive and negative current steps of
+equal magnitude generally produce unequal
+
+234
+00:14:29,270 --> 00:14:34,150
+steady voltage deflections. The
+depolarized branch has a larger
+differential
+
+235
+00:14:34,170 --> 00:14:38,080
+conductance and therefore a smaller local
+voltage response per unit current.
+
+236
+00:14:38,640 --> 00:14:42,030
+The hyperpolarized branch has a smaller
+conductance and can show a larger
+
+237
+00:14:42,050 --> 00:14:42,890
+deflection.
+
+238
+00:14:43,470 --> 00:14:47,940
+Read this figure as a qualitative
+consequence of the nonlinear balance.
+
+239
+00:14:49,450 --> 00:14:53,470
+The upper sketches contrast inward and
+outward rectification.
+
+240
+00:14:53,490 --> 00:14:56,150
+Reflecting them produces the lower phase
+diagrams.
+
+241
+00:14:56,170 --> 00:15:00,900
+Raising or lowering applied current moves
+each reflected curve vertically,
+
+242
+00:15:00,990 --> 00:15:05,150
+but the resulting equilibrium shifts
+differ because the branch slopes differ.
+
+243
+00:15:05,170 --> 00:15:09,220
+Inward rectification gives relatively
+small responses on its high-conductance
+
+244
+00:15:09,320 --> 00:15:14,180
+hyperpolarized side and larger responses
+on its low-conductance depolarized side.
+
+245
+00:15:14,800 --> 00:15:17,930
+Outward rectification gives the opposite
+tendency.
+
+246
+00:15:18,090 --> 00:15:21,660
+These sketches assume increasing
+current-voltage relations.
+
+247
+00:15:21,680 --> 00:15:25,730
+A negative-slope region, such as the
+regenerative calcium example,
+
+248
+00:15:25,830 --> 00:15:28,730
+can produce qualitatively different
+stability behavior.
+
+249
+00:15:30,110 --> 00:15:34,160
+The voltage sketches make the branch
+asymmetry visible in time.
+
+250
+00:15:34,360 --> 00:15:37,170
+Under comparable equal-magnitude current
+steps,
+
+251
+00:15:37,190 --> 00:15:42,000
+an inward-rectifying membrane can
+depolarize more than it hyperpolarizes;
+
+252
+00:15:42,020 --> 00:15:48,000
+an outward-rectifying membrane can
+hyperpolarize more than it depolarizes.
+
+253
+00:15:48,190 --> 00:15:52,680
+The phase diagrams explain why: the steady
+state occurs where applied current
+
+254
+00:15:52,700 --> 00:15:54,770
+balances the nonlinear ionic current.
+
+255
+00:15:55,420 --> 00:16:00,110
+This comparison links a static
+voltage-clamp relation to a current-clamp
+response.
+
+256
+00:16:01,480 --> 00:16:05,580
+A steady voltage is a point where the
+voltage derivative vanishes.
+
+257
+00:16:05,600 --> 00:16:09,280
+A resting voltage is the stable voltage
+observed under specified resting
+
+258
+00:16:09,740 --> 00:16:12,220
+conditions, usually with no applied
+current.
+
+259
+00:16:12,240 --> 00:16:16,650
+A reversal potential belongs to a
+particular current and is where that
+current changes sign.
+
+260
+00:16:17,200 --> 00:16:19,900
+For an ideal channel permeable to one ion,
+
+261
+00:16:19,950 --> 00:16:23,750
+its reversal equals that ion's Nernst
+equilibrium potential.
+
+262
+00:16:23,770 --> 00:16:26,730
+The resting voltage is where the sum of
+ionic currents is zero.
+
+263
+00:16:26,750 --> 00:16:30,530
+At that voltage, the ionic current
+contributions balance one another.

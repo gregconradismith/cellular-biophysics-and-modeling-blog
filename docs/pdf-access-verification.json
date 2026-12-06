@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "private_companion_commit": "ba8c2961eb67d0ff614605aa4300163147a098a6",
+  "new_pdfs": 47,
+  "new_pdf_bytes": 70317754,
+  "all_new_local_sha256_and_remote_git_blob_hashes_match": true,
+  "unique_private_pdf_targets": 164,
+  "all_private_pdf_targets_exist_in_published_tree": true,
+  "student_route": "Blackboard using existing course access",
+  "github_route": "Private companion using separate existing repository access",
+  "new_access_grants": 0,
+  "student_account_access_test": "Not performed; instructor authenticated access checked only",
+  "review_item": "Blackboard Clapham label points to Choe (2002), verified from the actual Blackboard download",
+  "pdf_payload_commit": "a5739ceb27ac78a7a8cc03150c6e14921721cdae"
+}

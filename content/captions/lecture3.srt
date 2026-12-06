@@ -1,0 +1,3122 @@
+1
+00:00:00,150 --> 00:00:03,000
+Welcome to Cellular Biophysics and
+Modeling,
+
+2
+00:00:03,020 --> 00:00:07,500
+a required course in William & Mary’s
+undergraduate Neuroscience Program.
+
+3
+00:00:07,520 --> 00:00:09,400
+I’m Greg Conradi Smith.
+
+4
+00:00:09,420 --> 00:00:13,420
+I wrote the textbook Cellular Biophysics
+and Modeling and created these slides,
+
+5
+00:00:13,440 --> 00:00:15,660
+drawing largely on figures from the book.
+
+6
+00:00:15,680 --> 00:00:19,860
+Generative AI prepared the initial
+narration transcript from my course
+materials,
+
+7
+00:00:19,940 --> 00:00:21,440
+and I edited the transcript.
+
+8
+00:00:21,940 --> 00:00:25,700
+The voice you hear is an AI-generated
+version of my voice,
+
+9
+00:00:25,720 --> 00:00:29,250
+and AI tools helped synchronize the
+narration with the slides.
+
+10
+00:00:29,270 --> 00:00:33,030
+This lecture is copyright 2026 Greg
+Conradi Smith.
+
+11
+00:00:33,750 --> 00:00:34,630
+Let’s begin.
+
+12
+00:00:36,050 --> 00:00:40,960
+In this lecture, we will build a simple
+model of calcium concentration in a cell
+
+13
+00:00:41,050 --> 00:00:45,560
+and use it to answer two questions. What
+concentration will the cell approach,
+
+14
+00:00:45,580 --> 00:00:46,940
+and how quickly will it get there?
+
+15
+00:00:46,960 --> 00:00:50,990
+We will connect three descriptions of the
+same process.
+
+16
+00:00:51,010 --> 00:00:54,130
+A compartment diagram tells us what enters
+and leaves.
+
+17
+00:00:54,650 --> 00:00:58,550
+A differential equation turns that
+accounting into a rate of change.
+
+18
+00:00:58,570 --> 00:01:02,470
+A phase diagram lets us predict the
+direction of change without first finding
+a
+
+19
+00:01:02,490 --> 00:01:06,760
+formula for the solution. The figures
+along the bottom preview that connection.
+
+20
+00:01:06,780 --> 00:01:10,270
+On the left, the vertical axis is the rate
+of change of concentration.
+
+21
+00:01:10,640 --> 00:01:13,700
+On the right, concentration is plotted
+against time.
+
+22
+00:01:13,900 --> 00:01:17,620
+Understanding the difference between those
+two graphs is one of our main goals.
+
+23
+00:01:17,640 --> 00:01:20,620
+We will then use the model to interpret an
+experiment,
+
+24
+00:01:20,640 --> 00:01:24,600
+and finish by working through exponential
+growth, decay, half-life,
+
+25
+00:01:24,620 --> 00:01:25,700
+and time constants.
+
+26
+00:01:26,280 --> 00:01:30,330
+Throughout, we will use physical
+dimensions to check whether our equations
+make
+
+27
+00:01:30,350 --> 00:01:30,770
+sense.
+
+28
+00:01:32,180 --> 00:01:35,370
+A compartment can represent a fluid
+volume, a tissue,
+
+29
+00:01:35,390 --> 00:01:37,040
+or a physiological region.
+
+30
+00:01:37,060 --> 00:01:40,330
+It is a part of a system that we choose to
+describe using a small number of
+
+31
+00:01:40,350 --> 00:01:41,130
+variables.
+
+32
+00:01:41,660 --> 00:01:43,800
+In this pharmacokinetic diagram,
+
+33
+00:01:44,060 --> 00:01:46,510
+one compartment represents drug in the
+blood,
+
+34
+00:01:46,620 --> 00:01:49,020
+another represents drug stored in tissue,
+
+35
+00:01:49,040 --> 00:01:53,420
+and a third represents a metabolite in the
+blood. Drug enters the blood,
+
+36
+00:01:53,440 --> 00:01:56,610
+exchanges with tissue, is converted to
+metabolite,
+
+37
+00:01:56,630 --> 00:01:58,640
+and leaves through elimination pathways.
+
+38
+00:01:59,290 --> 00:02:03,840
+For each compartment, the accounting has
+the same structure: rate of accumulation
+
+39
+00:02:03,860 --> 00:02:06,340
+equals inputs minus outputs.
+
+40
+00:02:06,360 --> 00:02:10,250
+A transfer out of one compartment is an
+influx into another.
+
+41
+00:02:10,740 --> 00:02:15,060
+A chemical conversion removes the original
+drug and produces a different species,
+
+42
+00:02:15,100 --> 00:02:17,670
+so we must specify which species we are
+counting.
+
+43
+00:02:18,200 --> 00:02:21,690
+The diagram tells us which processes are
+included.
+
+44
+00:02:21,710 --> 00:02:26,330
+To obtain a model we must also specify
+rate laws and choose whether the variables
+
+45
+00:02:26,350 --> 00:02:28,330
+represent amounts or concentrations.
+
+46
+00:02:28,890 --> 00:02:31,690
+Those choices will determine the
+differential equations.
+
+47
+00:02:33,190 --> 00:02:37,920
+Here the compartments represent parts of
+the brain's fluid and vascular system.
+
+48
+00:02:37,940 --> 00:02:42,070
+The colored boxes distinguish arteries,
+capillaries, veins, the venous sinus,
+
+49
+00:02:42,090 --> 00:02:47,010
+and cerebrospinal fluid. The arrows
+indicate exchanges or flows between the
+
+50
+00:02:47,030 --> 00:02:50,820
+modeled regions. This example makes an
+important point about scale.
+
+51
+00:02:50,920 --> 00:02:54,890
+A compartmental model groups vascular
+detail into aggregate variables.
+
+52
+00:02:55,410 --> 00:02:59,270
+If we are tracking fluid volume, the
+balance concerns volume flow.
+
+53
+00:02:59,290 --> 00:03:01,650
+If we are tracking a dissolved molecule,
+
+54
+00:03:01,670 --> 00:03:05,340
+the balance concerns the amount of that
+molecule carried by the fluid.
+
+55
+00:03:05,360 --> 00:03:07,310
+These are related accounting problems,
+
+56
+00:03:07,330 --> 00:03:10,270
+but their variables and physical
+dimensions differ.
+
+57
+00:03:10,770 --> 00:03:14,700
+Notice instead the repeated structure:
+identify the compartments,
+
+58
+00:03:14,760 --> 00:03:18,940
+identify the exchanges, and write
+consistent balances for the quantities of
+
+59
+00:03:18,960 --> 00:03:19,510
+interest.
+
+60
+00:03:21,150 --> 00:03:24,430
+Compartmental modeling also applies when
+the compartments are categories rather
+
+61
+00:03:24,450 --> 00:03:29,560
+than physical regions. This host-vector
+diagram groups individuals according to
+
+62
+00:03:29,580 --> 00:03:33,550
+infection status. On the left are host
+states, including susceptible,
+
+63
+00:03:33,570 --> 00:03:37,650
+exposed, infectious, and recovered. On the
+right are vector states,
+
+64
+00:03:37,670 --> 00:03:41,010
+with a sequence of exposed stages leading
+to an infectious state.
+
+65
+00:03:41,460 --> 00:03:45,460
+A transition arrow means that an
+individual changes category.
+
+66
+00:03:45,480 --> 00:03:50,220
+The dashed links indicate that infection
+in one population influences infection in
+
+67
+00:03:50,240 --> 00:03:54,700
+the other. The dotted arrows represent
+interactions between the host and vector
+
+68
+00:03:55,080 --> 00:03:57,610
+populations. Again, the essential step is
+accounting.
+
+69
+00:03:58,140 --> 00:04:02,800
+We choose variables for the numbers or
+densities of individuals in each category,
+
+70
+00:04:02,820 --> 00:04:07,010
+then specify the rates at which they enter
+and leave those categories.
+
+71
+00:04:07,110 --> 00:04:10,730
+The same mathematical framework can
+describe drugs, fluids, molecules,
+
+72
+00:04:10,750 --> 00:04:13,890
+or populations, provided we keep the
+meanings of the variables and arrows
+
+73
+00:04:13,910 --> 00:04:14,600
+straight.
+
+74
+00:04:16,210 --> 00:04:19,600
+In a neuron, different compartments may
+represent different portions of the
+
+75
+00:04:19,620 --> 00:04:24,440
+membrane. The upper drawing separates a
+soma from a dendritic segment.
+
+76
+00:04:24,570 --> 00:04:27,300
+Current can cross the membrane through
+channels and synapses,
+
+77
+00:04:27,430 --> 00:04:30,540
+and axial current can flow between
+adjacent regions.
+
+78
+00:04:30,620 --> 00:04:34,450
+The circuit drawing represents a membrane
+segment using capacitance and several
+
+79
+00:04:34,470 --> 00:04:36,060
+ionic conductance pathways.
+
+80
+00:04:36,640 --> 00:04:40,100
+Later we will write a current balance for
+such a segment.
+
+81
+00:04:40,120 --> 00:04:43,060
+The quantity accumulating will be
+electrical charge,
+
+82
+00:04:43,080 --> 00:04:47,170
+and membrane voltage will be related to
+that charge through capacitance.
+
+83
+00:04:47,190 --> 00:04:50,700
+The traces at the bottom remind us why
+spatial compartments can matter.
+
+84
+00:04:51,280 --> 00:04:53,060
+For today's calcium model,
+
+85
+00:04:53,080 --> 00:04:57,360
+we will begin with just one well-mixed
+compartment and one state variable.
+
+86
+00:04:57,380 --> 00:04:59,170
+That simplicity is a modeling choice.
+
+87
+00:04:59,190 --> 00:05:02,920
+It lets us establish the connection
+between biological assumptions,
+
+88
+00:05:02,940 --> 00:05:06,880
+a differential equation, and the dynamics
+it predicts before adding spatial
+
+89
+00:05:06,900 --> 00:05:08,600
+structure or more variables.
+
+90
+00:05:10,220 --> 00:05:14,910
+Let n be the number of molecules of a
+chemical species inside a cell.
+
+91
+00:05:15,080 --> 00:05:20,170
+Its time derivative, d n by d t, is the
+rate at which that number changes.
+
+92
+00:05:20,300 --> 00:05:21,800
+For the open cell on the left,
+
+93
+00:05:21,830 --> 00:05:26,460
+molecules enter at the rate capital J in
+and leave at the rate capital J out.
+
+94
+00:05:26,970 --> 00:05:32,820
+The balance is d n by d t equals capital J
+in minus capital J out.
+
+95
+00:05:32,880 --> 00:05:36,270
+The middle cell is closed to membrane
+transport of this species,
+
+96
+00:05:36,290 --> 00:05:39,380
+but chemical reactions can produce or
+consume it.
+
+97
+00:05:39,730 --> 00:05:42,430
+Its balance is production minus
+degradation.
+
+98
+00:05:42,960 --> 00:05:44,150
+For the cell on the right,
+
+99
+00:05:44,170 --> 00:05:47,870
+include all four processes: production
+minus degradation,
+
+100
+00:05:47,890 --> 00:05:52,990
+plus influx minus efflux. Each rate has
+units of molecules per unit time,
+
+101
+00:05:53,060 --> 00:05:56,010
+or an equivalent measure of amount per
+unit time.
+
+102
+00:05:56,140 --> 00:05:57,960
+This balance is an accounting statement.
+
+103
+00:05:58,190 --> 00:06:01,970
+Rate laws specify how each rate depends on
+the quantities in the model.
+
+104
+00:06:03,470 --> 00:06:08,590
+Concentration is amount divided by volume.
+With the notation on this slide,
+
+105
+00:06:08,610 --> 00:06:13,760
+n equals V times c, where V is the
+compartment volume and c is concentration.
+
+106
+00:06:13,910 --> 00:06:15,020
+If V is constant,
+
+107
+00:06:15,040 --> 00:06:19,370
+differentiating gives d n by d t equals V
+times d c by d t.
+
+108
+00:06:20,020 --> 00:06:24,270
+Now start with the number balance on the
+left and divide every term by V.
+
+109
+00:06:24,340 --> 00:06:29,530
+We obtain d c by d t equals lowercase j in
+minus lowercase j out.
+
+110
+00:06:29,640 --> 00:06:33,910
+The lowercase rates are the corresponding
+uppercase rates divided by volume.
+
+111
+00:06:33,930 --> 00:06:36,710
+Capital J has dimensions of amount per
+time.
+
+112
+00:06:37,290 --> 00:06:40,660
+Lowercase j has dimensions of
+concentration per time.
+
+113
+00:06:40,680 --> 00:06:44,280
+The two formulations describe the same
+balance expressed using different
+dependent
+
+114
+00:06:44,300 --> 00:06:47,280
+variables. The constant-volume assumption
+matters.
+
+115
+00:06:47,300 --> 00:06:53,030
+If volume changes, differentiating n
+equals V c gives two terms: V times d c by
+d
+
+116
+00:06:53,050 --> 00:06:55,860
+t, plus c times d V by d t.
+
+117
+00:06:56,400 --> 00:07:00,250
+Concentration can then change through
+dilution or concentration of the
+compartment
+
+118
+00:07:00,270 --> 00:07:03,160
+even when the number of molecules does not
+change. Also,
+
+119
+00:07:03,180 --> 00:07:08,000
+the rates called influx and efflux here
+are compartment-level flow rates.
+
+120
+00:07:08,020 --> 00:07:12,530
+A membrane flux expressed per unit
+membrane area would have different
+dimensions
+
+121
+00:07:12,550 --> 00:07:15,540
+and would need an area factor before
+entering an amount balance.
+
+122
+00:07:17,070 --> 00:07:21,240
+The cell contains several calcium
+compartments. In this schematic,
+
+123
+00:07:21,260 --> 00:07:24,030
+extracellular calcium is about two
+millimolar,
+
+124
+00:07:24,050 --> 00:07:27,160
+cytosolic calcium is about one hundred
+nanomolar,
+
+125
+00:07:27,180 --> 00:07:31,680
+and calcium in the endoplasmic reticulum
+is about five hundred micromolar.
+
+126
+00:07:31,700 --> 00:07:34,600
+The important feature is the large
+concentration difference.
+
+127
+00:07:35,140 --> 00:07:37,500
+Two millimolar is two million nanomolar,
+
+128
+00:07:37,520 --> 00:07:41,690
+so the extracellular value shown is about
+twenty thousand times the cytosolic
+
+129
+00:07:41,710 --> 00:07:46,710
+value. The endoplasmic reticulum also
+contains a concentrated calcium store.
+
+130
+00:07:46,820 --> 00:07:50,000
+The diagram includes a mitochondrial
+compartment as well.
+
+131
+00:07:50,020 --> 00:07:53,300
+Our state variable will be the cytosolic
+calcium concentration,
+
+132
+00:07:53,320 --> 00:07:55,880
+averaged over a single well-mixed
+compartment.
+
+133
+00:07:57,530 --> 00:08:00,680
+This version of the diagram adds transport
+pathways.
+
+134
+00:08:00,800 --> 00:08:04,950
+Calcium can cross the plasma membrane and
+can also move between the cytosol and
+
+135
+00:08:04,970 --> 00:08:09,820
+the endoplasmic reticulum. When a calcium
+channel opens in the plasma membrane,
+
+136
+00:08:10,180 --> 00:08:11,800
+calcium can enter the cytosol.
+
+137
+00:08:11,820 --> 00:08:14,790
+Calcium pumps provide routes for moving
+calcium in the opposite direction.
+
+138
+00:08:15,440 --> 00:08:19,450
+The endoplasmic reticulum has its own
+uptake and release pathways,
+
+139
+00:08:19,560 --> 00:08:23,380
+which can change cytosolic calcium without
+moving calcium across the outer cell
+
+140
+00:08:23,600 --> 00:08:27,600
+boundary. For a cytosolic balance, all of
+those processes may matter.
+
+141
+00:08:27,710 --> 00:08:32,180
+For the first model we will represent
+calcium influx and efflux with simple
+rates.
+
+142
+00:08:33,820 --> 00:08:38,000
+The influx arrow is associated here with
+voltage-gated calcium channels.
+
+143
+00:08:38,060 --> 00:08:40,800
+The slide uses L-type channels as an
+example.
+
+144
+00:08:40,860 --> 00:08:44,810
+Depolarization can activate these
+high-voltage-activated channels and
+increase
+
+145
+00:08:44,830 --> 00:08:49,520
+calcium entry. The output arrow is
+associated with plasma membrane calcium
+
+146
+00:08:49,540 --> 00:08:52,240
+ATPases, often abbreviated PMCA.
+
+147
+00:08:52,310 --> 00:08:55,760
+These pumps use chemical energy to help
+move calcium out of the cytosol.
+
+148
+00:08:56,260 --> 00:09:00,210
+Channel-mediated influx depends on
+membrane voltage, channel gating,
+
+149
+00:09:00,230 --> 00:09:02,500
+and electrochemical driving force.
+
+150
+00:09:02,650 --> 00:09:06,490
+Pump-mediated removal has its own
+concentration dependence and capacity.
+
+151
+00:09:06,580 --> 00:09:10,360
+Our first approximation will treat influx
+as constant over the interval being
+
+152
+00:09:10,380 --> 00:09:14,030
+modeled and efflux as proportional to
+cytosolic concentration.
+
+153
+00:09:14,530 --> 00:09:18,380
+Later in the lecture, the disease
+experiment will concern N-type channels;
+
+154
+00:09:18,400 --> 00:09:21,420
+L-type and N-type are distinct channel
+classes.
+
+155
+00:09:22,920 --> 00:09:27,890
+This schematic shows the subunit
+organization of an L-type calcium channel.
+
+156
+00:09:28,010 --> 00:09:32,000
+The large alpha-one subunit contains the
+calcium-conducting pore.
+
+157
+00:09:32,110 --> 00:09:36,220
+The other labeled subunits are associated
+components of the channel complex.
+
+158
+00:09:36,360 --> 00:09:39,590
+The arrows show calcium crossing the
+membrane through the pore.
+
+159
+00:09:39,690 --> 00:09:43,330
+The slide also lists three classes of
+L-type calcium-channel blockers:
+
+160
+00:09:43,350 --> 00:09:47,250
+dihydropyridines, phenylalkylamines, and
+benzothiazepines.
+
+161
+00:09:47,770 --> 00:09:52,150
+A drug that changes channel-mediated
+calcium entry can change the influx in a
+
+162
+00:09:52,170 --> 00:09:57,450
+cytosolic calcium balance. The L in L-type
+refers to the historically described
+
+163
+00:09:57,470 --> 00:09:58,920
+long-lasting current.
+
+164
+00:10:00,420 --> 00:10:04,850
+The plasma membrane calcium ATPase
+provides a different mechanism: active
+
+165
+00:10:04,870 --> 00:10:09,650
+transport. The upper schematic shows its
+membrane-spanning segments and cytosolic
+
+166
+00:10:09,670 --> 00:10:14,240
+regions, including the ATP-binding and
+calmodulin-binding regions.
+
+167
+00:10:14,260 --> 00:10:17,030
+The lower sequence represents a transport
+cycle.
+
+168
+00:10:17,580 --> 00:10:20,000
+Calcium binds on the cytosolic side,
+
+169
+00:10:20,040 --> 00:10:22,740
+ATP-dependent steps change the pump's
+state,
+
+170
+00:10:22,780 --> 00:10:26,530
+and calcium is released on the
+extracellular side before the pump returns
+to a
+
+171
+00:10:26,550 --> 00:10:29,560
+state that can bind calcium again. For our
+model,
+
+172
+00:10:29,580 --> 00:10:33,450
+the main point is that the output rate can
+depend on the amount of calcium
+
+173
+00:10:33,470 --> 00:10:35,070
+available in the cytosol.
+
+174
+00:10:35,590 --> 00:10:39,630
+We will approximate that dependence by a
+straight line through the origin: output
+
+175
+00:10:39,650 --> 00:10:42,650
+equals a positive rate constant times
+concentration.
+
+176
+00:10:44,150 --> 00:10:47,250
+Here are the assumptions of our first
+model: an open,
+
+177
+00:10:47,290 --> 00:10:51,770
+well-mixed compartment of constant volume,
+constant calcium influx,
+
+178
+00:10:51,790 --> 00:10:56,360
+and efflux proportional to intracellular
+calcium concentration.
+
+179
+00:10:56,560 --> 00:11:01,320
+Substituting those rate laws into the
+concentration balance gives d c by d t
+
+180
+00:11:01,340 --> 00:11:02,540
+equals j minus k c,
+
+181
+00:11:02,560 --> 00:11:05,360
+with c at time zero equal to c zero.
+
+182
+00:11:05,860 --> 00:11:09,750
+We take j to be nonnegative and k to be
+positive.
+
+183
+00:11:09,770 --> 00:11:13,870
+The subscript out in the diagram labels
+the same efflux rate constant written
+
+184
+00:11:13,890 --> 00:11:15,550
+simply as k in the equation.
+
+185
+00:11:16,170 --> 00:11:21,380
+The candidate solution on the right is c
+of t equals c zero minus c sub s s,
+
+186
+00:11:21,550 --> 00:11:25,200
+multiplied by e to the minus k t, plus c
+sub s s.
+
+187
+00:11:25,220 --> 00:11:28,030
+Here c sub s s equals j divided by k.
+
+188
+00:11:28,050 --> 00:11:29,380
+We can check it directly.
+
+189
+00:11:29,940 --> 00:11:34,670
+Its derivative is minus k times c zero
+minus c sub s s,
+
+190
+00:11:34,910 --> 00:11:36,770
+times e to the minus k t.
+
+191
+00:11:37,410 --> 00:11:41,890
+Substituting the candidate into j minus k
+c gives that same expression,
+
+192
+00:11:41,950 --> 00:11:44,860
+because j minus k c sub s s is zero.
+
+193
+00:11:45,510 --> 00:11:51,210
+At time zero, the exponential is one, so
+the candidate evaluates to c zero.
+
+194
+00:11:51,230 --> 00:11:55,300
+It satisfies both requirements: the
+differential equation and the initial
+
+195
+00:11:55,320 --> 00:11:59,510
+condition. The curves show different
+initial concentrations approaching the
+same
+
+196
+00:11:59,530 --> 00:12:00,470
+limiting value.
+
+197
+00:12:02,100 --> 00:12:05,000
+Suppose we had not been given the solution
+formula.
+
+198
+00:12:05,020 --> 00:12:07,740
+Could we still predict what the
+concentration would do?
+
+199
+00:12:07,820 --> 00:12:12,840
+The equation itself gives the answer
+locally. At any concentration c,
+
+200
+00:12:12,860 --> 00:12:17,630
+calculate j minus k c. A positive result
+means concentration is increasing.
+
+201
+00:12:17,650 --> 00:12:20,030
+A negative result means it is decreasing.
+
+202
+00:12:20,520 --> 00:12:24,840
+A zero result identifies a concentration
+that can remain constant.
+
+203
+00:12:24,860 --> 00:12:27,940
+The initial condition selects the starting
+concentration.
+
+204
+00:12:27,960 --> 00:12:32,020
+The initial condition selects a point on
+the same phase diagram when j and k are
+
+205
+00:12:32,200 --> 00:12:35,110
+fixed. This is the idea behind a phase
+diagram.
+
+206
+00:12:35,760 --> 00:12:39,230
+Instead of beginning with a graph of
+concentration against time,
+
+207
+00:12:39,260 --> 00:12:41,720
+we graph the rate of change against
+concentration.
+
+208
+00:12:41,830 --> 00:12:45,410
+We then use the sign of the rate to infer
+how a solution moves through the
+
+209
+00:12:45,470 --> 00:12:49,590
+possible states. For this one-variable
+autonomous equation,
+
+210
+00:12:49,610 --> 00:12:52,740
+the rate depends on c without an explicit
+dependence on time.
+
+211
+00:12:53,360 --> 00:12:57,050
+That is why a single graph of the
+right-hand side can describe the direction
+of
+
+212
+00:12:57,070 --> 00:12:59,080
+motion from every initial condition.
+
+213
+00:13:00,540 --> 00:13:03,540
+The horizontal axis is concentration, c.
+
+214
+00:13:03,920 --> 00:13:07,620
+The vertical axis is its rate of change, d
+c by d t.
+
+215
+00:13:07,660 --> 00:13:10,720
+The blue line is the right-hand side of
+the differential equation,
+
+216
+00:13:10,740 --> 00:13:15,850
+j minus k c. Its vertical intercept is j
+and its slope is minus k.
+
+217
+00:13:15,870 --> 00:13:17,050
+Since k is positive,
+
+218
+00:13:17,070 --> 00:13:18,640
+the line slopes downward.
+
+219
+00:13:19,170 --> 00:13:23,490
+To find the horizontal intercept, set j
+minus k c equal to zero.
+
+220
+00:13:23,790 --> 00:13:28,460
+This gives c sub s s equals j divided by
+k. Below that concentration,
+
+221
+00:13:28,480 --> 00:13:32,500
+the blue line lies above the horizontal
+axis. The rate is positive,
+
+222
+00:13:32,520 --> 00:13:34,230
+so the state moves toward larger c,
+
+223
+00:13:34,250 --> 00:13:36,030
+as shown by the rightward arrows.
+
+224
+00:13:36,680 --> 00:13:41,000
+Above c sub s s, the rate is negative, so
+the state moves toward smaller c.
+
+225
+00:13:41,060 --> 00:13:43,390
+Both sets of arrows point toward the
+steady state.
+
+226
+00:13:43,410 --> 00:13:48,260
+This is why it is stable: a nearby
+displacement is followed by motion back
+toward
+
+227
+00:13:48,280 --> 00:13:53,100
+the same concentration. The gray region
+represents negative concentrations.
+
+228
+00:13:53,630 --> 00:13:57,900
+The physical concentration domain is c
+greater than or equal to zero.
+
+229
+00:13:57,920 --> 00:13:59,870
+The concentration is the state variable;
+
+230
+00:13:59,890 --> 00:14:03,510
+time remains the independent variable in
+the differential equation.
+
+231
+00:14:03,530 --> 00:14:08,400
+The axes of a phase diagram are
+concentration and its rate of change.
+
+232
+00:14:09,920 --> 00:14:12,880
+The left panel repeats the phase diagram.
+
+233
+00:14:12,900 --> 00:14:17,850
+The arrows along its horizontal axis
+summarize the direction of motion and form
+a
+
+234
+00:14:17,870 --> 00:14:18,850
+phase line. In the middle,
+
+235
+00:14:18,870 --> 00:14:22,920
+that phase line is rotated so that
+concentration increases vertically.
+
+236
+00:14:22,940 --> 00:14:26,830
+This lets us compare its arrows with the
+time courses on the right.
+
+237
+00:14:27,210 --> 00:14:32,180
+An initial concentration above the steady
+state produces a decreasing time course.
+
+238
+00:14:32,200 --> 00:14:36,100
+An initial concentration below it produces
+an increasing time course.
+
+239
+00:14:36,480 --> 00:14:39,920
+Starting exactly at the steady state gives
+a constant solution.
+
+240
+00:14:39,940 --> 00:14:43,880
+With the parameters fixed, all of these
+solutions approach the same value.
+
+241
+00:14:43,900 --> 00:14:46,980
+The distance from the steady state shrinks
+exponentially.
+
+242
+00:14:47,350 --> 00:14:51,150
+The phase line establishes the direction
+of change and the stability of the steady
+
+243
+00:14:51,170 --> 00:14:55,870
+state. The explicit solution adds
+quantitative information about how
+concentration
+
+244
+00:14:55,890 --> 00:15:00,110
+depends on time. Together, these
+descriptions let us connect algebra,
+
+245
+00:15:00,130 --> 00:15:05,140
+a geometric picture, and a family of
+possible experimental time courses.
+
+246
+00:15:06,790 --> 00:15:11,040
+An exponentially relaxing concentration
+can increase. So what, exactly,
+
+247
+00:15:11,060 --> 00:15:16,280
+is decaying? Write the solution as x of t
+equals x zero minus x infinity,
+
+248
+00:15:16,300 --> 00:15:19,890
+times e to the minus t over tau, plus x
+infinity.
+
+249
+00:15:19,910 --> 00:15:24,400
+Subtracting x infinity from both sides
+shows that the exponentially decaying
+
+250
+00:15:24,420 --> 00:15:26,960
+quantity is the deviation from the
+limiting value.
+
+251
+00:15:27,390 --> 00:15:30,680
+In the left panel, the initial value is
+above the limit.
+
+252
+00:15:30,700 --> 00:15:34,280
+The deviation is positive and becomes
+smaller. In the right panel,
+
+253
+00:15:34,300 --> 00:15:36,190
+the initial value is below the limit.
+
+254
+00:15:36,310 --> 00:15:40,290
+The deviation is negative and approaches
+zero from below.
+
+255
+00:15:40,310 --> 00:15:43,680
+Its magnitude decreases even though x
+itself increases.
+
+256
+00:15:44,330 --> 00:15:45,760
+After one time constant,
+
+257
+00:15:45,790 --> 00:15:49,850
+the signed deviation is its initial value
+divided by e. Equivalently,
+
+258
+00:15:49,870 --> 00:15:53,440
+the absolute distance from the limit is
+about thirty-seven percent of its initial
+
+259
+00:15:53,460 --> 00:15:57,020
+distance. The trajectory has completed
+about sixty-three percent of the change
+
+260
+00:15:57,040 --> 00:15:58,920
+toward its limiting value.
+
+261
+00:15:59,070 --> 00:16:01,990
+This distinction matters when fitting
+experimental traces.
+
+262
+00:16:02,510 --> 00:16:07,020
+We measure the relaxation of the deviation
+from the baseline or asymptote.
+
+263
+00:16:07,040 --> 00:16:08,550
+For our calcium model,
+
+264
+00:16:08,570 --> 00:16:12,590
+the limit is c sub s s and tau is one
+divided by k.
+
+265
+00:16:14,230 --> 00:16:18,720
+The two panels separate three features of
+exponential relaxation. On the left,
+
+266
+00:16:18,740 --> 00:16:23,160
+the initial value changes while the
+limiting value and time constant remain
+fixed.
+
+267
+00:16:23,310 --> 00:16:26,150
+Each trajectory starts at a different
+height,
+
+268
+00:16:26,170 --> 00:16:29,800
+but the same fraction of its initial
+deviation remains after a given number of
+
+269
+00:16:29,820 --> 00:16:30,840
+time constants.
+
+270
+00:16:31,220 --> 00:16:35,500
+On the right, the initial and limiting
+values are fixed while tau changes.
+
+271
+00:16:35,520 --> 00:16:39,690
+A larger tau means slower relaxation. At
+the same elapsed time,
+
+272
+00:16:39,710 --> 00:16:42,960
+a trajectory with larger tau remains
+farther from its limiting value,
+
+273
+00:16:42,980 --> 00:16:45,440
+whether it is approaching from above or
+below.
+
+274
+00:16:45,970 --> 00:16:50,270
+The question at the bottom asks what
+happens if the limiting value changes.
+
+275
+00:16:50,290 --> 00:16:52,800
+If the initial deviation is held fixed,
+
+276
+00:16:52,820 --> 00:16:56,230
+changing the limiting value shifts the
+entire curve vertically.
+
+277
+00:16:56,250 --> 00:16:59,290
+If instead the absolute initial value is
+held fixed,
+
+278
+00:16:59,530 --> 00:17:03,210
+changing the limit also changes the
+initial deviation and therefore the total
+size
+
+279
+00:17:03,230 --> 00:17:04,100
+of the response.
+
+280
+00:17:05,690 --> 00:17:10,450
+We can describe this model using the
+influx and efflux parameters, j and k,
+
+281
+00:17:10,500 --> 00:17:12,990
+or using the steady state and time
+constant.
+
+282
+00:17:13,010 --> 00:17:16,110
+Begin with d c by d t equals j minus k c.
+
+283
+00:17:16,130 --> 00:17:21,500
+Factor out k to obtain k times the
+quantity j divided by k minus c.
+
+284
+00:17:22,150 --> 00:17:28,710
+Now identify j divided by k as c sub s s,
+and one divided by k as tau.
+
+285
+00:17:28,800 --> 00:17:33,020
+The equation becomes d c by d t equals c
+sub s s minus c,
+
+286
+00:17:33,040 --> 00:17:34,720
+all divided by tau.
+
+287
+00:17:35,090 --> 00:17:40,720
+The last line writes the same expression
+as minus the deviation c minus c sub s s,
+
+288
+00:17:41,040 --> 00:17:45,070
+divided by tau. This form makes the
+restoring tendency explicit.
+
+289
+00:17:45,090 --> 00:17:48,050
+A positive deviation produces a negative
+rate,
+
+290
+00:17:48,070 --> 00:17:51,270
+and a negative deviation produces a
+positive rate. The larger tau is,
+
+291
+00:17:51,290 --> 00:17:54,870
+the smaller the rate produced by a given
+deviation.
+
+292
+00:17:55,370 --> 00:17:59,620
+There are still two parameters. If we know
+c sub s s and tau,
+
+293
+00:17:59,640 --> 00:18:03,890
+then k equals one over tau and j equals c
+sub s s over tau.
+
+294
+00:18:03,910 --> 00:18:06,600
+The two descriptions are equivalent for
+positive k.
+
+295
+00:18:07,040 --> 00:18:11,260
+Also notice their different dimensions: k
+is inverse time,
+
+296
+00:18:11,280 --> 00:18:15,770
+j is concentration per time, c sub s s is
+concentration,
+
+297
+00:18:15,920 --> 00:18:17,420
+and tau is time.
+
+298
+00:18:20,070 --> 00:18:23,200
+Before looking at data, connect the pieces
+of the model again.
+
+299
+00:18:23,250 --> 00:18:25,120
+The assumptions specify the rates.
+
+300
+00:18:25,200 --> 00:18:27,740
+The balance equation gives the
+differential equation.
+
+301
+00:18:27,760 --> 00:18:30,640
+Its phase diagram identifies a stable
+steady state,
+
+302
+00:18:30,660 --> 00:18:34,000
+and its solutions describe exponential
+approach to that state.
+
+303
+00:18:34,480 --> 00:18:37,770
+Two measurable features suggest two
+different kinds of information.
+
+304
+00:18:38,290 --> 00:18:42,420
+The limiting concentration gives the ratio
+j over k.
+
+305
+00:18:42,440 --> 00:18:46,790
+The relaxation time gives one over k. In
+the idealized model,
+
+306
+00:18:46,810 --> 00:18:50,110
+knowing both lets us recover both
+parameters.
+
+307
+00:18:50,130 --> 00:18:54,750
+A short pulse can displace concentration
+above its resting steady state.
+
+308
+00:18:54,770 --> 00:18:58,900
+The subsequent recovery describes the
+dynamics after the pulse,
+
+309
+00:18:58,920 --> 00:19:01,640
+once calcium influx has returned to
+baseline.
+
+310
+00:19:02,290 --> 00:19:04,840
+That distinction will be central in the
+experiment.
+
+311
+00:19:04,860 --> 00:19:08,780
+We will separate the size of the
+pulse-evoked concentration increase from
+the
+
+312
+00:19:08,800 --> 00:19:10,360
+fractional rate of recovery.
+
+313
+00:19:11,880 --> 00:19:15,790
+This study by Pieri and colleagues
+examines calcium channels and calcium
+signals
+
+314
+00:19:15,810 --> 00:19:19,630
+in cortical neurons from a transgenic
+mouse model used in amyotrophic lateral
+
+315
+00:19:19,650 --> 00:19:24,520
+sclerosis research. The G93A designation
+refers to a glycine-to-alanine
+
+316
+00:19:24,540 --> 00:19:27,090
+substitution in the SOD1 protein.
+
+317
+00:19:27,650 --> 00:19:30,980
+SOD1 is a copper-zinc superoxide
+dismutase.
+
+318
+00:19:31,630 --> 00:19:36,820
+The experimental question is whether
+neurons from the G93A mice handle calcium
+
+319
+00:19:36,840 --> 00:19:38,920
+differently from control neurons.
+
+320
+00:19:39,090 --> 00:19:42,660
+Depolarization activates voltage-gated
+calcium channels,
+
+321
+00:19:42,680 --> 00:19:45,960
+increasing calcium entry. After the
+stimulus,
+
+322
+00:19:45,980 --> 00:19:50,550
+the measured cytosolic concentration
+relaxes toward its resting level.
+
+323
+00:19:51,010 --> 00:19:54,390
+We can ask whether the groups differ in
+the size of that increase,
+
+324
+00:19:54,630 --> 00:19:58,200
+in the recovery time constant, or in both.
+
+325
+00:19:58,220 --> 00:20:02,160
+Our simple model provides a framework for
+interpreting those features.
+
+326
+00:20:02,180 --> 00:20:05,760
+The paper also uses additional experiments
+to investigate which channel class
+
+327
+00:20:05,830 --> 00:20:07,200
+contributes to the difference.
+
+328
+00:20:08,850 --> 00:20:13,520
+The vertical axis is intracellular calcium
+concentration in nanomolar.
+
+329
+00:20:13,720 --> 00:20:17,480
+Time runs horizontally, and the scale bar
+corresponds to five seconds.
+
+330
+00:20:17,600 --> 00:20:19,580
+The inset shows the voltage protocol,
+
+331
+00:20:19,600 --> 00:20:23,030
+including a one-point-five-second
+depolarization to zero millivolts.
+
+332
+00:20:23,690 --> 00:20:27,080
+The control trace begins near its resting
+calcium concentration.
+
+333
+00:20:27,600 --> 00:20:30,280
+The stimulus produces a rapid increase,
+
+334
+00:20:30,300 --> 00:20:33,290
+followed by a much slower return toward
+baseline.
+
+335
+00:20:33,400 --> 00:20:37,080
+The fitted recovery in this representative
+trace has a time constant of
+
+336
+00:20:37,100 --> 00:20:40,630
+eight-point-three seconds. Notice what
+that time constant describes.
+
+337
+00:20:40,650 --> 00:20:45,130
+It is the recovery of the excess
+concentration above baseline after
+stimulation.
+
+338
+00:20:45,610 --> 00:20:49,860
+The annotations connect influx to
+voltage-gated channels and removal to the
+
+339
+00:20:49,880 --> 00:20:54,500
+calcium pump. Those are useful biological
+anchors for our simple diagram.
+
+340
+00:20:54,520 --> 00:20:59,290
+For now, we summarize recovery using an
+effective first-order clearance rate and
+
+341
+00:20:59,310 --> 00:21:02,360
+ask how the traces compare under the same
+protocol.
+
+342
+00:21:03,940 --> 00:21:08,910
+This slide shows how the experiment is
+related to our constant-parameter model.
+
+343
+00:21:09,000 --> 00:21:13,790
+The rapid influx is represented as an
+increase in calcium concentration above
+its
+
+344
+00:21:14,080 --> 00:21:16,450
+resting level. For the recovery phase,
+
+345
+00:21:16,470 --> 00:21:21,370
+we choose time zero after the brief influx
+and call the elevated concentration c
+
+346
+00:21:21,390 --> 00:21:22,200
+zero.
+
+347
+00:21:22,730 --> 00:21:26,940
+We then use the baseline influx and efflux
+parameters to describe the return
+
+348
+00:21:27,260 --> 00:21:32,560
+toward c sub s s. The formula is c of t
+equals c zero minus c sub s s,
+
+349
+00:21:32,580 --> 00:21:36,150
+times e to the minus k t, plus c sub s s.
+
+350
+00:21:36,170 --> 00:21:38,140
+It describes the recovery segment.
+
+351
+00:21:38,520 --> 00:21:41,160
+The stimulus lasts one-point-five seconds,
+
+352
+00:21:41,180 --> 00:21:44,020
+and the recovery time constant is about
+eight seconds.
+
+353
+00:21:44,040 --> 00:21:45,590
+For the comparison ahead,
+
+354
+00:21:45,610 --> 00:21:49,850
+we will keep pulse size and subsequent
+relaxation conceptually separate.
+
+355
+00:21:51,270 --> 00:21:55,880
+The next four slides are hypothetical
+comparison cases for interpreting traces.
+
+356
+00:21:56,040 --> 00:22:00,140
+Here the blue experimental curve and green
+control curve rise to approximately the
+
+357
+00:22:00,230 --> 00:22:01,980
+same peak above a common baseline,
+
+358
+00:22:02,000 --> 00:22:05,240
+but the blue curve returns toward baseline
+more rapidly.
+
+359
+00:22:05,620 --> 00:22:08,870
+If we describe each recovery with a single
+exponential,
+
+360
+00:22:08,890 --> 00:22:12,370
+this pattern suggests a smaller tau for
+the blue curve.
+
+361
+00:22:12,390 --> 00:22:14,520
+Since k equals one divided by tau,
+
+362
+00:22:14,540 --> 00:22:17,800
+it corresponds to a larger effective
+clearance rate constant.
+
+363
+00:22:18,330 --> 00:22:22,200
+The recovery time constant describes how
+long it takes each trace to lose a
+
+364
+00:22:22,220 --> 00:22:25,820
+specified fraction of its initial
+deviation above baseline.
+
+365
+00:22:27,400 --> 00:22:31,230
+Now the traces again begin their recovery
+from approximately the same peak
+
+366
+00:22:31,260 --> 00:22:36,000
+displacement, but the blue experimental
+curve remains elevated longer than the
+
+367
+00:22:36,020 --> 00:22:39,480
+green control curve. In a
+single-exponential description,
+
+368
+00:22:39,500 --> 00:22:43,810
+slower fractional recovery means a larger
+tau and therefore a smaller k.
+
+369
+00:22:43,900 --> 00:22:46,680
+This is the opposite of the previous
+hypothetical case.
+
+370
+00:22:47,270 --> 00:22:50,430
+For any fixed positive deviation above
+baseline,
+
+371
+00:22:50,450 --> 00:22:54,160
+d c by d t equals minus k times that
+deviation.
+
+372
+00:22:54,240 --> 00:22:56,020
+Reducing k makes the rate less negative,
+
+373
+00:22:56,040 --> 00:22:58,460
+so the concentration decreases more
+slowly.
+
+374
+00:22:58,960 --> 00:23:03,230
+If we also assume exactly the same resting
+concentration in the two groups,
+
+375
+00:23:03,360 --> 00:23:08,090
+then the model imposes an additional
+relation: baseline j equals k times c sub
+s
+
+376
+00:23:08,110 --> 00:23:14,170
+s. Keeping c sub s s fixed while changing
+k requires a corresponding change in the
+
+377
+00:23:14,190 --> 00:23:15,560
+baseline influx j.
+
+378
+00:23:16,210 --> 00:23:19,900
+A visibly slower relaxation corresponds to
+a larger time constant.
+
+379
+00:23:21,310 --> 00:23:25,790
+In this comparison, the blue experimental
+trace has a smaller peak increase than
+
+380
+00:23:25,810 --> 00:23:29,730
+the green control trace. Both recover
+toward a similar baseline.
+
+381
+00:23:29,750 --> 00:23:33,890
+A smaller peak is consistent with a
+smaller calcium load during the stimulus.
+
+382
+00:23:33,910 --> 00:23:37,470
+That smaller calcium load gives a smaller
+initial displacement for the recovery.
+
+383
+00:23:37,990 --> 00:23:41,340
+Two exponentials with the same tau but
+different amplitudes have different
+
+384
+00:23:41,360 --> 00:23:44,380
+absolute slopes and different absolute
+heights throughout their recovery.
+
+385
+00:23:44,400 --> 00:23:46,720
+To compare fractional clearance,
+
+386
+00:23:46,810 --> 00:23:51,200
+subtract each baseline and divide each
+recovery by its own peak displacement.
+
+387
+00:23:51,260 --> 00:23:53,660
+If the normalized time courses coincide,
+
+388
+00:23:53,680 --> 00:23:56,730
+a common time constant is consistent with
+the traces.
+
+389
+00:23:57,360 --> 00:24:02,140
+If their normalized shapes differ,
+amplitude scaling alone is insufficient.
+
+390
+00:24:02,300 --> 00:24:06,640
+The key distinction is between how much
+the concentration changed and how quickly
+
+391
+00:24:06,660 --> 00:24:10,160
+the deviation relaxes as a fraction of its
+starting size.
+
+392
+00:24:11,810 --> 00:24:16,360
+Here the blue experimental trace has a
+larger peak increase than the green
+control
+
+393
+00:24:16,380 --> 00:24:21,900
+trace. This is consistent with a larger
+stimulus-evoked calcium load.
+
+394
+00:24:21,920 --> 00:24:26,190
+A larger signal can remain visibly above
+baseline longer even when its fractional
+
+395
+00:24:26,210 --> 00:24:28,800
+decay time constant is unchanged.
+
+396
+00:24:28,820 --> 00:24:31,270
+It can also have a steeper initial
+downward slope.
+
+397
+00:24:31,800 --> 00:24:37,140
+In our model, the initial recovery slope
+is minus k times the initial deviation.
+
+398
+00:24:37,160 --> 00:24:41,430
+A larger deviation therefore produces a
+larger absolute rate of decrease at the
+
+399
+00:24:41,450 --> 00:24:46,530
+same k. If a larger peak occurs with
+similar recovery time constants under the
+
+400
+00:24:46,550 --> 00:24:50,970
+same stimulus, increased calcium entry is
+one explanation to investigate.
+
+401
+00:24:51,510 --> 00:24:54,720
+That is the pattern we will now examine in
+the actual experiment.
+
+402
+00:24:56,260 --> 00:25:00,590
+These are the representative control and
+G93A traces from the study.
+
+403
+00:25:00,720 --> 00:25:04,000
+The G93A trace has the larger calcium
+increase.
+
+404
+00:25:04,120 --> 00:25:07,850
+The fitted recovery time constants printed
+on the examples are eight-point-three
+
+405
+00:25:07,870 --> 00:25:11,530
+seconds for control and eight-point-two
+seconds for G93A.
+
+406
+00:25:11,550 --> 00:25:14,590
+The study also compares groups of cells.
+
+407
+00:25:15,090 --> 00:25:20,080
+Its group analysis finds a larger
+stimulus-evoked calcium increase and
+larger area
+
+408
+00:25:20,100 --> 00:25:22,210
+under the transient in G93A neurons,
+
+409
+00:25:22,230 --> 00:25:26,590
+while the fitted recovery time constants
+are not significantly different.
+
+410
+00:25:26,610 --> 00:25:28,330
+Within the one-compartment model,
+
+411
+00:25:28,410 --> 00:25:31,950
+similar recovery time constants support
+similar effective k values.
+
+412
+00:25:32,510 --> 00:25:36,510
+A larger calcium increase with similar
+fractional recovery is consistent with a
+
+413
+00:25:36,530 --> 00:25:39,790
+larger calcium load during depolarization.
+
+414
+00:25:39,810 --> 00:25:43,320
+The shaded areas have dimensions of
+concentration times time.
+
+415
+00:25:43,340 --> 00:25:46,280
+For an ideal exponential recovery above
+baseline,
+
+416
+00:25:46,300 --> 00:25:50,010
+that area is the initial deviation
+multiplied by tau.
+
+417
+00:25:50,030 --> 00:25:53,820
+A larger amplitude therefore produces a
+larger area for the same tau.
+
+418
+00:25:54,370 --> 00:25:58,320
+The traces support a useful distinction
+between response size and recovery time.
+
+419
+00:25:59,700 --> 00:26:03,590
+The paper's broader conclusion draws on
+several kinds of evidence.
+
+420
+00:26:03,750 --> 00:26:07,520
+Electrophysiological recordings and
+pharmacological separation of current
+
+421
+00:26:07,540 --> 00:26:13,030
+components implicate a larger N-type
+calcium-channel contribution in G93A
+neurons.
+
+422
+00:26:13,510 --> 00:26:17,810
+Protein and immunolabeling measurements
+provide evidence for increased N-type
+
+423
+00:26:17,830 --> 00:26:21,810
+channel expression. The larger evoked
+calcium signal occurs without a
+
+424
+00:26:21,830 --> 00:26:24,950
+statistically significant difference in
+fitted recovery time.
+
+425
+00:26:25,480 --> 00:26:29,400
+Also distinguish N-type channels in this
+study from the L-type example shown
+
+426
+00:26:29,420 --> 00:26:29,920
+earlier.
+
+427
+00:26:31,440 --> 00:26:32,950
+Return to the model summary.
+
+428
+00:26:33,050 --> 00:26:37,490
+Constant calcium influx and
+concentration-proportional efflux produce
+a linear
+
+429
+00:26:37,510 --> 00:26:42,090
+differential equation with a stable steady
+state and exponential relaxation.
+
+430
+00:26:42,170 --> 00:26:46,410
+The steady state is j over k. The time
+constant is one over k.
+
+431
+00:26:46,570 --> 00:26:49,930
+The initial condition determines where a
+particular trajectory begins.
+
+432
+00:26:50,360 --> 00:26:53,720
+The phase diagram tells us which way that
+trajectory moves,
+
+433
+00:26:53,750 --> 00:26:57,740
+and the solution formula tells us its time
+course. In the experiment,
+
+434
+00:26:57,760 --> 00:27:02,020
+we used the amplitude of the post-stimulus
+displacement and its relaxation time as
+
+435
+00:27:02,040 --> 00:27:06,010
+separate pieces of information. We have
+made a model, derived its predictions,
+
+436
+00:27:06,030 --> 00:27:07,920
+and compared them with the measurements.
+
+437
+00:27:08,400 --> 00:27:11,620
+We will now examine the exponential
+mathematics more directly.
+
+438
+00:27:11,640 --> 00:27:15,770
+This will give us tools for checking
+solutions, interpreting rate constants,
+
+439
+00:27:15,790 --> 00:27:17,980
+and moving between a decay rate, a
+half-life,
+
+440
+00:27:18,000 --> 00:27:20,060
+and an exponential time constant.
+
+441
+00:27:22,570 --> 00:27:27,060
+Let capital M of t be a nonnegative
+quantity that changes with time.
+
+442
+00:27:27,110 --> 00:27:31,250
+It could represent a concentration or
+another quantity for which the proposed
+rate
+
+443
+00:27:31,270 --> 00:27:35,920
+law is appropriate. Assume that its rate
+of change is proportional to its current
+
+444
+00:27:35,940 --> 00:27:41,220
+value. The differential equation is d M by
+d t equals alpha times M.
+
+445
+00:27:41,770 --> 00:27:46,130
+Associate the initial condition M at time
+zero equals M zero.
+
+446
+00:27:46,150 --> 00:27:51,110
+The solution is M of t equals M zero times
+the exponential of alpha t.
+
+447
+00:27:51,130 --> 00:27:54,700
+The sign of alpha determines whether a
+positive initial value grows,
+
+448
+00:27:54,720 --> 00:27:56,910
+remains constant, or decays.
+
+449
+00:27:56,930 --> 00:27:59,330
+This is a proportionality of the rate to
+the current amount.
+
+450
+00:27:59,870 --> 00:28:01,390
+During equal time intervals,
+
+451
+00:28:01,410 --> 00:28:04,230
+the solution changes by the same
+multiplicative factor,
+
+452
+00:28:04,350 --> 00:28:07,510
+rather than by the same additive
+increment. In fact,
+
+453
+00:28:07,530 --> 00:28:12,910
+the ratio of M at t plus a fixed interval
+to M at t is the exponential of alpha
+
+454
+00:28:12,930 --> 00:28:15,930
+times that interval, whenever M is
+nonzero.
+
+455
+00:28:16,580 --> 00:28:20,170
+This equation differs from our calcium
+equation by the absence of a constant
+
+456
+00:28:20,190 --> 00:28:24,560
+source term. The calcium concentration
+relaxes toward j over k;
+
+457
+00:28:24,580 --> 00:28:27,870
+a decaying solution of this equation
+approaches zero.
+
+458
+00:28:27,900 --> 00:28:31,570
+Subtracting the calcium steady state
+converts its deviation into precisely this
+
+459
+00:28:31,590 --> 00:28:33,030
+kind of exponential decay.
+
+460
+00:28:34,480 --> 00:28:37,540
+This slide uses mass density as an
+example.
+
+461
+00:28:37,680 --> 00:28:40,060
+The symbol m represents mass per volume,
+
+462
+00:28:40,200 --> 00:28:43,280
+so its physical dimensions are mass
+divided by length cubed.
+
+463
+00:28:43,480 --> 00:28:48,440
+The derivative d m by d t has those
+dimensions divided by time.
+
+464
+00:28:48,460 --> 00:28:49,740
+On the right-hand side,
+
+465
+00:28:49,760 --> 00:28:52,280
+alpha times m must have the same
+dimensions.
+
+466
+00:28:52,880 --> 00:28:56,040
+Therefore alpha has dimensions of inverse
+time.
+
+467
+00:28:56,060 --> 00:28:59,800
+The particular units might be grams per
+liter for density and hours for time.
+
+468
+00:28:59,820 --> 00:29:02,630
+Then alpha would have units of inverse
+hours.
+
+469
+00:29:02,650 --> 00:29:07,030
+Changing to seconds changes its numerical
+value and units together,
+
+470
+00:29:07,050 --> 00:29:09,700
+while its physical dimension remains
+inverse time.
+
+471
+00:29:10,230 --> 00:29:14,550
+The same reasoning applies if the
+dependent variable measures concentration,
+
+472
+00:29:14,630 --> 00:29:20,120
+number, or some other quantity. In d m by
+d t equals alpha m,
+
+473
+00:29:20,140 --> 00:29:24,030
+the dimensions of the dependent variable
+cancel when we solve for the dimensions
+
+474
+00:29:24,050 --> 00:29:28,430
+of alpha. Read the notation between the
+expressions on the slide as has physical
+
+475
+00:29:28,450 --> 00:29:29,420
+dimensions of.
+
+476
+00:29:29,860 --> 00:29:33,740
+Dimensional consistency is a necessary
+check on a proposed equation.
+
+477
+00:29:35,120 --> 00:29:38,950
+We can derive the exponential solution by
+separating variables.
+
+478
+00:29:38,970 --> 00:29:41,510
+First suppose the initial value M zero is
+positive,
+
+479
+00:29:41,530 --> 00:29:45,260
+so division by M is legitimate along the
+positive solution.
+
+480
+00:29:45,420 --> 00:29:47,580
+Start with d M by d t equals alpha M.
+
+481
+00:29:47,600 --> 00:29:51,590
+Move M to the denominator on the left and
+multiply by d t.
+
+482
+00:29:52,240 --> 00:29:55,770
+This gives d M divided by M equals alpha d
+t.
+
+483
+00:29:55,920 --> 00:29:58,470
+Integrate the left side from M zero to M
+of t,
+
+484
+00:29:58,490 --> 00:30:00,970
+and the right side from time zero to t.
+
+485
+00:30:00,990 --> 00:30:04,770
+A dummy integration variable keeps the
+integration variable distinct from the
+
+486
+00:30:04,790 --> 00:30:05,540
+upper limit.
+
+487
+00:30:06,070 --> 00:30:11,550
+The result is the natural logarithm of the
+ratio M of t to M zero equals alpha t.
+
+488
+00:30:11,730 --> 00:30:15,700
+Writing the logarithm as a ratio also
+makes its argument dimensionless.
+
+489
+00:30:15,860 --> 00:30:20,930
+Exponentiating both sides gives M of t
+divided by M zero equals e to the alpha t.
+
+490
+00:30:21,580 --> 00:30:25,220
+Multiplying by M zero yields the solution
+on the slide.
+
+491
+00:30:25,240 --> 00:30:28,500
+We excluded M zero equal to zero when
+dividing by M.
+
+492
+00:30:28,650 --> 00:30:33,250
+Check that case separately: the constant
+zero function solves the differential
+
+493
+00:30:33,270 --> 00:30:34,650
+equation and initial condition,
+
+494
+00:30:34,670 --> 00:30:37,230
+and the final formula includes it.
+
+495
+00:30:38,730 --> 00:30:42,560
+Check the formula by substitution into the
+differential equation and initial
+
+496
+00:30:42,580 --> 00:30:46,900
+condition. A solution of an initial value
+problem must satisfy both the
+
+497
+00:30:46,920 --> 00:30:49,950
+differential equation and the initial
+condition.
+
+498
+00:30:50,130 --> 00:30:54,340
+Take the proposed function M zero times
+the exponential of alpha t.
+
+499
+00:30:54,360 --> 00:30:55,350
+M zero is constant,
+
+500
+00:30:55,370 --> 00:30:57,550
+so it remains outside the derivative.
+
+501
+00:30:58,100 --> 00:30:59,280
+By the chain rule,
+
+502
+00:30:59,340 --> 00:31:03,850
+differentiating the exponential gives the
+same exponential multiplied by alpha.
+
+503
+00:31:03,990 --> 00:31:08,850
+The derivative is therefore alpha times M
+zero times the exponential of alpha t.
+
+504
+00:31:09,020 --> 00:31:13,750
+The last two factors are M itself, so d M
+by d t equals alpha M.
+
+505
+00:31:13,890 --> 00:31:16,950
+That checks the differential equation for
+every time in the domain.
+
+506
+00:31:17,510 --> 00:31:21,340
+Next substitute time zero. The exponential
+of zero is one,
+
+507
+00:31:21,360 --> 00:31:25,880
+so the formula evaluates to M zero. That
+checks the initial condition.
+
+508
+00:31:25,900 --> 00:31:27,500
+Both checks are needed.
+
+509
+00:31:27,520 --> 00:31:31,390
+A different multiplicative constant would
+still satisfy the differential equation,
+
+510
+00:31:31,410 --> 00:31:34,410
+but it would generally fail the prescribed
+initial condition.
+
+511
+00:31:35,060 --> 00:31:39,080
+Conversely, a function might have the
+right value at time zero and fail the
+
+512
+00:31:39,100 --> 00:31:41,790
+differential equation at other times.
+
+513
+00:31:41,810 --> 00:31:44,750
+We used the same two-part check earlier
+for the calcium model.
+
+514
+00:31:44,770 --> 00:31:49,430
+It is often easier to verify a proposed
+solution than to discover it from scratch.
+
+515
+00:31:50,930 --> 00:31:55,700
+Assume the initial value m zero is
+positive. If alpha is positive,
+
+516
+00:31:55,720 --> 00:32:00,760
+the exponential factor increases and the
+solution exhibits exponential growth.
+
+517
+00:32:00,780 --> 00:32:04,570
+Larger positive alpha gives faster growth
+from the same starting value.
+
+518
+00:32:04,590 --> 00:32:05,540
+If alpha is zero,
+
+519
+00:32:05,560 --> 00:32:09,140
+the derivative is zero and the solution
+remains constant.
+
+520
+00:32:09,600 --> 00:32:11,200
+If alpha is negative,
+
+521
+00:32:11,280 --> 00:32:14,650
+the solution decreases toward zero without
+becoming negative.
+
+522
+00:32:14,800 --> 00:32:19,550
+The horizontal scale marked by one over
+the absolute value of alpha suggests a
+
+523
+00:32:19,570 --> 00:32:24,640
+time scale. A larger magnitude of alpha
+means a more rapid fractional change.
+
+524
+00:32:24,830 --> 00:32:28,960
+This reciprocal is meaningful as a finite
+positive time scale when alpha is
+
+525
+00:32:28,980 --> 00:32:29,650
+nonzero.
+
+526
+00:32:30,120 --> 00:32:31,350
+At alpha equal to zero,
+
+527
+00:32:31,370 --> 00:32:36,000
+there is no change and no finite decay or
+growth time of that form.
+
+528
+00:32:36,020 --> 00:32:40,220
+For positive alpha, exponential growth is
+a consequence of the assumption that the
+
+529
+00:32:40,240 --> 00:32:43,580
+per-capita or fractional growth rate stays
+constant.
+
+530
+00:32:43,600 --> 00:32:45,420
+Applied to a biological population,
+
+531
+00:32:45,440 --> 00:32:49,650
+that assumption will generally fail once
+resources or other constraints matter.
+
+532
+00:32:50,300 --> 00:32:54,790
+For negative alpha, the same mathematical
+family gives exponential decay.
+
+533
+00:32:54,880 --> 00:32:58,210
+The sign convention we choose for a
+parameter should make clear which of these
+
+534
+00:32:58,230 --> 00:33:00,070
+behaviors we intend to model.
+
+535
+00:33:01,570 --> 00:33:06,380
+For decay, it is convenient to write d x
+by d t equals minus k x,
+
+536
+00:33:06,470 --> 00:33:08,860
+with k explicitly assumed positive.
+
+537
+00:33:08,980 --> 00:33:13,730
+The solution is x of t equals x zero times
+e to the minus k t.
+
+538
+00:33:13,860 --> 00:33:17,800
+This is the same equation as the previous
+proportional-growth equation with alpha
+
+539
+00:33:17,820 --> 00:33:19,260
+equal to minus k.
+
+540
+00:33:19,710 --> 00:33:23,630
+We have simply chosen a parameter
+convention that makes the intended sign
+easy to
+
+541
+00:33:23,650 --> 00:33:28,660
+see. For a positive initial value, the
+rate is negative and x decreases.
+
+542
+00:33:28,680 --> 00:33:31,940
+The rate becomes smaller in magnitude as x
+gets smaller.
+
+543
+00:33:32,460 --> 00:33:36,870
+In any finite time interval, the ideal
+exponential remains positive;
+
+544
+00:33:36,890 --> 00:33:42,000
+it approaches zero asymptotically rather
+than reaching zero at a finite time.
+
+545
+00:33:42,020 --> 00:33:45,540
+A larger positive k means faster
+fractional decay.
+
+546
+00:33:45,630 --> 00:33:47,980
+Its physical dimensions are inverse time,
+
+547
+00:33:48,000 --> 00:33:50,960
+so we can compare it with an inverse
+second or inverse minute,
+
+548
+00:33:50,980 --> 00:33:52,580
+depending on the units used.
+
+549
+00:33:53,220 --> 00:33:55,960
+For recovery toward a nonzero calcium
+baseline,
+
+550
+00:33:55,980 --> 00:33:59,130
+apply this decay equation to the deviation
+from baseline.
+
+551
+00:33:59,150 --> 00:34:02,080
+The concentration itself obeys the shifted
+equation.
+
+552
+00:34:02,350 --> 00:34:06,560
+Keeping that distinction explicit prevents
+us from treating a nonzero resting
+
+553
+00:34:06,580 --> 00:34:09,830
+calcium concentration as though it should
+decay all the way to zero.
+
+554
+00:34:11,330 --> 00:34:15,430
+The half-life is the time required for a
+positive exponentially decaying quantity
+
+555
+00:34:15,450 --> 00:34:17,810
+to become one-half of its initial value.
+
+556
+00:34:17,830 --> 00:34:21,030
+It is denoted here by tau with a subscript
+one-half.
+
+557
+00:34:21,680 --> 00:34:24,930
+On the graph, begin at x zero on the
+vertical axis,
+
+558
+00:34:25,230 --> 00:34:27,140
+move down to x zero over two,
+
+559
+00:34:27,160 --> 00:34:30,610
+and find the corresponding time on the
+horizontal axis.
+
+560
+00:34:30,730 --> 00:34:34,340
+That time is the half-life. For a single
+exponential with constant k,
+
+561
+00:34:34,360 --> 00:34:38,480
+the same fractional reduction occurs
+during every interval of that length.
+
+562
+00:34:38,630 --> 00:34:41,270
+After one half-life, one-half remains.
+
+563
+00:34:41,830 --> 00:34:46,540
+After two, one-quarter remains. After
+three, one-eighth remains.
+
+564
+00:34:46,640 --> 00:34:49,200
+The amount removed in each interval
+decreases,
+
+565
+00:34:49,220 --> 00:34:51,190
+while the fraction removed stays the same.
+
+566
+00:34:51,210 --> 00:34:53,610
+For a signal relaxing to a nonzero
+baseline,
+
+567
+00:34:53,650 --> 00:34:57,680
+the corresponding statement applies to its
+deviation from that baseline.
+
+568
+00:34:57,700 --> 00:35:01,850
+Halving the deviation is generally
+different from halving the raw
+concentration.
+
+569
+00:35:02,500 --> 00:35:06,490
+The formula shown is the natural logarithm
+of two divided by k.
+
+570
+00:35:06,510 --> 00:35:08,970
+The next slide derives it from the
+definition.
+
+571
+00:35:08,990 --> 00:35:11,710
+The half-life depends on the fractional
+rate constant.
+
+572
+00:35:13,160 --> 00:35:18,140
+Begin with the defining condition: x at
+the half-life equals x zero divided by
+
+573
+00:35:18,160 --> 00:35:23,380
+two. Substitute the exponential solution
+to obtain x zero times e to the minus k
+
+574
+00:35:23,400 --> 00:35:28,280
+times the half-life, equals x zero over
+two. For a positive initial value,
+
+575
+00:35:28,300 --> 00:35:30,040
+divide both sides by x zero.
+
+576
+00:35:30,060 --> 00:35:33,060
+The exponential factor must therefore
+equal one-half.
+
+577
+00:35:33,560 --> 00:35:36,410
+Take the natural logarithm of both sides.
+
+578
+00:35:36,430 --> 00:35:39,570
+The left side becomes minus k times the
+half-life.
+
+579
+00:35:39,710 --> 00:35:42,680
+The right side is the natural logarithm of
+one-half,
+
+580
+00:35:42,700 --> 00:35:45,310
+which is minus the natural logarithm of
+two.
+
+581
+00:35:45,550 --> 00:35:48,010
+Cancel the minus signs and divide by k.
+
+582
+00:35:48,510 --> 00:35:52,240
+The half-life equals the natural logarithm
+of two divided by k,
+
+583
+00:35:52,260 --> 00:35:56,850
+approximately zero-point-six-nine-three
+divided by k. Check the dimensions.
+
+584
+00:35:56,870 --> 00:35:59,140
+The logarithm of two is dimensionless.
+
+585
+00:35:59,160 --> 00:36:02,960
+Dividing by an inverse-time rate constant
+gives time, as required.
+
+586
+00:36:02,980 --> 00:36:07,110
+The useful half-life definition concerns a
+nonzero decaying signal,
+
+587
+00:36:07,130 --> 00:36:09,470
+or a nonzero deviation from a baseline.
+
+588
+00:36:10,030 --> 00:36:13,530
+Also, the log symbol on this slide means
+the natural logarithm.
+
+589
+00:36:15,050 --> 00:36:17,530
+The exponential time constant, tau,
+
+590
+00:36:17,610 --> 00:36:21,530
+is the time required for a decaying
+quantity to decrease by a factor of e.
+
+591
+00:36:21,550 --> 00:36:25,040
+After that time, the remaining value is x
+zero divided by e,
+
+592
+00:36:25,060 --> 00:36:27,370
+approximately thirty-seven percent of x
+zero.
+
+593
+00:36:28,020 --> 00:36:31,630
+Compare e to the minus k t with e to the
+minus t over tau.
+
+594
+00:36:32,280 --> 00:36:35,650
+Matching the exponents gives tau equals
+one divided by k.
+
+595
+00:36:35,760 --> 00:36:38,750
+The half-life is the natural logarithm of
+two times tau,
+
+596
+00:36:38,780 --> 00:36:41,810
+so it is about sixty-nine percent of one
+time constant.
+
+597
+00:36:41,830 --> 00:36:45,390
+It is shorter because reducing a signal to
+one-half requires less decay than
+
+598
+00:36:45,500 --> 00:36:47,010
+reducing it to one over e.
+
+599
+00:36:47,470 --> 00:36:50,720
+The point labeled one-third lies a little
+later than tau.
+
+600
+00:36:50,860 --> 00:36:53,540
+One over e is approximately
+zero-point-three-six-eight,
+
+601
+00:36:53,560 --> 00:36:56,490
+while one-third is approximately
+zero-point-three-three-three.
+
+602
+00:36:56,510 --> 00:37:00,730
+An e-fold decrease leaves approximately
+zero-point-three-six-eight of the initial
+
+603
+00:37:00,750 --> 00:37:05,280
+deviation. After several time constants
+the remaining deviation becomes small.
+
+604
+00:37:05,440 --> 00:37:08,700
+After three tau, about five percent
+remains. After five tau,
+
+605
+00:37:08,720 --> 00:37:10,480
+less than one percent remains.
+
+606
+00:37:11,100 --> 00:37:13,930
+Neither is exact arrival at the asymptote;
+
+607
+00:37:14,020 --> 00:37:17,330
+each is a practical statement about how
+close the trajectory has come.
+
+608
+00:37:18,730 --> 00:37:23,320
+The book defines characteristic time using
+the size of the signal's range divided
+
+609
+00:37:23,340 --> 00:37:28,520
+by its maximum absolute rate of change,
+over the domain being considered.
+
+610
+00:37:28,540 --> 00:37:33,360
+For a positive exponential decay starting
+at time zero and followed over all later
+
+611
+00:37:33,380 --> 00:37:37,660
+times, the upper value is x zero and the
+infimum is zero.
+
+612
+00:37:38,200 --> 00:37:42,440
+The total range is therefore x zero. Zero
+is approached as a limit,
+
+613
+00:37:42,540 --> 00:37:45,310
+even though the curve does not reach it at
+finite time.
+
+614
+00:37:45,330 --> 00:37:48,450
+The derivative is minus x zero over tau,
+
+615
+00:37:48,630 --> 00:37:50,860
+multiplied by e to the minus t over tau.
+
+616
+00:37:51,380 --> 00:37:53,830
+Its absolute value is greatest at the
+start,
+
+617
+00:37:54,070 --> 00:37:56,360
+where it equals x zero over tau.
+
+618
+00:37:56,380 --> 00:37:59,370
+Dividing the range by that maximum rate
+gives tau.
+
+619
+00:37:59,390 --> 00:38:04,070
+Thus the characteristic time equals the
+exponential time constant for this signal
+
+620
+00:38:04,610 --> 00:38:08,420
+and domain. The straight tangent on the
+graph provides the same geometric
+
+621
+00:38:08,440 --> 00:38:09,320
+calculation.
+
+622
+00:38:09,690 --> 00:38:12,060
+If the initial rate continued unchanged,
+
+623
+00:38:12,300 --> 00:38:16,440
+it would traverse the full range in time
+tau. The actual curve slows,
+
+624
+00:38:16,460 --> 00:38:20,900
+so the tangent reaches zero while the
+exponential is still positive.
+
+625
+00:38:20,920 --> 00:38:23,500
+Its value depends on the signal, the
+domain,
+
+626
+00:38:23,520 --> 00:38:25,280
+and the definition being used.
+
+627
+00:38:26,810 --> 00:38:31,320
+We can write the decay model directly in
+terms of its time constant: d x by d t
+
+628
+00:38:31,340 --> 00:38:34,520
+equals minus x over tau, with tau
+positive.
+
+629
+00:38:34,540 --> 00:38:38,620
+Its solution is x zero times e to the
+minus t over tau.
+
+630
+00:38:38,730 --> 00:38:40,530
+The exponent must be dimensionless,
+
+631
+00:38:40,550 --> 00:38:43,260
+so tau has the same physical dimensions as
+time.
+
+632
+00:38:43,880 --> 00:38:44,900
+In the left graph,
+
+633
+00:38:45,150 --> 00:38:48,990
+changing x zero changes amplitude while
+leaving the fractional decay time
+
+634
+00:38:49,010 --> 00:38:51,130
+unchanged. In the right graph,
+
+635
+00:38:51,460 --> 00:38:55,330
+increasing tau slows the decay while
+keeping the initial value fixed.
+
+636
+00:38:55,450 --> 00:38:58,450
+These observations bring us back to the
+calcium model. There,
+
+637
+00:38:58,510 --> 00:39:02,900
+the same exponential describes the
+deviation from a nonzero steady state.
+
+638
+00:39:03,420 --> 00:39:07,280
+The steady state is set by the balance of
+influx and efflux,
+
+639
+00:39:07,300 --> 00:39:10,530
+the time constant sets the fractional
+speed of relaxation,
+
+640
+00:39:10,550 --> 00:39:13,500
+and the initial condition selects the
+starting point.
+
+641
+00:39:13,520 --> 00:39:16,370
+You should now be able to move between a
+compartment diagram,
+
+642
+00:39:16,390 --> 00:39:18,470
+a material balance, a phase diagram,
+
+643
+00:39:18,500 --> 00:39:19,880
+and a predicted time course.
+
+644
+00:39:20,370 --> 00:39:24,140
+You should also be able to check a
+candidate solution and distinguish a
+response's
+
+645
+00:39:24,160 --> 00:39:27,470
+amplitude from its half-life or time
+constant.
+
+646
+00:39:27,490 --> 00:39:30,890
+Those distinctions will be useful whenever
+we interpret a measured signal using a
+
+647
+00:39:30,910 --> 00:39:32,470
+differential-equation model.
