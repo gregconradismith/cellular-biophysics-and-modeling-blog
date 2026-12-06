@@ -201,7 +201,7 @@ def reading_jump_links():
     groups = []
     for unit in SITE['units']:
         links = ''.join(f'<li><a href="#lecture-{item["id"].lower()}" aria-label="Lecture {item["id"]} readings">{item["id"]}</a></li>' for item in COURSE_SEQUENCE if item['unit'] == unit['id'])
-        groups.append(f'<section><h3>Unit {unit["id"]}</h3><ul>{links}</ul></section>')
+        groups.append(f'<section data-reading-unit="{unit["id"]}"><h3>Unit {unit["id"]}</h3><ul>{links}</ul></section>')
     return '<nav class="reading-jump" id="reading-index" tabindex="-1" aria-label="Jump to lecture readings"><h2>Find a lecture</h2><div class="reading-jump-groups">' + ''.join(groups) + '</div></nav>'
 
 
@@ -226,13 +226,14 @@ for unit in SITE['units']:
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2><p class="unit-summary">{unit_summary(u["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
-reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
+reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
+reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
 reading_body = reading_intro + reading_filter + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
 for lecture in LECTURES:
-    reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3, filterable=True) + reading_return + '</section>'
+    reading_body += f'<section class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3, filterable=True) + reading_return + '</section>'
     if lecture['id'] == '19B':
-        reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p>{reading_return}</section>'
+        reading_body += f'<section class="reading-lecture" data-reading-unit="3" id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p>{reading_return}</section>'
     for label, records in reading_groups(lecture['id']):
         for record in records:
             INDEX.append({'route': '/readings/#' + record['reading_id'],

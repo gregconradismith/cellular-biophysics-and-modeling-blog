@@ -108,6 +108,15 @@ function highlightExcerpt(container,text,words){
  }
  container.append(document.createTextNode(text.slice(cursor)));
 }
+function searchExcerpt(text,words,length=240){
+ const hit=matchRanges(text,words)[0];
+ let start=hit?Math.max(0,hit[0]-Math.min(80,Math.floor(length/3))):0;
+ // Expand to whitespace boundaries so scientific terms and Unicode stay whole.
+ while(start>0&&!/\s/u.test(text[start-1])&&!/\s/u.test(text[start]))start--;
+ let end=Math.min(text.length,Math.max(start+length,hit?hit[1]:0));
+ while(end<text.length&&!/\s/u.test(text[end])&&!/\s/u.test(text[end-1]))end++;
+ return (start?'… ':'')+text.slice(start,end).trim()+(end<text.length?' …':'');
+}
 function timestampPlayerURL(source,seconds){
  const start=Number(seconds);
  if(!Number.isFinite(start)||start<0)return null;
@@ -128,9 +137,7 @@ if(form){
   const heading=document.createElement('h2'),link=document.createElement('a'),snippet=document.createElement('p');
   link.href=searchResultHref(row,document.body.dataset.base,query);
   link.textContent=row.title;heading.append(link);
-  const hits=matchRanges(row.text,words);
-  const start=hits.length?Math.max(0,hits[0][0]-80):0;
-  const excerpt=(start?'…':'')+row.text.slice(start,start+240)+(start+240<row.text.length?'…':'');
+  const excerpt=searchExcerpt(row.text,words);
   highlightExcerpt(snippet,excerpt,words);
   article.append(heading,snippet);return article;
  }
@@ -298,36 +305,48 @@ if(transcript){
 // Preserve the full bibliography in HTML; filter only its catalog-assigned groups.
 const readingFilters=document.getElementById('reading-filters');
 if(readingFilters){
- const checkbox=document.getElementById('required-readings-only');
+ const checkbox=document.getElementById('required-readings-only'),unit=document.getElementById('reading-unit');
+ const lectures=[...document.querySelectorAll('.reading-lecture')];
  const groups=[...document.querySelectorAll('.reading-group[data-reading-required]')];
+ const jumpGroups=[...document.querySelectorAll('.reading-jump-groups > section')];
  const status=document.getElementById('reading-filter-status');
- const count=required=>groups.filter(group=>!required||group.dataset.readingRequired==='true').reduce((total,group)=>total+group.querySelectorAll('li').length,0);
+ const selected=lecture=>!unit.value||lecture.dataset.readingUnit===unit.value;
+ const count=()=>groups.filter(group=>selected(group.closest('.reading-lecture'))&&(!checkbox.checked||group.dataset.readingRequired==='true')).reduce((total,group)=>total+group.querySelectorAll('li').length,0);
  readingFilters.hidden=false;
- checkbox.checked=new URLSearchParams(location.search).get('required')==='1';
- function optionalTarget(){
-  try{return document.getElementById(decodeURIComponent(location.hash.slice(1)))?.closest('.reading-group[data-reading-required="false"]');}
-  catch{return null;}
+ const initial=new URLSearchParams(location.search);
+ checkbox.checked=initial.get('required')==='1';
+ if([...unit.options].some(option=>option.value===initial.get('unit')))unit.value=initial.get('unit');
+ function targetForHash(){
+  try{return document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return null;}
+ }
+ function targetHidden(){
+  const target=targetForHash(),lecture=target?.closest('.reading-lecture');
+  return Boolean(lecture&&(!selected(lecture)||(checkbox.checked&&target.closest('.reading-group[data-reading-required="false"]'))));
  }
  function updateURL(clearHash=false){
   const url=new URL(location.href);
   if(checkbox.checked)url.searchParams.set('required','1');else url.searchParams.delete('required');
+  if(unit.value)url.searchParams.set('unit',unit.value);else url.searchParams.delete('unit');
   if(clearHash)url.hash='';
   history.replaceState(null,'',url.pathname+url.search+url.hash);
  }
  function applyFilter(){
+  lectures.forEach(lecture=>{lecture.hidden=!selected(lecture);});
+  jumpGroups.forEach(group=>{group.hidden=!selected(group);});
+  document.querySelector('.reading-jump-groups').classList.toggle('single-unit',Boolean(unit.value));
   groups.forEach(group=>{group.hidden=checkbox.checked&&group.dataset.readingRequired!=='true';});
-  status.textContent=checkbox.checked?'Showing '+count(true)+' required entries.':'Showing all '+count(false)+' reading and resource entries.';
+  status.textContent=(checkbox.checked?'Showing '+count()+' required entries':'Showing all '+count()+' reading and resource entries')+(unit.value?' in Unit '+unit.value:'')+'.';
  }
  function revealCitation(){
-  if(checkbox.checked&&optionalTarget()){
-   checkbox.checked=false;applyFilter();updateURL();
-   requestAnimationFrame(()=>document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'start'}));
-  }
+  const target=targetForHash(),lecture=target?.closest('.reading-lecture');
+  if(!lecture||!targetHidden())return;
+  if(!selected(lecture))unit.value=lecture.dataset.readingUnit;
+  if(checkbox.checked&&target.closest('.reading-group[data-reading-required="false"]'))checkbox.checked=false;
+  applyFilter();updateURL();
+  requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
  }
- checkbox.addEventListener('change',()=>{
-  const clearHash=checkbox.checked&&Boolean(optionalTarget());
-  applyFilter();updateURL(clearHash);
- });
+ function changeFilter(){const clearHash=targetHidden();applyFilter();updateURL(clearHash);}
+ checkbox.addEventListener('change',changeFilter);unit.addEventListener('change',changeFilter);
  applyFilter();revealCitation();
  window.addEventListener('hashchange',revealCitation);
 }

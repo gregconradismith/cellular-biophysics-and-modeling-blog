@@ -96,3 +96,8 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 @media print{.video-return,.video-external{display:none!important}}
 /* Touch menus use explicit state; emulated hover must not keep siblings open. */
 @media(max-width:800px){.main-navigation li:hover>ul{display:none}.main-navigation li.focus>ul,.main-navigation li.touch-open>ul{display:block}}
+
+.reading-filters select{font:inherit;min-height:44px;max-width:100%;padding:8px 12px;color:var(--ink);background:#fff;border:1px solid #aaa}
+.reading-filters .reading-unit-filter{margin-bottom:12px}
+.reading-lecture[hidden],.reading-jump-groups>section[hidden]{display:none!important}
+.reading-jump-groups.single-unit{grid-template-columns:1fr}

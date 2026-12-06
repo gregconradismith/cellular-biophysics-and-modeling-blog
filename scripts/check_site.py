@@ -135,6 +135,11 @@ assert reading_html.count('href="#reading-index"')==25
 # Required-only view follows the catalog's original first (core) group.
 assert 'id="reading-filters" hidden' in reading_html
 assert 'id="required-readings-only" type="checkbox"' in reading_html
+assert 'id="reading-unit"' in reading_html
+assert reading_html.count('class="reading-lecture"')==25
+for lecture in lectures:
+    assert f'class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"' in reading_html
+assert 'class="reading-lecture" data-reading-unit="3" id="lecture-19c"' in reading_html
 for lecture,reading in expected_readings:
     required = reading in resources[lecture['id']]['core_readings']
     value = 'true' if required else 'false'

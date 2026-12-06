@@ -22,6 +22,7 @@ jobs:
       - run: python scripts/check_site.py
       - run: node --check theme/assets/course.js
       - run: node scripts/check_search.cjs
+      - run: python scripts/check_external_audit.py
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         if: github.event_name != 'pull_request'
         with:

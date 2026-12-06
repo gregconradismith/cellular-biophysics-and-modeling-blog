@@ -125,4 +125,17 @@ assert.equal(player.origin,'https://www.youtube-nocookie.com');assert.equal(play
 assert.equal(new URL(context.timestampPlayerURL(playerURL,0)).searchParams.get('start'),'0');checks++;
 assert.equal(new URL(context.timestampPlayerURL(playerURL,60)).searchParams.getAll('start').length,1);checks++;
 for(const seconds of [-1,NaN,Infinity,'invalid']){assert.equal(context.timestampPlayerURL(playerURL,seconds),null);checks++;}
+// Excerpts retain whole scientific/Unicode tokens around the first match.
+assert.equal(context.searchExcerpt('one two three four five six',[],10),'one two three …');checks++;
+assert.equal(context.searchExcerpt('zero one two calcium-activated five six seven eight nine ten',['calcium'],25),'… one two calcium-activated …');checks++;
+assert.equal(context.searchExcerpt('supercalifragilisticexpialidocious',[],5),'supercalifragilisticexpialidocious');checks++;
+assert.equal(context.searchExcerpt('🧠 neuron sodium-potassium café',[],10),'🧠 neuron …');checks++;
+assert.equal(context.searchExcerpt('Ca²⁺ and brain’s calcium',['ca2+'],10),'Ca²⁺ and brain’s …');checks++;
+assert.equal(context.searchExcerpt('',[],10),'');checks++;
+for(const row of find('calcium')){
+ const excerpt=context.searchExcerpt(row.text,['calcium']);
+ if(context.matchRanges(row.text,['calcium']).length)assert(excerpt.toLowerCase().includes('calcium')); // Title-only matches need not occur in the passage.
+ assert(!/[\uD800-\uDBFF]$/.test(excerpt));
+}
+checks++;
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));
