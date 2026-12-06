@@ -1,10 +1,12 @@
 """Check generated links, public asset boundaries and narration fidelity."""
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit,unquote
+from urllib.parse import urlsplit,unquote,urljoin
 from collections import Counter
 import json,re,hashlib,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'dist';failures=[];references=0
+SITE=json.loads((ROOT/'content/site.json').read_text())
+SITE_PATH=urlsplit(SITE['url']).path.rstrip('/')+'/'
 class Page(HTMLParser):
     def __init__(self):super().__init__();self.links=[];self.ids=set();self.headings=0
     def handle_starttag(self,tag,attrs):
@@ -21,11 +23,27 @@ for path,p in parsers.items():
     for raw in p.links:
         u=urlsplit(raw)
         if u.scheme or u.netloc:continue
-        references+=1;target=(path.parent/unquote(u.path)).resolve() if u.path else path
+        references+=1
+        if u.path.startswith('/'):
+            if not u.path.startswith(SITE_PATH):failures.append(f'Outside course base path: {raw}');continue
+            target=(OUT/unquote(u.path[len(SITE_PATH):])).resolve()
+        else:
+            target=(path.parent/unquote(u.path)).resolve() if u.path else path
         if OUT.resolve() not in target.parents and target!=OUT.resolve():failures.append(f'Escapes output: {raw}');continue
         if target.is_dir():target=target/'index.html'
         if not target.exists():failures.append(f'Missing {raw} in {path.relative_to(OUT)}')
         elif u.fragment and target in parsers and unquote(u.fragment) not in parsers[target].ids:failures.append(f'Missing fragment {raw}')
+# A root-level 404 check alone misses links resolved at a mistyped nested URL.
+error_links=parsers[OUT/'404.html'].links
+for missing in ('missing-page','lectures/missing-page/','units/3/missing/deeper.html'):
+    request_url=SITE['url']+'/'+missing
+    for raw in error_links:
+        if raw.startswith('#'):continue  # The error document's own skip-link fragment.
+        parsed=urlsplit(raw)
+        if parsed.scheme or parsed.netloc:continue
+        resolved=urlsplit(urljoin(request_url,raw))
+        assert parsed.path.startswith(SITE_PATH), f'404 link depends on requested depth: {raw}'
+        assert resolved.path.startswith(SITE_PATH) and resolved.path[len(SITE_PATH):]==parsed.path[len(SITE_PATH):]
 for path in OUT.rglob('*.css'):
     for raw in re.findall(r'url\(([^)]+)\)',path.read_text()):
         raw=raw.strip('\"\' ')
@@ -80,6 +98,10 @@ for lecture,record in zip(lectures,imports):
             entry=next(li for li in re.findall(r'<li>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
             assert primer['catalog_url'] in entry and primer['institution_doi_base']+expected in entry
             assert 'href="'+escape(reading['doi_url'])+'"' not in entry
+        if reading.get('public_full_text_url'):
+            entry=next(li for li in re.findall(r'<li>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
+            assert f'href="{escape(reading["public_full_text_url"])}"' in entry
+            assert '[Public full text (unannotated)]' in entry
         if not reading.get('pdf_url'):continue
         assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text

@@ -217,7 +217,9 @@
     "recommended_readings": [
       {
         "citation": "Bloomfield, Hamos & Sherman (1987). Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Sherman1987-PassiveCablePropertiesAndMorphologicalCorrelatesOfNeuronesInTheLateralGeniculateNucleusOfTheCat.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Sherman1987-PassiveCablePropertiesAndMorphologicalCorrelatesOfNeuronesInTheLateralGeniculateNucleusOfTheCat.pdf",
+        "doi_url": "https://doi.org/10.1113/jphysiol.1987.sp016435",
+        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183096/"
       },
       {
         "citation": "Elston & Fujita (2014). Pyramidal cell development: Postnatal spinogenesis, dendritic growth, axon growth, and electrophysiology.",
@@ -332,7 +334,8 @@
     "additional_originals": [
       {
         "citation": "Kiehn & Eken (1998). Functional role of plateau potentials in vertebrate motor neurons. Unannotated original.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/CurrOpinNeurobiol1998Kiehn.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/CurrOpinNeurobiol1998Kiehn.pdf",
+        "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7"
       },
       {
         "citation": "Wilson. Up and down states. Scholarpedia. Unannotated original.",
@@ -575,7 +578,8 @@
     "core_readings": [
       {
         "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Read the highlighted portions.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Izhikevich-2000-Neural-exc-Markup.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Izhikevich-2000-Neural-exc-Markup.pdf",
+        "doi_url": "https://doi.org/10.1142/s0218127400000840"
       },
       {
         "citation": "Bertram et al. (2007). Metabolic and electrical oscillations: partners in controlling pulsatile insulin secretion. Read the highlighted portions.",
@@ -593,7 +597,9 @@
     "additional_originals": [
       {
         "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Unannotated original.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Izhikevich2000-NeuralExcitabilitySpikingAndBursting.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Izhikevich2000-NeuralExcitabilitySpikingAndBursting.pdf",
+        "doi_url": "https://doi.org/10.1142/s0218127400000840",
+        "public_full_text_url": "https://www.izhikevich.org/publications/nesb.htm"
       },
       {
         "citation": "Bertram et al. (2007). Metabolic and electrical oscillations: partners in controlling pulsatile insulin secretion. Unannotated original.",

@@ -7,6 +7,7 @@ import hashlib
 import re
 import shutil
 from xml.sax.saxutils import escape as xml_escape
+from urllib.parse import urlsplit
 import markdown
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,7 +132,7 @@ def reading_list(records):
         library_links = primer_access(record)
         for label, url in library_links:
             result += f' <a href="{escape(url)}">[{escape(label)}]</a>'
-        for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source'), ('publisher_url', 'Publisher')]:
+        for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source'), ('publisher_url', 'Publisher'), ('public_full_text_url', 'Public full text (unannotated)')]:
             if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
                 result += f' <a href="{escape(record[key])}">[{label}]</a>'
         result += '</span></li>'
@@ -248,6 +249,9 @@ versions = {'@@STYLE_VERSION@@': hashlib.sha256((ROOT/'theme/assets/course.css')
 for route, record in PAGES.items():
     depth = len(route.strip('/').split('/')) if route.strip('/') and route.endswith('/') else 0
     base = '../' * depth or './'
+    # GitHub serves this document at any missing URL, including nested paths.
+    if route == '/404.html':
+        base = urlsplit(SITE['url']).path.rstrip('/') + '/'
     dest = OUT / (route.strip('/') + '/index.html' if route.endswith('/') and route != '/' else 'index.html' if route == '/' else route.lstrip('/'))
     dest.parent.mkdir(parents=True, exist_ok=True)
     rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)

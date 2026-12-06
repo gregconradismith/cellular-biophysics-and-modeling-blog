@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-06",
+  "batch": 5,
+  "status": "passed",
+  "scope": "Approved changes implemented and locally reviewed; final deployment proof follows in the instructor archive.",
+  "authorization": "Greg answered Yes to repairing error-page navigation, completing verified DOI links and adding two public full-text alternatives.",
+  "changes": [
+    "Use project-root paths for the custom 404 page, so navigation, assets and search work at arbitrary missing URL depths.",
+    "Add four missing DOI links for three verified publications: Bloomfield et al. (1987), Kiehn & Eken (1998), Izhikevich (2000).",
+    "Add two public full-text alternatives labeled unannotated; keep Izhikevich under Additional materials (unannotated originals), preserving the required highlighted-copy route."
+  ],
+  "doi_additions": [
+    {
+      "lecture": "5",
+      "group": "recommended_readings",
+      "citation": "Bloomfield, Hamos & Sherman (1987). Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat.",
+      "doi_url": "https://doi.org/10.1113/jphysiol.1987.sp016435"
+    },
+    {
+      "lecture": "7",
+      "group": "additional_originals",
+      "citation": "Kiehn & Eken (1998). Functional role of plateau potentials in vertebrate motor neurons. Unannotated original.",
+      "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7"
+    },
+    {
+      "lecture": "14",
+      "group": "core_readings",
+      "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Read the highlighted portions.",
+      "doi_url": "https://doi.org/10.1142/s0218127400000840"
+    },
+    {
+      "lecture": "14",
+      "group": "additional_originals",
+      "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Unannotated original.",
+      "doi_url": "https://doi.org/10.1142/s0218127400000840"
+    }
+  ],
+  "primary_registration_metadata": [
+    {
+      "doi": "10.1113/jphysiol.1987.sp016435",
+      "title": [
+        "Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat."
+      ],
+      "authors": [
+        "Bloomfield",
+        "Hamos",
+        "Sherman"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1987,
+            2
+          ]
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1113%2Fjphysiol.1987.sp016435"
+    },
+    {
+      "doi": "10.1142/s0218127400000840",
+      "title": [
+        "NEURAL EXCITABILITY, SPIKING AND BURSTING"
+      ],
+      "authors": [
+        "IZHIKEVICH"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2000,
+            6
+          ]
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1142%2FS0218127400000840"
+    },
+    {
+      "doi": "10.1016/s0959-4388(98)80117-7",
+      "title": [
+        "Functional role of plateau potentials in vertebrate motor neurons"
+      ],
+      "authors": [
+        "Kiehn",
+        "Eken"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1998,
+            12
+          ]
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1016%2Fs0959-4388%2898%2980117-7"
+    }
+  ],
+  "public_full_text": [
+    {
+      "lecture": "5",
+      "group": "recommended_readings",
+      "citation": "Bloomfield, Hamos & Sherman (1987). Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183096/"
+    },
+    {
+      "lecture": "14",
+      "group": "additional_originals",
+      "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Unannotated original.",
+      "url": "https://www.izhikevich.org/publications/nesb.htm"
+    }
+  ],
+  "preservation": {
+    "all_existing_reading_records_and_fields_exact": true,
+    "required_optional_categories_unchanged": true,
+    "canonical_transcripts_captions_and_media_unchanged": true,
+    "private_and_Blackboard_links_unchanged": true,
+    "Swem_primer_routes_unchanged": true,
+    "no_new_public_PDF_payloads": true
+  },
+  "local_error_page_requests": [
+    {
+      "missing_route": "missing-page",
+      "http_status": 404,
+      "local_links_resources_and_search_action_http_200": 53
+    },
+    {
+      "missing_route": "lectures/review-missing-page/",
+      "http_status": 404,
+      "local_links_resources_and_search_action_http_200": 53
+    },
+    {
+      "missing_route": "units/3/missing/deeper.html",
+      "http_status": 404,
+      "local_links_resources_and_search_action_http_200": 53
+    }
+  ],
+  "regression_checks": {
+    "error_page_links_independent_of_missing_request_depth": true,
+    "all_internal_error_links_resources_and_search_actions_HTTP_200_at_three_depths": true,
+    "public_full_text_links_render_on_corresponding_lecture_pages": true,
+    "site_validation": "36 routes, 4297 local references, 998 canonical passages and exact TXT/SRT downloads passed",
+    "search_regression": "66 checks passed",
+    "javascript_syntax": "passed"
+  },
+  "native_chrome": {
+    "desktop_nested_404": "Styled course error page at /lectures/review-missing-page/; Return to course homepage opened correct project root.",
+    "lecture_5": "Bloomfield DOI and public full-text label shown beside the unchanged private PDF.",
+    "lecture_14": "DOI shown for highlighted and unannotated copies; public link appears only with the unannotated original.",
+    "mobile_width": 390,
+    "mobile_unannotated_label_wrapping": "reviewed",
+    "author_full_text_page": "Directly opened verified author page; matching article and Full text in PDF file link visible.",
+    "preview_tab_closed": true,
+    "device_emulation_and_DevTools_closed": true,
+    "preview_server_stopped": true,
+    "keynote_used": false
+  }
+}
