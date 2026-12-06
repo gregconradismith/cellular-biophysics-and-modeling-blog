@@ -51,7 +51,7 @@ function emptySearchGuidance(index,query,selectedUnit='',selectedType=''){
  const noMatches=findSearchResults(index,query,selectedUnit,selectedType).length===0;
  const offerAllUnits=Boolean(selectedUnit)&&noMatches&&findSearchResults(index,query,'',selectedType).length>0;
  const offerAllTypes=Boolean(selectedType)&&noMatches&&findSearchResults(index,query,selectedUnit).length>0;
- const names={lecture:'lectures',reading:'readings',transcript:'transcript passages'};
+ const names={lecture:'lectures',reading:'readings or resources',transcript:'transcript passages'};
  const message=selectedType?'No '+names[selectedType]+(selectedUnit?' in Unit '+selectedUnit:'')+'.':selectedUnit?'No results in Unit '+selectedUnit+'.':'0 results';
  return {
   message,offerAllUnits,offerAllTypes,
@@ -129,6 +129,11 @@ function timestampPlayerURL(source,seconds){
 function searchResultMetadata(row){
  // Retain the assignment's original label, including optional and unannotated copies.
  return row.kind==='reading'&&row.reading_category?'Unit '+row.unit+' · '+row.reading_category:'';
+}
+function bibliographyMatches(text,query){
+ const words=normalize(query).trim().split(/\s+/).filter(Boolean);
+ const value=normalize(text);
+ return words.every(word=>value.includes(word));
 }
 const form=document.getElementById('site-search');
 if(form){
@@ -357,4 +362,36 @@ if(readingFilters){
  checkbox.addEventListener('change',changeFilter);unit.addEventListener('change',changeFilter);
  applyFilter();revealCitation();
  window.addEventListener('hashchange',revealCitation);
+}
+
+// Static author bibliography: preserve every entry without JavaScript.
+const bibliographyFilter=document.getElementById('bibliography-filter');
+if(bibliographyFilter){
+ const input=document.getElementById('bibliography-query'),clear=document.getElementById('bibliography-clear'),status=document.getElementById('bibliography-filter-status');
+ const entries=[...document.querySelectorAll('[data-bibliography-entry]')],sections=[...document.querySelectorAll('[data-bibliography-group]')];
+ const letters=[...document.querySelectorAll('[data-bibliography-letter]')],jump=document.querySelector('.bibliography-jump');
+ bibliographyFilter.hidden=false;input.value=new URLSearchParams(location.search).get('q')||'';
+ function hashTarget(){try{return document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return null;}}
+ function hiddenTarget(){const target=hashTarget();return target&&Boolean(target.closest('[data-bibliography-entry][hidden], [data-bibliography-group][hidden]'));}
+ function updateURL(clearHash=false){
+  const url=new URL(location.href),query=input.value.trim();
+  if(query)url.searchParams.set('q',query);else url.searchParams.delete('q');
+  if(clearHash)url.hash='';history.replaceState(null,'',url.pathname+url.search+url.hash);
+ }
+ function apply(update=true){
+  entries.forEach(entry=>{entry.hidden=!bibliographyMatches(entry.dataset.bibliographyText,input.value);});
+  sections.forEach(section=>{section.hidden=!section.querySelector('[data-bibliography-entry]:not([hidden])');});
+  letters.forEach(letter=>{letter.hidden=sections.find(section=>section.dataset.bibliographyGroup===letter.dataset.bibliographyLetter).hidden;});
+  const count=entries.filter(entry=>!entry.hidden).length;jump.hidden=count===0;
+  status.textContent=count?'Showing '+count+' of '+entries.length+' works and resources.':'No works or resources match. Clear the filter to show all '+entries.length+' entries.';
+  if(update)updateURL(hiddenTarget());
+ }
+ function revealHash(){
+  if(hiddenTarget()){input.value='';apply(false);updateURL();}
+  const target=hashTarget();if(target){target.scrollIntoView({block:'start'});target.focus({preventScroll:true});}
+ }
+ bibliographyFilter.addEventListener('submit',event=>{event.preventDefault();apply();});
+ input.addEventListener('input',()=>apply());
+ clear.addEventListener('click',()=>{input.value='';apply();input.focus();});
+ window.addEventListener('hashchange',revealHash);apply(false);revealHash();
 }

@@ -239,7 +239,7 @@ for lecture in LECTURES:
     for label, records in reading_groups(lecture['id']):
         for record in records:
             INDEX.append({'route': '/readings/#' + record['reading_id'],
-                          'title': f'Lecture {lecture["id"]} · Reading: {record["citation"]}',
+                          'title': f'Lecture {lecture["id"]} · {"Resource" if record.get("source_title") or (record.get("source_url") and not record.get("pdf_url")) else "Reading"}: {record["citation"]}',
                           'text': label + '. ' + record['citation'], 'kind': 'reading',
                           'unit': lecture['unit'], 'lecture_id': lecture['id'], 'reading_id': record['reading_id'],
                           'reading_category': label})
@@ -282,7 +282,7 @@ def bibliography_entry(work):
         destination = local('/readings/#' + assigned[identifier])
         targets.append(f'<a href="{destination}">Lecture {identifier}</a>')
     links = ' · '.join(targets)
-    return f'<li id="{escape(work["id"])}"><p>{escape(work["citation"])}<span class="reading-links">{bibliography_sources(work)}</span></p><p class="bibliography-lectures">Used in: {links}</p></li>'
+    return f'<li id="{escape(work["id"])}" tabindex="-1" data-bibliography-entry data-bibliography-text="{escape((work["sort_author"] or "") + " " + work["citation"])}"><p>{escape(work["citation"])}<span class="reading-links">{bibliography_sources(work)}</span></p><p class="bibliography-lectures">Used in: {links}</p></li>'
 
 def bibliography_title_key(work):
     # Natural chapter order within an author's book, including Chapter 1 before 10.
@@ -292,11 +292,12 @@ def bibliography_title_key(work):
 authored = sorted((work for work in BIBLIOGRAPHY if work['sort_author']), key=lambda work: (bibliography_sort(work['sort_author']), bibliography_title_key(work)))
 letters = sorted({bibliography_sort(work['sort_author'])[0].upper() for work in authored})
 bibliography_body = '<p>Find a work by its first author. Chapters and editions are listed separately; annotated copies and course summaries share their source work. Lecture links open the assigned reading, including its PDF routes and instructions.</p><p class="reading-view-links"><a href="@@BASE@@readings/">View by lecture</a> · View by author</p>'
-bibliography_body += '<nav class="bibliography-jump" aria-label="Bibliography by author"><p>Jump to author: ' + ' · '.join(f'<a href="#author-{letter.lower()}">{letter}</a>' for letter in letters) + ' · <a href="#resources-by-title">Resources by title</a></p></nav>'
+bibliography_body += '<form id="bibliography-filter" class="bibliography-filter" role="search" aria-label="Filter bibliography" hidden><label for="bibliography-query">Filter by author or title</label><input id="bibliography-query" name="q" type="search" placeholder="Author or title"><button id="bibliography-clear" type="button">Clear filter</button><p id="bibliography-filter-status" role="status"></p></form>'
+bibliography_body += '<nav class="bibliography-jump" aria-label="Bibliography by author"><p>Jump to author:</p><div class="bibliography-letters">' + ''.join(f'<a data-bibliography-letter="{letter.lower()}" href="#author-{letter.lower()}">{letter}</a>' for letter in letters) + '<a data-bibliography-letter="resources" href="#resources-by-title">Resources by title</a></div></nav>'
 for letter in letters:
-    bibliography_body += f'<section aria-labelledby="author-{letter.lower()}"><h2 id="author-{letter.lower()}">{letter}</h2><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in authored if bibliography_sort(work['sort_author'])[0].upper() == letter) + '</ul></section>'
+    bibliography_body += f'<section class="bibliography-section" data-bibliography-group="{letter.lower()}" aria-labelledby="author-{letter.lower()}"><h2 id="author-{letter.lower()}" tabindex="-1">{letter}</h2><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in authored if bibliography_sort(work['sort_author'])[0].upper() == letter) + '</ul></section>'
 untitled = sorted((work for work in BIBLIOGRAPHY if not work['sort_author']), key=lambda work: bibliography_sort(work['citation']))
-bibliography_body += '<section aria-labelledby="resources-by-title"><h2 id="resources-by-title">Resources by title</h2><p>Course handouts, tools and videos without a named author in the reading list.</p><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in untitled) + '</ul></section>'
+bibliography_body += '<section class="bibliography-section" data-bibliography-group="resources" aria-labelledby="resources-by-title"><h2 id="resources-by-title" tabindex="-1">Resources by title</h2><p>Course handouts, tools and videos without a named author in the reading list.</p><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in untitled) + '</ul></section>'
 page('/bibliography/', 'Bibliography by author', article('Bibliography by author', bibliography_body), search=False)
 INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id'], 'kind': 'lecture'})
 section_count = 0
@@ -339,7 +340,7 @@ for position, lecture in enumerate(LECTURES):
             'lecture_id': identifier,
         })
 unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{u["id"]}">Unit {u["id"]}</option>' for u in SITE['units'])
-search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><div class="search-filter"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div><div class="search-filter"><label for="search-type">Result type</label><select id="search-type" name="type"><option value="">All results</option><option value="lecture">Lectures</option><option value="reading">Readings</option><option value="transcript">Transcript passages</option></select></div></div></form><p>Choose a unit or result type to narrow your search.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
+search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><div class="search-filter"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div><div class="search-filter"><label for="search-type">Result type</label><select id="search-type" name="type"><option value="">All results</option><option value="lecture">Lectures</option><option value="reading">Readings &amp; resources</option><option value="transcript">Transcript passages</option></select></div></div></form><p>Choose a unit or result type to narrow your search.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
 page('/search/', 'Search', article('Search the course', search), False)
 page('/404.html', 'Page not found', article('Page not found', '<p><a href="@@BASE@@">Return to the course homepage</a> or browse the <a href="@@BASE@@videos/">lecture library</a>.</p>'), False)
 index_json = json.dumps(INDEX, ensure_ascii=False, separators=(',', ':'))

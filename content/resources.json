@@ -277,7 +277,7 @@
         "reading_id": "reading-5-2"
       },
       {
-        "citation": "Heeger. The Membrane Equation.",
+        "citation": "Heeger, David (2000). The Membrane Equation. Lecture notes, September 5, 2000.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/themembraneequationdavidheeger.pdf",
         "reading_id": "reading-5-3"
       },
@@ -416,9 +416,10 @@
         "reading_id": "reading-8-1"
       },
       {
-        "citation": "Terman. An introduction to dynamical systems and neuronal dynamics. Introduction and One Dimensional Equations, pp. 21–28.",
+        "citation": "Terman, David (2005). An introduction to dynamical systems and neuronal dynamics. In Tutorials in Mathematical Biosciences I: Mathematical Neuroscience, Chapter 2, Lecture Notes in Mathematics 1860, pp. 21–68. Springer. Introduction and One Dimensional Equations, pp. 21–28.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2004-t-terman-an_introduction_to_dynamical_systems_and_neuronal_dynamics.pdf",
-        "reading_id": "reading-8-2"
+        "reading_id": "reading-8-2",
+        "doi_url": "https://doi.org/10.1007/978-3-540-31544-5_2"
       },
       {
         "citation": "ODE | Slope fields. Assigned video.",
@@ -583,9 +584,12 @@
         "reading_id": "reading-11-2"
       },
       {
-        "citation": "Edelstein-Keshet. Phase plane methods and qualitative solutions.",
+        "citation": "Edelstein-Keshet, Leah (1988). Phase-Plane Methods and Qualitative Solutions. In Mathematical Models in Biology, Chapter 5. SIAM reprint, 2005.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneMethodsAndQualitativeSolutionsByEdelstein-Keshet.pdf",
-        "reading_id": "reading-11-3"
+        "reading_id": "reading-11-3",
+        "doi_url": "https://doi.org/10.1137/1.9780898719147.ch5",
+        "doi_label": "DOI: SIAM reprint",
+        "doi_description": "DOI for the 2005 SIAM reprint chapter"
       },
       {
         "citation": "Phase-plane analysis in five easy steps.",
@@ -1040,9 +1044,10 @@
         "reading_id": "reading-20a-6"
       },
       {
-        "citation": "Nelson. Visual responses of ganglion cells.",
+        "citation": "Nelson, Ralph (2001; updated April 10, 2007). Visual responses of ganglion cells. In Webvision: The Organization of the Retina and Visual System. University of Utah Health Sciences Center.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf",
-        "reading_id": "reading-20a-7"
+        "reading_id": "reading-20a-7",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/21413404/"
       },
       {
         "citation": "Güntürkün et al. (2021). Avian pallial circuits. Optional short reading; focus on Figure 2.",
@@ -1097,9 +1102,10 @@
         "reading_id": "reading-20b-5"
       },
       {
-        "citation": "Nelson. Visual responses of ganglion cells.",
+        "citation": "Nelson, Ralph (2001; updated April 10, 2007). Visual responses of ganglion cells. In Webvision: The Organization of the Retina and Visual System. University of Utah Health Sciences Center.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf",
-        "reading_id": "reading-20b-6"
+        "reading_id": "reading-20b-6",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/21413404/"
       },
       {
         "citation": "Pusch, Clark, Rose & Güntürkün (2023). Visual categories and concepts in the avian brain.",

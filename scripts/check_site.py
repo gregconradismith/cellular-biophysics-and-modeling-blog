@@ -170,6 +170,7 @@ for work in bibliography:
     assert bib_html.count(f'id="{work["id"]}"')==1
     entry=next(item for item in re.findall(r'<li\b[^>]*>.*?</li>',bib_html,re.S) if f'id="{work["id"]}"' in item)
     assert escape(work['citation']) in entry
+    assert f'data-bibliography-text="{escape((work["sort_author"] or "") + " " + work["citation"])}"' in entry
     primer_records=[reading for _,reading in expected_readings if reading['reading_id'] in work['reading_ids'] and reading.get('doi_url','').startswith('https://doi.org/'+primer['doi'])]
     if primer_records:
         assert primer['catalog_url'] in entry and primer['institution_doi_base'] in entry
@@ -184,6 +185,9 @@ assert next(work for work in bibliography if 'reading-10-2' in work['reading_ids
 assert 'reading-17a-1' not in next(work for work in bibliography if 'reading-10-2' in work['reading_ids'])['reading_ids']
 assert not any(row['route']=='/bibliography/' for row in search_index), 'Citations already have individual search hits'
 assert 'bibliography/' in reading_html and 'readings/' in bib_html
+assert 'id="bibliography-filter"' in bib_html and 'aria-label="Filter bibliography" hidden' in bib_html
+assert 'id="bibliography-filter-status" role="status"' in bib_html
+assert bib_html.count('data-bibliography-entry')==len(bibliography)
 models_html=(OUT/'models/index.html').read_text()
 for lecture in lectures:
     for reading in resources[lecture['id']].get('optional_resources',[]):

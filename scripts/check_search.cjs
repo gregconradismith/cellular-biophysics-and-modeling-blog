@@ -72,6 +72,19 @@ assert.equal(context.searchResultMetadata(byId('reading-9-8')),'Unit 2 · Furthe
 assert.equal(context.searchResultMetadata({kind:'transcript',unit:2}), '');checks++;
 assert.equal(context.searchResultMetadata({kind:'lecture',unit:3}), '');checks++;
 assert.equal(context.searchResultMetadata({kind:'reading',unit:1}), '');checks++;
+// Bibliography filtering uses literal, accent-tolerant words in authors/titles.
+const bibliography=JSON.parse(fs.readFileSync(path.join(root,'content/bibliography.json'),'utf8')).works;
+const bibFind=query=>bibliography.filter(work=>context.bibliographyMatches((work.sort_author||'')+' '+work.citation,query));
+for(const [query,count] of [['',118],['heeger',1],['David membrane equation',1],['edelstein keshet',3],['mccormick',6],['no-such-author-xyz',0]]){
+ assert.equal(bibFind(query).length,count,query);checks++;
+}
+assert.equal(context.bibliographyMatches('Ölveczky – neural rhythms','olveczky rhythms'),true);checks++;
+assert.equal(context.bibliographyMatches('Chapter [x]','[x]'),true);checks++;
+assert.equal(context.bibliographyMatches('Chapter [x]','.*'),false);checks++;
+const resourceIds=['reading-2-3','reading-2-4','reading-2-5','reading-3-5','reading-7-8','reading-8-3','reading-9-3','reading-13-2','reading-13-3','reading-17a-3'];
+for(const id of resourceIds){assert(byId(id).title.includes(' · Resource: '),id);checks++;}
+assert.equal(readingRows.filter(row=>row.title.includes(' · Resource: ')).length,10);checks++;
+for(const id of ['reading-5-3','reading-8-2','reading-11-3','reading-20a-7','reading-20b-6']){assert(byId(id).title.includes(' · Reading: '),id);checks++;}
 // Result types must compose with exact lecture IDs and unit filters.
 assert.equal(find('calcium','','reading').length,7);checks++;
 assert.equal(find('calcium','','transcript').length,127);checks++;

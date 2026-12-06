@@ -279,7 +279,7 @@
     {
       "id": "work-bee348010e11",
       "sort_author": "Heeger",
-      "citation": "Heeger. The Membrane Equation.",
+      "citation": "Heeger, David (2000). The Membrane Equation. Lecture notes, September 5, 2000.",
       "reading_ids": [
         "reading-5-3"
       ]
@@ -415,7 +415,7 @@
     {
       "id": "work-625f399f2baf",
       "sort_author": "Terman",
-      "citation": "Terman. An introduction to dynamical systems and neuronal dynamics. Introduction and One Dimensional Equations, pp. 21–28.",
+      "citation": "Terman, David (2005). An introduction to dynamical systems and neuronal dynamics. In Tutorials in Mathematical Biosciences I: Mathematical Neuroscience, Chapter 2, Lecture Notes in Mathematics 1860, pp. 21–68. Springer.",
       "reading_ids": [
         "reading-8-2"
       ]
@@ -598,7 +598,7 @@
     {
       "id": "work-a5791917f6e7",
       "sort_author": "Edelstein-Keshet",
-      "citation": "Edelstein-Keshet. Phase plane methods and qualitative solutions.",
+      "citation": "Edelstein-Keshet, Leah (1988). Phase-Plane Methods and Qualitative Solutions. In Mathematical Models in Biology, Chapter 5. SIAM reprint, 2005.",
       "reading_ids": [
         "reading-11-3"
       ]
@@ -907,7 +907,7 @@
     {
       "id": "work-2ba559d2e6c4",
       "sort_author": "Nelson",
-      "citation": "Nelson. Visual responses of ganglion cells.",
+      "citation": "Nelson, Ralph (2001; updated April 10, 2007). Visual responses of ganglion cells. In Webvision: The Organization of the Retina and Visual System. University of Utah Health Sciences Center.",
       "reading_ids": [
         "reading-20a-7",
         "reading-20b-6"
