@@ -1,0 +1,39 @@
+{
+  "target_approved_changes_per_commit": 5,
+  "approved_changes": [
+    {
+      "id": 1,
+      "change": "Correct Lecture 4 Choe citation and PDF filenames",
+      "blackboard": "saved_and_reload_verified",
+      "source": "implemented_and_validated"
+    },
+    {
+      "id": 2,
+      "change": "Clarify homepage PDF guidance: Blackboard for students; private GitHub for repository members",
+      "source": "implemented_and_validated",
+      "approved_on": "2026-12-06"
+    },
+    {
+      "id": 3,
+      "change": "Collapsible slide transcripts with Expand all and Collapse all controls",
+      "source": "implemented_and_validated",
+      "approved_on": "2026-12-06",
+      "validation": "24 lecture pages / 998 canonical sections pass; native Chrome desktop and 390px mobile reviewed; batch controls, keyboard toggling, direct hashes, repeated table-of-contents links and browser Find verified"
+    },
+    {
+      "id": 4,
+      "change": "Show video timestamps beside every collapsed transcript title",
+      "source": "implemented_and_validated",
+      "approved_on": "2026-12-06",
+      "validation": "All 998 canonical sections pass; Lecture 12 title/time correspondence and 390px mobile wrapping checked in native Chrome"
+    },
+    {
+      "id": 5,
+      "change": "Add a Back to transcript contents link beneath each opened passage.",
+      "source": "implemented_and_validated",
+      "approved_on": "2026-12-06"
+    }
+  ],
+  "batch_status": "approved_and_validated_for_publication",
+  "publication_verification": "After deployment, see instructor repository docs/course-blog-review-2026-12-06/publication-verification.json."
+}

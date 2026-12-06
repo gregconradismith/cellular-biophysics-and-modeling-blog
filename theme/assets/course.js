@@ -28,3 +28,53 @@ if(form){
  form.addEventListener('submit',event=>{event.preventDefault();const query=field.value.trim();history.replaceState(null,'','?q='+encodeURIComponent(query));search(query);});
  const initial=new URLSearchParams(location.search).get('q');if(initial){field.value=initial;search(initial);}
 }
+
+// Native disclosures retain keyboard support and all canonical text without JS.
+const transcript=document.getElementById('transcript-sections');
+if(transcript){
+ const sections=[...transcript.querySelectorAll('details.transcript-section')];
+ const controls=document.querySelector('.transcript-controls');
+ sections.forEach(section=>{section.open=false;});
+ controls.hidden=false;
+ for(const button of controls.querySelectorAll('button')){
+  button.addEventListener('click',()=>{
+   const expand=button.dataset.transcriptAction==='expand';
+   sections.forEach(section=>{section.open=expand;});
+  });
+ }
+ function sectionForHash(hash){
+  try{
+   const target=document.getElementById(decodeURIComponent(hash.slice(1)));
+   return target&&transcript.contains(target)?target.closest('details.transcript-section'):null;
+  }catch{return null;}
+ }
+ function revealHash(){
+  const section=sectionForHash(location.hash);
+  if(section){
+   section.open=true;
+   requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));
+  }
+ }
+ // Open before native anchor navigation, including reselecting the same hash.
+ for(const link of document.querySelectorAll('.lecture-toc a[href^="#"]')){
+  link.addEventListener('click',()=>{
+   const section=sectionForHash(link.hash);
+   if(section){
+    section.open=true;
+    requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));
+   }
+  });
+ }
+ window.addEventListener('hashchange',revealHash);
+ revealHash();
+ // Printed transcripts always include every passage; restore the screen state.
+ let beforePrint;
+ window.addEventListener('beforeprint',()=>{
+  if(!beforePrint)beforePrint=sections.map(section=>section.open);
+  sections.forEach(section=>{section.open=true;});
+ });
+ window.addEventListener('afterprint',()=>{
+  if(beforePrint)sections.forEach((section,index)=>{section.open=beforePrint[index];});
+  beforePrint=null;
+ });
+}

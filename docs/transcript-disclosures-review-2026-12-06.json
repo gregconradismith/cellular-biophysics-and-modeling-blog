@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "date": "2026-12-06",
+  "scope": "Local review batch; not published yet",
+  "lecture": "12",
+  "browser": "Native Chrome",
+  "checks": {
+    "default_collapsed_except_hash_target": true,
+    "expand_all_timestamp_links": 81,
+    "collapse_all_timestamp_links": 0,
+    "space_and_enter_toggle": true,
+    "initial_fragment_reveals_passage": true,
+    "same_fragment_contents_link_reveals_and_scrolls": true,
+    "browser_find_reveals_collapsed_passage": true,
+    "mobile_viewport_width": 390,
+    "mobile_wrapping_reviewed": true,
+    "canonical_transcript_sections_verified": 998,
+    "caption_and_narration_downloads_unchanged": true
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true,
+  "timestamp_summary_review": {
+    "date": "2026-12-06",
+    "desktop_label": "10:57 \u00b7 Slide 40: Recovery toward rest",
+    "mobile_width": 390,
+    "mobile_wrapping_reviewed": true
+  },
+  "return_link_review": {
+    "date": "2026-12-06",
+    "links_validated": 998,
+    "lecture_pages": 24,
+    "native_chrome_scroll_to_contents": true,
+    "native_chrome_focus_moves_to_contents": true
+  }
+}

@@ -1,6 +1,6 @@
 # Course blog handoff
 
-Updated 5 December 2026.
+Updated 6 December 2026.
 
 The public NSCI/APSC 351 blog has 24 permanent lecture study pages, with embedded current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. Lecture 19C remains the existing assigned Sherman and Connors talks in Blackboard.
 
@@ -10,7 +10,7 @@ Greg chose both PDF routes. Student PDFs and assignment instructions use each le
 
 All 24 live Blackboard lecture documents were audited. content/resources.json now preserves required/optional categories, reading summaries, annotated copies and unannotated originals from those documents. Forty-seven missing PDFs (70,317,754 bytes) were added to the existing private companion; all 164 PDF targets exist in its published tree. New PDF bytes matched both local SHA-256 and remote Git blob hashes. Payload commit: a5739ceb27ac78a7a8cc03150c6e14921721cdae; final private index commit: ba8c2961eb67d0ff614605aa4300163147a098a6. See docs/pdf-access-verification.json and the companion's docs/course-blog-pdf-audit-2026-12-05.json.
 
-Review item: the Lecture 4 Blackboard item labelled Clapham (2002), Signalling Through Ion Channels, contains Choe (2002), Potassium channel structures. The actual Blackboard download matches the local PDF. The public bibliography states both; the original Blackboard item remains for Greg's decision.
+Resolved 6 December 2026 at Greg's request: the Lecture 4 reading is Choe (2002), Potassium channel structures, DOI 10.1038/nrn727. Blackboard's display name is corrected and reload verified. The catalog and private PDF filename are corrected in the current review batch; the older private PDF URL remains as an identical compatibility copy.
 
 Home now links directly to the verified live Fall 2026 syllabus and calendar. The About page describes all 24 transcripts. Do not republish the local syllabus source's conflicting term label.
 
@@ -28,3 +28,11 @@ Push main, require the Pages workflow to succeed, then compare every live output
 
 Site: https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/
 Repository: https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog
+
+## Review cadence — 6 December 2026
+
+Greg requested one suggestion at a time and commits/pushes after about five approved changes. The first five-change batch is approved and validated: (1) correct Lecture 4 to Choe (2002), retaining the older private PDF URL as an identical compatibility copy; (2) explicitly direct students to Blackboard for PDFs, retaining private GitHub access for repository members; (3) collapsible transcripts with Expand all/Collapse all controls; (4) timestamps in collapsed section titles; (5) Back to transcript contents links beneath all 998 passages. Blackboard's Choe display name was already saved and reload verified. Publish the private companion first, then this public site.
+
+Native Chrome verified Lecture 12 batch controls, keyboard activation, initial and repeated section fragments, browser Find revealing a collapsed passage, and readable wrapping at 390px. The return link scrolls and moves keyboard focus to transcript contents. Without JavaScript passages remain open. Printing code expands passages and restores their screen state afterward; actual print output was not tested. All 36 routes, 24 lecture pages, 998 canonical sections and exact narration/caption downloads pass validation. No narration wording, audio or video changed. Temporary preview tab/server closed. See docs/transcript-disclosures-review-2026-12-06.json and docs/review-batch-2026-12-06.json.
+
+Require successful Pages deployment and verify live output against dist after push. Final publication evidence is recorded in the instructor repository at docs/course-blog-review-2026-12-06/publication-verification.json. Further suggestions require Greg's review before implementation.

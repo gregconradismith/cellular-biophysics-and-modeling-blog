@@ -158,14 +158,14 @@ for position, lecture in enumerate(LECTURES):
     body += f'<p><a href="@@BASE@@downloads/{stem}.srt" download>Download English captions (SRT)</a>. English captions are also available in the YouTube player.</p>'
     body += '<p class="access-note">Students: use the Blackboard link above for course PDFs and assignment instructions. The PDF links below open the private GitHub companion and require separate repository access.</p>'
     body += reading_sections(identifier)
-    body += '<h2>Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" aria-label="Transcript sections"><ul>'
+    body += '<h2>Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
     for section in sections:
         body += f'<li><a href="#section-{section["page"]}">{duration(section["start_seconds"])} · {escape(section["title"])}</a></li>'
-    body += '</ul></nav>'
+    body += '</ul></nav><div class="transcript-controls" hidden><button type="button" data-transcript-action="expand" aria-controls="transcript-sections">Expand all</button><button type="button" data-transcript-action="collapse" aria-controls="transcript-sections">Collapse all</button></div><div id="transcript-sections">'
     for section in sections:
         label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
-        body += f'<section class="transcript-section" id="section-{section["page"]}"><h3>{label}: {escape(section["title"])}</h3><p><a class="timestamp" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener">{duration(section["start_seconds"])} · Open in video</a></p>' + ''.join('<p>' + escape(p) + '</p>' for p in section['paragraphs']) + '</section>'
-    body += '<div class="resource-links">'
+        body += f'<details class="transcript-section" id="section-{section["page"]}" open><summary><h3><span class="transcript-time">{duration(section["start_seconds"])} · </span>{label}: {escape(section["title"])}</h3></summary><div class="transcript-body"><p><a class="timestamp" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener">{duration(section["start_seconds"])} · Open in video</a></p>' + ''.join('<p>' + escape(p) + '</p>' for p in section['paragraphs']) + '<p class="transcript-return"><a href="#transcript-contents">Back to transcript contents</a></p></div></details>'
+    body += '</div><div class="resource-links">'
     if position:
         previous = LECTURES[position - 1]
         body += f'<a href="{local(previous["study_route"])}">← Lecture {previous["id"]}</a>'
