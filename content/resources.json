@@ -725,10 +725,12 @@
         "reading_id": "reading-15-1"
       },
       {
-        "citation": "McCormick. Membrane properties and neurotransmitter actions. The Synaptic Organization of the Brain. Read pp. 46–57.",
+        "citation": "McCormick, David A. (1998). Membrane properties and neurotransmitter actions. In Gordon M. Shepherd (ed.), The Synaptic Organization of the Brain, 4th ed., Chapter 2, pp. 37–75. Oxford University Press. Read pp. 46–57.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/mccormick-1998-membrane-p.pdf",
         "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002",
-        "reading_id": "reading-15-2"
+        "reading_id": "reading-15-2",
+        "doi_label": "DOI: 5th ed.",
+        "doi_description": "DOI for the 2004 fifth-edition chapter; assigned PDF is the 1998 fourth edition"
       },
       {
         "citation": "Lüthi & McCormick (1998). H-current: Properties of a neuronal and network pacemaker. Read the highlighted portions.",
