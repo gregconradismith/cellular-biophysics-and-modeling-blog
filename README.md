@@ -42,3 +42,9 @@ This public repository contains no reading/slide PDFs, voice inputs, production 
 ## Student PDFs and caption editing
 
 Each lecture links to Blackboard for student PDF access and also retains individual private GitHub PDF links for readers with separate repository access. Fall 2026 syllabus and calendar links are in the Home menu. The reading catalog follows the live Blackboard required/optional groups, including annotated and unannotated copies. Complete English caption sources are in `content/captions/`; edit those SRT files and rebuild to update downloadable copies. YouTube caption publication remains a separate explicit action. See `HANDOFF.md` for the reading audit and provenance.
+
+## Browsing filters
+
+Models & Games is grouped by unit and lecture order; preserve all existing tool destinations when reorganizing it. Search result types distinguish the 25 lecture/talk entries, 158 reading/resource citations and 998 transcript passages. Search query, unit and type use the URL parameters `q`, `unit` and `type`.
+
+The reading-index checkbox filters only existing core/required groups from `content/resources.json`; it does not redefine assignments or affect individual lecture-page reading lists. `?required=1` restores this view. Direct links to optional citation fragments reveal the full bibliography so their targets remain visible. Without JavaScript the entire bibliography is shown.

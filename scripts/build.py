@@ -51,11 +51,11 @@ def article(title, body, meta=''):
     return f'<article class="entry"><header class="entry-header">{meta}<h1 class="entry-title">{escape(title)}</h1></header><div class="entry-content">{body}</div></article>'
 
 
-def page(route, title, body, search=True, search_body=None, unit=None, lecture_id=None):
+def page(route, title, body, search=True, search_body=None, unit=None, lecture_id=None, kind=None):
     assert route not in PAGES
     PAGES[route] = {'title': title, 'body': body}
     if search:
-        INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit, 'lecture_id': lecture_id})
+        INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit, 'lecture_id': lecture_id, 'kind': kind})
 
 
 def duration(seconds):
@@ -170,12 +170,16 @@ def reading_groups(identifier):
             ('Additional materials (unannotated originals)', resource.get('additional_originals', []))]
 
 
-def reading_sections(identifier, level=2):
+def reading_sections(identifier, level=2, filterable=False):
     resource = RESOURCES[identifier]
     result = '<p>No required reading is assigned for this lecture.</p>' if resource.get('no_required_reading') else ''
-    for label, records in reading_groups(identifier):
+    for group_index, (label, records) in enumerate(reading_groups(identifier)):
         if records:
-            result += f'<h{level}>{escape(label)}</h{level}>' + reading_list(records)
+            group = f'<h{level}>{escape(label)}</h{level}>' + reading_list(records)
+            if filterable:
+                required = 'true' if group_index == 0 else 'false'
+                group = f'<section class="reading-group" data-reading-required="{required}">{group}</section>'
+            result += group
     return result
 
 
@@ -222,10 +226,11 @@ for unit in SITE['units']:
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2><p class="unit-summary">{unit_summary(u["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
-reading_body = reading_intro + reading_jump_links()
+reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
+reading_body = reading_intro + reading_filter + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
 for lecture in LECTURES:
-    reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3) + reading_return + '</section>'
+    reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3, filterable=True) + reading_return + '</section>'
     if lecture['id'] == '19B':
         reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p>{reading_return}</section>'
     for label, records in reading_groups(lecture['id']):
@@ -236,7 +241,7 @@ for lecture in LECTURES:
                           'unit': lecture['unit'], 'lecture_id': lecture['id'], 'reading_id': record['reading_id']})
 # Individual citations have their own destinations instead of a whole-bibliography hit.
 page('/readings/', 'Readings', article('Readings', reading_body), search_body=reading_intro)
-INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id']})
+INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id'], 'kind': 'lecture'})
 section_count = 0
 for position, lecture in enumerate(LECTURES):
     identifier = lecture['id']
@@ -264,7 +269,7 @@ for position, lecture in enumerate(LECTURES):
     body += '</div>' + lecture_navigation(position, 'after transcript')
     # Add the second navigation beside the video without indexing neighbor titles.
     body = body.replace(video, video + lecture_navigation(position, 'near video'), 1)
-    page(lecture['study_route'], title, article(title, body), search_body=search_body, unit=lecture['unit'], lecture_id=identifier)
+    page(lecture['study_route'], title, article(title, body), search_body=search_body, unit=lecture['unit'], lecture_id=identifier, kind='lecture')
     # A passage hit links to the existing fragment, which opens its disclosure.
     for section in sections:
         label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
@@ -277,7 +282,7 @@ for position, lecture in enumerate(LECTURES):
             'lecture_id': identifier,
         })
 unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{u["id"]}">Unit {u["id"]}</option>' for u in SITE['units'])
-search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div></form><p>Choose a unit to search its lectures, transcripts and reading references.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
+search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select><label for="search-type">Result type</label><select id="search-type" name="type"><option value="">All results</option><option value="lecture">Lectures</option><option value="reading">Readings</option><option value="transcript">Transcript passages</option></select></div></form><p>Choose a unit or result type to narrow your search.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'
 page('/search/', 'Search', article('Search the course', search), False)
 page('/404.html', 'Page not found', article('Page not found', '<p><a href="@@BASE@@">Return to the course homepage</a> or browse the <a href="@@BASE@@videos/">lecture library</a>.</p>'), False)
 index_json = json.dumps(INDEX, ensure_ascii=False, separators=(',', ':'))

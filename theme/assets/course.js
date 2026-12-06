@@ -29,7 +29,7 @@ function parseSearchQuery(query){
  const topic=lecture?normalized.replace(lecture[0],' '):normalized;
  return {lectureId,words:topic.trim().split(/\s+/).filter(Boolean)};
 }
-function findSearchResults(index,query,selectedUnit=''){
+function findSearchResults(index,query,selectedUnit='',selectedType=''){
  const {lectureId,words}=parseSearchQuery(query);
  const lectureMatches=row=>{
   if(!lectureId)return true;
@@ -37,20 +37,25 @@ function findSearchResults(index,query,selectedUnit=''){
   // A numbered lecture without a suffix includes its split parts (17A/17B, etc.).
   return row.lecture_id===lectureId||(/^\d+$/.test(lectureId)&&row.lecture_id.replace(/[A-Z]$/,'')===lectureId);
  };
- return index.filter(row=>(!selectedUnit||String(row.unit)===selectedUnit)&&lectureMatches(row)&&words.every(word=>normalize(row.title+' '+row.text).includes(word))).sort((a,b)=>{
+ return index.filter(row=>(!selectedType||row.kind===selectedType)&&(!selectedUnit||String(row.unit)===selectedUnit)&&lectureMatches(row)&&words.every(word=>normalize(row.title+' '+row.text).includes(word))).sort((a,b)=>{
   if(lectureId){const rank=row=>row.kind==='transcript'?2:row.kind==='reading'?1:0;const studyFirst=rank(a)-rank(b);if(studyFirst)return studyFirst;}
   return Number(words.some(word=>normalize(b.title).includes(word)))-Number(words.some(word=>normalize(a.title).includes(word)));
  });
 }
-function emptySearchGuidance(index,query,selectedUnit=''){
+function emptySearchGuidance(index,query,selectedUnit='',selectedType=''){
+ const noMatches=findSearchResults(index,query,selectedUnit,selectedType).length===0;
+ const offerAllUnits=Boolean(selectedUnit)&&noMatches&&findSearchResults(index,query,'',selectedType).length>0;
+ const offerAllTypes=Boolean(selectedType)&&noMatches&&findSearchResults(index,query,selectedUnit).length>0;
+ const names={lecture:'lectures',reading:'readings',transcript:'transcript passages'};
+ const message=selectedType?'No '+names[selectedType]+(selectedUnit?' in Unit '+selectedUnit:'')+'.':selectedUnit?'No results in Unit '+selectedUnit+'.':'0 results';
  return {
-  message:selectedUnit?'No results in Unit '+selectedUnit+'.':'0 results',
-  offerAllUnits:Boolean(selectedUnit)&&findSearchResults(index,query,selectedUnit).length===0&&findSearchResults(index,query).length>0,
+  message,offerAllUnits,offerAllTypes,
+  offerAllFilters:Boolean(selectedUnit&&selectedType)&&noMatches&&!offerAllUnits&&!offerAllTypes&&findSearchResults(index,query).length>0,
  };
 }
 const form=document.getElementById('site-search');
 if(form){
- const field=form.querySelector('input'),unit=form.querySelector('select'),results=document.getElementById('search-results');let index,searchVersion=0;
+ const field=form.querySelector('input'),unit=form.querySelector('#search-unit'),type=form.querySelector('#search-type'),results=document.getElementById('search-results');let index,searchVersion=0;
  const more=document.createElement('button');
  more.type='button';more.className='search-more';more.textContent='Show more results';
  more.setAttribute('aria-controls','search-results');more.hidden=true;results.after(more);
@@ -98,7 +103,7 @@ if(form){
   highlightExcerpt(snippet,excerpt,words);
   article.append(heading,snippet);return article;
  }
- async function search(query,selectedUnit=unit.value){
+ async function search(query,selectedUnit=unit.value,selectedType=type.value){
   const version=++searchVersion;
   more.hidden=true;more.onclick=null;results.textContent='Searching…';
   try{
@@ -106,7 +111,7 @@ if(form){
    // A later submission owns the results even if an earlier fetch finishes last.
    if(version!==searchVersion)return;
    const {lectureId,words}=parseSearchQuery(query);if(!words.length&&!lectureId){results.textContent='Enter a topic or phrase.';return;}
-   const found=findSearchResults(index,query,selectedUnit);
+   const found=findSearchResults(index,query,selectedUnit,selectedType);
    const count=document.createElement('p'),list=document.createElement('div');let shown=0;
    results.replaceChildren(count,list);
    function showNext(moveFocus=false){
@@ -119,13 +124,22 @@ if(form){
    }
    more.onclick=()=>showNext(true);showNext();
    if(!found.length){
-    const guidance=emptySearchGuidance(index,query,selectedUnit);
+    const guidance=emptySearchGuidance(index,query,selectedUnit,selectedType);
     count.textContent=guidance.message;
-    if(guidance.offerAllUnits){
-     const all=document.createElement('a');all.className='search-recovery';
-     all.href=location.pathname+'?'+new URLSearchParams({q:query});all.textContent='Search all units';
-     all.addEventListener('click',event=>{event.preventDefault();unit.value='';runSearch();field.focus();});
-     results.append(all);
+    const recoveries=[
+     [guidance.offerAllUnits,'Search all units','',selectedType],
+     [guidance.offerAllTypes,'Search all result types',selectedUnit,''],
+     [guidance.offerAllFilters,'Clear search filters','',''],
+    ];
+    for(const [show,label,nextUnit,nextType] of recoveries){
+     if(!show)continue;
+     const params=new URLSearchParams({q:query});
+     if(nextUnit)params.set('unit',nextUnit);
+     if(nextType)params.set('type',nextType);
+     const link=document.createElement('a');link.className='search-recovery';
+     link.href=location.pathname+'?'+params;link.textContent=label;
+     link.addEventListener('click',event=>{event.preventDefault();unit.value=nextUnit;type.value=nextType;runSearch();field.focus();});
+     results.append(link);
     }
    }
   }catch(error){if(version===searchVersion){more.hidden=true;results.textContent='Search could not load. You can still browse the course menu and video library.';}}
@@ -134,13 +148,16 @@ if(form){
   const query=field.value.trim(),params=new URLSearchParams();
   if(query)params.set('q',query);
   if(unit.value)params.set('unit',unit.value);
+  if(type.value)params.set('type',type.value);
   history.replaceState(null,'',location.pathname+(params.size?'?'+params.toString():''));
   search(query);
  }
  form.addEventListener('submit',event=>{event.preventDefault();runSearch();});
  unit.addEventListener('change',runSearch);
+ type.addEventListener('change',runSearch);
  const initial=new URLSearchParams(location.search);
  if([...unit.options].some(option=>option.value===initial.get('unit')))unit.value=initial.get('unit');
+ if([...type.options].some(option=>option.value===initial.get('type')))type.value=initial.get('type');
  if(initial.get('q')){field.value=initial.get('q');search(field.value);}
 
 }
@@ -193,4 +210,41 @@ if(transcript){
   if(beforePrint)sections.forEach((section,index)=>{section.open=beforePrint[index];});
   beforePrint=null;
  });
+}
+
+// Preserve the full bibliography in HTML; filter only its catalog-assigned groups.
+const readingFilters=document.getElementById('reading-filters');
+if(readingFilters){
+ const checkbox=document.getElementById('required-readings-only');
+ const groups=[...document.querySelectorAll('.reading-group[data-reading-required]')];
+ const status=document.getElementById('reading-filter-status');
+ const count=required=>groups.filter(group=>!required||group.dataset.readingRequired==='true').reduce((total,group)=>total+group.querySelectorAll('li').length,0);
+ readingFilters.hidden=false;
+ checkbox.checked=new URLSearchParams(location.search).get('required')==='1';
+ function optionalTarget(){
+  try{return document.getElementById(decodeURIComponent(location.hash.slice(1)))?.closest('.reading-group[data-reading-required="false"]');}
+  catch{return null;}
+ }
+ function updateURL(clearHash=false){
+  const url=new URL(location.href);
+  if(checkbox.checked)url.searchParams.set('required','1');else url.searchParams.delete('required');
+  if(clearHash)url.hash='';
+  history.replaceState(null,'',url.pathname+url.search+url.hash);
+ }
+ function applyFilter(){
+  groups.forEach(group=>{group.hidden=checkbox.checked&&group.dataset.readingRequired!=='true';});
+  status.textContent=checkbox.checked?'Showing '+count(true)+' required entries.':'Showing all '+count(false)+' reading and resource entries.';
+ }
+ function revealCitation(){
+  if(checkbox.checked&&optionalTarget()){
+   checkbox.checked=false;applyFilter();updateURL();
+   requestAnimationFrame(()=>document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'start'}));
+  }
+ }
+ checkbox.addEventListener('change',()=>{
+  const clearHash=checkbox.checked&&Boolean(optionalTarget());
+  applyFilter();updateURL(clearHash);
+ });
+ applyFilter();revealCitation();
+ window.addEventListener('hashchange',revealCitation);
 }

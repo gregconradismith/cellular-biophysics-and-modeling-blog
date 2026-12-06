@@ -130,6 +130,17 @@ assert len({r['reading_id'] for _,r in expected_readings})==len(expected_reading
 reading_html=(OUT/'readings/index.html').read_text()
 assert 'id="reading-index" tabindex="-1"' in reading_html
 assert reading_html.count('href="#reading-index"')==25
+# Required-only view follows the catalog's original first (core) group.
+assert 'id="reading-filters" hidden' in reading_html
+assert 'id="required-readings-only" type="checkbox"' in reading_html
+for lecture,reading in expected_readings:
+    required = reading in resources[lecture['id']]['core_readings']
+    value = 'true' if required else 'false'
+    group = next(group for group in re.findall(r'<section class="reading-group"[^>]*>.*?</section>',reading_html,re.S) if f'id="{reading["reading_id"]}"' in group)
+    assert f'data-reading-required="{value}"' in group
+assert sum(len(value['core_readings']) for value in resources.values())==62
+assert 'id="search-type" name="type"' in (OUT/'search/index.html').read_text()
+assert len([row for row in search_index if row.get('kind')=='lecture'])==25
 for lecture,reading in expected_readings:
     identifier=reading['reading_id'];assert re.fullmatch(r'reading-[a-z0-9-]+',identifier)
     row=next(row for row in reading_rows if row['reading_id']==identifier)

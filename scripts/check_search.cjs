@@ -9,7 +9,7 @@ const helpers=source.slice(source.indexOf('// Pure search helpers:'),source.inde
 const context={};vm.createContext(context);vm.runInContext(helpers,context);
 const index=JSON.parse(fs.readFileSync(path.join(root,'dist/search-index.json'),'utf8'));
 const lectures=JSON.parse(fs.readFileSync(path.join(root,'content/lectures.json'),'utf8'));
-const find=(q,unit='')=>context.findSearchResults(index,q,unit);
+const find=(q,unit='',type='')=>context.findSearchResults(index,q,unit,type);
 const routes=rows=>rows.map(row=>row.route).join('\n');
 let checks=0;
 for(const id of [...lectures.map(row=>row.id),'19C']){
@@ -59,5 +59,31 @@ for(const lecture of lectures){
  const firstPassage=found.findIndex(row=>row.kind==='transcript');
  const lastReading=found.reduce((last,row,i)=>row.kind==='reading'?i:last,-1);
  assert(lastReading>0&&lastReading<firstPassage);checks++;
+}
+// Result types must compose with exact lecture IDs and unit filters.
+assert.equal(find('calcium','','reading').length,7);checks++;
+assert.equal(find('calcium','','transcript').length,127);checks++;
+assert.equal(find('lecture9','','lecture').length,1);checks++;
+assert.equal(find('lecture19','','lecture').map(row=>row.lecture_id).sort().join(','),'19A,19B,19C');checks++;
+assert.equal(index.filter(row=>row.kind==='lecture').length,25);checks++;
+for(const query of ['calcium','Nauta','lecture19','Schneider','lecture9','no-such-course-topic-xyz']){
+ for(const selectedUnit of ['','1','2','3']){
+  for(const type of ['lecture','reading','transcript']){
+   assert.equal(routes(find(query,selectedUnit,type)),routes(find(query,selectedUnit).filter(row=>row.kind===type)));
+   checks++;
+  }
+ }
+}
+// Each offered broadening must yield matches while preserving the other constraint.
+for(const [query,unit,type,units,types,all] of [
+ ['lecture9','1','reading',true,false,false],
+ ['Schneider','2','reading',true,false,false],
+ ['Schneider','1','lecture',false,true,false],
+ ['Schneider','2','lecture',false,false,true],
+ ['lecture99','2','reading',false,false,false],
+ ['calcium','2','reading',false,false,false],
+]){
+ const guidance=context.emptySearchGuidance(index,query,unit,type);
+ assert.equal(guidance.offerAllUnits,units);assert.equal(guidance.offerAllTypes,types);assert.equal(guidance.offerAllFilters,all);checks++;
 }
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));
