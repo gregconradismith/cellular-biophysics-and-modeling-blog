@@ -34,3 +34,9 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .search-filters select{font:inherit;color:var(--ink);background:#fff;padding:8px 12px;min-height:44px;border:1px solid #aaa}
 
 .lecture-navigation{border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:12px 0;font-size:.95rem}
+
+.sidebar-search{display:flex;flex-direction:column;gap:10px}
+.sidebar-search input{box-sizing:border-box;min-width:0;max-width:100%;width:100%;padding:10px;border:1px solid #aaa;background:#fff;color:var(--ink);font:inherit;min-height:44px}
+.sidebar-search button{align-self:flex-start;background:var(--accent);color:#fff;border:0;padding:10px 18px;min-height:44px;font:700 1rem Lato,Arial,sans-serif;cursor:pointer}
+
+.sidebar-search input:focus-visible{outline:3px solid #215879;outline-offset:3px}

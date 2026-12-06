@@ -92,11 +92,18 @@
       },
       {
         "citation": "MIT Mathlet: Graph Features.",
-        "source_url": "https://mathlets.org/mathlets/graph-features/"
+        "source_url": "https://mathlets.org/mathlets/graph-features/",
+        "source_title": "MIT Mathlet: Graph Features"
       },
       {
         "citation": "Desmos graphing calculator.",
-        "source_url": "https://www.desmos.com/"
+        "source_url": "https://www.desmos.com/",
+        "source_title": "Desmos graphing calculator"
+      },
+      {
+        "citation": "PolyQual Game · Qualitative analysis and characteristic times.",
+        "source_url": "https://gregconradismith.github.io/simulations/polyqual-game/",
+        "source_title": "PolyQual Game"
       }
     ]
   },
@@ -132,7 +139,8 @@
       },
       {
         "citation": "MIT Mathlet: Phase Lines.",
-        "source_url": "https://mathlets.org/mathlets/phase-lines/"
+        "source_url": "https://mathlets.org/mathlets/phase-lines/",
+        "source_title": "MIT Mathlet: Phase Lines"
       }
     ],
     "additional_originals": [
@@ -327,6 +335,13 @@
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Up and down states - Scholarpedia.pdf",
         "doi_url": "https://doi.org/10.4249/scholarpedia.1410"
       }
+    ],
+    "optional_resources": [
+      {
+        "citation": "Current–Voltage Relation Game · Voltage-dependent currents and bistability.",
+        "source_url": "https://gregconradismith.github.io/simulations/current-voltage-relation-game/",
+        "source_title": "Current–Voltage Relation Game"
+      }
     ]
   },
   "8": {
@@ -422,7 +437,14 @@
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
-    "recommended_label": "Further reading (optional)"
+    "recommended_label": "Further reading (optional)",
+    "optional_resources": [
+      {
+        "citation": "Voltage Clamp Game · Voltage clamp.",
+        "source_url": "https://gregconradismith.github.io/simulations/voltage-clamp-game/",
+        "source_title": "Voltage Clamp Game"
+      }
+    ]
   },
   "10": {
     "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture10-Slides.pdf",
@@ -528,7 +550,19 @@
         "doi_url": "https://doi.org/10.1007/978-0-387-87708-2_3"
       }
     ],
-    "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
+    "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
+    "optional_resources": [
+      {
+        "citation": "Morris–Lecar Simulator · Phase planes and excitability.",
+        "source_url": "https://gregconradismith.github.io/simulations/morris-lecar-simulator/",
+        "source_title": "Morris–Lecar Simulator"
+      },
+      {
+        "citation": "Slow Passage Through Hopf · Onset of oscillations.",
+        "source_url": "https://gregconradismith.github.io/simulations/slow-passage-simulation/",
+        "source_title": "Slow Passage Through Hopf"
+      }
+    ]
   },
   "14": {
     "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture14-Slides.pdf",
@@ -651,7 +685,14 @@
         "doi_url": "https://doi.org/10.1085/jgp.201812203"
       }
     ],
-    "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
+    "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
+    "optional_resources": [
+      {
+        "citation": "FitzHugh–Nagumo Network · Synaptic coupling and synchronization.",
+        "source_url": "https://gregconradismith.github.io/simulations/fitzhugh-nagumo-network/",
+        "source_title": "FitzHugh–Nagumo Network"
+      }
+    ]
   },
   "17B": {
     "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture17B-Slides.pdf",

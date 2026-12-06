@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "checks": {
+    "pages_with_one_labelled_sidebar_search_form": 36,
+    "all_form_actions_resolve_to_course_search": true,
+    "native_chrome_lecture_12_search_query": "recovery toward rest",
+    "matching_passage_is_top_result": "Lecture 12 \u00b7 10:57 \u00b7 Slide 40: Recovery toward rest",
+    "mobile_width": 390,
+    "mobile_submission_query": "Nernst",
+    "mobile_submission_results": 22,
+    "mobile_input_fits_sidebar_after_border_box_override": true,
+    "site_validation": "36 routes / 998 canonical passages and search destinations / exact narration and caption downloads passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

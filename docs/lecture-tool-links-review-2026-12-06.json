@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "new_links": {
+    "2": [
+      "polyqual-game"
+    ],
+    "7": [
+      "current-voltage-relation-game"
+    ],
+    "9": [
+      "voltage-clamp-game"
+    ],
+    "13": [
+      "morris-lecar-simulator",
+      "slow-passage-simulation"
+    ],
+    "17A": [
+      "fitzhugh-nagumo-network"
+    ]
+  },
+  "checks": {
+    "six_new_links_each_appear_once_on_matching_lecture_pages": true,
+    "existing_reading_records_preserved": true,
+    "lecture_3_phase_lines_link_remains_single": true,
+    "native_chrome_lecture_13_optional_resources_and_destinations_reviewed": true,
+    "full_site_validation": "36 routes / 998 canonical passages / exact narration and caption downloads passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

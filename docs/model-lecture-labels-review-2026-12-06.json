@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "approved_labels": {
+    "PolyQual Game": "Lecture 2 \u00b7 Qualitative analysis and characteristic times",
+    "Current\u2013Voltage Relation Game": "Lecture 7 \u00b7 Voltage-dependent currents and bistability",
+    "Voltage Clamp Game": "Lecture 9 \u00b7 Voltage clamp",
+    "Morris\u2013Lecar Simulator": "Lecture 13 \u00b7 Phase planes and excitability",
+    "Slow Passage Through Hopf": "Lecture 13 \u00b7 Onset of oscillations",
+    "FitzHugh\u2013Nagumo Network": "Lecture 17A \u00b7 Synaptic coupling and synchronization",
+    "MIT Phase-Lines Mathlet": "Lecture 3 \u00b7 Phase diagrams and equilibria"
+  },
+  "checks": {
+    "all_seven_lecture_link_destinations_validated": true,
+    "native_chrome_desktop_labels_reviewed": true,
+    "native_chrome_mobile_width": 390,
+    "mobile_labels_wrap_without_overflow": true,
+    "full_site_validation": "36 routes / 998 canonical passages / exact narration and caption downloads passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

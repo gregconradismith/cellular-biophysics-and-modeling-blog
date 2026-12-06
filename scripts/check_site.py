@@ -11,7 +11,7 @@ class Page(HTMLParser):
         a=dict(attrs)
         if 'id' in a:self.ids.add(a['id'])
         if tag=='h1':self.headings+=1
-        for key in ('src','href'):
+        for key in ('src','href','action'):
             if a.get(key):self.links.append(a[key])
 parsers={}
 for path in OUT.rglob('*.html'):

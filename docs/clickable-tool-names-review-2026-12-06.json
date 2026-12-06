@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local checks before publication",
+  "checks": {
+    "interactive_resource_names_linked": 9,
+    "matching_named_links_on_lecture_pages_and_reading_index": true,
+    "generic_source_duplicates_removed_for_tools": true,
+    "literature_source_links_preserved": true,
+    "canonical_citation_text_preserved": true,
+    "native_chrome_lecture_13_named_links_reviewed": true,
+    "native_chrome_click_opens_slow_passage_simulator": true,
+    "full_site_validation": "36 routes / 998 canonical passages / exact narration and caption downloads passed",
+    "javascript_syntax": "passed"
+  },
+  "preview_tab_closed": true,
+  "preview_server_stopped": true
+}

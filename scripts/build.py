@@ -96,9 +96,15 @@ def listing(lectures):
 def reading_list(records):
     result = '<ul class="reading-list">'
     for record in records:
-        result += '<li>' + escape(record['citation']) + '<span class="reading-links">'
+        citation = escape(record['citation'])
+        linked_source = bool(record.get('source_title'))
+        if linked_source:
+            name = record['source_title']
+            assert record['citation'].startswith(name) and record.get('source_url')
+            citation = f'<a href="{escape(record["source_url"])}">{escape(name)}</a>' + escape(record['citation'][len(name):])
+        result += '<li>' + citation + '<span class="reading-links">'
         for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source')]:
-            if record.get(key):
+            if record.get(key) and not (key == 'source_url' and linked_source):
                 result += f' <a href="{escape(record[key])}">[{label}]</a>'
         result += '</span></li>'
     return result + '</ul>'

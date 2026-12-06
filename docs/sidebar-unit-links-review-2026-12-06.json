@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Local review; not published yet",
+  "change": "Explore the course sidebar now links Units 1, 2 and 3. Existing menu links were already present.",
+  "checks": {
+    "html_pages_checked": 36,
+    "one_sidebar_link_per_unit_per_page": true,
+    "all_sidebar_unit_destinations_resolve": true,
+    "full_site_validation": "passed",
+    "canonical_transcript_sections_verified": 998,
+    "narration_and_caption_downloads_unchanged": true
+  },
+  "browser_preview_required": false,
+  "reason": "Two links use the existing sidebar list markup and styling; layout reviewed during the preceding sidebar-search change."
+}

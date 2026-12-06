@@ -1,0 +1,41 @@
+{
+  "batch": 3,
+  "target_approved_changes_per_commit": 5,
+  "approved_changes": [
+    {
+      "id": 11,
+      "change": "Add a course search box to the sidebar on every page.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 12,
+      "change": "Add Unit 2 and Unit 3 links to the Explore the course sidebar, alongside Unit 1.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 13,
+      "change": "List the relevant lecture numbers beside each Models & Games link.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated",
+      "wording": "Greg reviewed and approved all seven model/lecture labels before implementation."
+    },
+    {
+      "id": 14,
+      "change": "Add the matching interactive tool links directly to their lecture pages.",
+      "scope": "Six missing simulation links across Lectures 2, 7, 9, 13 and 17A; preserve the existing Lecture 3 phase-lines link without duplication.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    },
+    {
+      "id": 15,
+      "change": "Make interactive-tool names clickable in lecture resource lists, replacing generic Source links.",
+      "approved_on": "2026-12-06",
+      "source": "implemented_and_locally_validated"
+    }
+  ],
+  "approved_changes_in_current_batch": 5,
+  "batch_status": "five_approved_changes_validated_for_publication",
+  "publication_verification": "Instructor repository: docs/course-blog-review-2026-12-06/batch-3-publication-verification.json"
+}
