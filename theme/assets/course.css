@@ -54,3 +54,13 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .reading-jump li{margin:0}
 .reading-jump a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px;padding:2px 5px;border:1px solid #ccc;background:#fff;border-radius:3px}
 @media(max-width:600px){.reading-jump-groups{grid-template-columns:1fr}}
+
+/* Shortcuts use native fragments and remain usable without JavaScript. */
+.lecture-quick-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 16px}
+.lecture-quick-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media print{
+ #site-navigation,.lecture-quick-links,.lecture-navigation,.transcript-return{display:none!important}
+ .entry h2,.entry h3,.transcript-section>summary{break-after:avoid-page;page-break-after:avoid}
+ .transcript-body>p:first-child{break-after:avoid-page;page-break-after:avoid}
+ .transcript-body p{orphans:3;widows:3}
+}

@@ -50,11 +50,11 @@ def article(title, body, meta=''):
     return f'<article class="entry"><header class="entry-header">{meta}<h1 class="entry-title">{escape(title)}</h1></header><div class="entry-content">{body}</div></article>'
 
 
-def page(route, title, body, search=True, search_body=None, unit=None):
+def page(route, title, body, search=True, search_body=None, unit=None, lecture_id=None):
     assert route not in PAGES
     PAGES[route] = {'title': title, 'body': body}
     if search:
-        INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit})
+        INDEX.append({'route': route, 'title': title, 'text': plain(body if search_body is None else search_body), 'unit': unit, 'lecture_id': lecture_id})
 
 
 def duration(seconds):
@@ -191,7 +191,7 @@ page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a 
 for unit in SITE['units']:
     body = '<p>' + escape(unit['description']) + '</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
-page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slides PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
+page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_body = reading_intro + reading_jump_links()
 for lecture in LECTURES:
@@ -199,7 +199,7 @@ for lecture in LECTURES:
     if lecture['id'] == '19B':
         reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p></section>'
 page('/readings/', 'Readings', article('Readings', reading_body))
-INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3})
+INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id']})
 section_count = 0
 for position, lecture in enumerate(LECTURES):
     identifier = lecture['id']
@@ -208,15 +208,16 @@ for position, lecture in enumerate(LECTURES):
     sections = json.loads((ROOT / 'content/transcripts' / f'{stem}-sections.json').read_text())
     section_count += len(sections)
     title = f'Lecture {identifier}: {lecture["title"]}'
-    video = f'<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{lecture["youtube_id"]}" title="{escape(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>'
-    body = f'<p class="entry-meta">Unit {lecture["unit"]} · Lecture {identifier} · {duration(lecture["duration_seconds"])}</p>{video}<div class="resource-links"><a href="{escape(watch(lecture))}">Watch on YouTube</a><a href="{escape(lecture["slides_url"])}">Lecture slides PDF · private</a><a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a><a href="@@BASE@@downloads/{stem}-narration.txt" download>Download narration TXT</a></div>'
+    quick_links = '<nav class="lecture-quick-links" aria-label="On this lecture page"><a href="#lecture-video">Video</a><a href="#lecture-readings">Readings</a><a href="#lecture-transcript">Transcript</a></nav>'
+    video = f'<div class="video-frame" id="lecture-video" tabindex="-1"><iframe src="https://www.youtube-nocookie.com/embed/{lecture["youtube_id"]}" title="{escape(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>'
+    body = f'<p class="entry-meta">Unit {lecture["unit"]} · Lecture {identifier} · {duration(lecture["duration_seconds"])}</p>{quick_links}{video}<div class="resource-links"><a href="{escape(watch(lecture))}">Watch on YouTube</a><a href="{escape(lecture["slides_url"])}">Lecture slides PDF · private</a><a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a><a href="@@BASE@@downloads/{stem}-narration.txt" download>Download narration TXT</a></div>'
     shutil.copyfile(ROOT / 'content/captions' / f'{stem}.srt', OUT / 'downloads' / f'{stem}.srt')
     body += f'<p><a href="@@BASE@@downloads/{stem}.srt" download>Download English captions (SRT)</a>. English captions are also available in the YouTube player.</p>'
     body += '<p class="access-note">Students: use the Blackboard link above for course PDFs and assignment instructions. The PDF links below open the private GitHub companion and require separate repository access.</p>'
-    body += reading_sections(identifier)
+    body += '<section id="lecture-readings" tabindex="-1">' + reading_sections(identifier) + '</section>'
     # Keep readings searchable separately from individual transcript passages.
-    search_body = body
-    body += '<h2>Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
+    search_body = body.replace(quick_links, '')
+    body += '<h2 id="lecture-transcript" tabindex="-1">Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
     for section in sections:
         body += f'<li><a href="#section-{section["page"]}">{duration(section["start_seconds"])} · {escape(section["title"])}</a></li>'
     body += '</ul></nav><div class="transcript-controls" hidden><button type="button" data-transcript-action="expand" aria-controls="transcript-sections">Expand all</button><button type="button" data-transcript-action="collapse" aria-controls="transcript-sections">Collapse all</button></div><div id="transcript-sections">'
@@ -226,7 +227,7 @@ for position, lecture in enumerate(LECTURES):
     body += '</div>' + lecture_navigation(position, 'after transcript')
     # Add the second navigation beside the video without indexing neighbor titles.
     body = body.replace(video, video + lecture_navigation(position, 'near video'), 1)
-    page(lecture['study_route'], title, article(title, body), search_body=search_body, unit=lecture['unit'])
+    page(lecture['study_route'], title, article(title, body), search_body=search_body, unit=lecture['unit'], lecture_id=identifier)
     # A passage hit links to the existing fragment, which opens its disclosure.
     for section in sections:
         label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
@@ -236,6 +237,7 @@ for position, lecture in enumerate(LECTURES):
             'text': ' '.join(section['paragraphs']),
             'kind': 'transcript',
             'unit': lecture['unit'],
+            'lecture_id': identifier,
         })
 unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{u["id"]}">Unit {u["id"]}</option>' for u in SITE['units'])
 search = '<form id="site-search" class="search-form" role="search"><label for="search-query">Search course topics and all lecture transcripts</label><input id="search-query" name="q" type="search" placeholder="For example: calcium, Nernst, phase plane" required><button type="submit">Search</button><div class="search-filters"><label for="search-unit">Unit</label><select id="search-unit" name="unit">' + unit_options + '</select></div></form><p>Choose a unit to search its lectures, transcripts and reading references.</p><div id="search-results" aria-live="polite"></div><noscript><p>JavaScript is needed for search. Browse the <a href="@@BASE@@videos/">lecture library</a> or use the course menu.</p></noscript>'

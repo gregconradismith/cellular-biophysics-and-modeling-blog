@@ -11,13 +11,34 @@ for(const item of navigation.querySelectorAll('.menu-item-has-children')){
  link.addEventListener('click',event=>{if(matchMedia('(max-width:800px)').matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}});
 }
 navigation.addEventListener('keydown',event=>{if(event.key==='Escape'){navigation.classList.remove('toggled');menuButton.setAttribute('aria-expanded','false');navigation.querySelectorAll('.focus,.touch-open').forEach(item=>item.classList.remove('focus','touch-open'));menuButton.focus();}});
+// Pure search helpers: keep lecture identity separate from numbers in prose/timestamps.
+const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
+function parseSearchQuery(query){
+ const normalized=normalize(query).trim();
+ const lecture=normalized.match(/\blecture\s*(\d+)([a-z]?)\b/);
+ const lectureId=lecture?String(Number(lecture[1]))+lecture[2].toUpperCase():null;
+ const topic=lecture?normalized.replace(lecture[0],' '):normalized;
+ return {lectureId,words:topic.trim().split(/\s+/).filter(Boolean)};
+}
+function findSearchResults(index,query,selectedUnit=''){
+ const {lectureId,words}=parseSearchQuery(query);
+ const lectureMatches=row=>{
+  if(!lectureId)return true;
+  if(!row.lecture_id)return false;
+  // A numbered lecture without a suffix includes its split parts (17A/17B, etc.).
+  return row.lecture_id===lectureId||(/^\d+$/.test(lectureId)&&row.lecture_id.replace(/[A-Z]$/,'')===lectureId);
+ };
+ return index.filter(row=>(!selectedUnit||String(row.unit)===selectedUnit)&&lectureMatches(row)&&words.every(word=>normalize(row.title+' '+row.text).includes(word))).sort((a,b)=>{
+  if(lectureId){const studyFirst=Number(a.kind==='transcript')-Number(b.kind==='transcript');if(studyFirst)return studyFirst;}
+  return Number(words.some(word=>normalize(b.title).includes(word)))-Number(words.some(word=>normalize(a.title).includes(word)));
+ });
+}
 const form=document.getElementById('site-search');
 if(form){
  const field=form.querySelector('input'),unit=form.querySelector('select'),results=document.getElementById('search-results');let index,searchVersion=0;
  const more=document.createElement('button');
  more.type='button';more.className='search-more';more.textContent='Show more results';
  more.setAttribute('aria-controls','search-results');more.hidden=true;results.after(more);
- const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
  // Map normalized matches back to the original text so spelling and accents survive.
  function matchRanges(text,words){
   let folded='',offset=0;const positions=[];
@@ -69,8 +90,8 @@ if(form){
    if(!index){const response=await fetch(document.body.dataset.base+'search-index.json?v='+encodeURIComponent(document.body.dataset.searchVersion));if(!response.ok)throw Error('Search index unavailable');index=await response.json();}
    // A later submission owns the results even if an earlier fetch finishes last.
    if(version!==searchVersion)return;
-   const words=normalize(query).trim().split(/\s+/).filter(Boolean);if(!words.length){results.textContent='Enter a topic or phrase.';return;}
-   const found=index.filter(row=>(!selectedUnit||String(row.unit)===selectedUnit)&&words.every(w=>normalize(row.title+' '+row.text).includes(w))).sort((a,b)=>Number(words.some(w=>normalize(b.title).includes(w)))-Number(words.some(w=>normalize(a.title).includes(w))));
+   const {lectureId,words}=parseSearchQuery(query);if(!words.length&&!lectureId){results.textContent='Enter a topic or phrase.';return;}
+   const found=findSearchResults(index,query,selectedUnit);
    const count=document.createElement('p'),list=document.createElement('div');let shown=0;
    results.replaceChildren(count,list);
    function showNext(moveFocus=false){

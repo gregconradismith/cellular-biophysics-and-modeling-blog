@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "batch": 4,
+  "status": "passed",
+  "scope": "Approved three-change batch; local build/browser review complete. Final live proof follows in the instructor archive after successful deployment.",
+  "authorization": "Greg answered Yes to exact lecture-number search, lecture-page shortcuts, and cleaner print output.",
+  "changes": [
+    "Recognize lecture numbers in course search, including split lecture IDs, and place the study page first.",
+    "Add Video, Readings and Transcript quick links below the title/duration on all 24 study pages.",
+    "Hide menu/shortcut/neighbor controls and repeated transcript-return links in print, with heading/timestamp break avoidance and paragraph widow/orphan control."
+  ],
+  "search_behavior": {
+    "lecture_id_metadata": "24 study pages, 998 transcript passages and assigned Lecture 19C entry; other index rows have no lecture identity.",
+    "accepted_examples": [
+      "lecture1",
+      "Lecture 1",
+      "lecture19c",
+      "Lecture 20A",
+      "lecture 9 calcium"
+    ],
+    "numbered_split_groups": {
+      "lecture17": [
+        "17A",
+        "17B"
+      ],
+      "lecture19": [
+        "19A",
+        "19B",
+        "19C"
+      ],
+      "lecture20": [
+        "20A",
+        "20B"
+      ]
+    },
+    "unit_filter": "Retained; a contradictory lecture/unit returns zero results.",
+    "unknown_lecture": "Zero results; no fallback to unrelated lectures.",
+    "topic_only_behavior": "Existing punctuation normalization, highlighting, unit filtering and pagination preserved.",
+    "regression_check": "node scripts/check_search.cjs: 66 checks passed, covering all 25 lecture IDs, 998 passage identities, split groups, unknown IDs, leading zeros, topic combinations and unit filters."
+  },
+  "local_validation": {
+    "html_routes": 36,
+    "study_pages": 24,
+    "local_html_references_checked": 4297,
+    "canonical_transcript_sections": 998,
+    "canonical_narration_and_caption_downloads": "byte-exact",
+    "all_library_routes_preserved": true,
+    "javascript_syntax": "passed",
+    "ci": "Runs existing build/site checks plus JavaScript syntax and search regression checks."
+  },
+  "native_chrome_review": {
+    "desktop_lecture1_query": "Showing 30 of 35 results; first study page and all displayed passages are Lecture 1. Previously zero without space / 942 with space.",
+    "desktop_lecture19c_query": "Showing 1 of 1 result: existing assigned Sherman and Connors talks.",
+    "transcript_shortcut": "Changed fragment to #lecture-transcript and focused Transcript heading.",
+    "mobile_viewport_width": 390,
+    "mobile_shortcut_layout": "All three targets fit, with readable labels and 44px minimum height.",
+    "mobile_readings_shortcut": "Changed fragment to #lecture-readings and focused reading section.",
+    "print_preview_lecture": 9,
+    "print_pages_before": 28,
+    "print_pages_after": 27,
+    "print_menu_button_absent": true,
+    "print_repeated_transcript_return_links_absent": true,
+    "print_opening_heading_and_text_flow": "Reviewed representative first six preview pages; opening paragraphs and Lets begin fit together on page 4.",
+    "physical_print_job_submitted": false,
+    "print_dialog_cancelled": true,
+    "preview_tab_closed": true,
+    "device_emulation_and_DevTools_closed": true,
+    "preview_server_stopped": true,
+    "keynote_used": false
+  },
+  "preserved": "Approved narration/captions, all media URLs, reading/PDF/Swem routes, imported theme assets and existing Lecture 19C talks."
+}

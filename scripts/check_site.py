@@ -84,6 +84,9 @@ for lecture,record in zip(lectures,imports):
         assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text
         if reading.get('doi_url') and not reading['doi_url'].startswith('https://doi.org/'+primer['doi']):assert escape(reading['doi_url']) in text
+    assert 'aria-label="On this lecture page"' in text
+    for target in ('lecture-video','lecture-readings','lecture-transcript'):
+        assert f'href="#{target}"' in text and f'id="{target}" tabindex="-1"' in text
     assert 'id="site-navigation"' in text and 'Unit 1' in text and 'Unit 3' in text
 assert len(resources)==len(lectures)==len(imports)==24
 # Search links are generated in JSON rather than HTML; check their destinations too.
