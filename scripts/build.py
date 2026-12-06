@@ -128,7 +128,7 @@ def reading_list(records):
             name = record['source_title']
             assert record['citation'].startswith(name) and record.get('source_url')
             citation = f'<a href="{escape(record["source_url"])}">{escape(name)}</a>' + escape(record['citation'][len(name):])
-        result += '<li>' + citation + '<span class="reading-links">'
+        result += f'<li id="{escape(record["reading_id"])}" tabindex="-1">' + citation + '<span class="reading-links">'
         library_links = primer_access(record)
         for label, url in library_links:
             result += f' <a href="{escape(url)}">[{escape(label)}]</a>'
@@ -139,13 +139,18 @@ def reading_list(records):
     return result + '</ul>'
 
 
+def reading_groups(identifier):
+    resource = RESOURCES[identifier]
+    return [(resource['core_label'], resource['core_readings']),
+            ('Resources (optional)', resource.get('optional_resources', [])),
+            (resource.get('recommended_label', 'Recommended reading and full articles'), resource['recommended_readings']),
+            ('Additional materials (unannotated originals)', resource.get('additional_originals', []))]
+
+
 def reading_sections(identifier, level=2):
     resource = RESOURCES[identifier]
     result = '<p>No required reading is assigned for this lecture.</p>' if resource.get('no_required_reading') else ''
-    for label, records in [(resource['core_label'], resource['core_readings']),
-                           ('Resources (optional)', resource.get('optional_resources', [])),
-                           (resource.get('recommended_label', 'Recommended reading and full articles'), resource['recommended_readings']),
-                           ('Additional materials (unannotated originals)', resource.get('additional_originals', []))]:
+    for label, records in reading_groups(identifier):
         if records:
             result += f'<h{level}>{escape(label)}</h{level}>' + reading_list(records)
     return result
@@ -170,7 +175,7 @@ def reading_jump_links():
     for unit in SITE['units']:
         links = ''.join(f'<li><a href="#lecture-{item["id"].lower()}" aria-label="Lecture {item["id"]} readings">{item["id"]}</a></li>' for item in COURSE_SEQUENCE if item['unit'] == unit['id'])
         groups.append(f'<section><h3>Unit {unit["id"]}</h3><ul>{links}</ul></section>')
-    return '<nav class="reading-jump" aria-label="Jump to lecture readings"><h2>Find a lecture</h2><div class="reading-jump-groups">' + ''.join(groups) + '</div></nav>'
+    return '<nav class="reading-jump" id="reading-index" tabindex="-1" aria-label="Jump to lecture readings"><h2>Find a lecture</h2><div class="reading-jump-groups">' + ''.join(groups) + '</div></nav>'
 
 
 if OUT.exists():
@@ -195,11 +200,19 @@ for unit in SITE['units']:
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_body = reading_intro + reading_jump_links()
+reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
 for lecture in LECTURES:
-    reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3) + '</section>'
+    reading_body += f'<section id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3) + reading_return + '</section>'
     if lecture['id'] == '19B':
-        reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p></section>'
-page('/readings/', 'Readings', article('Readings', reading_body))
+        reading_body += f'<section id="lecture-19c"><h2>Lecture 19C: Assigned Sherman and Connors talks</h2><p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></p>{reading_return}</section>'
+    for label, records in reading_groups(lecture['id']):
+        for record in records:
+            INDEX.append({'route': '/readings/#' + record['reading_id'],
+                          'title': f'Lecture {lecture["id"]} · Reading: {record["citation"]}',
+                          'text': label + '. ' + record['citation'], 'kind': 'reading',
+                          'unit': lecture['unit'], 'lecture_id': lecture['id'], 'reading_id': record['reading_id']})
+# Individual citations have their own destinations instead of a whole-bibliography hit.
+page('/readings/', 'Readings', article('Readings', reading_body), search_body=reading_intro)
 INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id']})
 section_count = 0
 for position, lecture in enumerate(LECTURES):
@@ -215,9 +228,9 @@ for position, lecture in enumerate(LECTURES):
     shutil.copyfile(ROOT / 'content/captions' / f'{stem}.srt', OUT / 'downloads' / f'{stem}.srt')
     body += f'<p><a href="@@BASE@@downloads/{stem}.srt" download>Download English captions (SRT)</a>. English captions are also available in the YouTube player.</p>'
     body += '<p class="access-note">Students: use the Blackboard link above for course PDFs and assignment instructions. The PDF links below open the private GitHub companion and require separate repository access.</p>'
-    body += '<section id="lecture-readings" tabindex="-1">' + reading_sections(identifier) + '</section>'
-    # Keep readings searchable separately from individual transcript passages.
+    # Study-page results cover the video/downloads; citations have dedicated results.
     search_body = body.replace(quick_links, '')
+    body += '<section id="lecture-readings" tabindex="-1">' + reading_sections(identifier) + '</section>'
     body += '<h2 id="lecture-transcript" tabindex="-1">Transcript</h2><p>The approved narration includes the authorship and AI disclosure. Select a section to read its text; its video link opens the corresponding time on YouTube.</p><nav class="lecture-toc" id="transcript-contents" tabindex="-1" aria-label="Transcript sections"><ul>'
     for section in sections:
         body += f'<li><a href="#section-{section["page"]}">{duration(section["start_seconds"])} · {escape(section["title"])}</a></li>'

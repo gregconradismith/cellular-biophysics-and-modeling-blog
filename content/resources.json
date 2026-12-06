@@ -7,38 +7,45 @@
       {
         "citation": "Greg Conradi Smith. Apologia / Preface. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/00_Preface.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/00_Preface.pdf",
+        "reading_id": "reading-1-1"
       },
       {
         "citation": "Greg Conradi Smith. Chapter 1: Introduction. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch01_introduction.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch01_introduction.pdf",
+        "reading_id": "reading-1-2"
       },
       {
         "citation": "Nauta & Feirtag (1979). The organization of the brain. Read pp. 17–25, as assigned in Blackboard.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/08/nautaandfeirtag1979-the_organization_of_the_brain.pdf",
-        "doi_url": "https://doi.org/10.1038/scientificamerican0979-88"
+        "doi_url": "https://doi.org/10.1038/scientificamerican0979-88",
+        "reading_id": "reading-1-3"
       },
       {
         "citation": "Bullock et al. (2005). The neuron doctrine, redux. Science 310, 791–793.",
         "doi_url": "https://doi.org/10.1126/science.1114394",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/bullock.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/bullock.pdf",
+        "reading_id": "reading-1-4"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Tyson (2007). Bringing cartoons to life.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Tyson2007-BringingCartoonsToLife.pdf",
-        "doi_url": "https://doi.org/10.1038/445823a"
+        "doi_url": "https://doi.org/10.1038/445823a",
+        "reading_id": "reading-1-9"
       },
       {
         "citation": "Fall, Marland, Wagner & Tyson (eds., 2002). Computational Cell Biology, Chapter 1: Dynamic Phenomena in Cells. Sections 1.1–1.2, pp. 3–11.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/FallEtalCh1.pdf",
-        "doi_url": "https://doi.org/10.1007/b97701"
+        "doi_url": "https://doi.org/10.1007/b97701",
+        "reading_id": "reading-1-10"
       },
       {
         "citation": "Schneider, Gerald E. (2014). Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind. MIT Press.",
-        "publisher_url": "https://mitpress.mit.edu/9780262026734/brain-structure-and-its-origins/"
+        "publisher_url": "https://mitpress.mit.edu/9780262026734/brain-structure-and-its-origins/",
+        "reading_id": "reading-1-11"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -46,20 +53,24 @@
     "optional_resources": [
       {
         "citation": "Polynomial functions and their graphs.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf",
+        "reading_id": "reading-1-5"
       },
       {
         "citation": "Butler & Hodos. A glossary of terms used in neuroanatomy. Appendix A of Comparative Vertebrate Neuroanatomy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/butlerhodosappendixneuroanatomyterms.pdf",
-        "doi_url": "https://doi.org/10.1002/0471733849"
+        "doi_url": "https://doi.org/10.1002/0471733849",
+        "reading_id": "reading-1-6"
       },
       {
         "citation": "Derivative rules.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/DerivativeRules.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/DerivativeRules.pdf",
+        "reading_id": "reading-1-7"
       },
       {
         "citation": "MacLean: The triune brain.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/MacLeanTriuneBrain.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/MacLeanTriuneBrain.pdf",
+        "reading_id": "reading-1-8"
       }
     ]
   },
@@ -73,12 +84,14 @@
         "citation": "Schöneich, Kostarakos & Hedwig (2015). An auditory feature detection circuit for sound pattern recognition.",
         "doi_url": "https://doi.org/10.1126/sciadv.1500325",
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4643773/",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Schoneich2015-AuditoryFeatureDetectionCircuit.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Schoneich2015-AuditoryFeatureDetectionCircuit.pdf",
+        "reading_id": "reading-2-6"
       },
       {
         "citation": "Wickens & Wilson (1998). Regulation of action-potential firing in spiny neurons of the rat neostriatum in vivo.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/WickensWilson1998-RegulationOfActionPotentialFiringInSpinyNeuronsOfRatNeostriatumInVivo.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.1998.79.5.2358"
+        "doi_url": "https://doi.org/10.1152/jn.1998.79.5.2358",
+        "reading_id": "reading-2-7"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -88,26 +101,31 @@
       {
         "citation": "Greg Conradi Smith. Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch05_function_families_and_characteristic_times.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch05_function_families_and_characteristic_times.pdf",
+        "reading_id": "reading-2-1"
       },
       {
         "citation": "Qualitative analysis practice: Polynomial graphs.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf",
+        "reading_id": "reading-2-2"
       },
       {
         "citation": "MIT Mathlet: Graph Features.",
         "source_url": "https://mathlets.org/mathlets/graph-features/",
-        "source_title": "MIT Mathlet: Graph Features"
+        "source_title": "MIT Mathlet: Graph Features",
+        "reading_id": "reading-2-3"
       },
       {
         "citation": "Desmos graphing calculator.",
         "source_url": "https://www.desmos.com/",
-        "source_title": "Desmos graphing calculator"
+        "source_title": "Desmos graphing calculator",
+        "reading_id": "reading-2-4"
       },
       {
         "citation": "PolyQual Game · Qualitative analysis and characteristic times.",
         "source_url": "https://gregconradismith.github.io/simulations/polyqual-game/",
-        "source_title": "PolyQual Game"
+        "source_title": "PolyQual Game",
+        "reading_id": "reading-2-5"
       }
     ]
   },
@@ -119,17 +137,20 @@
       {
         "citation": "Greg Conradi Smith. Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch02_compartmental_modeling.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch02_compartmental_modeling.pdf",
+        "reading_id": "reading-3-1"
       },
       {
         "citation": "Greg Conradi Smith. Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch03_phase_diagrams.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch03_phase_diagrams.pdf",
+        "reading_id": "reading-3-2"
       },
       {
         "citation": "Pieri et al. (2013). Over-expression of N-type calcium channels in cortical neurons from a mouse model of Amyotrophic Lateral Sclerosis. Annotated copy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2012-p-zona-over-expression_of_n-type_calcium_channels_in_cortical_neurons_from_a_mouse_model_of_amyotrophic_lateral_sclerosis-mark-up.pdf",
-        "doi_url": "https://doi.org/10.1016/j.expneurol.2012.11.002"
+        "doi_url": "https://doi.org/10.1016/j.expneurol.2012.11.002",
+        "reading_id": "reading-3-3"
       }
     ],
     "recommended_readings": [],
@@ -139,19 +160,22 @@
       {
         "citation": "Greg Conradi Smith. Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch04ligands_receptors_and_rate_laws.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch04ligands_receptors_and_rate_laws.pdf",
+        "reading_id": "reading-3-4"
       },
       {
         "citation": "MIT Mathlet: Phase Lines.",
         "source_url": "https://mathlets.org/mathlets/phase-lines/",
-        "source_title": "MIT Mathlet: Phase Lines"
+        "source_title": "MIT Mathlet: Phase Lines",
+        "reading_id": "reading-3-5"
       }
     ],
     "additional_originals": [
       {
         "citation": "Pieri et al. (2013). Over-expression of N-type calcium channels in cortical neurons from a mouse model of Amyotrophic Lateral Sclerosis. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Pieri2012-OverExpressionOfNTypeCalciumChannelsInCorticalNeuronsFromAMouseModelOfAmyotrophicLateralSclerosis.pdf",
-        "doi_url": "https://doi.org/10.1016/j.expneurol.2012.11.002"
+        "doi_url": "https://doi.org/10.1016/j.expneurol.2012.11.002",
+        "reading_id": "reading-3-6"
       }
     ]
   },
@@ -163,34 +187,40 @@
       {
         "citation": "Greg Conradi Smith. Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch07_nernst_equilibrium_potential.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch07_nernst_equilibrium_potential.pdf",
+        "reading_id": "reading-4-1"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Clark et al. (2011). Two-pore domain K⁺ channels regulate membrane potential of isolated human articular chondrocytes.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2011-c-giles-two-pore_domain_k_channels_regulate_membrane_potential_of_isolated_human_articular_chondrocytes.pdf",
-        "doi_url": "https://doi.org/10.1113/jphysiol.2011.210757"
+        "doi_url": "https://doi.org/10.1113/jphysiol.2011.210757",
+        "reading_id": "reading-4-3"
       },
       {
         "citation": "Enyedi & Czirják (2010). Molecular background of leak K⁺ currents: Two-pore domain potassium channels.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/EnyediCzirjak2010-MolecularBackgroundOfLeakKCurrentsTwoPoreDomainPotassiumChannels.pdf",
-        "doi_url": "https://doi.org/10.1152/physrev.00029.2009"
+        "doi_url": "https://doi.org/10.1152/physrev.00029.2009",
+        "reading_id": "reading-4-4"
       },
       {
         "citation": "Choe (2002). Potassium channel structures. Nature Reviews Neuroscience 3, 115–121.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Choe2002-PotassiumChannelStructures.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn727"
+        "doi_url": "https://doi.org/10.1038/nrn727",
+        "reading_id": "reading-4-5"
       },
       {
         "citation": "Pardo & Stühmer (2014). The roles of K⁺ channels in cancer.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PardoStuhmer2014-RolesOfKChannelsInCancer.pdf",
-        "doi_url": "https://doi.org/10.1038/nrc3635"
+        "doi_url": "https://doi.org/10.1038/nrc3635",
+        "reading_id": "reading-4-6"
       },
       {
         "citation": "Ben-Ari (2002). Excitatory actions of GABA during development: The nature of the nurture.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Ben-Ari2002ExcitatoryGABA.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn920"
+        "doi_url": "https://doi.org/10.1038/nrn920",
+        "reading_id": "reading-4-7"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -199,7 +229,8 @@
       {
         "citation": "Nernst equilibrium potential: Supplemental notes.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/nernst_equilibrium_potential.pdf",
-        "doi_url": "https://doi.org/10.1017/9780511793905.010"
+        "doi_url": "https://doi.org/10.1017/9780511793905.010",
+        "reading_id": "reading-4-2"
       }
     ]
   },
@@ -211,7 +242,8 @@
       {
         "citation": "Greg Conradi Smith. Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch08_current_balance_equation.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch08_current_balance_equation.pdf",
+        "reading_id": "reading-5-1"
       }
     ],
     "recommended_readings": [
@@ -219,17 +251,20 @@
         "citation": "Bloomfield, Hamos & Sherman (1987). Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Sherman1987-PassiveCablePropertiesAndMorphologicalCorrelatesOfNeuronesInTheLateralGeniculateNucleusOfTheCat.pdf",
         "doi_url": "https://doi.org/10.1113/jphysiol.1987.sp016435",
-        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183096/"
+        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183096/",
+        "reading_id": "reading-5-5"
       },
       {
         "citation": "Elston & Fujita (2014). Pyramidal cell development: Postnatal spinogenesis, dendritic growth, axon growth, and electrophysiology.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/2014--Elston-Pyramidal_cell_development_postnatal_spinogenesis_dendritic_growth_axon_growth_and_electrophysiology.pdf",
-        "doi_url": "https://doi.org/10.3389/fnana.2014.00078"
+        "doi_url": "https://doi.org/10.3389/fnana.2014.00078",
+        "reading_id": "reading-5-6"
       },
       {
         "citation": "Irie, Fukui & Ohmori (2006). Activation of GIRK channels by muscarinic receptors and group II metabotropic glutamate receptors suppresses Golgi cell activity in the cochlear nucleus of mice.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/J_Neurophysiol_2006_Irie.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.00396.2006"
+        "doi_url": "https://doi.org/10.1152/jn.00396.2006",
+        "reading_id": "reading-5-7"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -238,15 +273,18 @@
       {
         "citation": "Finkelstein & Mauro (1963). Equivalent circuits as related to ionic systems.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/finkelstein-1963-equivalent.pdf",
-        "doi_url": "https://doi.org/10.1016/s0006-3495(63)86817-4"
+        "doi_url": "https://doi.org/10.1016/s0006-3495(63)86817-4",
+        "reading_id": "reading-5-2"
       },
       {
         "citation": "Heeger. The Membrane Equation.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/themembraneequationdavidheeger.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/themembraneequationdavidheeger.pdf",
+        "reading_id": "reading-5-3"
       },
       {
         "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 1: Introduction.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-chapter1-introduction-ionicchannelsofexcitablemembranes-best.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-chapter1-introduction-ionicchannelsofexcitablemembranes-best.pdf",
+        "reading_id": "reading-5-4"
       }
     ]
   },
@@ -258,16 +296,19 @@
       {
         "citation": "Greg Conradi Smith. Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/CH09_ghk_theory_of_membrane_permeation.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/CH09_ghk_theory_of_membrane_permeation.pdf",
+        "reading_id": "reading-6-1"
       },
       {
         "citation": "Corry (2006). Understanding ion channel selectivity and gating and their role in cellular signalling.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/corry-2006-understanding-ion-channel-selectivity-and-gating-and-their-role-in-cellular-signalling.pdf",
-        "doi_url": "https://doi.org/10.1039/b610062g"
+        "doi_url": "https://doi.org/10.1039/b610062g",
+        "reading_id": "reading-6-2"
       },
       {
         "citation": "Derivation of the GHK voltage equation.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/GHKVoltageEqDerivation.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/GHKVoltageEqDerivation.pdf",
+        "reading_id": "reading-6-3"
       }
     ],
     "recommended_readings": [],
@@ -276,7 +317,8 @@
     "optional_resources": [
       {
         "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 14: Selective Permeability: Independence.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-ch14.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-ch14.pdf",
+        "reading_id": "reading-6-4"
       }
     ]
   },
@@ -288,45 +330,53 @@
       {
         "citation": "Greg Conradi Smith. Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch10_voltagegated_ionic_currents.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch10_voltagegated_ionic_currents.pdf",
+        "reading_id": "reading-7-1"
       },
       {
         "citation": "Greg Conradi Smith. Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch11_regenerative_ionic_currents_and_bistability.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch11_regenerative_ionic_currents_and_bistability.pdf",
+        "reading_id": "reading-7-2"
       },
       {
         "citation": "Sigworth (2003). Structural biology: Life’s transistors.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/sigworth-2003-lifestransistors.pdf",
-        "doi_url": "https://doi.org/10.1038/423021a"
+        "doi_url": "https://doi.org/10.1038/423021a",
+        "reading_id": "reading-7-3"
       },
       {
         "citation": "Dolphin (2006). A short history of voltage-gated calcium channels.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/dolphin-2009-a-short-hi.pdf",
-        "doi_url": "https://doi.org/10.1038/sj.bjp.0706442"
+        "doi_url": "https://doi.org/10.1038/sj.bjp.0706442",
+        "reading_id": "reading-7-4"
       },
       {
         "citation": "Lipscombe, Helton & Xu (2004). L-type calcium channels: the low down.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/lipscombe-2004-l-type-cal.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.00486.2004"
+        "doi_url": "https://doi.org/10.1152/jn.00486.2004",
+        "reading_id": "reading-7-5"
       },
       {
         "citation": "Kiehn & Eken (1998). Functional role of plateau potentials in vertebrate motor neurons. Annotated copy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/curropinneurobiol1998kiehnmarkup.pdf",
-        "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7"
+        "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7",
+        "reading_id": "reading-7-6"
       },
       {
         "citation": "Wilson. Up and down states. Scholarpedia. Annotated copy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/09/Up-and-down-states-Scholarpedia-MarkUp3.pdf",
         "source_url": "http://www.scholarpedia.org/article/Up_and_down_states",
-        "doi_url": "https://doi.org/10.4249/scholarpedia.1410"
+        "doi_url": "https://doi.org/10.4249/scholarpedia.1410",
+        "reading_id": "reading-7-7"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Cervera, Alcaraz & Mafe (2014). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/CerveraAlcarazMafe2014-MembranePotentialBistabilityInNonexcitableCellsAsDescribedByInwardAndOutwardVoltageGatedIonChannels.pdf",
-        "doi_url": "https://doi.org/10.1021/jp508304h"
+        "doi_url": "https://doi.org/10.1021/jp508304h",
+        "reading_id": "reading-7-9"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -335,19 +385,22 @@
       {
         "citation": "Kiehn & Eken (1998). Functional role of plateau potentials in vertebrate motor neurons. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/CurrOpinNeurobiol1998Kiehn.pdf",
-        "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7"
+        "doi_url": "https://doi.org/10.1016/s0959-4388(98)80117-7",
+        "reading_id": "reading-7-10"
       },
       {
         "citation": "Wilson. Up and down states. Scholarpedia. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Up and down states - Scholarpedia.pdf",
-        "doi_url": "https://doi.org/10.4249/scholarpedia.1410"
+        "doi_url": "https://doi.org/10.4249/scholarpedia.1410",
+        "reading_id": "reading-7-11"
       }
     ],
     "optional_resources": [
       {
         "citation": "Current–Voltage Relation Game · Voltage-dependent currents and bistability.",
         "source_url": "https://gregconradismith.github.io/simulations/current-voltage-relation-game/",
-        "source_title": "Current–Voltage Relation Game"
+        "source_title": "Current–Voltage Relation Game",
+        "reading_id": "reading-7-8"
       }
     ]
   },
@@ -359,15 +412,18 @@
       {
         "citation": "Greg Conradi Smith. Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch06_bifurcation_diagrams_of_scalar_odes.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch06_bifurcation_diagrams_of_scalar_odes.pdf",
+        "reading_id": "reading-8-1"
       },
       {
         "citation": "Terman. An introduction to dynamical systems and neuronal dynamics. Introduction and One Dimensional Equations, pp. 21–28.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2004-t-terman-an_introduction_to_dynamical_systems_and_neuronal_dynamics.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2004-t-terman-an_introduction_to_dynamical_systems_and_neuronal_dynamics.pdf",
+        "reading_id": "reading-8-2"
       },
       {
         "citation": "ODE | Slope fields. Assigned video.",
-        "source_url": "https://www.youtube.com/watch?v=MI2xCwBekX4"
+        "source_url": "https://www.youtube.com/watch?v=MI2xCwBekX4",
+        "reading_id": "reading-8-3"
       }
     ],
     "recommended_readings": [],
@@ -376,15 +432,18 @@
     "optional_resources": [
       {
         "citation": "One-dimensional bifurcations: Fold.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1DFold.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1DFold.pdf",
+        "reading_id": "reading-8-4"
       },
       {
         "citation": "One-dimensional bifurcations: Transcritical.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1DTranscrit.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1DTranscrit.pdf",
+        "reading_id": "reading-8-5"
       },
       {
         "citation": "One-dimensional bifurcations: Pitchfork.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1Dpitchfork.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Math361Bifurcations1Dpitchfork.pdf",
+        "reading_id": "reading-8-6"
       }
     ]
   },
@@ -396,51 +455,61 @@
       {
         "citation": "Greg Conradi Smith. Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch12_voltageclamp_recording.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch12_voltageclamp_recording.pdf",
+        "reading_id": "reading-9-1"
       },
       {
         "citation": "Greg Conradi Smith. Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch13_hodgkinhuxley_model_of_the_action_potential.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch13_hodgkinhuxley_model_of_the_action_potential.pdf",
+        "reading_id": "reading-9-2"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 2: Classical Biophysics of the Squid Giant Axon.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2001-h-hille-ion_channels_of_excitable_membranes_-_ch_2_-_classical_biophysics_of_the_squid_giant_axon-best.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2001-h-hille-ion_channels_of_excitable_membranes_-_ch_2_-_classical_biophysics_of_the_squid_giant_axon-best.pdf",
+        "reading_id": "reading-9-4"
       },
       {
         "citation": "Häusser (2000). The Hodgkin–Huxley theory of the action potential.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hausser-2000-the-hodgki.pdf",
-        "doi_url": "https://doi.org/10.1038/81426"
+        "doi_url": "https://doi.org/10.1038/81426",
+        "reading_id": "reading-9-5"
       },
       {
         "citation": "Nelson & Rinzel. The Hodgkin–Huxley model. Chapter 4 of The Book of GENESIS.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2003-n-rinzel-the_hodgkin-huxley_model_-_ch_4_of_the_book_of_genesis.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2003-n-rinzel-the_hodgkin-huxley_model_-_ch_4_of_the_book_of_genesis.pdf",
+        "reading_id": "reading-9-6"
       },
       {
         "citation": "Bean (2007). The action potential in mammalian central neurons.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/beananatomyofactionpotential.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn2148"
+        "doi_url": "https://doi.org/10.1038/nrn2148",
+        "reading_id": "reading-9-7"
       },
       {
         "citation": "Hodgkin & Huxley (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-QuantitativeDescriptionOfMembraneCurrentAndItsApplicationToConductionAndExcitationInNerve.pdf",
-        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004764"
+        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+        "reading_id": "reading-9-8"
       },
       {
         "citation": "Hodgkin & Huxley (1952). Components of membrane conductance in the giant axon of Loligo.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-ComponentsOfMembraneConductanceInTheGiantAxonOfLoligo.pdf",
-        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004718"
+        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004718",
+        "reading_id": "reading-9-9"
       },
       {
         "citation": "Hodgkin & Huxley (1952). The dual effect of membrane potential on sodium conductance in the giant axon of Loligo.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-DualEffectOfMembranePotentialOnSodiumConductanceInTheGiantAxonOfLoligo.pdf",
-        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004719"
+        "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004719",
+        "reading_id": "reading-9-10"
       },
       {
         "citation": "Sounds Physiological: Peering into the Black Box. Transcript.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/soundsphys_sep_29_2014_tran.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/soundsphys_sep_29_2014_tran.pdf",
+        "reading_id": "reading-9-11"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -449,7 +518,8 @@
       {
         "citation": "Voltage Clamp Game · Voltage clamp.",
         "source_url": "https://gregconradismith.github.io/simulations/voltage-clamp-game/",
-        "source_title": "Voltage Clamp Game"
+        "source_title": "Voltage Clamp Game",
+        "reading_id": "reading-9-3"
       }
     ]
   },
@@ -461,24 +531,28 @@
       {
         "citation": "Greg Conradi Smith. Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch14_morrislecar_model.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch14_morrislecar_model.pdf",
+        "reading_id": "reading-10-1"
       },
       {
         "citation": "McCormick. Membrane properties and neurotransmitter actions. The Synaptic Organization of the Brain.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/mccormick-1998-membrane-p.pdf",
-        "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002"
+        "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002",
+        "reading_id": "reading-10-2"
       },
       {
         "citation": "Ermentrout & Terman (2010). Mathematical Foundations of Neuroscience, Chapter 3: Dynamics. Begin with pp. 49–63, Sections 3.1–3.4.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2010-e-terman-mathematical_foundations_of_neuroscience_-_ch_3_-_dynamics.pdf",
-        "doi_url": "https://doi.org/10.1007/978-0-387-87708-2_3"
+        "doi_url": "https://doi.org/10.1007/978-0-387-87708-2_3",
+        "reading_id": "reading-10-3"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Rinzel & Ermentrout (1998). Analysis of neural excitability and oscillations.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/1998-r-ermentrout-analysis_of_neural_excitability_and_oscillations.pdf",
-        "doi_url": "https://doi.org/10.7551/mitpress/9780262013277.003.0002"
+        "doi_url": "https://doi.org/10.7551/mitpress/9780262013277.003.0002",
+        "reading_id": "reading-10-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -491,22 +565,26 @@
       {
         "citation": "Greg Conradi Smith. Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch15_phase_plane_analysis.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch15_phase_plane_analysis.pdf",
+        "reading_id": "reading-11-1"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf",
-        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch7"
+        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch7",
+        "reading_id": "reading-11-2"
       },
       {
         "citation": "Edelstein-Keshet. Phase plane methods and qualitative solutions.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneMethodsAndQualitativeSolutionsByEdelstein-Keshet.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneMethodsAndQualitativeSolutionsByEdelstein-Keshet.pdf",
+        "reading_id": "reading-11-3"
       },
       {
         "citation": "Phase-plane analysis in five easy steps.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/phaseplaneanalysisinfiveeasysteps.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/phaseplaneanalysisinfiveeasysteps.pdf",
+        "reading_id": "reading-11-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -519,24 +597,28 @@
       {
         "citation": "Greg Conradi Smith. Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch16_linear_stability_analysis.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch16_linear_stability_analysis.pdf",
+        "reading_id": "reading-12-1"
       },
       {
         "citation": "Greg Conradi Smith. Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch17_type_ii_excitability_and_oscillations_hopf_bifurcation.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch17_type_ii_excitability_and_oscillations_hopf_bifurcation.pdf",
+        "reading_id": "reading-12-2"
       }
     ],
     "recommended_readings": [
       {
         "citation": "FitzHugh (1961). Impulses and physiological states in theoretical models of nerve membrane.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Fitzhugh61.pdf",
-        "doi_url": "https://doi.org/10.1016/s0006-3495(61)86902-6"
+        "doi_url": "https://doi.org/10.1016/s0006-3495(61)86902-6",
+        "reading_id": "reading-12-3"
       },
       {
         "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 11: Excitable systems and the FitzHugh–Nagumo equations. Sections 11.1–11.4.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/TheFitzhughNagumoEquationEdelstein-KeshetAndSegel.pdf",
-        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch11"
+        "doi_url": "https://doi.org/10.1137/1.9781611972504.ch11",
+        "reading_id": "reading-12-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -549,14 +631,16 @@
       {
         "citation": "Greg Conradi Smith. Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch18_type_i_excitability_and_oscillations_snic_and_sho_bifurcations.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch18_type_i_excitability_and_oscillations_snic_and_sho_bifurcations.pdf",
+        "reading_id": "reading-13-1"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Ermentrout & Terman (2010). Mathematical Foundations of Neuroscience, Chapter 3: Dynamics. Begin with pp. 49–63, Sections 3.1–3.4.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2010-e-terman-mathematical_foundations_of_neuroscience_-_ch_3_-_dynamics.pdf",
-        "doi_url": "https://doi.org/10.1007/978-0-387-87708-2_3"
+        "doi_url": "https://doi.org/10.1007/978-0-387-87708-2_3",
+        "reading_id": "reading-13-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -564,12 +648,14 @@
       {
         "citation": "Morris–Lecar Simulator · Phase planes and excitability.",
         "source_url": "https://gregconradismith.github.io/simulations/morris-lecar-simulator/",
-        "source_title": "Morris–Lecar Simulator"
+        "source_title": "Morris–Lecar Simulator",
+        "reading_id": "reading-13-2"
       },
       {
         "citation": "Slow Passage Through Hopf · Onset of oscillations.",
         "source_url": "https://gregconradismith.github.io/simulations/slow-passage-simulation/",
-        "source_title": "Slow Passage Through Hopf"
+        "source_title": "Slow Passage Through Hopf",
+        "reading_id": "reading-13-3"
       }
     ]
   },
@@ -581,17 +667,20 @@
       {
         "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Read the highlighted portions.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Izhikevich-2000-Neural-exc-Markup.pdf",
-        "doi_url": "https://doi.org/10.1142/s0218127400000840"
+        "doi_url": "https://doi.org/10.1142/s0218127400000840",
+        "reading_id": "reading-14-1"
       },
       {
         "citation": "Bertram et al. (2007). Metabolic and electrical oscillations: partners in controlling pulsatile insulin secretion. Read the highlighted portions.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/2007-B-Satin-Metabolic_and_electrical_oscillations_partners_in_controlling_pulsatile_insulin_secretion_MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1152/ajpendo.00359.2007"
+        "doi_url": "https://doi.org/10.1152/ajpendo.00359.2007",
+        "reading_id": "reading-14-2"
       },
       {
         "citation": "Tabak et al. (2000). Modeling of spontaneous activity in developing spinal cord. Read the highlighted portions.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/2000-T-Rinzel-Modeling_of_spontaneous_activity_in_developing_spinal_cord-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.20-08-03041.2000"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.20-08-03041.2000",
+        "reading_id": "reading-14-3"
       }
     ],
     "recommended_readings": [],
@@ -601,17 +690,20 @@
         "citation": "Izhikevich (2000). Neural excitability, spiking and bursting. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Izhikevich2000-NeuralExcitabilitySpikingAndBursting.pdf",
         "doi_url": "https://doi.org/10.1142/s0218127400000840",
-        "public_full_text_url": "https://www.izhikevich.org/publications/nesb.htm"
+        "public_full_text_url": "https://www.izhikevich.org/publications/nesb.htm",
+        "reading_id": "reading-14-4"
       },
       {
         "citation": "Bertram et al. (2007). Metabolic and electrical oscillations: partners in controlling pulsatile insulin secretion. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Satin2007-MetabolicAndElectricalOscillationsPartnersInControllingPulsatileInsulinSecretion.pdf",
-        "doi_url": "https://doi.org/10.1152/ajpendo.00359.2007"
+        "doi_url": "https://doi.org/10.1152/ajpendo.00359.2007",
+        "reading_id": "reading-14-5"
       },
       {
         "citation": "Tabak et al. (2000). Modeling of spontaneous activity in developing spinal cord. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Tabak2000-ModelingO.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.20-08-03041.2000"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.20-08-03041.2000",
+        "reading_id": "reading-14-6"
       }
     ]
   },
@@ -623,23 +715,27 @@
       {
         "citation": "Wang et al. (1991). A model of the T-type calcium current and the low-threshold spike in thalamic neurons. Read the highlighted portions.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Wang-1991-LTS-Markup.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.1991.66.3.839"
+        "doi_url": "https://doi.org/10.1152/jn.1991.66.3.839",
+        "reading_id": "reading-15-1"
       },
       {
         "citation": "McCormick. Membrane properties and neurotransmitter actions. The Synaptic Organization of the Brain. Read pp. 46–57.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/mccormick-1998-membrane-p.pdf",
-        "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002"
+        "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002",
+        "reading_id": "reading-15-2"
       },
       {
         "citation": "Lüthi & McCormick (1998). H-current: Properties of a neuronal and network pacemaker. Read the highlighted portions.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/1998-L-McCormick-H-current_properties_of_a_neuronal_and_network_pacemaker-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1016/s0896-6273(00)80509-7"
+        "doi_url": "https://doi.org/10.1016/s0896-6273(00)80509-7",
+        "reading_id": "reading-15-3"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Low-threshold spike phase-plane handout.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/HandoutLowThresholdSpikePhasePlane.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/HandoutLowThresholdSpikePhasePlane.pdf",
+        "reading_id": "reading-15-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -647,12 +743,14 @@
       {
         "citation": "Wang et al. (1991). A model of the T-type calcium current and the low-threshold spike in thalamic neurons. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/WangRinzelRogawski1991-LowThresholdCalciumCurrentAndBurstFiring.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.1991.66.3.839"
+        "doi_url": "https://doi.org/10.1152/jn.1991.66.3.839",
+        "reading_id": "reading-15-5"
       },
       {
         "citation": "Lüthi & McCormick (1998). H-current: Properties of a neuronal and network pacemaker. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormickH1998-CurrentPropertiesOfANeuronalAndNetworkPacemaker.pdf",
-        "doi_url": "https://doi.org/10.1016/s0896-6273(00)80509-7"
+        "doi_url": "https://doi.org/10.1016/s0896-6273(00)80509-7",
+        "reading_id": "reading-15-6"
       }
     ]
   },
@@ -664,14 +762,16 @@
       {
         "citation": "Hudson et al. (2010). Identifiable Cells in the Crustacean Stomatogastric Ganglion. Read pp. 311–313 and Figure 1.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/2010-Hudson-et-al-Identifiable_Cells_in_the_Crustacean_Stomatogastric_Ganglion.pdf",
-        "doi_url": "https://doi.org/10.1152/physiol.00019.2010"
+        "doi_url": "https://doi.org/10.1152/physiol.00019.2010",
+        "reading_id": "reading-16-1"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Stomatogastric ganglion. Scholarpedia.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Stomatogastric ganglion - Scholarpedia.pdf",
-        "doi_url": "https://doi.org/10.4249/scholarpedia.1661"
+        "doi_url": "https://doi.org/10.4249/scholarpedia.1661",
+        "reading_id": "reading-16-2"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -683,18 +783,21 @@
     "core_readings": [
       {
         "citation": "McCormick. Membrane properties and neurotransmitter actions. Readable course PDF.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick - Membrane Properties and Neurotransmitter Actions - Readable.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick - Membrane Properties and Neurotransmitter Actions - Readable.pdf",
+        "reading_id": "reading-17a-1"
       },
       {
         "citation": "McCormick (2003). Membrane properties and neurotransmitter actions. Course chapter summary.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick 2003 Chapter Summary.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick 2003 Chapter Summary.pdf",
+        "reading_id": "reading-17a-2"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Harris (2018). Electrical communication between neurons.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Harris2018-ElectricalCommunicationBetweenNeurons.pdf",
-        "doi_url": "https://doi.org/10.1085/jgp.201812203"
+        "doi_url": "https://doi.org/10.1085/jgp.201812203",
+        "reading_id": "reading-17a-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -702,7 +805,8 @@
       {
         "citation": "FitzHugh–Nagumo Network · Synaptic coupling and synchronization.",
         "source_url": "https://gregconradismith.github.io/simulations/fitzhugh-nagumo-network/",
-        "source_title": "FitzHugh–Nagumo Network"
+        "source_title": "FitzHugh–Nagumo Network",
+        "reading_id": "reading-17a-3"
       }
     ]
   },
@@ -714,29 +818,34 @@
       {
         "citation": "von Krosigk, Bal & McCormick (1993). Cellular mechanisms of a synchronized oscillation in the thalamus.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/von-Krosigk-1993-Cellular-m.pdf",
-        "doi_url": "https://doi.org/10.1126/science.8392750"
+        "doi_url": "https://doi.org/10.1126/science.8392750",
+        "reading_id": "reading-17b-1"
       },
       {
         "citation": "Steriade, McCormick & Sejnowski (1993). Thalamocortical oscillations in the sleeping and aroused brain.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/Steriade-1993-Thalamocor.pdf",
-        "doi_url": "https://doi.org/10.1126/science.8235588"
+        "doi_url": "https://doi.org/10.1126/science.8235588",
+        "reading_id": "reading-17b-2"
       },
       {
         "citation": "von Krosigk, Bal & McCormick (1993). Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/von Krosigk Bal and McCormick 1993 Reading Summary.pdf",
-        "doi_url": "https://doi.org/10.1126/science.8392750"
+        "doi_url": "https://doi.org/10.1126/science.8392750",
+        "reading_id": "reading-17b-3"
       },
       {
         "citation": "Steriade, McCormick & Sejnowski (1993). Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Steriade McCormick and Sejnowski 1993 Reading Summary.pdf",
-        "doi_url": "https://doi.org/10.1126/science.8235588"
+        "doi_url": "https://doi.org/10.1126/science.8235588",
+        "reading_id": "reading-17b-4"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Kim & McCormick (1998). The functional influence of burst and tonic firing mode on synaptic interactions in the thalamus.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/10/1998-K-McCormick-The_functional_influence_of_burst_and_tonic_firing_mode_on_synaptic_interactions_in_the_thalamus.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.18-22-09500.1998"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.18-22-09500.1998",
+        "reading_id": "reading-17b-5"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -750,39 +859,46 @@
         "citation": "Buzsáki, Anastassiou & Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/2012-B-Koch-The_origin_of_extracellular_fields_and_currents_%E2%80%94_EEG_ECoG_LFP_and_spikes-MarkUp.pdf",
         "doi_url": "https://doi.org/10.1038/nrn3241",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki-Anastassiou-and-Koch-2012-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki-Anastassiou-and-Koch-2012-Reading-Summary.pdf",
+        "reading_id": "reading-18-1"
       },
       {
         "citation": "Sherman (2007). The thalamus is more than just a relay.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Sherman-2007-The-thalam-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003"
+        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003",
+        "reading_id": "reading-18-2"
       },
       {
         "citation": "Buzsáki, Anastassiou & Koch (2012). Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki Anastassiou and Koch 2012 Reading Summary.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn3241"
+        "doi_url": "https://doi.org/10.1038/nrn3241",
+        "reading_id": "reading-18-3"
       },
       {
         "citation": "Sherman (2007). Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Sherman 2007 Reading Summary.pdf",
-        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003"
+        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003",
+        "reading_id": "reading-18-4"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Cash et al. (2009). The human K-complex represents an isolated cortical down-state.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/CashEtal2009KComplexes.pdf",
-        "doi_url": "https://doi.org/10.1126/science.1169626"
+        "doi_url": "https://doi.org/10.1126/science.1169626",
+        "reading_id": "reading-18-5"
       },
       {
         "citation": "Ghodrati et al. (2017). Towards building a more complex view of the lateral geniculate nucleus: Recent advances in understanding its role.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/GhodratiEtal2017LGNReview.pdf",
-        "doi_url": "https://doi.org/10.1016/j.pneurobio.2017.06.002"
+        "doi_url": "https://doi.org/10.1016/j.pneurobio.2017.06.002",
+        "reading_id": "reading-18-6"
       },
       {
         "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/UhlhaasSinger2010-Abnormal_neural_oscillations_and_synchrony_in_schizophrenia-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn2774"
+        "doi_url": "https://doi.org/10.1038/nrn2774",
+        "reading_id": "reading-18-7"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -790,17 +906,20 @@
       {
         "citation": "Buzsáki, Anastassiou & Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki2012-TheOriginOfExtracellularFieldsAndCurrentsEEGECoGLFPAndSpikes.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn3241"
+        "doi_url": "https://doi.org/10.1038/nrn3241",
+        "reading_id": "reading-18-8"
       },
       {
         "citation": "Sherman (2007). The thalamus is more than just a relay. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Sherman2007-ThalamusIsMoreThanJustARelay.pdf",
-        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003"
+        "doi_url": "https://doi.org/10.1016/j.conb.2007.07.003",
+        "reading_id": "reading-18-9"
       },
       {
         "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Uhlhaas2010-AbnormalNeuralOscillationsAndSynchronyInSchizophrenia.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn2774"
+        "doi_url": "https://doi.org/10.1038/nrn2774",
+        "reading_id": "reading-18-10"
       }
     ]
   },
@@ -814,17 +933,20 @@
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Local-field-potential-Scholarpedia-MarkUp.pdf",
         "source_url": "http://www.scholarpedia.org/article/Local_field_potential",
         "doi_url": "https://doi.org/10.4249/scholarpedia.10713",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Destexhe-and-Bedard-2013-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Destexhe-and-Bedard-2013-Reading-Summary.pdf",
+        "reading_id": "reading-19a-1"
       },
       {
         "citation": "Destexhe & Bédard (2013). Local field potential. Scholarpedia. Unannotated PDF.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Local field potential - Scholarpedia.pdf",
-        "doi_url": "https://doi.org/10.4249/scholarpedia.10713"
+        "doi_url": "https://doi.org/10.4249/scholarpedia.10713",
+        "reading_id": "reading-19a-2"
       },
       {
         "citation": "Buzsáki, Anastassiou & Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki2012-TheOriginOfExtracellularFieldsAndCurrentsEEGECoGLFPAndSpikes.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn3241"
+        "doi_url": "https://doi.org/10.1038/nrn3241",
+        "reading_id": "reading-19a-3"
       }
     ],
     "recommended_readings": [],
@@ -838,25 +960,29 @@
       {
         "citation": "Kiehn & Forssberg (2014). The brain’s navigational place and grid cell system.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/KeihnForssbert2014-_The_Brains_Navigational_Place_and_Grid_Cell_System.pdf",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Kiehn-and-Forssberg-2014-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Kiehn-and-Forssberg-2014-Reading-Summary.pdf",
+        "reading_id": "reading-19b-1"
       },
       {
         "citation": "Marozzi & Jeffery (2012). Place, space and memory cells.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/MarozziJeffery2012-Place_space_and_memory_cells.pdf",
         "doi_url": "https://doi.org/10.1016/j.cub.2012.10.022",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Marozzi-and-Jeffery-2012-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Marozzi-and-Jeffery-2012-Reading-Summary.pdf",
+        "reading_id": "reading-19b-2"
       },
       {
         "citation": "Marozzi & Jeffery (2012). Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Marozzi and Jeffery 2012 Reading Summary.pdf",
-        "doi_url": "https://doi.org/10.1016/j.cub.2012.10.022"
+        "doi_url": "https://doi.org/10.1016/j.cub.2012.10.022",
+        "reading_id": "reading-19b-3"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Kim et al. Enhancing Memory Consolidation through Slow Oscillation and Spindle Synchronization.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/KimEtalEnhancingMemoryConsolidation.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.2512-17.2017"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.2512-17.2017",
+        "reading_id": "reading-19b-4"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -869,48 +995,57 @@
       {
         "citation": "Braddick (1981). Spatial frequency analysis in vision. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/braddick-summary.pdf",
-        "doi_url": "https://doi.org/10.1038/291009a0"
+        "doi_url": "https://doi.org/10.1038/291009a0",
+        "reading_id": "reading-20a-1"
       },
       {
         "citation": "Carandini et al. (2005). Do we know what the early visual system does? Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/carandini-summary.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005",
+        "reading_id": "reading-20a-2"
       },
       {
         "citation": "Baden, Euler & Berens (2020). Understanding the retinal basis of vision across species. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/baden-summary.pdf",
-        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1"
+        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1",
+        "reading_id": "reading-20a-3"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Braddick (1981). Spatial frequency analysis in vision.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Braddick81-SpatialFreqencyAnalysis.pdf",
-        "doi_url": "https://doi.org/10.1038/291009a0"
+        "doi_url": "https://doi.org/10.1038/291009a0",
+        "reading_id": "reading-20a-4"
       },
       {
         "citation": "Carandini et al. (2005). Do we know what the early visual system does?",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/CarandiniEtal2005.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005",
+        "reading_id": "reading-20a-5"
       },
       {
         "citation": "Baden, Euler & Berens (2020). Understanding the retinal basis of vision across species.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/BadenEtal2020-UnderstandingTheRetinalBasisOfVisionAcrossSpecies.pdf",
-        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1"
+        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1",
+        "reading_id": "reading-20a-6"
       },
       {
         "citation": "Nelson. Visual responses of ganglion cells.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf",
+        "reading_id": "reading-20a-7"
       },
       {
         "citation": "Güntürkün et al. (2021). Avian pallial circuits. Optional short reading; focus on Figure 2.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Gunturkun2021-AvianPallialCircuits.pdf",
-        "doi_url": "https://doi.org/10.1016/j.conb.2021.08.007"
+        "doi_url": "https://doi.org/10.1016/j.conb.2021.08.007",
+        "reading_id": "reading-20a-8"
       },
       {
         "citation": "Neitz et al. (2001). Color Vision: Almost Reason Enough for Having Eyes.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/NeitzEtal2001-Color_Vision_Almost_Reason_Enough_for_Having_Eyes.pdf",
-        "doi_url": "https://doi.org/10.1364/OPN.12.1.000026"
+        "doi_url": "https://doi.org/10.1364/OPN.12.1.000026",
+        "reading_id": "reading-20a-9"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -923,48 +1058,57 @@
       {
         "citation": "Braddick (1981). Spatial frequency analysis in vision. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/braddick-summary.pdf",
-        "doi_url": "https://doi.org/10.1038/291009a0"
+        "doi_url": "https://doi.org/10.1038/291009a0",
+        "reading_id": "reading-20b-1"
       },
       {
         "citation": "Carandini et al. (2005). Do we know what the early visual system does? Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/carandini-summary.pdf",
-        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005"
+        "doi_url": "https://doi.org/10.1523/JNEUROSCI.3726-05.2005",
+        "reading_id": "reading-20b-2"
       },
       {
         "citation": "Baden, Euler & Berens (2020). Understanding the retinal basis of vision across species. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/baden-summary.pdf",
-        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1"
+        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1",
+        "reading_id": "reading-20b-3"
       }
     ],
     "recommended_readings": [
       {
         "citation": "Neitz et al. (2001). Color Vision: Almost Reason Enough for Having Eyes.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/NeitzEtal2001-Color_Vision_Almost_Reason_Enough_for_Having_Eyes.pdf",
-        "doi_url": "https://doi.org/10.1364/OPN.12.1.000026"
+        "doi_url": "https://doi.org/10.1364/OPN.12.1.000026",
+        "reading_id": "reading-20b-4"
       },
       {
         "citation": "Baden, Euler & Berens (2020). Understanding the retinal basis of vision across species.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/BadenEtal2020-UnderstandingTheRetinalBasisOfVisionAcrossSpecies.pdf",
-        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1"
+        "doi_url": "https://doi.org/10.1038/s41583-019-0242-1",
+        "reading_id": "reading-20b-5"
       },
       {
         "citation": "Nelson. Visual responses of ganglion cells.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf"
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Nelson_VisualResponsesOfGanglionCells_Bookshelf_NBK11550.pdf",
+        "reading_id": "reading-20b-6"
       },
       {
         "citation": "Pusch, Clark, Rose & Güntürkün (2023). Visual categories and concepts in the avian brain.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/pusch.pdf",
-        "doi_url": "https://doi.org/10.1007/s10071-022-01711-8"
+        "doi_url": "https://doi.org/10.1007/s10071-022-01711-8",
+        "reading_id": "reading-20b-7"
       },
       {
         "citation": "Knudsen (2020). Evolution of neural processing for visual perception in vertebrates.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/knudsen.pdf",
-        "doi_url": "https://doi.org/10.1002/cne.24871"
+        "doi_url": "https://doi.org/10.1002/cne.24871",
+        "reading_id": "reading-20b-8"
       },
       {
         "citation": "Güntürkün et al. (2021). Avian pallial circuits. Optional short reading; focus on Figure 2.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Gunturkun2021-AvianPallialCircuits.pdf",
-        "doi_url": "https://doi.org/10.1016/j.conb.2021.08.007"
+        "doi_url": "https://doi.org/10.1016/j.conb.2021.08.007",
+        "reading_id": "reading-20b-9"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access."
@@ -977,12 +1121,14 @@
       {
         "citation": "Wang (2010). Neurophysiological and computational principles of cortical rhythms in cognition. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/wang2010-summary.pdf",
-        "doi_url": "https://doi.org/10.1152/physrev.00035.2008"
+        "doi_url": "https://doi.org/10.1152/physrev.00035.2008",
+        "reading_id": "reading-21-1"
       },
       {
         "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia. Course reading summary.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/uhlhaas-summary.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn2774"
+        "doi_url": "https://doi.org/10.1038/nrn2774",
+        "reading_id": "reading-21-2"
       }
     ],
     "recommended_readings": [
@@ -990,43 +1136,51 @@
         "citation": "Wang (2010). Neurophysiological and computational principles of cortical rhythms in cognition.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Wang2010-Neurophysiological_and_Computational_Principles_of_Cortical_Rhythms_in_Cognition-MarkUp.pdf",
         "doi_url": "https://doi.org/10.1152/physrev.00035.2008",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Wang-2010-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Wang-2010-Reading-Summary.pdf",
+        "reading_id": "reading-21-3"
       },
       {
         "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/UhlhaasSinger2010-Abnormal_neural_oscillations_and_synchrony_in_schizophrenia-MarkUp.pdf",
         "doi_url": "https://doi.org/10.1038/nrn2774",
-        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Uhlhaas-and-Singer-2010-Reading-Summary.pdf"
+        "summary_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Uhlhaas-and-Singer-2010-Reading-Summary.pdf",
+        "reading_id": "reading-21-4"
       },
       {
         "citation": "Beierlein, Gibson & Connors (2003). Two dynamically distinct inhibitory networks in layer 4 of the neocortex.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/BeiereleinEtal2003-Connors-Two_dynamically_distinct_inhibitory_networks_in_layer_4_of_the_neocortex-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.00283.2003"
+        "doi_url": "https://doi.org/10.1152/jn.00283.2003",
+        "reading_id": "reading-21-5"
       },
       {
         "citation": "Jones (2007). Calcium channels in higher level brain function.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Jones-2007-Calcium.pdf",
-        "doi_url": "https://doi.org/10.1073/pnas.0709509104"
+        "doi_url": "https://doi.org/10.1073/pnas.0709509104",
+        "reading_id": "reading-21-6"
       },
       {
         "citation": "Llinás, Choi, Urbano & Shin (2007). Gamma-band deficiency and abnormal thalamocortical activity in P/Q-type channel mutant mice.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/ShinEtal2007-Gamma-band_deficiency_and_abnormal_thalamocortical_activity_in_PQ-type_channel_mutant_mice-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1073/pnas.0707945104"
+        "doi_url": "https://doi.org/10.1073/pnas.0707945104",
+        "reading_id": "reading-21-7"
       },
       {
         "citation": "Grillner et al. (2005). Microcircuits in action — from CPGs to neocortex.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/GrillnerEtal2005-Microcircuits_in_action-from_CPGs_to_neocortex-MarkUp.pdf",
-        "doi_url": "https://doi.org/10.1016/j.tins.2005.08.003"
+        "doi_url": "https://doi.org/10.1016/j.tins.2005.08.003",
+        "reading_id": "reading-21-8"
       },
       {
         "citation": "Doupe et al. (2005). Birdbrains could teach basal ganglia research a new song.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/doupe.pdf",
-        "doi_url": "https://doi.org/10.1016/j.tins.2005.05.005"
+        "doi_url": "https://doi.org/10.1016/j.tins.2005.05.005",
+        "reading_id": "reading-21-9"
       },
       {
         "citation": "Ölveczky et al. (2005). Vocal experimentation in the juvenile songbird requires a basal ganglia circuit.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/olveczky.pdf",
-        "doi_url": "https://doi.org/10.1371/journal.pbio.0030153"
+        "doi_url": "https://doi.org/10.1371/journal.pbio.0030153",
+        "reading_id": "reading-21-10"
       }
     ],
     "source_note": "Reading categories checked against the live Blackboard lecture document on December 5, 2026. Blackboard retains assignment instructions and student PDF access.",
@@ -1034,22 +1188,26 @@
       {
         "citation": "Wang (2010). Neurophysiological and computational principles of cortical rhythms in cognition. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Wang2010-NeurophysiologicalAndComputationalPrinciplesOfCorticalRhythmsInCognition.pdf",
-        "doi_url": "https://doi.org/10.1152/physrev.00035.2008"
+        "doi_url": "https://doi.org/10.1152/physrev.00035.2008",
+        "reading_id": "reading-21-11"
       },
       {
         "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Uhlhaas2010-AbnormalNeuralOscillationsAndSynchronyInSchizophrenia.pdf",
-        "doi_url": "https://doi.org/10.1038/nrn2774"
+        "doi_url": "https://doi.org/10.1038/nrn2774",
+        "reading_id": "reading-21-12"
       },
       {
         "citation": "Grillner et al. (2005). Microcircuits in action — from CPGs to neocortex. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/GrillnerEtAl2005-MicrocircuitsInActionFromCPGsToNeocortex.pdf",
-        "doi_url": "https://doi.org/10.1016/j.tins.2005.08.003"
+        "doi_url": "https://doi.org/10.1016/j.tins.2005.08.003",
+        "reading_id": "reading-21-13"
       },
       {
         "citation": "Beierlein, Gibson & Connors (2003). Two dynamically distinct inhibitory networks in layer 4 of the neocortex. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/BeierleinEtal2003-ConnorsTwoDynamicallyDistinctInhibitoryNetworksInLayer4OfTheNeocortex.pdf",
-        "doi_url": "https://doi.org/10.1152/jn.00283.2003"
+        "doi_url": "https://doi.org/10.1152/jn.00283.2003",
+        "reading_id": "reading-21-14"
       }
     ]
   }

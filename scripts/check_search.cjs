@@ -16,7 +16,8 @@ for(const id of [...lectures.map(row=>row.id),'19C']){
  const expected=index.filter(row=>row.lecture_id===id);
  assert(expected.length>0,id);
  for(const query of ['lecture'+id,'Lecture '+id.toLowerCase()]){
-  const found=find(query);assert.equal(routes(found),routes(expected),query);
+  const found=find(query);assert.equal(found.length,expected.length,query);
+  assert.deepEqual(found.map(row=>row.route).sort(),expected.map(row=>row.route).sort(),query);
   assert.notEqual(found[0].kind,'transcript',query+' must put the study/assigned-talk entry first');checks++;
  }
 }
@@ -40,5 +41,23 @@ for(const [query,unit,offer] of [['lecture9','1',true],['lecture 9 calcium','1',
  const guidance=context.emptySearchGuidance(index,query,unit);
  assert.equal(guidance.offerAllUnits,offer,query+' / '+unit);
  assert.equal(guidance.message,unit?'No results in Unit '+unit+'.':'0 results');checks++;
+}
+// Reading-only matches go directly to permanent citation fragments, with no page-top duplicates.
+const readingRows=index.filter(row=>row.kind==='reading');assert.equal(readingRows.length,158);checks++;
+for(const [query,lectureId] of [['Schneider','1'],['lecture1 Schneider','1'],['Nauta','1']]){
+ const found=find(query);const readingHits=found.filter(row=>row.kind==='reading');
+ assert.equal(readingHits.length,1,query);assert.equal(readingHits[0].lecture_id,lectureId);
+ assert(readingHits[0].route.startsWith('/readings/#reading-'));
+ assert.equal(found[0].kind,'reading',query+' must lead with the citation');
+ assert(!found.some(row=>row.route==='/readings/'||row.route==='/lectures/lecture-1/'));checks++;
+}
+assert(find('Nauta').some(row=>row.kind==='transcript'));checks++;
+assert.equal(find('Schneider','2').length,0);checks++;
+assert.equal(context.emptySearchGuidance(index,'Schneider','2').offerAllUnits,true);checks++;
+for(const lecture of lectures){
+ const found=find('lecture'+lecture.id);assert.equal(found[0].route,lecture.study_route);
+ const firstPassage=found.findIndex(row=>row.kind==='transcript');
+ const lastReading=found.reduce((last,row,i)=>row.kind==='reading'?i:last,-1);
+ assert(lastReading>0&&lastReading<firstPassage);checks++;
 }
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));

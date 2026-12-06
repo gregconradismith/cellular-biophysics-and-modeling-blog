@@ -66,3 +66,7 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 }
 
 .search-recovery{display:inline-flex;align-items:center;min-height:44px;padding:6px 0;font-weight:700}
+
+.readings-return{font-size:.94rem}
+.reading-list>li[id]{scroll-margin-top:20px}
+@media print{.readings-return{display:none!important}}

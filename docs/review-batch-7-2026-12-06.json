@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "batch": 7,
+  "status": "passed",
+  "scope": "Three approved navigation improvements plus Gregs requested About-page deletions, implemented and locally verified; live proof follows after deployment.",
+  "authorization": [
+    "Greg explicitly approved all three suggestions: direct reading-search destinations, Graph Features/Desmos directory additions, reading-index return links.",
+    "During implementation Greg requested deletion of Syllabus and calendar and Narration and authorship from About the course."
+  ],
+  "changes": [
+    "Give each of 158 reading/resource entries a stable reading_id and a direct citation search result.",
+    "Add MIT Graph Features Mathlet and Desmos to Models & Games with existing targets and Lecture 2 associations.",
+    "Add 25 Back to lecture index links, including assigned Lecture 19C, to a focusable reading selector.",
+    "Delete the Syllabus and calendar and Narration and authorship sections from About the course."
+  ],
+  "reading_search": {
+    "indexed_citations": 158,
+    "canonical_destination": "/readings/#<reading_id>",
+    "ids_persist_in_source_catalog": true,
+    "maintenance": "Keep reading_id when editing/reordering existing entries; new entries need unique IDs. README documents this.",
+    "old_whole_page_citation_duplicates_removed": true,
+    "exact_lecture_queries": "Study page first, then citation results, then transcript passages.",
+    "existing_transcript_results": "All 998 canonical passage destinations retained.",
+    "examples": [
+      {
+        "route": "/readings/#reading-1-3",
+        "title": "Lecture 1 · Reading: Nauta & Feirtag (1979). The organization of the brain. Read pp. 17–25, as assigned in Blackboard.",
+        "text": "Required reading. Nauta & Feirtag (1979). The organization of the brain. Read pp. 17–25, as assigned in Blackboard.",
+        "kind": "reading",
+        "unit": 1,
+        "lecture_id": "1",
+        "reading_id": "reading-1-3"
+      },
+      {
+        "route": "/readings/#reading-1-11",
+        "title": "Lecture 1 · Reading: Schneider, Gerald E. (2014). Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind. MIT Press.",
+        "text": "Further reading (optional). Schneider, Gerald E. (2014). Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind. MIT Press.",
+        "kind": "reading",
+        "unit": 1,
+        "lecture_id": "1",
+        "reading_id": "reading-1-11"
+      }
+    ]
+  },
+  "models_directory": {
+    "total_interactive_tools": 9,
+    "added": [
+      "MIT Graph Features Mathlet",
+      "Desmos graphing calculator"
+    ],
+    "association": "Lecture 2",
+    "existing_seven_entries_exact": true,
+    "public_destination_checks": [
+      {
+        "url": "https://mathlets.org/mathlets/graph-features/",
+        "http_status": 200,
+        "final_url": "https://mathlets.org/mathlets/graph-features/"
+      },
+      {
+        "url": "https://www.desmos.com/",
+        "http_status": 200,
+        "final_url": "https://www.desmos.com/"
+      }
+    ]
+  },
+  "readings_navigation": {
+    "return_links": 25,
+    "target": "#reading-index",
+    "native_fragments_without_JS": true,
+    "focusable_citation_and_selector_targets": true,
+    "return_links_hidden_in_print": true
+  },
+  "about_page": {
+    "removed_sections": [
+      "Syllabus and calendar",
+      "Narration and authorship"
+    ],
+    "remaining_main_h2_headings": [
+      "Textbook",
+      "Using the lecture materials"
+    ],
+    "scope": "About-page body only."
+  },
+  "preservation": {
+    "original_reading_catalog_exact_after_removing_only_new_reading_id_fields": true,
+    "all_reading_categories_citations_PDF_DOI_Swem_and_Blackboard_values_preserved": true,
+    "all_existing_models_directory_lines_preserved": true,
+    "canonical_narration_caption_and_media_bytes_unchanged": true
+  },
+  "local_checks": {
+    "html_routes": 36,
+    "study_pages": 24,
+    "canonical_sections": 998,
+    "direct_citation_targets": 158,
+    "local_HTML_references": 4324,
+    "search_regression_checks": 103,
+    "exact_TXT_SRT_downloads": true,
+    "site_and_JS_checks": "passed"
+  },
+  "native_chrome_review": {
+    "desktop_search": "Schneider returns exactly one citation result, linked to /readings/#reading-1-11.",
+    "desktop_citation_navigation": "Opened at Schneider citation, focused its reading item, and displayed Publisher and Back to lecture index.",
+    "desktop_return_link": "Updated fragment to #reading-index and focused Jump to lecture readings.",
+    "models_directory": "Both new tools shown with correct existing URLs and Lecture 2 study links.",
+    "mobile_viewport_width": 390,
+    "mobile_directory_layout": "All nine entries and lecture labels wrap readably.",
+    "mobile_citation_and_return": "Citation fragment visible; return link opens/focuses the lecture selector.",
+    "preview_tab_closed": true,
+    "device_emulation_and_DevTools_closed": true,
+    "preview_server_stopped": true,
+    "keynote_used": false
+  }
+}

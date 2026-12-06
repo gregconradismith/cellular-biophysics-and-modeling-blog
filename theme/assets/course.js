@@ -38,7 +38,7 @@ function findSearchResults(index,query,selectedUnit=''){
   return row.lecture_id===lectureId||(/^\d+$/.test(lectureId)&&row.lecture_id.replace(/[A-Z]$/,'')===lectureId);
  };
  return index.filter(row=>(!selectedUnit||String(row.unit)===selectedUnit)&&lectureMatches(row)&&words.every(word=>normalize(row.title+' '+row.text).includes(word))).sort((a,b)=>{
-  if(lectureId){const studyFirst=Number(a.kind==='transcript')-Number(b.kind==='transcript');if(studyFirst)return studyFirst;}
+  if(lectureId){const rank=row=>row.kind==='transcript'?2:row.kind==='reading'?1:0;const studyFirst=rank(a)-rank(b);if(studyFirst)return studyFirst;}
   return Number(words.some(word=>normalize(b.title).includes(word)))-Number(words.some(word=>normalize(a.title).includes(word)));
  });
 }

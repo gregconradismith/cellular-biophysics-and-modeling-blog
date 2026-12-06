@@ -95,11 +95,11 @@ for lecture,record in zip(lectures,imports):
             key=chapter[1] if chapter else 'preface' if 'Preface' in reading['citation'] else None
             expected=primer['chapters'][key]['doi'] if key else doi
             # Check this reading's own links, including supplemental chapter notes.
-            entry=next(li for li in re.findall(r'<li>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
+            entry=next(li for li in re.findall(r'<li\b[^>]*>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
             assert primer['catalog_url'] in entry and primer['institution_doi_base']+expected in entry
             assert 'href="'+escape(reading['doi_url'])+'"' not in entry
         if reading.get('public_full_text_url'):
-            entry=next(li for li in re.findall(r'<li>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
+            entry=next(li for li in re.findall(r'<li\b[^>]*>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
             assert f'href="{escape(reading["public_full_text_url"])}"' in entry
             assert '[Public full text (unannotated)]' in entry
         if not reading.get('pdf_url'):continue
@@ -123,6 +123,25 @@ for row in search_index:
     assert row.get('unit') in (None,1,2,3), f'Invalid search unit: {row["route"]}'
     if route.path in lecture_units:assert row['unit']==lecture_units[route.path], f'Wrong lecture unit: {row["route"]}'
     if row.get('kind')=='transcript':passage_routes.append(row['route'])
+reading_rows=[row for row in search_index if row.get('kind')=='reading']
+expected_readings=[(l,r) for l in lectures for group in ('core_readings','optional_resources','recommended_readings','additional_originals') for r in resources[l['id']].get(group,[])]
+assert len(reading_rows)==len(expected_readings)==158
+assert len({r['reading_id'] for _,r in expected_readings})==len(expected_readings)
+reading_html=(OUT/'readings/index.html').read_text()
+assert 'id="reading-index" tabindex="-1"' in reading_html
+assert reading_html.count('href="#reading-index"')==25
+for lecture,reading in expected_readings:
+    identifier=reading['reading_id'];assert re.fullmatch(r'reading-[a-z0-9-]+',identifier)
+    row=next(row for row in reading_rows if row['reading_id']==identifier)
+    assert row['route']=='/readings/#'+identifier and row['lecture_id']==lecture['id'] and row['unit']==lecture['unit']
+    assert reading['citation'] in row['title'] and reading['citation'] in row['text']
+    assert reading_html.count(f'id="{identifier}"')==1
+    lecture_html=(OUT/lecture['study_route'].strip('/')/'index.html').read_text()
+    assert lecture_html.count(f'id="{identifier}"')==1
+models_html=(OUT/'models/index.html').read_text()
+for lecture in lectures:
+    for reading in resources[lecture['id']].get('optional_resources',[]):
+        if reading.get('source_title'):assert escape(reading['source_url']) in models_html
 expected_passage_routes=[l['study_route']+f'#section-{s["page"]}' for l in lectures for s in json.loads((ROOT/'content/transcripts'/f'lecture{l["id"]}-sections.json').read_text())]
 assert Counter(passage_routes)==Counter(expected_passage_routes), 'Search must cover every canonical passage exactly once'
 for row in json.loads((ROOT/'docs/provenance.json').read_text())['assets']:

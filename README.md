@@ -9,7 +9,7 @@ All 24 narrated lectures have a permanent study page with their current YouTube 
 ## Editing
 
 - `content/lectures.json`: IDs, titles, units, YouTube IDs, study routes, slide PDFs and Blackboard resource links. Change a video once here.
-- `content/resources.json`: per-lecture reading citations, core/required-summary/recommended groups, DOI links, full-paper PDFs and reading-summary PDFs.
+- `content/resources.json`: per-lecture reading citations, core/required-summary/recommended groups, DOI links, full-paper PDFs and reading-summary PDFs. Each entry has a permanent `reading_id` used by citation search links. Keep it when editing/reordering an entry; give new entries a unique ID.
 - `content/transcripts/`: canonical narration and sanitized section data. Keep scientific spelling and approved wording.
 - `content/pages/*.md`: course and models prose. Readings are generated from resources.json.
 - `content/posts/*.md`: course updates; current post metadata is in scripts/build.py.
