@@ -230,7 +230,9 @@ page('/videos/', 'Lecture video library', article('Lecture video library', '<p>T
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
 reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
-reading_body = reading_intro + '<p class="reading-view-links">View by lecture · <a href="@@BASE@@bibliography/">View by author</a></p>' + reading_filter + reading_jump_links()
+reading_total = sum(len(records) for lecture in LECTURES for _, records in reading_groups(lecture['id']))
+reading_print = f'<p class="reading-print-summary print-only" id="reading-print-summary">Reading list: All units · All readings and resources · {reading_total} entries.</p>'
+reading_body = reading_print + reading_intro + '<p class="reading-view-links">View by lecture · <a href="@@BASE@@bibliography/">View by author</a></p>' + reading_filter + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
 for lecture in LECTURES:
     reading_body += f'<section class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3, filterable=True) + reading_return + '</section>'
@@ -291,7 +293,8 @@ def bibliography_title_key(work):
 
 authored = sorted((work for work in BIBLIOGRAPHY if work['sort_author']), key=lambda work: (bibliography_sort(work['sort_author']), bibliography_title_key(work)))
 letters = sorted({bibliography_sort(work['sort_author'])[0].upper() for work in authored})
-bibliography_body = '<p>Find a work by its first author. Chapters and editions are listed separately; annotated copies and course summaries share their source work. Lecture links open the assigned reading, including its PDF routes and instructions.</p><p class="reading-view-links"><a href="@@BASE@@readings/">View by lecture</a> · View by author</p>'
+bibliography_body = f'<p class="reading-print-summary print-only" id="bibliography-print-summary">Bibliography: All authors and titles · {len(BIBLIOGRAPHY)} of {len(BIBLIOGRAPHY)} works and resources.</p>'
+bibliography_body += '<p>Find a work by its first author. Chapters and editions are listed separately; annotated copies and course summaries share their source work. Lecture links open the assigned reading, including its PDF routes and instructions.</p><p class="reading-view-links"><a href="@@BASE@@readings/">View by lecture</a> · View by author</p>'
 bibliography_body += '<form id="bibliography-filter" class="bibliography-filter" role="search" aria-label="Filter bibliography" hidden><label for="bibliography-query">Filter by author or title</label><input id="bibliography-query" name="q" type="search" placeholder="Author or title"><button id="bibliography-clear" type="button">Clear filter</button><p id="bibliography-filter-status" role="status"></p></form>'
 bibliography_body += '<nav class="bibliography-jump" aria-label="Bibliography by author"><p>Jump to author:</p><div class="bibliography-letters">' + ''.join(f'<a data-bibliography-letter="{letter.lower()}" href="#author-{letter.lower()}">{letter}</a>' for letter in letters) + '<a data-bibliography-letter="resources" href="#resources-by-title">Resources by title</a></div></nav>'
 for letter in letters:
@@ -353,7 +356,7 @@ for route, record in PAGES.items():
         base = urlsplit(SITE['url']).path.rstrip('/') + '/'
     dest = OUT / (route.strip('/') + '/index.html' if route.endswith('/') and route != '/' else 'index.html' if route == '/' else route.lstrip('/'))
     dest.parent.mkdir(parents=True, exist_ok=True)
-    rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)
+    rendered = TEMPLATE.replace('@@TITLE@@', escape(record['title'] + ' | ' + SITE['title'])).replace('@@CANONICAL@@', escape(SITE['url'] + route)).replace('@@CONTENT@@', record['body']).replace('@@NAV@@', navigation(route)).replace('@@PAGE_CLASS@@', 'home-page' if route == '/' else 'interior-page').replace('@@BOOK_URL@@', escape(SITE['book_url'])).replace('@@BASE@@', base)
     for token, version in versions.items():
         rendered = rendered.replace(token, version)
     assert '@@' not in rendered

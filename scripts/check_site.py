@@ -19,6 +19,15 @@ parsers={}
 for path in OUT.rglob('*.html'):
     p=Page();p.feed(path.read_text());parsers[path]=p
     if p.headings!=1:failures.append(f'{path}: expected one h1, got {p.headings}')
+# Only the homepage retains the full phone masthead; all pages remain static HTML.
+for path in parsers:
+    expected = 'home-page' if path == OUT/'index.html' else 'interior-page'
+    assert f'<body class="{expected}"' in path.read_text(), path
+reading_html=(OUT/'readings/index.html').read_text()
+bibliography_html=(OUT/'bibliography/index.html').read_text()
+assert 'Reading list: All units · All readings and resources · 158 entries.' in reading_html
+assert 'Bibliography: All authors and titles · 118 of 118 works and resources.' in bibliography_html
+assert 'id="reading-print-summary"' in reading_html and 'id="bibliography-print-summary"' in bibliography_html
 for path,p in parsers.items():
     for raw in p.links:
         u=urlsplit(raw)

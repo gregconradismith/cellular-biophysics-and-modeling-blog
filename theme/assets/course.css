@@ -107,3 +107,20 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .bibliography-list{list-style:none!important;margin:0!important}.bibliography-list>li{border-top:1px solid #ddd;padding:16px 0;margin:0}.bibliography-list p{margin:0 0 8px}.bibliography-list .bibliography-lectures{font-size:.94rem;color:var(--muted)}.bibliography-jump{border:1px solid #ddd;background:#fafafa;padding:16px 20px;margin:20px 0}.bibliography-jump p{margin:0}.bibliography-jump a{display:inline-block;padding:4px 3px}
 
 .bibliography-filter{border:1px solid #ddd;background:#fafafa;padding:16px 20px;margin:20px 0;display:flex;flex-wrap:wrap;gap:10px}.bibliography-filter[hidden]{display:none}.bibliography-filter label{width:100%;font-weight:bold}.bibliography-filter input{min-width:0;flex:1;padding:10px;border:1px solid #aaa;font:inherit}.bibliography-filter button{border:0;background:var(--accent);color:#fff;padding:10px 16px;font:inherit;cursor:pointer}.bibliography-filter p{width:100%;margin:0}.bibliography-letters{display:flex;flex-wrap:wrap;gap:4px 12px}.bibliography-section[hidden],.bibliography-list>li[hidden],.bibliography-jump a[hidden]{display:none}.bibliography-jump[hidden]{display:none}@media print{.bibliography-filter{display:none}}
+
+/* Interior pages keep the course artwork and menu, with less scrolling on phones. */
+@media screen and (max-width:600px){
+ .interior-page .site-header-image{height:auto;min-height:145px}
+ .interior-page .site-branding-wrapper{padding:14px 18px}
+ .interior-page .site-branding{padding:14px 18px}
+ .interior-page .site-title{font-size:1.35rem;line-height:1.2}
+ .interior-page .site-description{font-size:.85rem;line-height:1.4;margin-top:10px}
+}
+.print-only{display:none}
+@media print{
+ .print-only{display:block}
+ .reading-filters,.bibliography-filter,.reading-jump,.bibliography-jump,.reading-view-links{display:none!important}
+ .reading-print-summary{font-size:10pt;margin:0 0 14pt!important;padding:0 0 8pt;border-bottom:1px solid #999}
+ .reading-list>li,.bibliography-list>li{break-inside:avoid-page;page-break-inside:avoid}
+ .reading-list p,.bibliography-list p{orphans:3;widows:3}
+}

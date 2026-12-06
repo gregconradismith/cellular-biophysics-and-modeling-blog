@@ -135,6 +135,13 @@ function bibliographyMatches(text,query){
  const value=normalize(text);
  return words.every(word=>value.includes(word));
 }
+// Printed lists retain the current selection and explicitly identify its scope.
+function readingPrintSummary(unit,required,count){
+ return 'Reading list: '+(unit?'Unit '+unit:'All units')+' · '+(required?'Required readings only':'All readings and resources')+' · '+count+' entries.';
+}
+function bibliographyPrintSummary(query,count,total){
+ return 'Bibliography: '+(query.trim()?'Author/title filter “'+query.trim()+'”':'All authors and titles')+' · '+count+' of '+total+' works and resources.';
+}
 const form=document.getElementById('site-search');
 if(form){
  const field=form.querySelector('input'),unit=form.querySelector('#search-unit'),type=form.querySelector('#search-type'),results=document.getElementById('search-results');let index,searchVersion=0;
@@ -349,6 +356,7 @@ if(readingFilters){
   document.querySelector('.reading-jump-groups').classList.toggle('single-unit',Boolean(unit.value));
   groups.forEach(group=>{group.hidden=checkbox.checked&&group.dataset.readingRequired!=='true';});
   status.textContent=(checkbox.checked?'Showing '+count()+' required entries':'Showing all '+count()+' reading and resource entries')+(unit.value?' in Unit '+unit.value:'')+'.';
+  document.getElementById('reading-print-summary').textContent=readingPrintSummary(unit.value,checkbox.checked,count());
  }
  function revealCitation(){
   const target=targetForHash(),lecture=target?.closest('.reading-lecture');
@@ -383,6 +391,7 @@ if(bibliographyFilter){
   sections.forEach(section=>{section.hidden=!section.querySelector('[data-bibliography-entry]:not([hidden])');});
   letters.forEach(letter=>{letter.hidden=sections.find(section=>section.dataset.bibliographyGroup===letter.dataset.bibliographyLetter).hidden;});
   const count=entries.filter(entry=>!entry.hidden).length;jump.hidden=count===0;
+  document.getElementById('bibliography-print-summary').textContent=bibliographyPrintSummary(input.value,count,entries.length);
   status.textContent=count?'Showing '+count+' of '+entries.length+' works and resources.':'No works or resources match. Clear the filter to show all '+entries.length+' entries.';
   if(update)updateURL(hiddenTarget());
  }

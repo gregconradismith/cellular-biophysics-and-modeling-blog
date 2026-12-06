@@ -86,8 +86,8 @@
     },
     {
       "id": "work-dffca8193260",
-      "sort_author": "MacLean",
-      "citation": "MacLean: The triune brain.",
+      "sort_author": "Butler",
+      "citation": "Butler, Ann B., & Hodos, William (2005). MacLean (section on the triune brain), p. 114 of Chapter 6: Theories of Brain Evolution. In Comparative Vertebrate Neuroanatomy: Evolution and Adaptation, 2nd ed. Wiley.",
       "reading_ids": [
         "reading-1-8"
       ]
@@ -287,7 +287,7 @@
     {
       "id": "work-4863dbb9b594",
       "sort_author": "Hille",
-      "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 1: Introduction.",
+      "citation": "Hille, Bertil (2001). Introduction. In Ion Channels of Excitable Membranes, 3rd ed., Chapter 1, pp. 1–22. Sinauer Associates.",
       "reading_ids": [
         "reading-5-4"
       ],
@@ -321,7 +321,7 @@
     {
       "id": "work-52e7683f0411",
       "sort_author": "Hille",
-      "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 14: Selective Permeability: Independence.",
+      "citation": "Hille, Bertil (2001). Selective Permeability: Independence. In Ion Channels of Excitable Membranes, 3rd ed., Chapter 14, pp. 441–470. Sinauer Associates.",
       "reading_ids": [
         "reading-6-4"
       ],
@@ -381,7 +381,7 @@
     {
       "id": "work-a084e81b9fcc",
       "sort_author": "Wilson",
-      "citation": "Wilson. Up and down states. Scholarpedia.",
+      "citation": "Wilson, Charles (2008). Up and down states. Scholarpedia 3(6), 1410.",
       "reading_ids": [
         "reading-7-7",
         "reading-7-11"

@@ -85,6 +85,17 @@ const resourceIds=['reading-2-3','reading-2-4','reading-2-5','reading-3-5','read
 for(const id of resourceIds){assert(byId(id).title.includes(' · Resource: '),id);checks++;}
 assert.equal(readingRows.filter(row=>row.title.includes(' · Resource: ')).length,10);checks++;
 for(const id of ['reading-5-3','reading-8-2','reading-11-3','reading-20a-7','reading-20b-6']){assert(byId(id).title.includes(' · Reading: '),id);checks++;}
+// Print summaries must name the actual filtered scope, including empty matches.
+for(const [unit,required,count,expected] of [
+ ['2',true,16,'Reading list: Unit 2 · Required readings only · 16 entries.'],
+ ['',false,158,'Reading list: All units · All readings and resources · 158 entries.'],
+ ['3',false,58,'Reading list: Unit 3 · All readings and resources · 58 entries.'],
+]){assert.equal(context.readingPrintSummary(unit,required,count),expected);checks++;}
+for(const [query,count,total,expected] of [
+ ['Hille',3,118,'Bibliography: Author/title filter “Hille” · 3 of 118 works and resources.'],
+ ['',118,118,'Bibliography: All authors and titles · 118 of 118 works and resources.'],
+ [' <x> ',0,118,'Bibliography: Author/title filter “<x>” · 0 of 118 works and resources.'],
+]){assert.equal(context.bibliographyPrintSummary(query,count,total),expected);checks++;}
 // Result types must compose with exact lecture IDs and unit filters.
 assert.equal(find('calcium','','reading').length,7);checks++;
 assert.equal(find('calcium','','transcript').length,127);checks++;

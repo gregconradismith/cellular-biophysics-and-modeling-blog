@@ -68,9 +68,10 @@
         "reading_id": "reading-1-7"
       },
       {
-        "citation": "MacLean: The triune brain.",
+        "citation": "Butler, Ann B., & Hodos, William (2005). MacLean (section on the triune brain), p. 114 of Chapter 6: Theories of Brain Evolution. In Comparative Vertebrate Neuroanatomy: Evolution and Adaptation, 2nd ed. Wiley.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/MacLeanTriuneBrain.pdf",
-        "reading_id": "reading-1-8"
+        "reading_id": "reading-1-8",
+        "doi_url": "https://doi.org/10.1002/0471733849.ch6"
       }
     ]
   },
@@ -282,7 +283,7 @@
         "reading_id": "reading-5-3"
       },
       {
-        "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 1: Introduction.",
+        "citation": "Hille, Bertil (2001). Introduction. In Ion Channels of Excitable Membranes, 3rd ed., Chapter 1, pp. 1–22. Sinauer Associates.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-chapter1-introduction-ionicchannelsofexcitablemembranes-best.pdf",
         "reading_id": "reading-5-4"
       }
@@ -316,7 +317,7 @@
     "recommended_label": "Further reading (optional)",
     "optional_resources": [
       {
-        "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 14: Selective Permeability: Independence.",
+        "citation": "Hille, Bertil (2001). Selective Permeability: Independence. In Ion Channels of Excitable Membranes, 3rd ed., Chapter 14, pp. 441–470. Sinauer Associates.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/hille-ch14.pdf",
         "reading_id": "reading-6-4"
       }
@@ -364,7 +365,7 @@
         "reading_id": "reading-7-6"
       },
       {
-        "citation": "Wilson. Up and down states. Scholarpedia. Annotated copy.",
+        "citation": "Wilson, Charles (2008). Up and down states. Scholarpedia 3(6), 1410. Annotated copy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/09/Up-and-down-states-Scholarpedia-MarkUp3.pdf",
         "source_url": "http://www.scholarpedia.org/article/Up_and_down_states",
         "doi_url": "https://doi.org/10.4249/scholarpedia.1410",
@@ -389,7 +390,7 @@
         "reading_id": "reading-7-10"
       },
       {
-        "citation": "Wilson. Up and down states. Scholarpedia. Unannotated original.",
+        "citation": "Wilson, Charles (2008). Up and down states. Scholarpedia 3(6), 1410. Unannotated original.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Up and down states - Scholarpedia.pdf",
         "doi_url": "https://doi.org/10.4249/scholarpedia.1410",
         "reading_id": "reading-7-11"
