@@ -82,3 +82,7 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .reading-filters p{font-size:.94rem;margin:8px 0 0}
 .reading-group[hidden],.reading-filters[hidden]{display:none!important}
 @media print{.reading-filters label{display:none}}
+
+.search-filter{display:flex;align-items:center;gap:10px;max-width:100%}
+.search-filter select{min-width:0}
+@media(max-width:600px){.search-filter{width:100%}.search-filter label{flex:0 0 5.5rem}.search-filter select{flex:1}}
