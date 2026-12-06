@@ -63,6 +63,18 @@ def duration(seconds):
     return f'{seconds // 60}:{seconds % 60:02d}'
 
 
+def unit_summary(unit_id):
+    """Compute workload from narrated videos only, rounded to the nearest minute."""
+    lectures = [lecture for lecture in LECTURES if lecture['unit'] == unit_id]
+    minutes = int(sum(lecture['duration_seconds'] for lecture in lectures) / 60 + 0.5)
+    hours, minutes = divmod(minutes, 60)
+    time = f'{hours} h {minutes} min' if hours else f'{minutes} min'
+    summary = f'{len(lectures)} narrated videos · about {time}'
+    if unit_id == ASSIGNED['unit']:
+        summary += ' · plus assigned Lecture 19C talks'
+    return escape(summary)
+
+
 def watch(lecture, seconds=None):
     url = 'https://www.youtube.com/watch?v=' + lecture['youtube_id']
     return url + (f'&t={seconds}s' if seconds is not None else '')
@@ -116,7 +128,11 @@ def primer_access(record):
         chapter = match[1] if match else 'preface' if 'Preface' in record['citation'] else None
         if chapter:
             doi = PRIMER['chapters'][chapter]['doi']
-    return [('W&M library e-book', PRIMER['catalog_url']), ('Chapter via W&M' if doi != PRIMER['doi'] else 'E-book via W&M', PRIMER['institution_doi_base'] + doi)]
+    return [('SWEM', PRIMER['catalog_url'], 'SWEM library e-book catalog'), ('Chapter' if doi != PRIMER['doi'] else 'E-book', PRIMER['institution_doi_base'] + doi, 'Chapter through SWEM · W&M access' if doi != PRIMER['doi'] else 'E-book through SWEM · W&M access')]
+
+
+def reading_link(label, url, description):
+    return f' <a href="{escape(url)}" title="{escape(description)}" aria-label="{escape(description)}">[{escape(label)}]</a>'
 
 
 def reading_list(records):
@@ -130,11 +146,18 @@ def reading_list(records):
             citation = f'<a href="{escape(record["source_url"])}">{escape(name)}</a>' + escape(record['citation'][len(name):])
         result += f'<li id="{escape(record["reading_id"])}" tabindex="-1">' + citation + '<span class="reading-links">'
         library_links = primer_access(record)
-        for label, url in library_links:
-            result += f' <a href="{escape(url)}">[{escape(label)}]</a>'
-        for key, label in [('doi_url', 'DOI'), ('pdf_url', 'Private GitHub PDF'), ('summary_pdf_url', 'Reading summary PDF'), ('source_url', 'Source'), ('publisher_url', 'Publisher'), ('public_full_text_url', 'Public full text (unannotated)')]:
+        for label, url, description in library_links:
+            result += reading_link(label, url, description)
+        for key, label, description in [
+            ('doi_url', 'DOI', 'DOI'),
+            ('pdf_url', 'PDF', 'Private GitHub PDF · repository access required'),
+            ('summary_pdf_url', 'Summary', 'Reading summary PDF · private GitHub'),
+            ('source_url', 'Source', 'Original source'),
+            ('publisher_url', 'Publisher', 'Publisher page'),
+            ('public_full_text_url', 'Full text', 'Public full text (unannotated)'),
+        ]:
             if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
-                result += f' <a href="{escape(record[key])}">[{label}]</a>'
+                result += reading_link(label, record[key], description)
         result += '</span></li>'
     return result + '</ul>'
 
@@ -189,15 +212,15 @@ post_meta = '<p class="entry-meta"><time datetime="2026-12-05">December 5, 2026<
 post_body = source('posts/2026-12-05-lecture-videos.md')
 page(post_route, post_title, article(post_title, post_body, post_meta))
 intro = '<p class="home-intro">Explore dynamic phenomena in excitable cells through lecture recordings, the textbook, and interactive models.</p><p><a href="@@BASE@@videos/">Browse the lectures</a> · <a href="@@BASE@@readings/">Find the readings</a></p>'
-units = ''.join(f'<a class="unit-link" href="@@BASE@@units/{unit["id"]}/"><strong>Unit {unit["id"]}: {escape(unit["title"])}</strong><br>{escape(unit["description"])}</a>' for unit in SITE['units'])
-page('/', 'Course updates', article(SITE['title'], intro) + f'<div class="announcement-list"><article class="entry">{post_meta}<h2 class="entry-title"><a href="{local(post_route)}">{post_title}</a></h2><div class="entry-content">{post_body}</div></article></div>' + article('Explore the course', units).replace('<h1', '<h2').replace('</h1>', '</h2>'), False)
+units = ''.join(f'<a class="unit-link" href="@@BASE@@units/{unit["id"]}/"><strong>Unit {unit["id"]}: {escape(unit["title"])}</strong><br>{escape(unit["description"])}<br><span class="unit-summary">{unit_summary(unit["id"])}</span></a>' for unit in SITE['units'])
+page('/', 'Course updates', article(SITE['title'], intro) + article('Explore the course', units).replace('<h1', '<h2').replace('</h1>', '</h2>') + f'<div class="announcement-list"><article class="entry">{post_meta}<h2 class="entry-title"><a href="{local(post_route)}">{post_title}</a></h2><div class="entry-content">{post_body}</div></article></div>', False)
 for name, title in [('course', 'About the course'), ('models', 'Models & Games')]:
     page('/' + name + '/', title, article(title, source('pages/' + name + '.md')))
 page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a href="{local(path)}">{label}</a></li>' for label, path in [('Readings and PDFs', '/readings/'), ('Lecture video library', '/videos/'), ('Models & Games', '/models/'), ('Search all lecture transcripts', '/search/')]) + '</ul>'))
 for unit in SITE['units']:
-    body = '<p>' + escape(unit['description']) + '</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
+    body = '<p>' + escape(unit['description']) + '</p>' + f'<p class="unit-summary">{unit_summary(unit["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
-page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
+page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C contains the existing assigned Sherman and Connors talks and notes in Blackboard.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2><p class="unit-summary">{unit_summary(u["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_body = reading_intro + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'

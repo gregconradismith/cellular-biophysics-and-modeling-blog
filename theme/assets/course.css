@@ -70,3 +70,6 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .readings-return{font-size:.94rem}
 .reading-list>li[id]{scroll-margin-top:20px}
 @media print{.readings-return{display:none!important}}
+
+/* Unit workload summaries share the existing subdued metadata style. */
+.unit-summary{color:var(--muted);font-size:.92rem}

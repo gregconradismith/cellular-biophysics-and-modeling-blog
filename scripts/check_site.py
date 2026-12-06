@@ -101,7 +101,7 @@ for lecture,record in zip(lectures,imports):
         if reading.get('public_full_text_url'):
             entry=next(li for li in re.findall(r'<li\b[^>]*>(.*?)</li>',text,re.S) if escape(reading['citation']) in li)
             assert f'href="{escape(reading["public_full_text_url"])}"' in entry
-            assert '[Public full text (unannotated)]' in entry
+            assert '[Full text]' in entry and 'aria-label="Public full text (unannotated)"' in entry
         if not reading.get('pdf_url'):continue
         assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text
