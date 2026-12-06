@@ -170,8 +170,12 @@ for work in bibliography:
     assert bib_html.count(f'id="{work["id"]}"')==1
     entry=next(item for item in re.findall(r'<li\b[^>]*>.*?</li>',bib_html,re.S) if f'id="{work["id"]}"' in item)
     assert escape(work['citation']) in entry
+    primer_records=[reading for _,reading in expected_readings if reading['reading_id'] in work['reading_ids'] and reading.get('doi_url','').startswith('https://doi.org/'+primer['doi'])]
+    if primer_records:
+        assert primer['catalog_url'] in entry and primer['institution_doi_base'] in entry
+        assert '[SWEM]' in entry and '[Chapter]' in entry
     assigned={by_reading[identifier]['id'] for identifier in work['reading_ids']}
-    assert len(re.findall(r'<a href=',entry))==len(assigned)
+    assert len(re.findall(r'<a href="[^"]*readings/#',entry))==len(assigned)
     for lecture_id in assigned:
         candidates=[identifier for identifier in work['reading_ids'] if by_reading[identifier]['id']==lecture_id]
         assert any(f'readings/#{identifier}"' in entry for identifier in candidates)

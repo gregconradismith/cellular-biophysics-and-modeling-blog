@@ -254,6 +254,23 @@ lecture_order = {lecture['id']: index for index, lecture in enumerate(LECTURES)}
 assert sorted(identifier for work in BIBLIOGRAPHY for identifier in work['reading_ids']) == sorted(reading_lookup)
 assert len({work['id'] for work in BIBLIOGRAPHY}) == len(BIBLIOGRAPHY)
 
+def bibliography_sources(work):
+    records = [reading_lookup[identifier][1] for identifier in work['reading_ids']]
+    library_links = primer_access(records[0])
+    if library_links:
+        return ''.join(reading_link(label, url, description) for label, url, description in library_links)
+    links, seen = [], set()
+    for record in records:
+        for key, label, description in [('doi_url', 'DOI', 'DOI'), ('source_url', 'Source', 'Original source'), ('publisher_url', 'Publisher', 'Publisher page'), ('public_full_text_url', 'Full text', 'Public full text (unannotated)')]:
+            url = record.get(key)
+            if not url or url in seen:
+                continue
+            seen.add(url)
+            if key == 'doi_url':
+                label, description = record.get('doi_label', label), record.get('doi_description', description)
+            links.append(reading_link(label, url, description))
+    return ''.join(links)
+
 def bibliography_entry(work):
     # One destination per assigning lecture; its original list retains all copies and instructions.
     assigned = {}
@@ -265,7 +282,7 @@ def bibliography_entry(work):
         destination = local('/readings/#' + assigned[identifier])
         targets.append(f'<a href="{destination}">Lecture {identifier}</a>')
     links = ' · '.join(targets)
-    return f'<li id="{escape(work["id"])}"><p>{escape(work["citation"])}</p><p class="bibliography-lectures">Used in: {links}</p></li>'
+    return f'<li id="{escape(work["id"])}"><p>{escape(work["citation"])}<span class="reading-links">{bibliography_sources(work)}</span></p><p class="bibliography-lectures">Used in: {links}</p></li>'
 
 def bibliography_title_key(work):
     # Natural chapter order within an author's book, including Chapter 1 before 10.
