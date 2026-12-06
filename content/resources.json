@@ -467,7 +467,7 @@
     ],
     "recommended_readings": [
       {
-        "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 2: Classical Biophysics of the Squid Giant Axon.",
+        "citation": "Hille, Bertil (2001). Ion Channels of Excitable Membranes, 3rd ed., Chapter 2: Classical Biophysics of the Squid Giant Axon. Sinauer Associates.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2001-h-hille-ion_channels_of_excitable_membranes_-_ch_2_-_classical_biophysics_of_the_squid_giant_axon-best.pdf",
         "reading_id": "reading-9-4"
       },
@@ -979,7 +979,7 @@
     ],
     "recommended_readings": [
       {
-        "citation": "Kim et al. Enhancing Memory Consolidation through Slow Oscillation and Spindle Synchronization.",
+        "citation": "Kim, Sara Y., Pardilla-Delgado, Enmanuelle & Alger, Sara E. (2017). Enhancing Memory Consolidation through Slow Oscillation and Spindle Synchronization. Journal of Neuroscience 37(48), 11517–11519.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/KimEtalEnhancingMemoryConsolidation.pdf",
         "doi_url": "https://doi.org/10.1523/JNEUROSCI.2512-17.2017",
         "reading_id": "reading-19b-4"

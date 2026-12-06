@@ -53,49 +53,66 @@ function emptySearchGuidance(index,query,selectedUnit='',selectedType=''){
   offerAllFilters:Boolean(selectedUnit&&selectedType)&&noMatches&&!offerAllUnits&&!offerAllTypes&&findSearchResults(index,query).length>0,
  };
 }
+function readSearchState(search){
+ const params=new URLSearchParams(search);
+ return {q:params.get('q')||'',unit:['1','2','3'].includes(params.get('unit'))?params.get('unit'):'',type:['lecture','reading','transcript'].includes(params.get('type'))?params.get('type'):''};
+}
+function searchStateURL(pathname,state){
+ const params=new URLSearchParams();
+ if(state.q)params.set('q',state.q);
+ if(state.unit)params.set('unit',state.unit);
+ if(state.type)params.set('type',state.type);
+ return pathname+(params.size?'?'+params:'');
+}
+function searchResultHref(row,base,query){
+ const href=row.route.startsWith('https://')?row.route:base+row.route.replace(/^\//,'');
+ if(row.kind!=='transcript'||!parseSearchQuery(query).words.length)return href;
+ const [path,fragment]=href.split('#');
+ return path+(path.includes('?')?'&':'?')+new URLSearchParams({q:query})+(fragment?'#'+fragment:'');
+}
+// Map normalized matches back to the original text so spelling and accents survive.
+function matchRanges(text,words){
+ let folded='',offset=0;const positions=[];
+ for(const character of text){
+  const start=offset;offset+=character.length;
+  const normalized=normalize(character);
+  for(let i=0;i<normalized.length;i++)positions.push({start,end:offset});
+  if(!normalized.length&&positions.length)positions[positions.length-1].end=offset;
+  folded+=normalized;
+ }
+ const ranges=[];
+ for(const word of new Set(words)){
+  if(!word)continue;
+  for(let at=folded.indexOf(word);at!==-1;at=folded.indexOf(word,at+1)){
+   ranges.push([positions[at].start,positions[at+word.length-1].end]);
+  }
+ }
+ ranges.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);const merged=[];
+ for(const range of ranges){
+  const previous=merged[merged.length-1];
+  if(previous&&range[0]<=previous[1])previous[1]=Math.max(previous[1],range[1]);
+  else merged.push(range);
+ }
+ return merged;
+}
+function highlightExcerpt(container,text,words){
+ let cursor=0;
+ for(const [start,end] of matchRanges(text,words)){
+  container.append(document.createTextNode(text.slice(cursor,start)));
+  const mark=document.createElement('mark');mark.textContent=text.slice(start,end);container.append(mark);cursor=end;
+ }
+ container.append(document.createTextNode(text.slice(cursor)));
+}
 const form=document.getElementById('site-search');
 if(form){
  const field=form.querySelector('input'),unit=form.querySelector('#search-unit'),type=form.querySelector('#search-type'),results=document.getElementById('search-results');let index,searchVersion=0;
  const more=document.createElement('button');
  more.type='button';more.className='search-more';more.textContent='Show more results';
  more.setAttribute('aria-controls','search-results');more.hidden=true;results.after(more);
- // Map normalized matches back to the original text so spelling and accents survive.
- function matchRanges(text,words){
-  let folded='',offset=0;const positions=[];
-  for(const character of text){
-   const start=offset;offset+=character.length;
-   const normalized=normalize(character);
-   for(let i=0;i<normalized.length;i++)positions.push({start,end:offset});
-   if(!normalized.length&&positions.length)positions[positions.length-1].end=offset;
-   folded+=normalized;
-  }
-  const ranges=[];
-  for(const word of new Set(words)){
-   if(!word)continue;
-   for(let at=folded.indexOf(word);at!==-1;at=folded.indexOf(word,at+1)){
-    ranges.push([positions[at].start,positions[at+word.length-1].end]);
-   }
-  }
-  ranges.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);const merged=[];
-  for(const range of ranges){
-   const previous=merged[merged.length-1];
-   if(previous&&range[0]<=previous[1])previous[1]=Math.max(previous[1],range[1]);
-   else merged.push(range);
-  }
-  return merged;
- }
- function highlightExcerpt(container,text,words){
-  let cursor=0;
-  for(const [start,end] of matchRanges(text,words)){
-   container.append(document.createTextNode(text.slice(cursor,start)));
-   const mark=document.createElement('mark');mark.textContent=text.slice(start,end);container.append(mark);cursor=end;
-  }
-  container.append(document.createTextNode(text.slice(cursor)));
- }
- function resultArticle(row,words){
+ function resultArticle(row,words,query){
   const article=document.createElement('article');article.className='search-result';
   const heading=document.createElement('h2'),link=document.createElement('a'),snippet=document.createElement('p');
-  link.href=row.route.startsWith('https://')?row.route:document.body.dataset.base+row.route.replace(/^\//,'');
+  link.href=searchResultHref(row,document.body.dataset.base,query);
   link.textContent=row.title;heading.append(link);
   const hits=matchRanges(row.text,words);
   const start=hits.length?Math.max(0,hits[0][0]-80):0;
@@ -115,7 +132,7 @@ if(form){
    const count=document.createElement('p'),list=document.createElement('div');let shown=0;
    results.replaceChildren(count,list);
    function showNext(moveFocus=false){
-    const next=found.slice(shown,shown+30).map(row=>resultArticle(row,words));
+    const next=found.slice(shown,shown+30).map(row=>resultArticle(row,words,query));
     list.append(...next);shown+=next.length;
     count.textContent=found.length?'Showing '+shown+' of '+found.length+' result'+(found.length===1?'':'s'):'0 results';
     more.hidden=shown===found.length;
@@ -145,20 +162,23 @@ if(form){
   }catch(error){if(version===searchVersion){more.hidden=true;results.textContent='Search could not load. You can still browse the course menu and video library.';}}
  }
  function runSearch(){
-  const query=field.value.trim(),params=new URLSearchParams();
-  if(query)params.set('q',query);
-  if(unit.value)params.set('unit',unit.value);
-  if(type.value)params.set('type',type.value);
-  history.replaceState(null,'',location.pathname+(params.size?'?'+params.toString():''));
-  search(query);
+  const state={q:field.value.trim(),unit:unit.value,type:type.value};
+  const nextURL=searchStateURL(location.pathname,state);
+  // A distinct submission/filter change is a step the browser can revisit.
+  if(location.pathname+location.search!==nextURL)history.pushState(null,'',nextURL);
+  search(state.q);
+ }
+ function restoreSearch(){
+  const state=readSearchState(location.search);
+  field.value=state.q;unit.value=state.unit;type.value=state.type;
+  if(state.q)search(state.q);
+  else{++searchVersion;results.textContent='';more.hidden=true;more.onclick=null;}
  }
  form.addEventListener('submit',event=>{event.preventDefault();runSearch();});
  unit.addEventListener('change',runSearch);
  type.addEventListener('change',runSearch);
- const initial=new URLSearchParams(location.search);
- if([...unit.options].some(option=>option.value===initial.get('unit')))unit.value=initial.get('unit');
- if([...type.options].some(option=>option.value===initial.get('type')))type.value=initial.get('type');
- if(initial.get('q')){field.value=initial.get('q');search(field.value);}
+ window.addEventListener('popstate',restoreSearch);
+ restoreSearch();
 
 }
 
@@ -181,10 +201,22 @@ if(transcript){
    return target&&transcript.contains(target)?target.closest('details.transcript-section'):null;
   }catch{return null;}
  }
+ function highlightPassage(section){
+  for(const mark of transcript.querySelectorAll('mark.search-term'))mark.replaceWith(document.createTextNode(mark.textContent));
+  const {words}=parseSearchQuery(new URLSearchParams(location.search).get('q')||'');
+  if(!words.length)return;
+  // Only narration paragraphs: keep timestamps and navigation links intact.
+  for(const paragraph of section.querySelectorAll('.transcript-body > p')){
+   if(paragraph.querySelector('a'))continue;
+   const text=paragraph.textContent;paragraph.replaceChildren();
+   highlightExcerpt(paragraph,text,words);
+   paragraph.querySelectorAll('mark').forEach(mark=>mark.classList.add('search-term'));
+  }
+ }
  function revealHash(){
   const section=sectionForHash(location.hash);
   if(section){
-   section.open=true;
+   section.open=true;highlightPassage(section);
    requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));
   }
  }
@@ -193,7 +225,7 @@ if(transcript){
   link.addEventListener('click',()=>{
    const section=sectionForHash(link.hash);
    if(section){
-    section.open=true;
+    section.open=true;highlightPassage(section);
     requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));
    }
   });

@@ -6,7 +6,7 @@ const vm=require('node:vm');
 const root=path.resolve(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'theme/assets/course.js'),'utf8');
 const helpers=source.slice(source.indexOf('// Pure search helpers:'),source.indexOf("const form=document.getElementById('site-search');"));
-const context={};vm.createContext(context);vm.runInContext(helpers,context);
+const context={URLSearchParams};vm.createContext(context);vm.runInContext(helpers,context);
 const index=JSON.parse(fs.readFileSync(path.join(root,'dist/search-index.json'),'utf8'));
 const lectures=JSON.parse(fs.readFileSync(path.join(root,'content/lectures.json'),'utf8'));
 const find=(q,unit='',type='')=>context.findSearchResults(index,q,unit,type);
@@ -85,5 +85,37 @@ for(const [query,unit,type,units,types,all] of [
 ]){
  const guidance=context.emptySearchGuidance(index,query,unit,type);
  assert.equal(guidance.offerAllUnits,units);assert.equal(guidance.offerAllTypes,types);assert.equal(guidance.offerAllFilters,all);checks++;
+}
+// Search state URLs round-trip safely for Back/Forward and shared links.
+for(const state of [
+ {q:'calcium',unit:'2',type:'reading'},
+ {q:'Hodgkin–Huxley',unit:'',type:'transcript'},
+ {q:'Na+ & K+',unit:'1',type:''},
+ {q:'<script>alert(1)</script>',unit:'',type:'reading'},
+ {q:'',unit:'',type:''},
+]){
+ const url=context.searchStateURL('/course/search/',state);
+ assert.equal(JSON.stringify(context.readSearchState(url.includes('?')?url.slice(url.indexOf('?')):'')),JSON.stringify(state));checks++;
+}
+assert.equal(context.readSearchState('?q=test&unit=99&type=invalid').unit,'');
+assert.equal(context.readSearchState('?q=test&unit=99&type=invalid').type,'');checks++;
+const passage={route:'/lectures/lecture-9/#section-9',kind:'transcript'};
+const destination=context.searchResultHref(passage,'../','lecture9 Na+ & K+');
+assert.equal(destination,'../lectures/lecture-9/?q=lecture9+Na%2B+%26+K%2B#section-9');checks++;
+assert.equal(context.searchResultHref(passage,'../','lecture9'),'../lectures/lecture-9/#section-9');checks++;
+const citation={route:'/readings/#reading-1-11',kind:'reading'};
+assert.equal(context.searchResultHref(citation,'../','Schneider'),'../readings/#reading-1-11');checks++;
+// Literal matching must preserve accents, superscripts, punctuation and UTF-16 offsets.
+for(const [text,words,expected] of [
+ ['Hodgkin–Huxley',['hodgkin-huxley'],['Hodgkin–Huxley']],
+ ['Café café',['cafe'],['Café','café']],
+ ['Ca²⁺ current',['ca2+'],['Ca²⁺']],
+ ['🧠 calcium calcium',['calcium'],['calcium','calcium']],
+ ['brain’s signals',["brain's"],['brain’s']],
+ ['calcium',['cal','calcium'],['calcium']],
+ ['[x] <script>',['[x]','<script>'],['[x]','<script>']],
+]){
+ const ranges=context.matchRanges(text,words);
+ assert.deepEqual(Array.from(ranges,([start,end])=>text.slice(start,end)),expected);checks++;
 }
 console.log(JSON.stringify({status:'passed',checks,all_25_lecture_ids_checked:true,canonical_passage_identities:998}));
