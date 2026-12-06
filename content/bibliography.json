@@ -1,0 +1,1011 @@
+{
+  "description": "Curated unique works; chapter identities and editions remain separate. Each reading ID belongs to exactly one work. Keep stable work IDs when editing. Entries without a named author are listed by title.",
+  "works": [
+    {
+      "id": "work-83d8575602df",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Apologia / Preface. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-1-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 0"
+    },
+    {
+      "id": "work-f3eb5819338b",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 1: Introduction. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-1-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 1"
+    },
+    {
+      "id": "work-37b0ace2f621",
+      "sort_author": "Nauta",
+      "citation": "Nauta & Feirtag (1979). The organization of the brain.",
+      "reading_ids": [
+        "reading-1-3"
+      ]
+    },
+    {
+      "id": "work-825594bbd0d4",
+      "sort_author": "Bullock",
+      "citation": "Bullock et al. (2005). The neuron doctrine, redux. Science 310, 791–793.",
+      "reading_ids": [
+        "reading-1-4"
+      ]
+    },
+    {
+      "id": "work-07e8970f2952",
+      "sort_author": "Tyson",
+      "citation": "Tyson (2007). Bringing cartoons to life.",
+      "reading_ids": [
+        "reading-1-9"
+      ]
+    },
+    {
+      "id": "work-5daf796aa7e9",
+      "sort_author": "Fall",
+      "citation": "Fall, Marland, Wagner & Tyson (eds., 2002). Computational Cell Biology, Chapter 1: Dynamic Phenomena in Cells.",
+      "reading_ids": [
+        "reading-1-10"
+      ]
+    },
+    {
+      "id": "work-2336cc231d07",
+      "sort_author": "Schneider",
+      "citation": "Schneider, Gerald E. (2014). Brain Structure and Its Origins: In Development and in Evolution of Behavior and the Mind. MIT Press.",
+      "reading_ids": [
+        "reading-1-11"
+      ]
+    },
+    {
+      "id": "work-cfacede6dd06",
+      "sort_author": null,
+      "citation": "Polynomial functions and their graphs.",
+      "reading_ids": [
+        "reading-1-5",
+        "reading-2-2"
+      ]
+    },
+    {
+      "id": "work-50a60c813343",
+      "sort_author": "Butler",
+      "citation": "Butler & Hodos. A glossary of terms used in neuroanatomy. Appendix A of Comparative Vertebrate Neuroanatomy.",
+      "reading_ids": [
+        "reading-1-6"
+      ]
+    },
+    {
+      "id": "work-a202f3893914",
+      "sort_author": null,
+      "citation": "Derivative rules.",
+      "reading_ids": [
+        "reading-1-7"
+      ]
+    },
+    {
+      "id": "work-dffca8193260",
+      "sort_author": "MacLean",
+      "citation": "MacLean: The triune brain.",
+      "reading_ids": [
+        "reading-1-8"
+      ]
+    },
+    {
+      "id": "work-3342848e03e6",
+      "sort_author": "Schöneich",
+      "citation": "Schöneich, Kostarakos & Hedwig (2015). An auditory feature detection circuit for sound pattern recognition.",
+      "reading_ids": [
+        "reading-2-6"
+      ]
+    },
+    {
+      "id": "work-18b41ce6e0b4",
+      "sort_author": "Wickens",
+      "citation": "Wickens & Wilson (1998). Regulation of action-potential firing in spiny neurons of the rat neostriatum in vivo.",
+      "reading_ids": [
+        "reading-2-7"
+      ]
+    },
+    {
+      "id": "work-7f58594ca274",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-2-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 5"
+    },
+    {
+      "id": "work-9648307b22a7",
+      "sort_author": null,
+      "citation": "MIT Mathlet: Graph Features.",
+      "reading_ids": [
+        "reading-2-3"
+      ]
+    },
+    {
+      "id": "work-3d7f274294f4",
+      "sort_author": null,
+      "citation": "Desmos graphing calculator.",
+      "reading_ids": [
+        "reading-2-4"
+      ]
+    },
+    {
+      "id": "work-d56ddf2c19c6",
+      "sort_author": null,
+      "citation": "PolyQual Game · Qualitative analysis and characteristic times.",
+      "reading_ids": [
+        "reading-2-5"
+      ]
+    },
+    {
+      "id": "work-56dbcadba403",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-3-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 2"
+    },
+    {
+      "id": "work-8577d5314ab6",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-3-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 3"
+    },
+    {
+      "id": "work-1e3f96230a9c",
+      "sort_author": "Pieri",
+      "citation": "Pieri et al. (2013). Over-expression of N-type calcium channels in cortical neurons from a mouse model of Amyotrophic Lateral Sclerosis.",
+      "reading_ids": [
+        "reading-3-3",
+        "reading-3-6"
+      ]
+    },
+    {
+      "id": "work-6908eb4c03fc",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-3-4"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 4"
+    },
+    {
+      "id": "work-cd3736328da0",
+      "sort_author": null,
+      "citation": "MIT Mathlet: Phase Lines.",
+      "reading_ids": [
+        "reading-3-5"
+      ]
+    },
+    {
+      "id": "work-b4e98ad1e71a",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-4-1",
+        "reading-4-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 7"
+    },
+    {
+      "id": "work-74435c522d57",
+      "sort_author": "Clark",
+      "citation": "Clark et al. (2011). Two-pore domain K⁺ channels regulate membrane potential of isolated human articular chondrocytes.",
+      "reading_ids": [
+        "reading-4-3"
+      ]
+    },
+    {
+      "id": "work-ccd1b4e27583",
+      "sort_author": "Enyedi",
+      "citation": "Enyedi & Czirják (2010). Molecular background of leak K⁺ currents: Two-pore domain potassium channels.",
+      "reading_ids": [
+        "reading-4-4"
+      ]
+    },
+    {
+      "id": "work-3d695bc46d03",
+      "sort_author": "Choe",
+      "citation": "Choe (2002). Potassium channel structures. Nature Reviews Neuroscience 3, 115–121.",
+      "reading_ids": [
+        "reading-4-5"
+      ]
+    },
+    {
+      "id": "work-b76c4b4b6999",
+      "sort_author": "Pardo",
+      "citation": "Pardo & Stühmer (2014). The roles of K⁺ channels in cancer.",
+      "reading_ids": [
+        "reading-4-6"
+      ]
+    },
+    {
+      "id": "work-506379ad445b",
+      "sort_author": "Ben-Ari",
+      "citation": "Ben-Ari (2002). Excitatory actions of GABA during development: The nature of the nurture.",
+      "reading_ids": [
+        "reading-4-7"
+      ]
+    },
+    {
+      "id": "work-6ca3c9da2de5",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-5-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 8"
+    },
+    {
+      "id": "work-ead28a736187",
+      "sort_author": "Bloomfield",
+      "citation": "Bloomfield, Hamos & Sherman (1987). Passive cable properties and morphological correlates of neurones in the lateral geniculate nucleus of the cat.",
+      "reading_ids": [
+        "reading-5-5"
+      ]
+    },
+    {
+      "id": "work-450b56b6894f",
+      "sort_author": "Elston",
+      "citation": "Elston & Fujita (2014). Pyramidal cell development: Postnatal spinogenesis, dendritic growth, axon growth, and electrophysiology.",
+      "reading_ids": [
+        "reading-5-6"
+      ]
+    },
+    {
+      "id": "work-975b27c02027",
+      "sort_author": "Irie",
+      "citation": "Irie, Fukui & Ohmori (2006). Activation of GIRK channels by muscarinic receptors and group II metabotropic glutamate receptors suppresses Golgi cell activity in the cochlear nucleus of mice.",
+      "reading_ids": [
+        "reading-5-7"
+      ]
+    },
+    {
+      "id": "work-c57f8f343f8b",
+      "sort_author": "Finkelstein",
+      "citation": "Finkelstein & Mauro (1963). Equivalent circuits as related to ionic systems.",
+      "reading_ids": [
+        "reading-5-2"
+      ]
+    },
+    {
+      "id": "work-bee348010e11",
+      "sort_author": "Heeger",
+      "citation": "Heeger. The Membrane Equation.",
+      "reading_ids": [
+        "reading-5-3"
+      ]
+    },
+    {
+      "id": "work-4863dbb9b594",
+      "sort_author": "Hille",
+      "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 1: Introduction.",
+      "reading_ids": [
+        "reading-5-4"
+      ],
+      "sort_title": "Ion Channels of Excitable Membranes, Chapter 1"
+    },
+    {
+      "id": "work-2b7eb95e4314",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-6-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 9"
+    },
+    {
+      "id": "work-20e28d9cf2a6",
+      "sort_author": "Corry",
+      "citation": "Corry (2006). Understanding ion channel selectivity and gating and their role in cellular signalling.",
+      "reading_ids": [
+        "reading-6-2"
+      ]
+    },
+    {
+      "id": "work-2131f33f7b5b",
+      "sort_author": null,
+      "citation": "Derivation of the GHK voltage equation.",
+      "reading_ids": [
+        "reading-6-3"
+      ]
+    },
+    {
+      "id": "work-52e7683f0411",
+      "sort_author": "Hille",
+      "citation": "Hille. Ion Channels of Excitable Membranes, Chapter 14: Selective Permeability: Independence.",
+      "reading_ids": [
+        "reading-6-4"
+      ],
+      "sort_title": "Ion Channels of Excitable Membranes, Chapter 14"
+    },
+    {
+      "id": "work-e6ab39b4db66",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-7-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 10"
+    },
+    {
+      "id": "work-77a0fd45dbb6",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-7-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 11"
+    },
+    {
+      "id": "work-743228a118f4",
+      "sort_author": "Sigworth",
+      "citation": "Sigworth (2003). Structural biology: Life’s transistors.",
+      "reading_ids": [
+        "reading-7-3"
+      ]
+    },
+    {
+      "id": "work-5dc04ffba26f",
+      "sort_author": "Dolphin",
+      "citation": "Dolphin (2006). A short history of voltage-gated calcium channels.",
+      "reading_ids": [
+        "reading-7-4"
+      ]
+    },
+    {
+      "id": "work-e7aa7eb04710",
+      "sort_author": "Lipscombe",
+      "citation": "Lipscombe, Helton & Xu (2004). L-type calcium channels: the low down.",
+      "reading_ids": [
+        "reading-7-5"
+      ]
+    },
+    {
+      "id": "work-e5c1a187b62a",
+      "sort_author": "Kiehn",
+      "citation": "Kiehn & Eken (1998). Functional role of plateau potentials in vertebrate motor neurons.",
+      "reading_ids": [
+        "reading-7-6",
+        "reading-7-10"
+      ]
+    },
+    {
+      "id": "work-a084e81b9fcc",
+      "sort_author": "Wilson",
+      "citation": "Wilson. Up and down states. Scholarpedia.",
+      "reading_ids": [
+        "reading-7-7",
+        "reading-7-11"
+      ]
+    },
+    {
+      "id": "work-6e4a86684a3f",
+      "sort_author": "Cervera",
+      "citation": "Cervera, Alcaraz & Mafe (2014). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels.",
+      "reading_ids": [
+        "reading-7-9"
+      ]
+    },
+    {
+      "id": "work-a80383bbb3be",
+      "sort_author": null,
+      "citation": "Current–Voltage Relation Game · Voltage-dependent currents and bistability.",
+      "reading_ids": [
+        "reading-7-8"
+      ]
+    },
+    {
+      "id": "work-85c2d44c4700",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-8-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 6"
+    },
+    {
+      "id": "work-625f399f2baf",
+      "sort_author": "Terman",
+      "citation": "Terman. An introduction to dynamical systems and neuronal dynamics. Introduction and One Dimensional Equations, pp. 21–28.",
+      "reading_ids": [
+        "reading-8-2"
+      ]
+    },
+    {
+      "id": "work-681b54ff7251",
+      "sort_author": null,
+      "citation": "ODE | Slope fields. Assigned video.",
+      "reading_ids": [
+        "reading-8-3"
+      ]
+    },
+    {
+      "id": "work-bacc9e4ac529",
+      "sort_author": null,
+      "citation": "One-dimensional bifurcations: Fold.",
+      "reading_ids": [
+        "reading-8-4"
+      ]
+    },
+    {
+      "id": "work-5e8515ef58ae",
+      "sort_author": null,
+      "citation": "One-dimensional bifurcations: Transcritical.",
+      "reading_ids": [
+        "reading-8-5"
+      ]
+    },
+    {
+      "id": "work-8d4d9e7c29b1",
+      "sort_author": null,
+      "citation": "One-dimensional bifurcations: Pitchfork.",
+      "reading_ids": [
+        "reading-8-6"
+      ]
+    },
+    {
+      "id": "work-d0bc3fd9df0a",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-9-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 12"
+    },
+    {
+      "id": "work-7dca6e3f446f",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-9-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 13"
+    },
+    {
+      "id": "work-f7588e8d97f6",
+      "sort_author": "Hille",
+      "citation": "Hille, Bertil (2001). Ion Channels of Excitable Membranes, 3rd ed., Chapter 2: Classical Biophysics of the Squid Giant Axon. Sinauer Associates.",
+      "reading_ids": [
+        "reading-9-4"
+      ],
+      "sort_title": "Ion Channels of Excitable Membranes, Chapter 2"
+    },
+    {
+      "id": "work-31b3197d5675",
+      "sort_author": "Häusser",
+      "citation": "Häusser (2000). The Hodgkin–Huxley theory of the action potential.",
+      "reading_ids": [
+        "reading-9-5"
+      ]
+    },
+    {
+      "id": "work-bd1139ffcf17",
+      "sort_author": "Nelson",
+      "citation": "Nelson, Mark & Rinzel, John (1998). The Hodgkin–Huxley model. In The Book of GENESIS, 2nd ed., Chapter 4, pp. 29–49. Springer.",
+      "reading_ids": [
+        "reading-9-6"
+      ]
+    },
+    {
+      "id": "work-af2ccc2be1ec",
+      "sort_author": "Bean",
+      "citation": "Bean (2007). The action potential in mammalian central neurons.",
+      "reading_ids": [
+        "reading-9-7"
+      ]
+    },
+    {
+      "id": "work-35e19646924e",
+      "sort_author": "Hodgkin",
+      "citation": "Hodgkin & Huxley (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve.",
+      "reading_ids": [
+        "reading-9-8"
+      ]
+    },
+    {
+      "id": "work-5b6dbac4d2d1",
+      "sort_author": "Hodgkin",
+      "citation": "Hodgkin & Huxley (1952). The components of membrane conductance in the giant axon of Loligo.",
+      "reading_ids": [
+        "reading-9-9"
+      ]
+    },
+    {
+      "id": "work-c45829d78237",
+      "sort_author": "Hodgkin",
+      "citation": "Hodgkin & Huxley (1952). The dual effect of membrane potential on sodium conductance in the giant axon of Loligo.",
+      "reading_ids": [
+        "reading-9-10"
+      ]
+    },
+    {
+      "id": "work-0e5bd37d52e5",
+      "sort_author": null,
+      "citation": "Sounds Physiological: Peering into the Black Box. Transcript.",
+      "reading_ids": [
+        "reading-9-11"
+      ]
+    },
+    {
+      "id": "work-4be6b54ad071",
+      "sort_author": null,
+      "citation": "Voltage Clamp Game · Voltage clamp.",
+      "reading_ids": [
+        "reading-9-3"
+      ]
+    },
+    {
+      "id": "work-018293010366",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-10-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 14"
+    },
+    {
+      "id": "work-d7a78344087f",
+      "sort_author": "McCormick",
+      "citation": "McCormick, David A. (1998). Membrane properties and neurotransmitter actions. In Gordon M. Shepherd (ed.), The Synaptic Organization of the Brain, 4th ed., Chapter 2, pp. 37–75. Oxford University Press.",
+      "reading_ids": [
+        "reading-10-2",
+        "reading-15-2"
+      ]
+    },
+    {
+      "id": "work-650349a37a87",
+      "sort_author": "Ermentrout",
+      "citation": "Ermentrout & Terman (2010). Mathematical Foundations of Neuroscience, Chapter 3: Dynamics.",
+      "reading_ids": [
+        "reading-10-3",
+        "reading-13-4"
+      ]
+    },
+    {
+      "id": "work-a5a7a42e3ff2",
+      "sort_author": "Rinzel",
+      "citation": "Rinzel & Ermentrout (1998). Analysis of neural excitability and oscillations.",
+      "reading_ids": [
+        "reading-10-4"
+      ]
+    },
+    {
+      "id": "work-5d124cfb5ee2",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-11-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 15"
+    },
+    {
+      "id": "work-b27710ad5b73",
+      "sort_author": "Segel",
+      "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis.",
+      "reading_ids": [
+        "reading-11-2"
+      ]
+    },
+    {
+      "id": "work-a5791917f6e7",
+      "sort_author": "Edelstein-Keshet",
+      "citation": "Edelstein-Keshet. Phase plane methods and qualitative solutions.",
+      "reading_ids": [
+        "reading-11-3"
+      ]
+    },
+    {
+      "id": "work-8683f46d3f7a",
+      "sort_author": null,
+      "citation": "Phase-plane analysis in five easy steps.",
+      "reading_ids": [
+        "reading-11-4"
+      ]
+    },
+    {
+      "id": "work-4e61ef3f01d7",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-12-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 16"
+    },
+    {
+      "id": "work-2188598be639",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-12-2"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 17"
+    },
+    {
+      "id": "work-d161741de9c6",
+      "sort_author": "FitzHugh",
+      "citation": "FitzHugh (1961). Impulses and physiological states in theoretical models of nerve membrane.",
+      "reading_ids": [
+        "reading-12-3"
+      ]
+    },
+    {
+      "id": "work-44e7182c8889",
+      "sort_author": "Segel",
+      "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 11: Excitable systems and the FitzHugh–Nagumo equations.",
+      "reading_ids": [
+        "reading-12-4"
+      ]
+    },
+    {
+      "id": "work-0552cdac1f18",
+      "sort_author": "Smith",
+      "citation": "Greg Conradi Smith. Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
+      "reading_ids": [
+        "reading-13-1"
+      ],
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 18"
+    },
+    {
+      "id": "work-bd9e98f01d1f",
+      "sort_author": null,
+      "citation": "Morris–Lecar Simulator · Phase planes and excitability.",
+      "reading_ids": [
+        "reading-13-2"
+      ]
+    },
+    {
+      "id": "work-a3ac78ca59ac",
+      "sort_author": null,
+      "citation": "Slow Passage Through Hopf · Onset of oscillations.",
+      "reading_ids": [
+        "reading-13-3"
+      ]
+    },
+    {
+      "id": "work-070280b8a9b8",
+      "sort_author": "IZHIKEVICH",
+      "citation": "Izhikevich (2000). Neural excitability, spiking and bursting.",
+      "reading_ids": [
+        "reading-14-1",
+        "reading-14-4"
+      ]
+    },
+    {
+      "id": "work-c53de92af247",
+      "sort_author": "Bertram",
+      "citation": "Bertram et al. (2007). Metabolic and electrical oscillations: partners in controlling pulsatile insulin secretion.",
+      "reading_ids": [
+        "reading-14-2",
+        "reading-14-5"
+      ]
+    },
+    {
+      "id": "work-030e864e027c",
+      "sort_author": "Tabak",
+      "citation": "Tabak et al. (2000). Modeling of spontaneous activity in developing spinal cord.",
+      "reading_ids": [
+        "reading-14-3",
+        "reading-14-6"
+      ]
+    },
+    {
+      "id": "work-162b8158fdef",
+      "sort_author": "Wang",
+      "citation": "Wang et al. (1991). A model of the T-type calcium current and the low-threshold spike in thalamic neurons.",
+      "reading_ids": [
+        "reading-15-1",
+        "reading-15-5"
+      ]
+    },
+    {
+      "id": "work-72b17d7db0ad",
+      "sort_author": "Lüthi",
+      "citation": "Lüthi & McCormick (1998). H-current: Properties of a neuronal and network pacemaker.",
+      "reading_ids": [
+        "reading-15-3",
+        "reading-15-6"
+      ]
+    },
+    {
+      "id": "work-f623bbf80a7a",
+      "sort_author": null,
+      "citation": "Low-threshold spike phase-plane handout.",
+      "reading_ids": [
+        "reading-15-4"
+      ]
+    },
+    {
+      "id": "work-284e9b90bc48",
+      "sort_author": "Hudson",
+      "citation": "Hudson et al. (2010). Identifiable Cells in the Crustacean Stomatogastric Ganglion.",
+      "reading_ids": [
+        "reading-16-1"
+      ]
+    },
+    {
+      "id": "work-a1562a6628c5",
+      "sort_author": "Selverston",
+      "citation": "Selverston, Allen (2008). Stomatogastric ganglion. Scholarpedia.",
+      "reading_ids": [
+        "reading-16-2"
+      ]
+    },
+    {
+      "id": "work-8b0ada11b83a",
+      "sort_author": "McCORMICK",
+      "citation": "McCormick, David A. (2004). Membrane properties and neurotransmitter actions. In Gordon M. Shepherd (ed.), The Synaptic Organization of the Brain, 5th ed., Chapter 2, pp. 39–78. Oxford University Press.",
+      "reading_ids": [
+        "reading-17a-1",
+        "reading-17a-2"
+      ]
+    },
+    {
+      "id": "work-3bd71640345e",
+      "sort_author": "Harris",
+      "citation": "Harris (2018). Electrical communication between neurons.",
+      "reading_ids": [
+        "reading-17a-4"
+      ]
+    },
+    {
+      "id": "work-fa1b272883e0",
+      "sort_author": null,
+      "citation": "FitzHugh–Nagumo Network · Synaptic coupling and synchronization.",
+      "reading_ids": [
+        "reading-17a-3"
+      ]
+    },
+    {
+      "id": "work-4bf91fe90254",
+      "sort_author": "Krosigk von",
+      "citation": "von Krosigk, Bal & McCormick (1993). Cellular mechanisms of a synchronized oscillation in the thalamus.",
+      "reading_ids": [
+        "reading-17b-1",
+        "reading-17b-3"
+      ]
+    },
+    {
+      "id": "work-1a36a08a78f1",
+      "sort_author": "Steriade",
+      "citation": "Steriade, McCormick & Sejnowski (1993). Thalamocortical oscillations in the sleeping and aroused brain.",
+      "reading_ids": [
+        "reading-17b-2",
+        "reading-17b-4"
+      ]
+    },
+    {
+      "id": "work-e8a862abdbdd",
+      "sort_author": "Kim",
+      "citation": "Kim & McCormick (1998). The functional influence of burst and tonic firing mode on synaptic interactions in the thalamus.",
+      "reading_ids": [
+        "reading-17b-5"
+      ]
+    },
+    {
+      "id": "work-3b641f5c2c9d",
+      "sort_author": "Buzsáki",
+      "citation": "Buzsáki, Anastassiou & Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes.",
+      "reading_ids": [
+        "reading-18-1",
+        "reading-18-3",
+        "reading-18-8",
+        "reading-19a-3"
+      ]
+    },
+    {
+      "id": "work-fea010492a83",
+      "sort_author": "Sherman",
+      "citation": "Sherman (2007). The thalamus is more than just a relay.",
+      "reading_ids": [
+        "reading-18-2",
+        "reading-18-4",
+        "reading-18-9"
+      ]
+    },
+    {
+      "id": "work-d4896a31c7e8",
+      "sort_author": "Cash",
+      "citation": "Cash et al. (2009). The human K-complex represents an isolated cortical down-state.",
+      "reading_ids": [
+        "reading-18-5"
+      ]
+    },
+    {
+      "id": "work-912e6409b23a",
+      "sort_author": "Ghodrati",
+      "citation": "Ghodrati et al. (2017). Towards building a more complex view of the lateral geniculate nucleus: Recent advances in understanding its role.",
+      "reading_ids": [
+        "reading-18-6"
+      ]
+    },
+    {
+      "id": "work-8c6e379c2b6f",
+      "sort_author": "Uhlhaas",
+      "citation": "Uhlhaas & Singer (2010). Abnormal neural oscillations and synchrony in schizophrenia.",
+      "reading_ids": [
+        "reading-18-7",
+        "reading-18-10",
+        "reading-21-2",
+        "reading-21-4",
+        "reading-21-12"
+      ]
+    },
+    {
+      "id": "work-4a0ffff11016",
+      "sort_author": "Destexhe",
+      "citation": "Destexhe & Bédard (2013). Local field potential. Scholarpedia.",
+      "reading_ids": [
+        "reading-19a-1",
+        "reading-19a-2"
+      ]
+    },
+    {
+      "id": "work-b35c609fb906",
+      "sort_author": "Kiehn",
+      "citation": "Kiehn & Forssberg (2014). The brain’s navigational place and grid cell system.",
+      "reading_ids": [
+        "reading-19b-1"
+      ]
+    },
+    {
+      "id": "work-ec5c6bf5e2e7",
+      "sort_author": "Marozzi",
+      "citation": "Marozzi & Jeffery (2012). Place, space and memory cells.",
+      "reading_ids": [
+        "reading-19b-2",
+        "reading-19b-3"
+      ]
+    },
+    {
+      "id": "work-544255f35336",
+      "sort_author": "Kim",
+      "citation": "Kim, Sara Y., Pardilla-Delgado, Enmanuelle & Alger, Sara E. (2017). Enhancing Memory Consolidation through Slow Oscillation and Spindle Synchronization. Journal of Neuroscience 37(48), 11517–11519.",
+      "reading_ids": [
+        "reading-19b-4"
+      ]
+    },
+    {
+      "id": "work-9f0ab169659b",
+      "sort_author": "Braddick",
+      "citation": "Braddick (1981). Spatial frequency analysis in vision.",
+      "reading_ids": [
+        "reading-20a-1",
+        "reading-20a-4",
+        "reading-20b-1"
+      ]
+    },
+    {
+      "id": "work-16a228b586d9",
+      "sort_author": "Carandini",
+      "citation": "Carandini et al. (2005). Do we know what the early visual system does?",
+      "reading_ids": [
+        "reading-20a-2",
+        "reading-20a-5",
+        "reading-20b-2"
+      ]
+    },
+    {
+      "id": "work-6e8fd7b3fa3b",
+      "sort_author": "Baden",
+      "citation": "Baden, Euler & Berens (2020). Understanding the retinal basis of vision across species.",
+      "reading_ids": [
+        "reading-20a-3",
+        "reading-20a-6",
+        "reading-20b-3",
+        "reading-20b-5"
+      ]
+    },
+    {
+      "id": "work-2ba559d2e6c4",
+      "sort_author": "Nelson",
+      "citation": "Nelson. Visual responses of ganglion cells.",
+      "reading_ids": [
+        "reading-20a-7",
+        "reading-20b-6"
+      ]
+    },
+    {
+      "id": "work-fd786de1eabf",
+      "sort_author": "Güntürkün",
+      "citation": "Güntürkün et al. (2021). Avian pallial circuits.",
+      "reading_ids": [
+        "reading-20a-8",
+        "reading-20b-9"
+      ]
+    },
+    {
+      "id": "work-8aeaec924b49",
+      "sort_author": "Neitz",
+      "citation": "Neitz et al. (2001). Color Vision: Almost Reason Enough for Having Eyes.",
+      "reading_ids": [
+        "reading-20a-9",
+        "reading-20b-4"
+      ]
+    },
+    {
+      "id": "work-1deb4ae0285f",
+      "sort_author": "Pusch",
+      "citation": "Pusch, Clark, Rose & Güntürkün (2023). Visual categories and concepts in the avian brain.",
+      "reading_ids": [
+        "reading-20b-7"
+      ]
+    },
+    {
+      "id": "work-46b80c72c7d1",
+      "sort_author": "Knudsen",
+      "citation": "Knudsen (2020). Evolution of neural processing for visual perception in vertebrates.",
+      "reading_ids": [
+        "reading-20b-8"
+      ]
+    },
+    {
+      "id": "work-b8f4cf874563",
+      "sort_author": "Wang",
+      "citation": "Wang (2010). Neurophysiological and computational principles of cortical rhythms in cognition.",
+      "reading_ids": [
+        "reading-21-1",
+        "reading-21-3",
+        "reading-21-11"
+      ]
+    },
+    {
+      "id": "work-b2fe37fe47cf",
+      "sort_author": "Beierlein",
+      "citation": "Beierlein, Gibson & Connors (2003). Two dynamically distinct inhibitory networks in layer 4 of the neocortex.",
+      "reading_ids": [
+        "reading-21-5",
+        "reading-21-14"
+      ]
+    },
+    {
+      "id": "work-4f4782c7b5b6",
+      "sort_author": "Jones",
+      "citation": "Jones (2007). Calcium channels in higher level brain function.",
+      "reading_ids": [
+        "reading-21-6"
+      ]
+    },
+    {
+      "id": "work-e902c4cf8f34",
+      "sort_author": "Llinás",
+      "citation": "Llinás, Choi, Urbano & Shin (2007). Gamma-band deficiency and abnormal thalamocortical activity in P/Q-type channel mutant mice.",
+      "reading_ids": [
+        "reading-21-7"
+      ]
+    },
+    {
+      "id": "work-1f344d215d4c",
+      "sort_author": "Grillner",
+      "citation": "Grillner et al. (2005). Microcircuits in action — from CPGs to neocortex.",
+      "reading_ids": [
+        "reading-21-8",
+        "reading-21-13"
+      ]
+    },
+    {
+      "id": "work-b9197a955bac",
+      "sort_author": "DOUPE",
+      "citation": "Doupe et al. (2005). Birdbrains could teach basal ganglia research a new song.",
+      "reading_ids": [
+        "reading-21-9"
+      ]
+    },
+    {
+      "id": "work-e839bbc7186e",
+      "sort_author": "Ölveczky",
+      "citation": "Ölveczky et al. (2005). Vocal experimentation in the juvenile songbird requires a basal ganglia circuit.",
+      "reading_ids": [
+        "reading-21-10"
+      ]
+    }
+  ]
+}

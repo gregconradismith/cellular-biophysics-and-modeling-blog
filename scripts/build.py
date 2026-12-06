@@ -6,6 +6,7 @@ import json
 import hashlib
 import re
 import shutil
+import unicodedata
 from xml.sax.saxutils import escape as xml_escape
 from urllib.parse import urlsplit
 import markdown
@@ -16,6 +17,7 @@ SITE = json.loads((ROOT / 'content/site.json').read_text())
 LECTURES = json.loads((ROOT / 'content/lectures.json').read_text())
 RESOURCES = json.loads((ROOT / 'content/resources.json').read_text())
 PRIMER = json.loads((ROOT / 'content/primer-access.json').read_text())
+BIBLIOGRAPHY = json.loads((ROOT / 'content/bibliography.json').read_text())['works']
 TEMPLATE = (ROOT / 'templates/page.html').read_text()
 PAGES, INDEX = {}, []
 # Keep assigned talks in the course sequence without treating them as narrated media.
@@ -104,7 +106,7 @@ def navigation(route):
                 children.append(nav_item('Lecture 19C: Assigned Sherman and Connors talks · Bb', SITE['assigned_talks']['blackboard_url']))
         items.append(nav_item(f'Unit {unit["id"]}', local(f'/units/{unit["id"]}/'), children, current))
     items.append(nav_item('Resources', local('/resources/'), [nav_item(label, local(path)) for label, path in [
-        ('Readings', '/readings/'), ('Lecture videos', '/videos/'), ('Models & Games', '/models/'),
+        ('Readings', '/readings/'), ('Bibliography by author', '/bibliography/'), ('Lecture videos', '/videos/'), ('Models & Games', '/models/'),
         ('Search', '/search/'), ('Course updates · RSS', '/feed.xml')]], current))
     return '<nav class="main-navigation clear" id="site-navigation" aria-label="Main navigation"><button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false"><span class="screen-reader-text">Menu</span></button><div class="menu-primary-container"><ul class="menu nav-menu" id="primary-menu">' + ''.join(items) + '</ul></div></nav>'
 
@@ -220,7 +222,7 @@ units = ''.join(f'<a class="unit-link" href="@@BASE@@units/{unit["id"]}/"><stron
 page('/', 'Course updates', article(SITE['title'], intro) + article('Explore the course', units).replace('<h1', '<h2').replace('</h1>', '</h2>') + f'<div class="announcement-list"><article class="entry">{post_meta}<h2 class="entry-title"><a href="{local(post_route)}">{post_title}</a></h2><div class="entry-content">{post_body}</div></article></div>', False)
 for name, title in [('course', 'About the course'), ('models', 'Models & Games')]:
     page('/' + name + '/', title, article(title, source('pages/' + name + '.md')))
-page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a href="{local(path)}">{label}</a></li>' for label, path in [('Readings and PDFs', '/readings/'), ('Lecture video library', '/videos/'), ('Models & Games', '/models/'), ('Search all lecture transcripts', '/search/')]) + '</ul>'))
+page('/resources/', 'Resources', article('Resources', '<ul>' + ''.join(f'<li><a href="{local(path)}">{label}</a></li>' for label, path in [('Readings and PDFs', '/readings/'), ('Bibliography by author', '/bibliography/'), ('Lecture video library', '/videos/'), ('Models & Games', '/models/'), ('Search all lecture transcripts', '/search/')]) + '</ul>'))
 for unit in SITE['units']:
     body = '<p>' + escape(unit['description']) + '</p>' + f'<p class="unit-summary">{unit_summary(unit["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
@@ -228,7 +230,7 @@ page('/videos/', 'Lecture video library', article('Lecture video library', '<p>T
 reading_intro = '<p>Reading citations and DOI links are public. Each lecture has a student PDF route through Blackboard and PDF links to the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
 reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p></div>'
-reading_body = reading_intro + reading_filter + reading_jump_links()
+reading_body = reading_intro + '<p class="reading-view-links">View by lecture · <a href="@@BASE@@bibliography/">View by author</a></p>' + reading_filter + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
 for lecture in LECTURES:
     reading_body += f'<section class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"><h2><a href="{local(lecture["study_route"])}">Lecture {lecture["id"]}: {escape(lecture["title"])}</a></h2>' + f'<p><a href="{escape(lecture["blackboard_url"])}">Student PDFs and assignment instructions · Blackboard</a></p>' + reading_sections(lecture['id'], 3, filterable=True) + reading_return + '</section>'
@@ -243,6 +245,42 @@ for lecture in LECTURES:
                           'reading_category': label})
 # Individual citations have their own destinations instead of a whole-bibliography hit.
 page('/readings/', 'Readings', article('Readings', reading_body), search_body=reading_intro)
+# The author view reuses permanent reading destinations rather than duplicating search hits.
+def bibliography_sort(text):
+    return ''.join(c for c in unicodedata.normalize('NFKD', text).casefold() if not unicodedata.combining(c))
+
+reading_lookup = {record['reading_id']: (lecture, record) for lecture in LECTURES for _, records in reading_groups(lecture['id']) for record in records}
+lecture_order = {lecture['id']: index for index, lecture in enumerate(LECTURES)}
+assert sorted(identifier for work in BIBLIOGRAPHY for identifier in work['reading_ids']) == sorted(reading_lookup)
+assert len({work['id'] for work in BIBLIOGRAPHY}) == len(BIBLIOGRAPHY)
+
+def bibliography_entry(work):
+    # One destination per assigning lecture; its original list retains all copies and instructions.
+    assigned = {}
+    for identifier in work['reading_ids']:
+        lecture, record = reading_lookup[identifier]
+        assigned.setdefault(lecture['id'], identifier)
+    targets = []
+    for identifier in sorted(assigned, key=lecture_order.get):
+        destination = local('/readings/#' + assigned[identifier])
+        targets.append(f'<a href="{destination}">Lecture {identifier}</a>')
+    links = ' · '.join(targets)
+    return f'<li id="{escape(work["id"])}"><p>{escape(work["citation"])}</p><p class="bibliography-lectures">Used in: {links}</p></li>'
+
+def bibliography_title_key(work):
+    # Natural chapter order within an author's book, including Chapter 1 before 10.
+    title = bibliography_sort(work.get('sort_title', work['citation']))
+    return tuple((0, int(part)) if part.isdigit() else (1, part) for part in re.split(r'(\d+)', title))
+
+authored = sorted((work for work in BIBLIOGRAPHY if work['sort_author']), key=lambda work: (bibliography_sort(work['sort_author']), bibliography_title_key(work)))
+letters = sorted({bibliography_sort(work['sort_author'])[0].upper() for work in authored})
+bibliography_body = '<p>Find a work by its first author. Chapters and editions are listed separately; annotated copies and course summaries share their source work. Lecture links open the assigned reading, including its PDF routes and instructions.</p><p class="reading-view-links"><a href="@@BASE@@readings/">View by lecture</a> · View by author</p>'
+bibliography_body += '<nav class="bibliography-jump" aria-label="Bibliography by author"><p>Jump to author: ' + ' · '.join(f'<a href="#author-{letter.lower()}">{letter}</a>' for letter in letters) + ' · <a href="#resources-by-title">Resources by title</a></p></nav>'
+for letter in letters:
+    bibliography_body += f'<section aria-labelledby="author-{letter.lower()}"><h2 id="author-{letter.lower()}">{letter}</h2><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in authored if bibliography_sort(work['sort_author'])[0].upper() == letter) + '</ul></section>'
+untitled = sorted((work for work in BIBLIOGRAPHY if not work['sort_author']), key=lambda work: bibliography_sort(work['citation']))
+bibliography_body += '<section aria-labelledby="resources-by-title"><h2 id="resources-by-title">Resources by title</h2><p>Course handouts, tools and videos without a named author in the reading list.</p><ul class="bibliography-list">' + ''.join(bibliography_entry(work) for work in untitled) + '</ul></section>'
+page('/bibliography/', 'Bibliography by author', article('Bibliography by author', bibliography_body), search=False)
 INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id'], 'kind': 'lecture'})
 section_count = 0
 for position, lecture in enumerate(LECTURES):

@@ -159,6 +159,27 @@ for lecture,reading in expected_readings:
     assert reading_html.count(f'id="{identifier}"')==1
     lecture_html=(OUT/lecture['study_route'].strip('/')/'index.html').read_text()
     assert lecture_html.count(f'id="{identifier}"')==1
+# The author view must cover every assignment exactly once without merging editions.
+bibliography=json.loads((ROOT/'content/bibliography.json').read_text())['works']
+bib_html=(OUT/'bibliography/index.html').read_text()
+all_reading_ids={record['reading_id'] for _,record in expected_readings}
+assert Counter(identifier for work in bibliography for identifier in work['reading_ids'])==Counter(all_reading_ids)
+assert len({work['id'] for work in bibliography})==len(bibliography)
+by_reading={record['reading_id']:lecture for lecture,record in expected_readings}
+for work in bibliography:
+    assert bib_html.count(f'id="{work["id"]}"')==1
+    entry=next(item for item in re.findall(r'<li\b[^>]*>.*?</li>',bib_html,re.S) if f'id="{work["id"]}"' in item)
+    assert escape(work['citation']) in entry
+    assigned={by_reading[identifier]['id'] for identifier in work['reading_ids']}
+    assert len(re.findall(r'<a href=',entry))==len(assigned)
+    for lecture_id in assigned:
+        candidates=[identifier for identifier in work['reading_ids'] if by_reading[identifier]['id']==lecture_id]
+        assert any(f'readings/#{identifier}"' in entry for identifier in candidates)
+        assert f'>Lecture {lecture_id}</a>' in entry
+assert next(work for work in bibliography if 'reading-10-2' in work['reading_ids'])['reading_ids']==['reading-10-2','reading-15-2']
+assert 'reading-17a-1' not in next(work for work in bibliography if 'reading-10-2' in work['reading_ids'])['reading_ids']
+assert not any(row['route']=='/bibliography/' for row in search_index), 'Citations already have individual search hits'
+assert 'bibliography/' in reading_html and 'readings/' in bib_html
 models_html=(OUT/'models/index.html').read_text()
 for lecture in lectures:
     for reading in resources[lecture['id']].get('optional_resources',[]):

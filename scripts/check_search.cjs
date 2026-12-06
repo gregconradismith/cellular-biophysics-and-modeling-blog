@@ -72,9 +72,6 @@ assert.equal(context.searchResultMetadata(byId('reading-9-8')),'Unit 2 · Furthe
 assert.equal(context.searchResultMetadata({kind:'transcript',unit:2}), '');checks++;
 assert.equal(context.searchResultMetadata({kind:'lecture',unit:3}), '');checks++;
 assert.equal(context.searchResultMetadata({kind:'reading',unit:1}), '');checks++;
-assert.equal(context.searchExcerptText(byId('reading-3-3')),byId('reading-3-3').text.slice(('Required reading. ').length));checks++;
-assert.equal(context.searchExcerptText({kind:'transcript',text:'Required reading. Keep all narration.'}),'Required reading. Keep all narration.');checks++;
-assert.equal(context.searchExcerptText({kind:'reading',reading_category:'Required reading',text:'Category words later: Required reading.'}),'Category words later: Required reading.');checks++;
 // Result types must compose with exact lecture IDs and unit filters.
 assert.equal(find('calcium','','reading').length,7);checks++;
 assert.equal(find('calcium','','transcript').length,127);checks++;

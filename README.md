@@ -10,6 +10,7 @@ All 24 narrated lectures have a permanent study page with their current YouTube 
 
 - `content/lectures.json`: IDs, titles, units, YouTube IDs, study routes, slide PDFs and Blackboard resource links. Change a video once here.
 - `content/resources.json`: per-lecture reading citations, core/required-summary/recommended groups, DOI links, full-paper PDFs and reading-summary PDFs. Use `public_full_text_url` for a verified public original while retaining assigned PDFs. When a retained DOI identifies another edition, give it an explicit `doi_label` and `doi_description`. Each entry has a permanent `reading_id` used by citation search links. Keep it when editing/reordering an entry; give new entries a unique ID.
+- `content/bibliography.json`: stable work IDs, author sorting and complete reading-ID membership for the author view. Keep chapters and editions separate; retain IDs when editing. Course summaries and alternate copies belong with their source work. Entries without a named author appear by title.
 - `content/transcripts/`: canonical narration and sanitized section data. Keep scientific spelling and approved wording.
 - `content/pages/*.md`: course and models prose. Readings are generated from resources.json.
 - `content/posts/*.md`: course updates; current post metadata is in scripts/build.py.
@@ -60,3 +61,5 @@ The reading index also accepts `unit=1`, `unit=2` or `unit=3`, combined with `re
 After building, run `python scripts/audit_external_links.py --output /tmp/cbm-external-links.json`. The standard-library audit requests external anchor destinations with bounded concurrency/timeouts and reads only a short response prefix. It ignores fragment offsets and deduplicates YouTube timestamps for requests, while preserving original links and source-page references in the report. It does not edit destinations.
 
 Known private GitHub, Blackboard and W&M proxy routes are recorded as requiring access rather than checked anonymously. Public HTTP 404/410 are reported as broken; HTTP 403, rate limits, server failures and network errors are separate review categories. Redirect destinations/chains are recorded. A reachable metadata page does not verify student full-text access. Reports stay outside `dist/`; the audit does not gate Pages publication on transient external services. CI runs `scripts/check_external_audit.py` offline to verify these distinctions.
+
+Reading search results show a single complete, highlighted citation and its unit/category. Transcript results retain context excerpts. The author bibliography is linked from Readings and Resources; it reuses the permanent reading destinations rather than adding duplicate search hits.
