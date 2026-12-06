@@ -60,6 +60,18 @@ for(const lecture of lectures){
  const lastReading=found.reduce((last,row,i)=>row.kind==='reading'?i:last,-1);
  assert(lastReading>0&&lastReading<firstPassage);checks++;
 }
+// Citation metadata remains visible regardless of where the excerpt starts.
+for(const row of readingRows){
+ assert(row.reading_category&&Number.isInteger(row.unit));
+ assert.equal(context.searchResultMetadata(row),'Unit '+row.unit+' · '+row.reading_category);checks++;
+}
+const byId=id=>readingRows.find(row=>row.reading_id===id);
+assert.equal(context.searchResultMetadata(byId('reading-3-3')),'Unit 1 · Required reading');checks++;
+assert.equal(context.searchResultMetadata(byId('reading-3-6')),'Unit 1 · Additional materials (unannotated originals)');checks++;
+assert.equal(context.searchResultMetadata(byId('reading-9-8')),'Unit 2 · Further reading (optional)');checks++;
+assert.equal(context.searchResultMetadata({kind:'transcript',unit:2}), '');checks++;
+assert.equal(context.searchResultMetadata({kind:'lecture',unit:3}), '');checks++;
+assert.equal(context.searchResultMetadata({kind:'reading',unit:1}), '');checks++;
 // Result types must compose with exact lecture IDs and unit filters.
 assert.equal(find('calcium','','reading').length,7);checks++;
 assert.equal(find('calcium','','transcript').length,127);checks++;

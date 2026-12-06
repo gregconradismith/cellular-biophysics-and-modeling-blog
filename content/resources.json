@@ -478,9 +478,10 @@
         "reading_id": "reading-9-5"
       },
       {
-        "citation": "Nelson & Rinzel. The Hodgkin–Huxley model. Chapter 4 of The Book of GENESIS.",
+        "citation": "Nelson, Mark & Rinzel, John (1998). The Hodgkin–Huxley model. In The Book of GENESIS, 2nd ed., Chapter 4, pp. 29–49. Springer.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/2003-n-rinzel-the_hodgkin-huxley_model_-_ch_4_of_the_book_of_genesis.pdf",
-        "reading_id": "reading-9-6"
+        "reading_id": "reading-9-6",
+        "doi_url": "https://doi.org/10.1007/978-1-4612-1634-6_4"
       },
       {
         "citation": "Bean (2007). The action potential in mammalian central neurons.",
@@ -492,19 +493,22 @@
         "citation": "Hodgkin & Huxley (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-QuantitativeDescriptionOfMembraneCurrentAndItsApplicationToConductionAndExcitationInNerve.pdf",
         "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
-        "reading_id": "reading-9-8"
+        "reading_id": "reading-9-8",
+        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/"
       },
       {
-        "citation": "Hodgkin & Huxley (1952). Components of membrane conductance in the giant axon of Loligo.",
+        "citation": "Hodgkin & Huxley (1952). The components of membrane conductance in the giant axon of Loligo.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-ComponentsOfMembraneConductanceInTheGiantAxonOfLoligo.pdf",
         "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004718",
-        "reading_id": "reading-9-9"
+        "reading_id": "reading-9-9",
+        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392209/"
       },
       {
         "citation": "Hodgkin & Huxley (1952). The dual effect of membrane potential on sodium conductance in the giant axon of Loligo.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/HodgkinHuxley1952-DualEffectOfMembranePotentialOnSodiumConductanceInTheGiantAxonOfLoligo.pdf",
         "doi_url": "https://doi.org/10.1113/jphysiol.1952.sp004719",
-        "reading_id": "reading-9-10"
+        "reading_id": "reading-9-10",
+        "public_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392212/"
       },
       {
         "citation": "Sounds Physiological: Peering into the Black Box. Transcript.",
@@ -535,10 +539,12 @@
         "reading_id": "reading-10-1"
       },
       {
-        "citation": "McCormick. Membrane properties and neurotransmitter actions. The Synaptic Organization of the Brain.",
+        "citation": "McCormick, David A. (1998). Membrane properties and neurotransmitter actions. In Gordon M. Shepherd (ed.), The Synaptic Organization of the Brain, 4th ed., Chapter 2, pp. 37–75. Oxford University Press.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/mccormick-1998-membrane-p.pdf",
         "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002",
-        "reading_id": "reading-10-2"
+        "reading_id": "reading-10-2",
+        "doi_label": "DOI: 5th ed.",
+        "doi_description": "DOI for the 2004 fifth-edition chapter; assigned PDF is the 1998 fourth edition"
       },
       {
         "citation": "Ermentrout & Terman (2010). Mathematical Foundations of Neuroscience, Chapter 3: Dynamics. Begin with pp. 49–63, Sections 3.1–3.4.",
@@ -782,12 +788,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "McCormick. Membrane properties and neurotransmitter actions. Readable course PDF.",
+        "citation": "McCormick, David A. (2004). Membrane properties and neurotransmitter actions. In Gordon M. Shepherd (ed.), The Synaptic Organization of the Brain, 5th ed., Chapter 2, pp. 39–78. Oxford University Press. Readable course PDF.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick - Membrane Properties and Neurotransmitter Actions - Readable.pdf",
-        "reading_id": "reading-17a-1"
+        "reading_id": "reading-17a-1",
+        "doi_url": "https://doi.org/10.1093/acprof:oso/9780195159561.003.0002"
       },
       {
-        "citation": "McCormick (2003). Membrane properties and neurotransmitter actions. Course chapter summary.",
+        "citation": "Course chapter summary of McCormick (2004), Membrane properties and neurotransmitter actions, The Synaptic Organization of the Brain, 5th ed.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/McCormick 2003 Chapter Summary.pdf",
         "reading_id": "reading-17a-2"
       }

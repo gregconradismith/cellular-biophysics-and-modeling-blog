@@ -126,6 +126,10 @@ function timestampPlayerURL(source,seconds){
  url.searchParams.set('playsinline','1');
  return url.href;
 }
+function searchResultMetadata(row){
+ // Retain the assignment's original label, including optional and unannotated copies.
+ return row.kind==='reading'&&row.reading_category?'Unit '+row.unit+' · '+row.reading_category:'';
+}
 const form=document.getElementById('site-search');
 if(form){
  const field=form.querySelector('input'),unit=form.querySelector('#search-unit'),type=form.querySelector('#search-type'),results=document.getElementById('search-results');let index,searchVersion=0;
@@ -139,7 +143,10 @@ if(form){
   link.textContent=row.title;heading.append(link);
   const excerpt=searchExcerpt(row.text,words);
   highlightExcerpt(snippet,excerpt,words);
-  article.append(heading,snippet);return article;
+  article.append(heading);
+  const metadata=searchResultMetadata(row);
+  if(metadata){const label=document.createElement('p');label.className='search-result-meta';label.textContent=metadata;article.append(label);}
+  article.append(snippet);return article;
  }
  async function search(query,selectedUnit=unit.value,selectedType=type.value){
   const version=++searchVersion;

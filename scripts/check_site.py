@@ -153,6 +153,9 @@ for lecture,reading in expected_readings:
     row=next(row for row in reading_rows if row['reading_id']==identifier)
     assert row['route']=='/readings/#'+identifier and row['lecture_id']==lecture['id'] and row['unit']==lecture['unit']
     assert reading['citation'] in row['title'] and reading['citation'] in row['text']
+    resource=resources[lecture['id']]
+    expected_category=next(label for label,group in [(resource['core_label'],resource['core_readings']),('Resources (optional)',resource.get('optional_resources',[])),(resource.get('recommended_label','Recommended reading and full articles'),resource['recommended_readings']),('Additional materials (unannotated originals)',resource.get('additional_originals',[]))] if reading in group)
+    assert row['reading_category']==expected_category
     assert reading_html.count(f'id="{identifier}"')==1
     lecture_html=(OUT/lecture['study_route'].strip('/')/'index.html').read_text()
     assert lecture_html.count(f'id="{identifier}"')==1

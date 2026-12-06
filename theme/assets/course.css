@@ -101,3 +101,5 @@ html{font-size:100%}.site-content::before,.site-content::after{display:none;cont
 .reading-filters .reading-unit-filter{margin-bottom:12px}
 .reading-lecture[hidden],.reading-jump-groups>section[hidden]{display:none!important}
 .reading-jump-groups.single-unit{grid-template-columns:1fr}
+
+.search-result p.search-result-meta{font-size:.9rem;color:var(--muted);margin:0 0 10px}

@@ -157,7 +157,7 @@ def reading_list(records):
             ('public_full_text_url', 'Full text', 'Public full text (unannotated)'),
         ]:
             if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
-                result += reading_link(label, record[key], description)
+                result += reading_link(record.get('doi_label', label) if key == 'doi_url' else label, record[key], record.get('doi_description', description) if key == 'doi_url' else description)
         result += '</span></li>'
     return result + '</ul>'
 
@@ -239,7 +239,8 @@ for lecture in LECTURES:
             INDEX.append({'route': '/readings/#' + record['reading_id'],
                           'title': f'Lecture {lecture["id"]} · Reading: {record["citation"]}',
                           'text': label + '. ' + record['citation'], 'kind': 'reading',
-                          'unit': lecture['unit'], 'lecture_id': lecture['id'], 'reading_id': record['reading_id']})
+                          'unit': lecture['unit'], 'lecture_id': lecture['id'], 'reading_id': record['reading_id'],
+                          'reading_category': label})
 # Individual citations have their own destinations instead of a whole-bibliography hit.
 page('/readings/', 'Readings', article('Readings', reading_body), search_body=reading_intro)
 INDEX.append({'route': ASSIGNED['study_route'], 'title': 'Lecture 19C: Assigned Sherman and Connors talks', 'text': SITE['assigned_talks']['title'] + '. Assigned talks and notes in Blackboard.', 'unit': 3, 'lecture_id': ASSIGNED['id'], 'kind': 'lecture'})
