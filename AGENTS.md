@@ -11,3 +11,5 @@ Use the current lecture catalog, including split lecture IDs. Preserve the appro
 Update HANDOFF.md after meaningful work. Commit and push requested work, verify local/tracking/live SHA parity, and distinguish source sync from successful Pages deployment. Never treat a successful push as proof that the live website changed.
 
 Primer book and chapter access links must use the verified W&M Libraries catalog permalink and institutional chapter routes in content/primer-access.json. Keep the library route on every primer reading and the textbook sidebar; do not substitute an unproxied publisher/DOI link for student access. Preserve the private PDF and Blackboard routes.
+
+Current primer PDF links must point to the final published 2019 Cambridge edition available through SWEM. Include the institutional chapter/book access routes and matching final PDF. The July 23, 2018 prepublication drafts are archival sources, not current assigned readings. Blackboard current readings follow the same final-edition policy; retain superseded drafts under explicit archive headings.

@@ -5,13 +5,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Apologia / Preface. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Apologia / Preface. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/00_Preface.pdf",
         "reading_id": "reading-1-1"
       },
       {
-        "citation": "Greg Conradi Smith. Chapter 1: Introduction. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 1: Introduction. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch01_introduction.pdf",
         "reading_id": "reading-1-2"
@@ -100,7 +100,7 @@
     "no_required_reading": true,
     "optional_resources": [
       {
-        "citation": "Greg Conradi Smith. Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch05_function_families_and_characteristic_times.pdf",
         "reading_id": "reading-2-1"
@@ -136,13 +136,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch02_compartmental_modeling.pdf",
         "reading_id": "reading-3-1"
       },
       {
-        "citation": "Greg Conradi Smith. Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch03_phase_diagrams.pdf",
         "reading_id": "reading-3-2"
@@ -159,7 +159,7 @@
     "recommended_label": "Further reading (optional)",
     "optional_resources": [
       {
-        "citation": "Greg Conradi Smith. Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch04ligands_receptors_and_rate_laws.pdf",
         "reading_id": "reading-3-4"
@@ -186,7 +186,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch07_nernst_equilibrium_potential.pdf",
         "reading_id": "reading-4-1"
@@ -228,7 +228,7 @@
     "recommended_label": "Further reading (optional)",
     "optional_resources": [
       {
-        "citation": "Nernst equilibrium potential: Supplemental notes.",
+        "citation": "Greg Conradi Smith (2019). Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling. Additional published-chapter copy.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/nernst_equilibrium_potential.pdf",
         "doi_url": "https://doi.org/10.1017/9780511793905.010",
         "reading_id": "reading-4-2"
@@ -241,7 +241,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch08_current_balance_equation.pdf",
         "reading_id": "reading-5-1"
@@ -295,7 +295,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/CH09_ghk_theory_of_membrane_permeation.pdf",
         "reading_id": "reading-6-1"
@@ -329,13 +329,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch10_voltagegated_ionic_currents.pdf",
         "reading_id": "reading-7-1"
       },
       {
-        "citation": "Greg Conradi Smith. Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch11_regenerative_ionic_currents_and_bistability.pdf",
         "reading_id": "reading-7-2"
@@ -411,7 +411,7 @@
     "core_label": "Required reading and watching",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch06_bifurcation_diagrams_of_scalar_odes.pdf",
         "reading_id": "reading-8-1"
@@ -455,13 +455,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch12_voltageclamp_recording.pdf",
         "reading_id": "reading-9-1"
       },
       {
-        "citation": "Greg Conradi Smith. Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch13_hodgkinhuxley_model_of_the_action_potential.pdf",
         "reading_id": "reading-9-2"
@@ -535,7 +535,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch14_morrislecar_model.pdf",
         "reading_id": "reading-10-1"
@@ -571,7 +571,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch15_phase_plane_analysis.pdf",
         "reading_id": "reading-11-1"
@@ -606,13 +606,13 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch16_linear_stability_analysis.pdf",
         "reading_id": "reading-12-1"
       },
       {
-        "citation": "Greg Conradi Smith. Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch17_type_ii_excitability_and_oscillations_hopf_bifurcation.pdf",
         "reading_id": "reading-12-2"
@@ -640,7 +640,7 @@
     "core_label": "Required reading",
     "core_readings": [
       {
-        "citation": "Greg Conradi Smith. Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
+        "citation": "Greg Conradi Smith (2019). Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
         "doi_url": "https://doi.org/10.1017/9780511793905",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/primer/Ch18_type_i_excitability_and_oscillations_snic_and_sho_bifurcations.pdf",
         "reading_id": "reading-13-1"

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "batch": 19,
+  "request": "Use the final published SWEM primer version in Bb and GitHub, including final PDFs.",
+  "publication_year": 2019,
+  "primer_reading_occurrences": 20,
+  "prepublication_drafts_archived": 17,
+  "all20_bb_downloads_match_private_github_pdf_bytes": true,
+  "institutional_access_verified": true,
+  "direct_institutional_chapter_route_verified": true,
+  "private_pdf_publication_policy": "Final PDFs remain in the existing private companion; the public site links them and the institutional SWEM routes.",
+  "checks": {
+    "html_routes": 37,
+    "local_references": 4529,
+    "canonical_passages": 998,
+    "search_checks": 411,
+    "offline_audit_checks": 14
+  },
+  "remaining_slide_deck_differences": "Outside this primer-only update; not modified."
+}

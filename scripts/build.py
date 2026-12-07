@@ -177,6 +177,8 @@ def reading_list(records):
             ('public_full_text_url', 'Full text', 'Public full text (unannotated)'),
         ]:
             if record.get(key) and not (key == 'source_url' and linked_source) and not (key == 'doi_url' and library_links):
+                if library_links and key == 'pdf_url':
+                    description = f"Published {PRIMER['publication_year']} edition PDF · private GitHub repository access required"
                 result += reading_link(record.get('doi_label', label) if key == 'doi_url' else label, record[key], record.get('doi_description', description) if key == 'doi_url' else description, record['citation'])
         result += '</span></li>'
     return result + '</ul>'
