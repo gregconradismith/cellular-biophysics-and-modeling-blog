@@ -9,6 +9,11 @@ const helpers=source.slice(source.indexOf('// Pure search helpers:'),source.inde
 const context={URLSearchParams,URL};vm.createContext(context);vm.runInContext(helpers,context);
 const index=JSON.parse(fs.readFileSync(path.join(root,'dist/search-index.json'),'utf8'));
 const lectures=JSON.parse(fs.readFileSync(path.join(root,'content/lectures.json'),'utf8'));
+const assigned=JSON.parse(fs.readFileSync(path.join(root,'content/assigned-talks.json'),'utf8'));
+const resources=JSON.parse(fs.readFileSync(path.join(root,'content/resources.json'),'utf8'));
+resources[assigned.id]={core_readings:[],recommended_readings:assigned.recommended_readings};
+const readingCount=Object.values(resources).reduce((sum,resource)=>sum+['core_readings','optional_resources','recommended_readings','additional_originals'].reduce((n,group)=>n+(resource[group]||[]).length,0),0);
+assert.equal(readingCount,160);
 const find=(q,unit='',type='')=>context.findSearchResults(index,q,unit,type);
 const routes=rows=>rows.map(row=>row.route).join('\n');
 let checks=0;
@@ -43,7 +48,7 @@ for(const [query,unit,offer] of [['lecture9','1',true],['lecture 9 calcium','1',
  assert.equal(guidance.message,unit?'No results in Unit '+unit+'.':'0 results');checks++;
 }
 // Reading-only matches go directly to permanent citation fragments, with no page-top duplicates.
-const readingRows=index.filter(row=>row.kind==='reading');assert.equal(readingRows.length,158);checks++;
+const readingRows=index.filter(row=>row.kind==='reading');assert.equal(readingRows.length,readingCount);checks++;
 for(const [query,lectureId] of [['Schneider','1'],['lecture1 Schneider','1'],['Nauta','1']]){
  const found=find(query);const readingHits=found.filter(row=>row.kind==='reading');
  assert.equal(readingHits.length,1,query);assert.equal(readingHits[0].lecture_id,lectureId);
@@ -60,6 +65,19 @@ for(const lecture of lectures){
  const lastReading=found.reduce((last,row,i)=>row.kind==='reading'?i:last,-1);
  assert(lastReading>0&&lastReading<firstPassage);checks++;
 }
+// Assigned talks use one study hit and two paper hits, with no synthetic transcript.
+const assignedHits=find('lecture'+assigned.id);
+assert.equal(assignedHits[0].route,assigned.study_route);checks++;
+assert.equal(assignedHits.filter(row=>row.kind==='reading').length,2);checks++;
+assert.equal(assignedHits.filter(row=>row.kind==='transcript').length,0);checks++;
+for(const reading of assigned.recommended_readings){
+ assert.equal(byReadingId(assignedHits,reading.reading_id).route,'/readings/#'+reading.reading_id);checks++;
+}
+function byReadingId(rows,id){return rows.find(row=>row.reading_id===id);}
+for(const talk of assigned.talks){
+ const found=find(talk.speaker,'3','lecture');
+ assert(found.some(row=>row.route===assigned.study_route),talk.speaker);checks++;
+}
 // Citation metadata remains visible regardless of where the excerpt starts.
 for(const row of readingRows){
  assert(row.reading_category&&Number.isInteger(row.unit));
@@ -73,9 +91,11 @@ assert.equal(context.searchResultMetadata({kind:'transcript',unit:2}), '');check
 assert.equal(context.searchResultMetadata({kind:'lecture',unit:3}), '');checks++;
 assert.equal(context.searchResultMetadata({kind:'reading',unit:1}), '');checks++;
 // Bibliography filtering uses literal, accent-tolerant words in authors/titles.
-const bibliography=JSON.parse(fs.readFileSync(path.join(root,'content/bibliography.json'),'utf8')).works;
+// Use the build's canonical reading-citation resolver, including assigned papers.
+const bibliography=JSON.parse(require('node:child_process').execFileSync('python3',[path.join(root,'scripts/bibliography_citations.py')],{encoding:'utf8'})).works;
+assert.equal(bibliography.length,120);
 const bibFind=query=>bibliography.filter(work=>context.bibliographyMatches((work.sort_author||'')+' '+work.citation,query));
-for(const [query,count] of [['',118],['heeger',1],['David membrane equation',1],['edelstein keshet',3],['mccormick',6],['no-such-author-xyz',0]]){
+for(const [query,count] of [['',bibliography.length],['Smith 2019',19],['Crandall corticothalamic',1],['Sherman ongoing cortical',1],['heeger',1],['David membrane equation',1],['edelstein keshet',3],['mccormick',6],['no-such-author-xyz',0]]){
  assert.equal(bibFind(query).length,count,query);checks++;
 }
 assert.equal(context.bibliographyMatches('Ölveczky – neural rhythms','olveczky rhythms'),true);checks++;
@@ -88,13 +108,13 @@ for(const id of ['reading-5-3','reading-8-2','reading-11-3','reading-20a-7','rea
 // Print summaries must name the actual filtered scope, including empty matches.
 for(const [unit,required,count,expected] of [
  ['2',true,16,'Reading list: Unit 2 · Required readings only · 16 entries.'],
- ['',false,158,'Reading list: All units · All readings and resources · 158 entries.'],
- ['3',false,58,'Reading list: Unit 3 · All readings and resources · 58 entries.'],
+ ['',false,readingCount,`Reading list: All units · All readings and resources · ${readingCount} entries.`],
+ ['3',false,readingRows.filter(row=>row.unit===3).length,'Reading list: Unit 3 · All readings and resources · 60 entries.'],
 ]){assert.equal(context.readingPrintSummary(unit,required,count),expected);checks++;}
 for(const [query,count,total,expected] of [
- ['Hille',3,118,'Bibliography: Author/title filter “Hille” · 3 of 118 works and resources.'],
- ['',118,118,'Bibliography: All authors and titles · 118 of 118 works and resources.'],
- [' <x> ',0,118,'Bibliography: Author/title filter “<x>” · 0 of 118 works and resources.'],
+ ['Hille',3,bibliography.length,`Bibliography: Author/title filter “Hille” · 3 of ${bibliography.length} works and resources.`],
+ ['',bibliography.length,bibliography.length,`Bibliography: All authors and titles · ${bibliography.length} of ${bibliography.length} works and resources.`],
+ [' <x> ',0,bibliography.length,`Bibliography: Author/title filter “<x>” · 0 of ${bibliography.length} works and resources.`],
 ]){assert.equal(context.bibliographyPrintSummary(query,count,total),expected);checks++;}
 // Result types must compose with exact lecture IDs and unit filters.
 assert.equal(find('calcium','','reading').length,7);checks++;

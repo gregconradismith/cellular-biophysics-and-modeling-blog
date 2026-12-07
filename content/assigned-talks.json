@@ -1,0 +1,86 @@
+{
+  "id": "19C",
+  "title": "Corticothalamic Interactions",
+  "unit": 3,
+  "kind": "assigned-talks",
+  "study_route": "/lectures/lecture-19c/",
+  "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3726500_1?view=content&state=view",
+  "intro": "Required and optional talks, outline notes, and recommended readings.",
+  "talks": [
+    {
+      "id": "talk-19c-sherman",
+      "requirement": "required",
+      "title": "A View of Cortex from the Thalamus",
+      "speaker": "S. Murray Sherman",
+      "source_url": "https://www.youtube.com/watch?v=AJa7JRTnZFI",
+      "youtube_id": "AJa7JRTnZFI",
+      "duration_seconds": 2211,
+      "event_label": "Simons Institute, UC Berkeley · February 13, 2018",
+      "notes_title": "Thalamic Relays and Cortical Communication",
+      "notes_pages": 3,
+      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman-ViewOfCortexFromThalamus-Summary.pdf",
+      "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963380_1/xid-51963380_1"
+    },
+    {
+      "id": "talk-19c-connors",
+      "requirement": "required",
+      "title": "How the Cortex Regulates the Thalamus",
+      "speaker": "Barry Connors",
+      "source_url": "https://mediaspace.gatech.edu/media/t/1_5ktbhk08",
+      "duration_seconds": 3767,
+      "event_label": "Georgia Tech · October 17, 2016",
+      "notes_title": "Corticothalamic Circuits and Activity Dependent Gating",
+      "notes_pages": 3,
+      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Connors-CortexRegulatesThalamus-Summary.pdf",
+      "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963378_1/xid-51963378_1"
+    },
+    {
+      "id": "talk-19c-graybiel",
+      "requirement": "optional",
+      "title": "The Basal Ganglia: Binding Values to Action",
+      "speaker": "Ann Graybiel",
+      "source_url": "https://www.youtube.com/watch?v=8KyeIiwsJZE",
+      "youtube_id": "8KyeIiwsJZE",
+      "duration_seconds": 1697,
+      "event_label": "2013 ISB Symposium, Systems Biology & the Brain",
+      "notes_title": "Basal Ganglia and Habit Control",
+      "notes_pages": 3,
+      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Graybiel-BasalGangliaAndHabits-Summary.pdf",
+      "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963374_1/xid-51963374_1"
+    },
+    {
+      "id": "talk-19c-augustine",
+      "requirement": "optional",
+      "title": "Inhibitory Network of the Cerebellar Cortex",
+      "speaker": "George Augustine",
+      "source_url": "https://www.youtube.com/watch?v=C5MWTlXEz2g",
+      "youtube_id": "C5MWTlXEz2g",
+      "duration_seconds": 4508,
+      "event_label": "Johns Hopkins cerebellum seminars · Shadmehr Lab",
+      "notes_title": "Inhibitory Circuits of the Cerebellar Cortex",
+      "notes_pages": 3,
+      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Augustine-InhibitoryCerebellarNetworks-Summary.pdf",
+      "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963354_1/xid-51963354_1"
+    }
+  ],
+  "recommended_readings": [
+    {
+      "reading_id": "reading-19c-1",
+      "citation": "Crandall, S. R., Cruikshank, S. J. & Connors, B. W. (2015). A corticothalamic switch: controlling the thalamus with dynamic synapses. Neuron 86(3), 768–782.",
+      "doi_url": "https://doi.org/10.1016/j.neuron.2015.03.040",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25913856/",
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/CrandallCruikshankConnors2015-ACorticothalamicSwitch.pdf",
+      "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965230_1/xid-51965230_1",
+      "related_talk_id": "talk-19c-connors"
+    },
+    {
+      "reading_id": "reading-19c-2",
+      "citation": "Sherman, S. M. (2016). Thalamus plays a central role in ongoing cortical functioning. Nature Neuroscience 19(4), 533–541.",
+      "doi_url": "https://doi.org/10.1038/nn.4269",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27021938/",
+      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman2016-ThalamusPlaysACentralRoleInOngoingCorticalFunctioning.pdf",
+      "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965228_1/xid-51965228_1",
+      "related_talk_id": "talk-19c-sherman"
+    }
+  ]
+}

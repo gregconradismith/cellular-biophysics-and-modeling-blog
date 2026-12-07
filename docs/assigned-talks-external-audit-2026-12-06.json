@@ -1,0 +1,367 @@
+{
+  "checked_at_utc": "2026-12-07T02:30:53.930659+00:00",
+  "scope": "Only the 21 external anchor destinations introduced by the assigned Lecture 19C page; existing unrelated URLs were not requested.",
+  "unique_network_targets": 21,
+  "summary": {
+    "access_required": 13,
+    "reachable": 8
+  },
+  "interpretation": "Reachable means an HTTP response, not full-text access or playback. Known Blackboard/private GitHub routes are recognized automatically and not requested anonymously. Public 404/410 would be broken; publisher blocks, transient responses and network errors remain distinct. No new audit allowlist entries are required.",
+  "results": [
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963354_1/xid-51963354_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963354_1/xid-51963354_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963374_1/xid-51963374_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963374_1/xid-51963374_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963378_1/xid-51963378_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963378_1/xid-51963378_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963380_1/xid-51963380_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963380_1/xid-51963380_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965228_1/xid-51965228_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965228_1/xid-51965228_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 2
+    },
+    {
+      "url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965230_1/xid-51965230_1",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965230_1/xid-51965230_1"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 2
+    },
+    {
+      "url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3726500_1?view=content&state=view",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Institutional Blackboard course access is required; not checked anonymously.",
+      "original_urls": [
+        "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3726500_1?view=content&state=view"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html",
+        "readings/index.html",
+        "units/3/index.html",
+        "videos/index.html"
+      ],
+      "references": 4
+    },
+    {
+      "url": "https://doi.org/10.1016/j.neuron.2015.03.040",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0896627315002640",
+      "content_type": "text/html;charset=UTF-8",
+      "attempts": 1,
+      "redirects": [
+        {
+          "from": "https://doi.org/10.1016/j.neuron.2015.03.040",
+          "status": 302,
+          "to": "https://linkinghub.elsevier.com/retrieve/pii/S0896627315002640"
+        }
+      ],
+      "error": null,
+      "original_urls": [
+        "https://doi.org/10.1016/j.neuron.2015.03.040"
+      ],
+      "source_pages": [
+        "bibliography/index.html",
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 3
+    },
+    {
+      "url": "https://doi.org/10.1038/nn.4269",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://www.nature.com/articles/nn.4269?error=cookies_not_supported&code=a1edbdc5-6bb3-4a34-863c-7c95f9093150",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [
+        {
+          "from": "https://doi.org/10.1038/nn.4269",
+          "status": 302,
+          "to": "https://www.nature.com/articles/nn.4269"
+        },
+        {
+          "from": "https://www.nature.com/articles/nn.4269",
+          "status": 303,
+          "to": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnn.4269"
+        },
+        {
+          "from": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnn.4269",
+          "status": 302,
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnn.4269&code=a1edbdc5-6bb3-4a34-863c-7c95f9093150"
+        },
+        {
+          "from": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnn.4269&code=a1edbdc5-6bb3-4a34-863c-7c95f9093150",
+          "status": 302,
+          "to": "https://www.nature.com/articles/nn.4269?error=cookies_not_supported&code=a1edbdc5-6bb3-4a34-863c-7c95f9093150"
+        }
+      ],
+      "error": null,
+      "original_urls": [
+        "https://doi.org/10.1038/nn.4269"
+      ],
+      "source_pages": [
+        "bibliography/index.html",
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 3
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Augustine-InhibitoryCerebellarNetworks-Summary.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Augustine-InhibitoryCerebellarNetworks-Summary.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Connors-CortexRegulatesThalamus-Summary.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Connors-CortexRegulatesThalamus-Summary.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/CrandallCruikshankConnors2015-ACorticothalamicSwitch.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/CrandallCruikshankConnors2015-ACorticothalamicSwitch.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 2
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Graybiel-BasalGangliaAndHabits-Summary.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Graybiel-BasalGangliaAndHabits-Summary.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman-ViewOfCortexFromThalamus-Summary.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman-ViewOfCortexFromThalamus-Summary.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman2016-ThalamusPlaysACentralRoleInOngoingCorticalFunctioning.pdf",
+      "classification": "access_required",
+      "checked": false,
+      "note": "Private GitHub companion access is required; anonymous 404 is not a missing-file test.",
+      "original_urls": [
+        "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman2016-ThalamusPlaysACentralRoleInOngoingCorticalFunctioning.pdf"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 2
+    },
+    {
+      "url": "https://mediaspace.gatech.edu/media/t/1_5ktbhk08",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://mediaspace.gatech.edu/media/t/1_5ktbhk08",
+      "content_type": "text/html; charset=UTF-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://mediaspace.gatech.edu/media/t/1_5ktbhk08"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25913856/",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/25913856/",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25913856/"
+      ],
+      "source_pages": [
+        "bibliography/index.html",
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 3
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27021938/",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/27021938/",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27021938/"
+      ],
+      "source_pages": [
+        "bibliography/index.html",
+        "lectures/lecture-19c/index.html",
+        "readings/index.html"
+      ],
+      "references": 3
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8KyeIiwsJZE",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://www.youtube.com/watch?v=8KyeIiwsJZE",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://www.youtube.com/watch?v=8KyeIiwsJZE"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AJa7JRTnZFI",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://www.youtube.com/watch?v=AJa7JRTnZFI",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://www.youtube.com/watch?v=AJa7JRTnZFI"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C5MWTlXEz2g",
+      "classification": "reachable",
+      "checked": true,
+      "http_status": 200,
+      "final_url": "https://www.youtube.com/watch?v=C5MWTlXEz2g",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "redirects": [],
+      "error": null,
+      "original_urls": [
+        "https://www.youtube.com/watch?v=C5MWTlXEz2g"
+      ],
+      "source_pages": [
+        "lectures/lecture-19c/index.html"
+      ],
+      "references": 1
+    }
+  ]
+}

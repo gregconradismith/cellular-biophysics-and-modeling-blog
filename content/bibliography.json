@@ -1,23 +1,23 @@
 {
-  "description": "Curated unique works; chapter identities and editions remain separate. Each reading ID belongs to exactly one work. Keep stable work IDs when editing. Entries without a named author are listed by title.",
+  "description": "Curated unique works; chapter identities and editions remain separate. Each reading ID belongs to exactly one work. Keep stable work IDs when editing. Entries without a named author are listed by title. Explicit citation_reading_id entries share citation text with their canonical reading catalog; other citations remain curated here.",
   "works": [
     {
       "id": "work-83d8575602df",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Apologia / Preface. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-1-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 0"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 0",
+      "citation_reading_id": "reading-1-1"
     },
     {
       "id": "work-f3eb5819338b",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 1: Introduction. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-1-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 1"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 1",
+      "citation_reading_id": "reading-1-2"
     },
     {
       "id": "work-37b0ace2f621",
@@ -111,11 +111,11 @@
     {
       "id": "work-7f58594ca274",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 5: Function Families and Characteristic Times. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-2-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 5"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 5",
+      "citation_reading_id": "reading-2-1"
     },
     {
       "id": "work-9648307b22a7",
@@ -144,20 +144,20 @@
     {
       "id": "work-56dbcadba403",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 2: Compartmental Modeling. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-3-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 2"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 2",
+      "citation_reading_id": "reading-3-1"
     },
     {
       "id": "work-8577d5314ab6",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 3: Phase Diagrams. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-3-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 3"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 3",
+      "citation_reading_id": "reading-3-2"
     },
     {
       "id": "work-1e3f96230a9c",
@@ -171,11 +171,11 @@
     {
       "id": "work-6908eb4c03fc",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 4: Ligands, Receptors and Rate Laws. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-3-4"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 4"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 4",
+      "citation_reading_id": "reading-3-4"
     },
     {
       "id": "work-cd3736328da0",
@@ -188,12 +188,12 @@
     {
       "id": "work-b4e98ad1e71a",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 7: The Nernst Equilibrium Potential. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-4-1",
         "reading-4-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 7"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 7",
+      "citation_reading_id": "reading-4-1"
     },
     {
       "id": "work-74435c522d57",
@@ -238,11 +238,11 @@
     {
       "id": "work-6ca3c9da2de5",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 8: The Current Balance Equation. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-5-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 8"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 8",
+      "citation_reading_id": "reading-5-1"
     },
     {
       "id": "work-ead28a736187",
@@ -296,11 +296,11 @@
     {
       "id": "work-2b7eb95e4314",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 9: GHK Theory of Membrane Permeation. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-6-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 9"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 9",
+      "citation_reading_id": "reading-6-1"
     },
     {
       "id": "work-20e28d9cf2a6",
@@ -330,20 +330,20 @@
     {
       "id": "work-e6ab39b4db66",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 10: Voltage-Gated Ionic Currents. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-7-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 10"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 10",
+      "citation_reading_id": "reading-7-1"
     },
     {
       "id": "work-77a0fd45dbb6",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 11: Regenerative Ionic Currents and Bistability. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-7-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 11"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 11",
+      "citation_reading_id": "reading-7-2"
     },
     {
       "id": "work-743228a118f4",
@@ -406,11 +406,11 @@
     {
       "id": "work-85c2d44c4700",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 6: Bifurcation Diagrams of Scalar ODEs. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-8-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 6"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 6",
+      "citation_reading_id": "reading-8-1"
     },
     {
       "id": "work-625f399f2baf",
@@ -455,20 +455,20 @@
     {
       "id": "work-d0bc3fd9df0a",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 12: Voltage-Clamp Recording. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-9-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 12"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 12",
+      "citation_reading_id": "reading-9-1"
     },
     {
       "id": "work-7dca6e3f446f",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 13: Hodgkin–Huxley Model of the Action Potential. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-9-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 13"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 13",
+      "citation_reading_id": "reading-9-2"
     },
     {
       "id": "work-f7588e8d97f6",
@@ -546,11 +546,11 @@
     {
       "id": "work-018293010366",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 14: The Morris–Lecar Model. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-10-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 14"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 14",
+      "citation_reading_id": "reading-10-1"
     },
     {
       "id": "work-d7a78344087f",
@@ -581,11 +581,11 @@
     {
       "id": "work-5d124cfb5ee2",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 15: Phase Plane Analysis. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-11-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 15"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 15",
+      "citation_reading_id": "reading-11-1"
     },
     {
       "id": "work-b27710ad5b73",
@@ -614,20 +614,20 @@
     {
       "id": "work-4e61ef3f01d7",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 16: Linear Stability Analysis. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-12-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 16"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 16",
+      "citation_reading_id": "reading-12-1"
     },
     {
       "id": "work-2188598be639",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 17: Type II Excitability and Oscillations. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-12-2"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 17"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 17",
+      "citation_reading_id": "reading-12-2"
     },
     {
       "id": "work-d161741de9c6",
@@ -648,11 +648,11 @@
     {
       "id": "work-0552cdac1f18",
       "sort_author": "Smith",
-      "citation": "Greg Conradi Smith. Chapter 18: Type I Excitability and Oscillations. Cellular Biophysics and Modeling.",
       "reading_ids": [
         "reading-13-1"
       ],
-      "sort_title": "Cellular Biophysics and Modeling, Chapter 18"
+      "sort_title": "Cellular Biophysics and Modeling, Chapter 18",
+      "citation_reading_id": "reading-13-1"
     },
     {
       "id": "work-bd9e98f01d1f",
@@ -1006,6 +1006,22 @@
       "reading_ids": [
         "reading-21-10"
       ]
+    },
+    {
+      "id": "work-d2ebcc37a475",
+      "sort_author": "Crandall",
+      "reading_ids": [
+        "reading-19c-1"
+      ],
+      "citation_reading_id": "reading-19c-1"
+    },
+    {
+      "id": "work-dec0959a2b3c",
+      "sort_author": "Sherman",
+      "reading_ids": [
+        "reading-19c-2"
+      ],
+      "citation_reading_id": "reading-19c-2"
     }
   ]
 }
