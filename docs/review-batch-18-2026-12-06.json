@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "batch": 18,
+  "scope": "Approved Blackboard/citation/PDF alignment audit",
+  "changes": [
+    {
+      "lecture": "11",
+      "reading_id": "reading-11-2",
+      "change": "Restore assigned Sections 7.1\u20137.5 from live Blackboard."
+    },
+    {
+      "lecture": "2",
+      "reading_id": "reading-2-2",
+      "change": "Correct mismatched practice link to exact 60-page Blackboard packet. Preserve Lecture 1 polynomial handout."
+    }
+  ],
+  "private_source_commit": "de347feee4abad12842a89b0a00ba3ac5f96e5ee",
+  "practice_pdf_remote_bytes_verified": true,
+  "checks": {
+    "html_routes": 37,
+    "local_references": 4529,
+    "canonical_passages": 998,
+    "search_checks": 411,
+    "offline_audit_checks": 14
+  },
+  "pdf_versions": "Not fully aligned; preserve existing assigned originals pending version decision. Full instructor audit records actual byte/page comparisons."
+}

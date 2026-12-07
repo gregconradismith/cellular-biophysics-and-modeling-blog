@@ -107,7 +107,7 @@
       },
       {
         "citation": "Qualitative analysis practice: Polynomial graphs.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/polyqual1.pdf",
         "reading_id": "reading-2-2"
       },
       {
@@ -579,7 +579,7 @@
     ],
     "recommended_readings": [
       {
-        "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis.",
+        "citation": "Segel & Edelstein-Keshet (2013). A Primer on Mathematical Models in Biology, Chapter 7: Phase plane analysis. Sections 7.1–7.5.",
         "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/PhasePlaneAnalysisByEdelstein-KeshetAndSegel.pdf",
         "doi_url": "https://doi.org/10.1137/1.9781611972504.ch7",
         "reading_id": "reading-11-2"
