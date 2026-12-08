@@ -27,8 +27,18 @@ navigation.addEventListener('keydown',event=>{
 });
 // Pure search helpers: keep lecture identity separate from numbers in prose/timestamps.
 const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
+// Query word compounds share the existing AND-word behavior of spaced terms.
+// Keep the display/offset normalizer above unchanged. An explicit minus sign,
+// numeric range, or single-letter subtraction such as V-E stays one term.
+function normalizeQuery(text){
+ const separated=text.normalize('NFKD').replace(/(\p{L}[\p{L}\p{M}]*)[-‐‑‒–—](?=(\p{L}[\p{L}\p{M}]*))/gu,(compound,left,right)=>{
+  const letters=word=>[...word.replace(/\p{M}/gu,'')].length;
+  return letters(left)>1||letters(right)>1?left+' ':compound;
+ });
+ return normalize(separated);
+}
 function parseSearchQuery(query){
- const normalized=normalize(query).trim();
+ const normalized=normalizeQuery(query).trim();
  const lecture=normalized.match(/\blecture\s*(\d+)([a-z]?)\b/);
  const lectureId=lecture?String(Number(lecture[1]))+lecture[2].toUpperCase():null;
  const topic=lecture?normalized.replace(lecture[0],' '):normalized;
@@ -131,7 +141,7 @@ function searchResultMetadata(row){
  return row.kind==='reading'&&row.reading_category?'Unit '+row.unit+' · '+row.reading_category:'';
 }
 function bibliographyMatches(text,query){
- const words=normalize(query).trim().split(/\s+/).filter(Boolean);
+ const words=normalizeQuery(query).trim().split(/\s+/).filter(Boolean);
  const value=normalize(text);
  return words.every(word=>value.includes(word));
 }

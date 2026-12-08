@@ -39,6 +39,41 @@ assert.equal(routes(find('calcium Lecture9')),routes(calcium));checks++;
 for(const [a,b] of [['hodgkin-huxley','hodgkin–huxley'],['morris-lecar','morris–lecar'],["brain's",'brain’s']]){
  assert.equal(routes(find(a)),routes(find(b)));checks++;
 }
+// Alphabetic word compounds behave exactly like their spaced queries,
+// including result ordering, exact lecture identity and active filters.
+const compoundQueries=[
+ ['phase plane','phase-plane','phase–plane','phase‑plane'],
+ ['Hodgkin Huxley','Hodgkin-Huxley','Hodgkin–Huxley'],
+ ['Morris Lecar','Morris-Lecar','Morris–Lecar'],
+ ['Nernst equation','Nernst-equation','Nernst–equation'],
+ ['lecture9 Hodgkin Huxley','lecture9 Hodgkin-Huxley','Lecture 9 Hodgkin–Huxley'],
+];
+for(const [spaced,...variants] of compoundQueries){
+ assert(find(spaced).length>0,spaced);
+ for(const variant of variants){
+  for(const [unit,type] of [['',''],['2',''],['2','reading'],['2','transcript']]){
+   assert.equal(routes(find(variant,unit,type)),routes(find(spaced,unit,type)),variant+' / '+unit+' / '+type);checks++;
+  }
+ }
+}
+const compoundFixture=[
+ {route:'/compound/',title:'Two-dimensional–phase‑plane',text:'',unit:2,lecture_id:'9',kind:'transcript'},
+ {route:'/unrelated/',title:'Phase only',text:'',unit:1,lecture_id:'1',kind:'lecture'},
+];
+for(const query of ['two dimensional phase plane','two-dimensional-phase-plane','two–dimensional–phase–plane']){
+ assert.equal(routes(context.findSearchResults(compoundFixture,query)),'/compound/');checks++;
+}
+// These are mathematical terms rather than word compounds; signs/ranges
+// retain their previous literal matching and are never removed from display.
+for(const [query,words] of [
+ ['V-E',['v-e']],['V−E',['v-e']],['-70',['-70']],['−70',['-70']],
+ ['10-20',['10-20']],['10–20',['10-20']],['Na+-K+',['na+-k+']],
+]){
+ assert.deepEqual(Array.from(context.parseSearchQuery(query).words),words,query);checks++;
+}
+assert.equal(routes(find('-70')),routes(find('−70')));checks++;
+assert.equal(routes(find('10-20')),routes(find('10–20')));checks++;
+assert.equal(context.parseSearchQuery('---').words.join('|'),'---');checks++;
 assert(find('calcium','2').every(row=>row.unit===2));checks++;
 assert.equal(index.filter(row=>row.kind==='transcript'&&row.lecture_id).length,998);checks++;
 // Recovery must preserve the filter until the reader explicitly broadens it.
@@ -101,6 +136,11 @@ for(const [query,count] of [['',bibliography.length],['Smith 2019',19],['Crandal
 assert.equal(context.bibliographyMatches('Ölveczky – neural rhythms','olveczky rhythms'),true);checks++;
 assert.equal(context.bibliographyMatches('Chapter [x]','[x]'),true);checks++;
 assert.equal(context.bibliographyMatches('Chapter [x]','.*'),false);checks++;
+for(const query of ['Hodgkin Huxley','Hodgkin-Huxley','Hodgkin–Huxley']){
+ assert.equal(bibFind(query).map(work=>work.id).join(','),bibFind('Hodgkin Huxley').map(work=>work.id).join(','));checks++;
+}
+assert.equal(context.bibliographyMatches('Café-like methods','Café-like'),true);checks++;
+
 const resourceIds=['reading-2-3','reading-2-4','reading-2-5','reading-3-5','reading-7-8','reading-8-3','reading-9-3','reading-13-2','reading-13-3','reading-17a-3'];
 for(const id of resourceIds){assert(byId(id).title.includes(' · Resource: '),id);checks++;}
 assert.equal(readingRows.filter(row=>row.title.includes(' · Resource: ')).length,10);checks++;
@@ -146,6 +186,7 @@ for(const [query,unit,type,units,types,all] of [
 for(const state of [
  {q:'calcium',unit:'2',type:'reading'},
  {q:'Hodgkin–Huxley',unit:'',type:'transcript'},
+ {q:'lecture9 phase‑plane',unit:'2',type:'transcript'},
  {q:'Na+ & K+',unit:'1',type:''},
  {q:'<script>alert(1)</script>',unit:'',type:'reading'},
  {q:'',unit:'',type:''},
@@ -174,6 +215,22 @@ for(const [text,words,expected] of [
  const ranges=context.matchRanges(text,words);
  assert.deepEqual(Array.from(ranges,([start,end])=>text.slice(start,end)),expected);checks++;
 }
+// Query splitting changes matching only: highlight slices retain the exact
+// original accents, joiners, apostrophes, minus signs and UTF-16 positions.
+for(const [text,query,expected] of [
+ ['🧠 Café-like brain’s signals','Café-like',[ 'Café','like' ]],
+ ['phase–plane and phase plane and phase‑plane','phase-plane',['phase','plane','phase','plane','phase','plane']],
+ ['Hodgkin–Huxley model','Hodgkin Huxley',['Hodgkin','Huxley']],
+ ['V−E is −70 mV; range 10–20','V−E −70 10-20',['V−E','−70','10–20']],
+ ["Café-like brain’s signals","cafe-like brain's",['Café','like','brain’s']],
+]){
+ const words=context.parseSearchQuery(query).words;
+ const ranges=context.matchRanges(text,words);
+ assert.deepEqual(Array.from(ranges,([start,end])=>text.slice(start,end)),expected);checks++;
+}
+const compoundText='before '.repeat(80)+'🧠 Café-like phase–plane trace '+'after '.repeat(80);
+const compoundExcerpt=context.searchExcerpt(compoundText,context.parseSearchQuery('cafe-like phase-plane').words,90);
+assert(compoundExcerpt.includes('Café-like phase–plane'));checks++;
 // Timestamp playback preserves the embedded video and uses whole-second offsets.
 const playerURL=context.timestampPlayerURL('https://www.youtube-nocookie.com/embed/gdstD_Tdlak?cc_lang_pref=en',838.9);
 const player=new URL(playerURL);

@@ -59,7 +59,7 @@
     "optional_resources": [
       {
         "citation": "Polynomial functions and their graphs.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2021/04/polynomial-functions-and-their-graphs.pdf",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/current-2026-12-08/PolynomialFunctionsAndTheirGraphs.pdf",
         "reading_id": "reading-1-5",
         "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3603088-dt-content-rid-49497837_1/xid-49497837_1"
       },
@@ -102,7 +102,7 @@
       },
       {
         "citation": "Wickens & Wilson (1998). Regulation of action-potential firing in spiny neurons of the rat neostriatum in vivo.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/WickensWilson1998-RegulationOfActionPotentialFiringInSpinyNeuronsOfRatNeostriatumInVivo.pdf",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/current-2026-12-08/WickensWilson1998-RegulationOfActionPotentialFiringInSpinyNeuronsOfRatNeostriatumInVivo.pdf",
         "doi_url": "https://doi.org/10.1152/jn.1998.79.5.2358",
         "reading_id": "reading-2-7",
         "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3604682-dt-content-rid-49498366_1/xid-49498366_1"
@@ -1089,7 +1089,7 @@
       },
       {
         "citation": "Buzsáki, Anastassiou & Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. Unannotated original.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/Buzsaki2012-TheOriginOfExtracellularFieldsAndCurrentsEEGECoGLFPAndSpikes.pdf",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/current-2026-12-08/Buzsaki2012-TheOriginOfExtracellularFieldsAndCurrentsEEGECoGLFPAndSpikes-Unannotated.pdf",
         "doi_url": "https://doi.org/10.1038/nrn3241",
         "reading_id": "reading-19a-3",
         "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3605388-dt-content-rid-51920776_1/xid-51920776_1"
@@ -1171,7 +1171,7 @@
     "recommended_readings": [
       {
         "citation": "Braddick (1981). Spatial frequency analysis in vision.",
-        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2025/11/Braddick81-SpatialFreqencyAnalysis.pdf",
+        "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/current-2026-12-08/Braddick1981-SpatialFrequencyAnalysisInVision.pdf",
         "doi_url": "https://doi.org/10.1038/291009a0",
         "reading_id": "reading-20a-4",
         "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3605406-dt-content-rid-51844293_1/xid-51844293_1"

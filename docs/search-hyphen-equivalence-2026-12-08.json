@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-08",
+  "status": "locally_validated",
+  "baseline_source_commit": "c5ccfbfee0eb91bccd9941ffd6e3f15275f6d6e2",
+  "scope": "Query-only alphabetic compound equivalence for course search and author/title bibliography filtering; displayed source text and character-offset normalization remain unchanged.",
+  "matching": "Hyphenated word compounds use the existing AND-word matching and ranking of spaced queries. Explicit Unicode minus signs, numeric ranges and single-letter subtraction remain single search terms.",
+  "examples": [
+    {
+      "queries": [
+        {
+          "query": "phase plane",
+          "before_count": 76,
+          "after_count": 76,
+          "after_ordered_route_sha256": "062402ec6dfa84f3e5e804b8fd2d7ed00ca827d6b7d04ae91703153d1d3e7034"
+        },
+        {
+          "query": "phase-plane",
+          "before_count": 33,
+          "after_count": 76,
+          "after_ordered_route_sha256": "062402ec6dfa84f3e5e804b8fd2d7ed00ca827d6b7d04ae91703153d1d3e7034"
+        },
+        {
+          "query": "phase–plane",
+          "before_count": 33,
+          "after_count": 76,
+          "after_ordered_route_sha256": "062402ec6dfa84f3e5e804b8fd2d7ed00ca827d6b7d04ae91703153d1d3e7034"
+        },
+        {
+          "query": "phase‑plane",
+          "before_count": 33,
+          "after_count": 76,
+          "after_ordered_route_sha256": "062402ec6dfa84f3e5e804b8fd2d7ed00ca827d6b7d04ae91703153d1d3e7034"
+        }
+      ]
+    },
+    {
+      "queries": [
+        {
+          "query": "Hodgkin Huxley",
+          "before_count": 25,
+          "after_count": 25,
+          "after_ordered_route_sha256": "7c5b1fc68db3a48fe27d9a8798db4fe59727585faaeb9301e012a262e283cc8c"
+        },
+        {
+          "query": "Hodgkin-Huxley",
+          "before_count": 18,
+          "after_count": 25,
+          "after_ordered_route_sha256": "7c5b1fc68db3a48fe27d9a8798db4fe59727585faaeb9301e012a262e283cc8c"
+        },
+        {
+          "query": "Hodgkin–Huxley",
+          "before_count": 18,
+          "after_count": 25,
+          "after_ordered_route_sha256": "7c5b1fc68db3a48fe27d9a8798db4fe59727585faaeb9301e012a262e283cc8c"
+        }
+      ]
+    },
+    {
+      "queries": [
+        {
+          "query": "Morris Lecar",
+          "before_count": 20,
+          "after_count": 20,
+          "after_ordered_route_sha256": "71eee405f459a7d7d98990a45dfaaac85ea18c777fd89aa091ea3c56c68685fd"
+        },
+        {
+          "query": "Morris-Lecar",
+          "before_count": 19,
+          "after_count": 20,
+          "after_ordered_route_sha256": "71eee405f459a7d7d98990a45dfaaac85ea18c777fd89aa091ea3c56c68685fd"
+        },
+        {
+          "query": "Morris–Lecar",
+          "before_count": 19,
+          "after_count": 20,
+          "after_ordered_route_sha256": "71eee405f459a7d7d98990a45dfaaac85ea18c777fd89aa091ea3c56c68685fd"
+        }
+      ]
+    },
+    {
+      "queries": [
+        {
+          "query": "Nernst equation",
+          "before_count": 11,
+          "after_count": 11,
+          "after_ordered_route_sha256": "c50fb4cba4edeb50dc236bc8e128ff144ea8b0018ce7cd418b8e2d9ce4cb9a79"
+        },
+        {
+          "query": "Nernst-equation",
+          "before_count": 0,
+          "after_count": 11,
+          "after_ordered_route_sha256": "c50fb4cba4edeb50dc236bc8e128ff144ea8b0018ce7cd418b8e2d9ce4cb9a79"
+        }
+      ]
+    }
+  ],
+  "regressions": {
+    "search_checks": 493,
+    "previous_search_checks": 425,
+    "covered": [
+      "hyphen/en-dash/nonbreaking-hyphen and spaced scientific names",
+      "multi-hyphen compounds",
+      "unit/type filters and exact lecture identity",
+      "accent/combining-mark/emoji/curly-apostrophe highlight offsets",
+      "numeric ranges, minus signs and single-letter subtraction",
+      "unchanged typed query in URL/history and passage destinations",
+      "bibliography scientific name filtering"
+    ],
+    "external_audit_checks": 14
+  },
+  "site_checks": {
+    "status": "passed",
+    "html_routes": 38,
+    "local_html_references_checked": 4635,
+    "lecture_video_ids_verified": 24,
+    "complete_study_pages_verified": 25,
+    "narrated_study_pages_verified": 24,
+    "direct_blackboard_slide_links_verified": 72,
+    "assigned_source_talks_verified": 4,
+    "canonical_transcript_sections_verified": 998,
+    "search_passage_destinations_verified": 998,
+    "canonical_download_bytes_exact": true,
+    "page_metadata_verified": 38,
+    "reading_link_names_verified": 1085,
+    "print_actions_verified": 2,
+    "public_reading_pdfs": 0,
+    "all_manifest_asset_hashes_match": true,
+    "failures": []
+  },
+  "delivery": "Native desktop/mobile review, commit, push, successful Pages deployment and live-byte verification remain with the integrating root task."
+}

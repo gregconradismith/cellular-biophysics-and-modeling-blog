@@ -1,8 +1,23 @@
 # Course blog handoff
 
-Updated 6 December 2026.
+Updated 8 December 2026.
+
+## Approved reading and search maintenance — 8 December 2026
+
+Four reviewed PDF occurrences now use exact current Blackboard bytes through new dated private-companion paths: the Lecture 1 polynomial handout, Lecture 2 Wickens–Wilson article, Lecture 19A upright unannotated Buzsáki article and Lecture 20A recommended Braddick original. All previous private targets remain intact. Lecture 18 retains its matching earlier Buzsáki occurrence; separate annotated copies and required summaries are unchanged. Exactly four pdf_url fields changed; citations, categories, direct Blackboard routes and SWEM links are preserved. The four private payloads and regenerated indexes were pushed before public publication (3b6484baf9f2646ccc825f86482a42280dfbbcc8). Source/page/figure/annotation review and remote-byte proof are retained in the instructor repository docs/course-maintenance-2026-12-08/.
+
+The query-only search change below passes 493 search checks plus all 38-route, 25-study-page, 998 canonical transcript/download and 14 external-audit checks. Native Chrome desktop and 390px review confirmed phase-plane/phase plane (76 results), Hodgkin–Huxley/Hodgkin Huxley (25), Unit 2 + transcript + Lecture 9 (13), exact visible result ordering, Back/Forward restoration and source-spelling highlights. Viewport reset; preview tab/server closed; existing user tab preserved. No narration, captions, scientific source wording or access grants changed. Publication requires a successful Pages workflow and exact live-output verification; final proof belongs in the instructor maintenance folder.
+
 
 The current public NSCI/APSC 351 source build has 25 permanent lecture study pages: 24 narrated lectures and a dedicated page for the existing assigned Lecture 19C talks. The narrated pages retain current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/SWEM/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. The current approved batch below is locally validated and ready for publication; historical publication records remain dated separately.
+
+## Approved scientific search equivalence — 8 December 2026
+
+Greg approved making spaced and hyphenated scientific searches equivalent. Query-only alphabetic compound handling now gives phase plane / phase-plane / phase–plane / phase‑plane the same 76 results in the same order, Hodgkin Huxley / Hodgkin-Huxley / Hodgkin–Huxley the same 25, Morris Lecar variants the same 20, and Nernst equation variants the same 11. The author/title bibliography filter shares this handling. The existing AND-word behavior, ranking, exact/split lecture identities, unit/type filters, query URL/history state and recovery actions are retained.
+
+Display text, scientific spelling and the character-by-character highlight offset mapping are unchanged. Queries with explicit minus signs, numeric ranges and single-letter subtraction retain single terms, including V−E / V-E, −70 / -70 and 10–20 / 10-20. Regression cases cover multi-hyphen compounds, nonbreaking hyphens, accents/combining marks, emoji offsets, curly apostrophes, repeated highlights, excerpt placement, bibliography filtering and original typed queries in shared/deep-link URLs.
+
+Local checks pass: 493 search/helper cases (previously 425), JavaScript syntax checks, 14 offline external-audit cases, and complete site validation of 38 routes, 25 study pages, 72 direct Bb slide links, all 998 canonical transcript/search passages and exact narration/caption downloads. See docs/search-hyphen-equivalence-2026-12-08.json for ordered-result fingerprints and the validation snapshot. Native desktop/mobile review and publication remain with the integrating task; this subtask made no commit, push or deployment and did not change narration, media, readings or permissions.
 
 ## Current approved alignment and assigned-talks batch — 6 December 2026
 
