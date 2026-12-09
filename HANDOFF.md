@@ -2,6 +2,15 @@
 
 Updated 8 December 2026.
 
+## Verified publication receipt — 8 December 2026
+
+The completed reading/search maintenance batch was published from public source [bc7c52d](https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog/commit/bc7c52dc5f7df88c899668a6dc36c7e1aa30b20b). [Pages workflow 48144896861](https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog/actions/runs/48144896861) succeeded, and all 116 live output files exactly matched the validated build. The [live-byte verification record](https://github.com/gregconradismith/cbm-nsci351/blob/main/docs/course-maintenance-2026-12-08/publication-verification.json) and rerunnable check are retained in the private instructor repository.
+
+The private PDF/index payload [3b6484b](https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/commit/3b6484baf9f2646ccc825f86482a42280dfbbcc8) was published first; its [remote PDF verification](https://github.com/gregconradismith/cbm-nsci351/blob/main/docs/course-maintenance-2026-12-08/private-publication-verification.json) confirms the new payloads and preserved prior targets. The dated preparation notes below are retained as historical records; their pending-publication wording predates this receipt.
+
+The current small About-page correction changes “Each lecture page” to “Each narrated lecture page.” Delivery of that small copy fix is verified separately in the instructor editorial-sync receipt; the linked publication record above covers the preceding reading/search batch. No Lecture 19C reading-index or viewing-duration presentation changes are included.
+
+
 ## Approved reading and search maintenance — 8 December 2026
 
 Four reviewed PDF occurrences now use exact current Blackboard bytes through new dated private-companion paths: the Lecture 1 polynomial handout, Lecture 2 Wickens–Wilson article, Lecture 19A upright unannotated Buzsáki article and Lecture 20A recommended Braddick original. All previous private targets remain intact. Lecture 18 retains its matching earlier Buzsáki occurrence; separate annotated copies and required summaries are unchanged. Exactly four pdf_url fields changed; citations, categories, direct Blackboard routes and SWEM links are preserved. The four private payloads and regenerated indexes were pushed before public publication (3b6484baf9f2646ccc825f86482a42280dfbbcc8). Source/page/figure/annotation review and remote-byte proof are retained in the instructor repository docs/course-maintenance-2026-12-08/.
@@ -9,7 +18,7 @@ Four reviewed PDF occurrences now use exact current Blackboard bytes through new
 The query-only search change below passes 493 search checks plus all 38-route, 25-study-page, 998 canonical transcript/download and 14 external-audit checks. Native Chrome desktop and 390px review confirmed phase-plane/phase plane (76 results), Hodgkin–Huxley/Hodgkin Huxley (25), Unit 2 + transcript + Lecture 9 (13), exact visible result ordering, Back/Forward restoration and source-spelling highlights. Viewport reset; preview tab/server closed; existing user tab preserved. No narration, captions, scientific source wording or access grants changed. Publication requires a successful Pages workflow and exact live-output verification; final proof belongs in the instructor maintenance folder.
 
 
-The current public NSCI/APSC 351 source build has 25 permanent lecture study pages: 24 narrated lectures and a dedicated page for the existing assigned Lecture 19C talks. The narrated pages retain current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/SWEM/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. The current approved batch below is locally validated and ready for publication; historical publication records remain dated separately.
+The current public NSCI/APSC 351 source build has 25 permanent lecture study pages: 24 narrated lectures and a dedicated page for the existing assigned Lecture 19C talks. The narrated pages retain current YouTube videos, exact production-slide PDF links, required and optional reading lists, DOI/SWEM/private PDF links, 998 timestamped transcript sections, exact narration TXT downloads, and complete English SRT downloads. The shared Hemingway course-blog menu is preserved. Lecture 3 retains /lectures/compartment-modeling/. The dated sections below retain their original preparation and publication records; use the verified receipt above and the instructor maintenance records for current delivery evidence.
 
 ## Approved scientific search equivalence — 8 December 2026
 
