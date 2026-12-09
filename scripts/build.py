@@ -139,7 +139,7 @@ def nav_item(label, route, children=(), current_route=None):
 
 def navigation(route):
     current = local(route)
-    items = [nav_item('Home', local('/'), [nav_item('About the course', local('/course/')),
+    items = [nav_item('Home', local('/'), [nav_item('About the course', local('/course/'), current_route=current),
              nav_item('Syllabus · ' + SITE['term'] + ' · Bb', SITE['syllabus_url']),
              nav_item('Calendar · ' + SITE['term'] + ' · Bb', SITE['calendar_url'])], current)]
     for unit in SITE['units']:
@@ -149,7 +149,7 @@ def navigation(route):
             if lecture['id'] == '19B':
                 children.append(nav_item('Lecture 19C: ' + ASSIGNED['title'], local(ASSIGNED['study_route']), current_route=current))
         items.append(nav_item(f'Unit {unit["id"]}', local(f'/units/{unit["id"]}/'), children, current))
-    items.append(nav_item('Resources', local('/resources/'), [nav_item(label, local(path)) for label, path in [
+    items.append(nav_item('Resources', local('/resources/'), [nav_item(label, local(path), current_route=current) for label, path in [
         ('Readings', '/readings/'), ('Bibliography by author', '/bibliography/'), ('Lecture videos', '/videos/'), ('Models & Games', '/models/'),
         ('Search', '/search/'), ('Course updates · RSS', '/feed.xml')]], current))
     return '<nav class="main-navigation clear" id="site-navigation" aria-label="Main navigation"><button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false"><span class="screen-reader-text">Menu</span></button><div class="menu-primary-container"><ul class="menu nav-menu" id="primary-menu">' + ''.join(items) + '</ul></div></nav>'

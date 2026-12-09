@@ -1,6 +1,17 @@
 # Course blog handoff
 
-Updated 8 December 2026.
+Updated 9 December 2026.
+
+## Current editorial and navigation review — 9 December 2026
+
+Harris (2018) is now correctly titled “Electrical coupling and its channels” in the reading catalog and author bibliography. The assigned PDF first page, Crossref and PubMed agree; the DOI, reading ID, classifications, original filenames and all destinations are preserved. The private index and Bb display label receive the matching correction. No public full-text alternative has been added yet.
+
+About and the five Resources child pages now pass their current route to the existing navigation helper, restoring the existing aria-current/page indicator. New invariants verify exactly one correct current link on all 36 menu-linked routes. The visual style, menu labels/destinations and dropdown behavior are unchanged.
+
+Combined build/site checks pass: 38 routes, 4,636 references, 25 study pages, 998 canonical passages and exact downloads, 493 search checks and 14 external-audit checks. Native Chrome verified About/Readings keyboard navigation, the phone current-page marker and corrected citation. Preview/task tabs are closed and viewport reset. The instructor maintenance records at docs/course-maintenance-2026-12-09/ retain Bb identity/label edits, source evidence and publication verification.
+
+Greg chose “Keep reviewing first” for the proposed Start Here blog links, Bb-first PDF order, submenu expansion announcements and Harris public full text. These remain unapproved and unapplied. Deeper source-identity and student-journey reviews continue; dated records below are historical.
+
 
 
 ## Approved Lecture 19C viewing clarity — 8 December 2026

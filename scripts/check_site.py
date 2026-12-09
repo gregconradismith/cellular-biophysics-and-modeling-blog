@@ -64,6 +64,20 @@ for path,parser in parsers.items():
 assert len(set(descriptions))==len(parsers)
 assert ''.join(parsers[OUT/'index.html'].title)==SITE['title']+' | NSCI/APSC 351'
 assert (OUT/'theme/assets/course-banner.jpeg').is_file()
+# Every page represented in the course menu identifies its own link. This
+# covers the About/Resources children and preserves the existing home, unit,
+# and lecture indicators without changing menu labels or destinations.
+menu_routes=['/','/course/','/resources/','/readings/','/bibliography/','/videos/','/models/','/search/']
+menu_routes += [f'/units/{unit["id"]}/' for unit in SITE['units']]
+menu_routes += [lecture['study_route'] for lecture in lectures]+[assigned['study_route']]
+for route in menu_routes:
+    path=OUT/route.lstrip('/')/'index.html'
+    navigation=re.search(r'<nav\b[^>]*\bid="site-navigation"[^>]*>.*?</nav>',path.read_text(),re.S)
+    assert navigation, f'Missing main navigation on {route}'
+    parser=Page();parser.feed(navigation[0])
+    current=[anchor for anchor in parser.anchors if anchor.get('aria-current')=='page']
+    assert len(current)==1, f'Expected exactly one current menu link on {route}: {current}'
+    assert urljoin(SITE['url']+route,current[0]['href'])==SITE['url']+route, (route,current[0])
 reading_name_checks=0
 def check_reading_names(entry,citation):
     global reading_name_checks
