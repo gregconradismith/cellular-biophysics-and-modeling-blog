@@ -2,6 +2,13 @@
 
 Updated 8 December 2026.
 
+## Navigation and keyboard-focus repairs — 8 December 2026
+
+Two functional CSS repairs restore existing navigation and focus behavior. At phone widths, the existing primary menu links remain visible without JavaScript and the inert toggle stays hidden; the JavaScript-enabled collapsed menu, dropdown behavior, labels and destinations are preserved. The bibliography author/title field now uses the same 3px blue keyboard-focus outline as the main and sidebar search fields, overriding the imported theme's outline suppression.
+
+Local build and standard checks pass: 38 routes, 4,635 local references, 25 study pages, 998 canonical transcript passages and exact downloads, 493 search checks and 14 external-audit checks. Native Chrome checks passed at desktop and 390px phone widths: the bibliography field shows the existing 3px blue keyboard-focus outline; the scripted phone menu and Unit 1 dropdown work and close with Escape; without the common course script, all five primary links remain visible, the inert toggle is hidden, and Unit 1 opens correctly. The preview tab/server are closed and the viewport is reset. Publication and exact live-byte evidence for this batch are retained in the instructor repository at docs/course-maintenance-2026-12-08/usability-review/. No reading, narration, caption, PDF, media or access-permission changes are included. The earlier dated records below remain historical.
+
+
 ## Verified publication receipt — 8 December 2026
 
 The completed reading/search maintenance batch was published from public source [bc7c52d](https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog/commit/bc7c52dc5f7df88c899668a6dc36c7e1aa30b20b). [Pages workflow 48144896861](https://github.com/gregconradismith/cellular-biophysics-and-modeling-blog/actions/runs/48144896861) succeeded, and all 116 live output files exactly matched the validated build. The [live-byte verification record](https://github.com/gregconradismith/cbm-nsci351/blob/main/docs/course-maintenance-2026-12-08/publication-verification.json) and rerunnable check are retained in the private instructor repository.
