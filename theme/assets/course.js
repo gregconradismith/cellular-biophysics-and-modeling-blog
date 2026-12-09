@@ -3,28 +3,55 @@ document.documentElement.classList.add('js');
 // Match the shared course-blog menu: section dropdowns and mobile toggle.
 const navigation=document.getElementById('site-navigation');
 const menuButton=navigation.querySelector('.menu-toggle');
-menuButton.addEventListener('click',()=>{const open=navigation.classList.toggle('toggled');menuButton.setAttribute('aria-expanded',String(open));});
 const parentMenus=[...navigation.querySelectorAll('.menu-item-has-children')];
+const mobileMenu=matchMedia('(max-width:800px)');
+let suspendMenuSync=false;
+// CSS owns visibility. Mirror its actual desktop hover/focus and mobile explicit
+// states, including the collapsed primary menu, without changing link behavior.
+function syncMenuExpansion(){
+ if(suspendMenuSync)return;
+ const primaryVisible=!mobileMenu.matches||navigation.classList.contains('toggled');
+ menuButton.setAttribute('aria-expanded',String(primaryVisible));
+ for(const item of parentMenus){
+  const expanded=primaryVisible&&(item.classList.contains('focus')||
+   (mobileMenu.matches?item.classList.contains('touch-open'):item.matches(':hover')));
+  item.querySelector(':scope > a').setAttribute('aria-expanded',String(expanded));
+ }
+}
+menuButton.addEventListener('click',()=>{navigation.classList.toggle('toggled');syncMenuExpansion();});
 function closeOtherMobileMenus(current){
- if(!matchMedia('(max-width:800px)').matches)return;
+ if(!mobileMenu.matches)return;
  parentMenus.filter(item=>item!==current).forEach(item=>item.classList.remove('focus','touch-open'));
 }
 for(const item of parentMenus){
  const link=item.querySelector(':scope > a');
- item.addEventListener('focusin',()=>{closeOtherMobileMenus(item);item.classList.add('focus');});
- item.addEventListener('focusout',event=>{if(!item.contains(event.relatedTarget))item.classList.remove('focus');});
- link.addEventListener('click',event=>{closeOtherMobileMenus(item);if(matchMedia('(max-width:800px)').matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}});
+ const submenu=item.querySelector(':scope > .sub-menu');
+ link.setAttribute('aria-controls',submenu.id);
+ item.addEventListener('mouseenter',syncMenuExpansion);
+ item.addEventListener('mouseleave',syncMenuExpansion);
+ item.addEventListener('focusin',()=>{closeOtherMobileMenus(item);item.classList.add('focus');syncMenuExpansion();});
+ item.addEventListener('focusout',event=>{if(!item.contains(event.relatedTarget))item.classList.remove('focus');syncMenuExpansion();});
+ link.addEventListener('click',event=>{
+  closeOtherMobileMenus(item);
+  if(mobileMenu.matches&&!item.classList.contains('touch-open')){event.preventDefault();item.classList.add('touch-open');}
+  syncMenuExpansion();
+ });
 }
 navigation.addEventListener('keydown',event=>{
  if(event.key!=='Escape')return;
  event.preventDefault();
  const parent=document.activeElement.closest('.menu-item-has-children');
- const target=matchMedia('(max-width:800px)').matches?menuButton:parent?.querySelector(':scope > a');
+ const target=mobileMenu.matches?menuButton:parent?.querySelector(':scope > a');
  // Focus first: focusin opens ancestors, so clear their classes afterward.
+ suspendMenuSync=true;
  target?.focus();
- navigation.classList.remove('toggled');menuButton.setAttribute('aria-expanded','false');
+ navigation.classList.remove('toggled');
  navigation.querySelectorAll('.focus,.touch-open').forEach(item=>item.classList.remove('focus','touch-open'));
+ suspendMenuSync=false;
+ syncMenuExpansion();
 });
+mobileMenu.addEventListener('change',syncMenuExpansion);
+syncMenuExpansion();
 // Pure search helpers: keep lecture identity separate from numbers in prose/timestamps.
 const normalize=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").toLowerCase();
 // Query word compounds share the existing AND-word behavior of spaced terms.

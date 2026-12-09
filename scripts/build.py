@@ -19,6 +19,11 @@ LECTURES = json.loads((ROOT / 'content/lectures.json').read_text())
 RESOURCES = json.loads((ROOT / 'content/resources.json').read_text())
 PRIMER = json.loads((ROOT / 'content/primer-access.json').read_text())
 BIBLIOGRAPHY = load_bibliography(ROOT)
+# Display-only source flags: never infer silence from an absent transcript alone.
+SILENT_ROWS = json.loads((ROOT / 'content/transcript-silence.json').read_text())['sections']
+SILENT_SECTIONS = {(row['lecture_id'], row['page']): row for row in SILENT_ROWS}
+assert len(SILENT_SECTIONS) == len(SILENT_ROWS)
+assert all(row['narrated'] is False and row['page'] > 0 and row['silent_seconds'] > 0 for row in SILENT_ROWS)
 TEMPLATE = (ROOT / 'templates/page.html').read_text()
 PAGES, INDEX = {}, []
 # Keep assigned talks in the course sequence without treating them as narrated media.
@@ -130,10 +135,11 @@ def local(route):
     return '@@BASE@@' + route.lstrip('/')
 
 
-def nav_item(label, route, children=(), current_route=None):
+def nav_item(label, route, children=(), current_route=None, submenu_id=None):
     current = ' aria-current="page"' if route == current_route else ''
     classes = 'menu-item menu-item-has-children' if children else 'menu-item'
-    child_html = '<ul class="sub-menu">' + ''.join(children) + '</ul>' if children else ''
+    assert not children or submenu_id
+    child_html = f'<ul class="sub-menu" id="{escape(submenu_id)}">' + ''.join(children) + '</ul>' if children else ''
     return f'<li class="{classes}"><a href="{escape(route)}"{current}>{escape(label)}</a>{child_html}</li>'
 
 
@@ -141,17 +147,17 @@ def navigation(route):
     current = local(route)
     items = [nav_item('Home', local('/'), [nav_item('About the course', local('/course/'), current_route=current),
              nav_item('Syllabus · ' + SITE['term'] + ' · Bb', SITE['syllabus_url']),
-             nav_item('Calendar · ' + SITE['term'] + ' · Bb', SITE['calendar_url'])], current)]
+             nav_item('Calendar · ' + SITE['term'] + ' · Bb', SITE['calendar_url'])], current, submenu_id='submenu-home')]
     for unit in SITE['units']:
         children = []
         for lecture in [l for l in LECTURES if l['unit'] == unit['id']]:
             children.append(nav_item(f'Lecture {lecture["id"]}: {lecture["title"]}', local(lecture['study_route']), current_route=current))
             if lecture['id'] == '19B':
                 children.append(nav_item('Lecture 19C: ' + ASSIGNED['title'], local(ASSIGNED['study_route']), current_route=current))
-        items.append(nav_item(f'Unit {unit["id"]}', local(f'/units/{unit["id"]}/'), children, current))
+        items.append(nav_item(f'Unit {unit["id"]}', local(f'/units/{unit["id"]}/'), children, current, submenu_id=f'submenu-unit-{unit["id"]}'))
     items.append(nav_item('Resources', local('/resources/'), [nav_item(label, local(path), current_route=current) for label, path in [
         ('Readings', '/readings/'), ('Bibliography by author', '/bibliography/'), ('Lecture videos', '/videos/'), ('Models & Games', '/models/'),
-        ('Search', '/search/'), ('Course updates · RSS', '/feed.xml')]], current))
+        ('Search', '/search/'), ('Course updates · RSS', '/feed.xml')]], current, submenu_id='submenu-resources'))
     return '<nav class="main-navigation clear" id="site-navigation" aria-label="Main navigation"><button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false"><span class="screen-reader-text">Menu</span></button><div class="menu-primary-container"><ul class="menu nav-menu" id="primary-menu">' + ''.join(items) + '</ul></div></nav>'
 
 
@@ -166,7 +172,7 @@ def listing(lectures):
     result = '<ul class="lecture-list">'
     for lecture in lectures:
         name = f'Lecture {lecture["id"]}: {lecture["title"]}'
-        result += f'<li><a class="lecture-name" href="{local(lecture["study_route"])}">{escape(name)}</a><span class="lecture-duration">{duration(lecture["duration_seconds"])} · narrated slides</span><div class="lecture-links"><a href="{escape(watch(lecture))}">YouTube video</a><a href="{local(lecture["study_route"])}">Study page &amp; transcript</a><a href="{escape(lecture["slides_url"])}">Slides PDF · private GitHub</a>{direct_slide_link(lecture)}<a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a></div></li>'
+        result += f'<li><a class="lecture-name" href="{local(lecture["study_route"])}">{escape(name)}</a><span class="lecture-duration">{duration(lecture["duration_seconds"])} · narrated slides</span><div class="lecture-links"><a href="{escape(watch(lecture))}">YouTube video</a><a href="{local(lecture["study_route"])}">Study page &amp; transcript</a>{direct_slide_link(lecture)}<a href="{escape(lecture["slides_url"])}">Slides PDF · private GitHub</a><a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a></div></li>'
         if lecture['id'] == '19B':
             result += f'<li id="lecture-19c"><a class="lecture-name" href="{local(ASSIGNED["study_route"])}">Lecture 19C: Assigned Sherman and Connors talks</a><p>{escape(ASSIGNED["title"])}</p><p class="lecture-duration">{assigned_viewing_summary()}</p><div class="lecture-links"><a href="{local(ASSIGNED["study_route"])}">Talks, notes and readings</a><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></div></li>'
     return result + '</ul>'
@@ -206,10 +212,10 @@ def reading_list(records):
             result += reading_link(label, url, description, record['citation'])
         for key, label, description in [
             ('doi_url', 'DOI', 'DOI'),
-            ('pdf_url', 'PDF', 'Private GitHub PDF · repository access required'),
-            ('summary_pdf_url', 'Summary', 'Reading summary PDF · private GitHub'),
             ('blackboard_pdf_url', 'Bb PDF', 'Course PDF · Blackboard course access required'),
             ('blackboard_summary_pdf_url', 'Bb Summary', 'Reading summary PDF · Blackboard course access required'),
+            ('pdf_url', 'PDF', 'Private GitHub PDF · repository access required'),
+            ('summary_pdf_url', 'Summary', 'Reading summary PDF · private GitHub'),
             ('source_url', 'Source', 'Original source'),
             ('publisher_url', 'Publisher', 'Publisher page'),
             ('public_full_text_url', 'Full text', 'Public full text (unannotated)'),
@@ -297,7 +303,7 @@ for unit in SITE['units']:
     body = '<p>' + escape(unit['description']) + '</p>' + f'<p class="unit-summary">{unit_summary(unit["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == unit['id']])
     page(f'/units/{unit["id"]}/', f'Unit {unit["id"]}: {unit["title"]}', article(f'Unit {unit["id"]}: {unit["title"]}', body), unit=unit['id'])
 page('/videos/', 'Lecture video library', article('Lecture video library', '<p>The 24 narrated lectures have videos, slide-linked transcripts, slide PDFs, and reading links. Lecture 19C has a study page for the assigned Sherman and Connors talks, outline notes and recommended readings.</p>' + ''.join(f'<h2>Unit {u["id"]}: {escape(u["title"])}</h2><p class="unit-summary">{unit_summary(u["id"])}</p>' + listing([l for l in LECTURES if l['unit'] == u['id']]) for u in SITE['units'])))
-reading_intro = '<p>Reading citations and DOI links are public. Use [Bb PDF] and [Bb Summary] for course files. [PDF] and [Summary] open the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Each lecture also links to its Blackboard assignment instructions. Blackboard requires course access; GitHub requires separate repository access.</p>'
+reading_intro = '<p>Reading citations and DOI links are public. Use [Bb PDF] and [Bb Summary] for course files. [PDF] and [Summary] open the <a href="https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private">private GitHub companion</a>. Each lecture also links to its Blackboard assignment instructions. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
 print_actions = '<div class="reading-print-actions"><button type="button" class="reading-print-button" data-print-list>Print / Save PDF</button><span>Prints the current selection. Choose Save as PDF in the print dialog.</span></div>'
 reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required only</label><p id="reading-filter-status" role="status"></p>' + print_actions + '</div>'
@@ -380,9 +386,9 @@ def assigned_talk(talk):
     if talk.get('youtube_id'):
         result += f'<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{escape(talk["youtube_id"])}" title="{escape(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>'
     result += '<p>Outline notes: <span class="reading-links">'
-    result += reading_link('PDF', talk['notes_pdf_url'], 'Outline notes PDF · private GitHub repository access required', talk['notes_title'])
     if talk.get('blackboard_notes_url'):
         result += reading_link('Bb PDF', talk['blackboard_notes_url'], 'Outline notes PDF · Blackboard course access required', talk['notes_title'])
+    result += reading_link('PDF', talk['notes_pdf_url'], 'Outline notes PDF · private GitHub repository access required', talk['notes_title'])
     result += f'</span> ({talk["notes_pages"]} pages)</p></section>'
     return result
 
@@ -409,10 +415,12 @@ for position, lecture in enumerate(LECTURES):
     shutil.copyfile(ROOT / 'content/transcripts' / f'{stem}.txt', OUT / 'downloads' / f'{stem}-narration.txt')
     sections = json.loads((ROOT / 'content/transcripts' / f'{stem}-sections.json').read_text())
     section_count += len(sections)
+    for section in sections:
+        assert bool(section['paragraphs']) == ((identifier, section['page']) not in SILENT_SECTIONS)
     title = f'Lecture {identifier}: {lecture["title"]}'
     quick_links = '<nav class="lecture-quick-links" aria-label="On this lecture page"><a href="#lecture-video">Video</a><a href="#lecture-readings">Readings</a><a href="#lecture-transcript">Transcript</a></nav>'
     video = f'<div class="video-frame" id="lecture-video" tabindex="-1"><iframe src="https://www.youtube-nocookie.com/embed/{lecture["youtube_id"]}" title="{escape(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>'
-    body = f'<p class="entry-meta">Unit {lecture["unit"]} · Lecture {identifier} · {duration(lecture["duration_seconds"])}</p>{quick_links}{video}<div class="resource-links"><a href="{escape(watch(lecture))}">Watch on YouTube</a><a href="{escape(lecture["slides_url"])}">Lecture slides PDF · private</a>{direct_slide_link(lecture)}<a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a><a href="@@BASE@@downloads/{stem}-narration.txt" download>Download narration TXT</a></div>'
+    body = f'<p class="entry-meta">Unit {lecture["unit"]} · Lecture {identifier} · {duration(lecture["duration_seconds"])}</p>{quick_links}{video}<div class="resource-links"><a href="{escape(watch(lecture))}">Watch on YouTube</a>{direct_slide_link(lecture)}<a href="{escape(lecture["slides_url"])}">Lecture slides PDF · private</a><a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a><a href="@@BASE@@downloads/{stem}-narration.txt" download>Download narration TXT</a></div>'
     shutil.copyfile(ROOT / 'content/captions' / f'{stem}.srt', OUT / 'downloads' / f'{stem}.srt')
     body += f'<p><a href="@@BASE@@downloads/{stem}.srt" download>Download English captions (SRT)</a>. English captions are also available in the YouTube player.</p>'
     body += '<p class="access-note">Students: use [Bb PDF] and [Bb Summary] for course files, and the Blackboard link above for assignment instructions. [PDF] and [Summary] open the private GitHub companion and require separate repository access.</p>'
@@ -425,7 +433,8 @@ for position, lecture in enumerate(LECTURES):
     body += '</ul></nav><div class="transcript-controls" hidden><button type="button" data-transcript-action="expand" aria-controls="transcript-sections">Expand all</button><button type="button" data-transcript-action="collapse" aria-controls="transcript-sections">Collapse all</button></div><div id="transcript-sections">'
     for section in sections:
         label = 'Opening' if section['page'] == 0 else f'Slide {section["page"]}'
-        body += f'<details class="transcript-section" id="section-{section["page"]}" open><summary><h3><span class="transcript-time">{duration(section["start_seconds"])} · </span>{label}: {escape(section["title"])}</h3></summary><div class="transcript-body"><p class="timestamp-links"><a class="timestamp" data-start-seconds="{section["start_seconds"]}" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener">{duration(section["start_seconds"])} · Open in video</a><a class="video-external" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener" hidden>Open on YouTube</a></p>' + ''.join('<p>' + escape(p) + '</p>' for p in section['paragraphs']) + '<p class="transcript-return"><a href="#transcript-contents">Back to transcript contents</a></p></div></details>'
+        silence_note = '<p class="transcript-silence">No spoken narration</p>' if (identifier, section['page']) in SILENT_SECTIONS else ''
+        body += f'<details class="transcript-section" id="section-{section["page"]}" open><summary><h3><span class="transcript-time">{duration(section["start_seconds"])} · </span>{label}: {escape(section["title"])}</h3></summary><div class="transcript-body"><p class="timestamp-links"><a class="timestamp" data-start-seconds="{section["start_seconds"]}" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener">{duration(section["start_seconds"])} · Open in video</a><a class="video-external" href="{escape(watch(lecture, section["start_seconds"]))}" target="_blank" rel="noopener" hidden>Open on YouTube</a></p>' + silence_note + ''.join('<p>' + escape(p) + '</p>' for p in section['paragraphs']) + '<p class="transcript-return"><a href="#transcript-contents">Back to transcript contents</a></p></div></details>'
     body += '</div>' + lecture_navigation(position, 'after transcript')
     # Add the second navigation beside the video without indexing neighbor titles.
     body = body.replace(video, video + lecture_navigation(position, 'near video'), 1)

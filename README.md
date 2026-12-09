@@ -1,6 +1,6 @@
 # Cellular Biophysics and Modeling course blog
 
-[Open the course blog](https://gregconradismith.github.io/cellular-biophysics-and-modeling-blog/).
+[Open the course blog](https://gregconradismith.github.io/nsci-apsc351-cellular-biophysics-and-modeling-blog/).
 
 Public course blog for **NSCI/APSC 351**, Greg Conradi Smith, William & Mary. The shared Hemingway Rewritten menu has Home, Unit 1, Unit 2, Unit 3 and Resources dropdowns, matching the other course blogs.
 
@@ -36,7 +36,7 @@ Pushes to main build/check then deploy the checked output through GitHub Actions
 
 ## Private PDFs
 
-Individual slide and reading PDFs link to the existing [private PDF companion](https://github.com/gregconradismith/cellular-biophysics-and-modeling-private). Current additions are under docs/wp-content/uploads/2026/12/ there, with per-lecture indexes and a checksum manifest. Existing archive paths are reused for available readings. GitHub access remains necessary; Blackboard retains current assignment instructions and highlighted excerpts. Required-summary labels for 20A and 21 follow the course reading guides. Related full articles are listed as recommended; 20B recommendations do not create a new required assignment.
+Individual slide and reading PDFs link to the existing [private PDF companion](https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private). Current additions are under docs/wp-content/uploads/2026/12/ there, with per-lecture indexes and a checksum manifest. Existing archive paths are reused for available readings. GitHub access remains necessary; Blackboard retains current assignment instructions and highlighted excerpts. Required-summary labels for 20A and 21 follow the course reading guides. Related full articles are listed as recommended; 20B recommendations do not create a new required assignment.
 
 This public repository contains no reading/slide PDFs, voice inputs, production media, assessments, answer keys, rosters, student records or private history. The private companion stays private. The older evergreen course site and Blackboard content are unchanged. RSS is available; comments and email subscriptions are not implemented.
 

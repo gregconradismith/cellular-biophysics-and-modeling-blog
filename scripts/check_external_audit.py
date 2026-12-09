@@ -6,7 +6,7 @@ checks = 0
 for status, expected in [(200, 'reachable'), (302, 'unverified'), (404, 'broken'), (410, 'broken'), (403, 'blocked_or_restricted'), (429, 'rate_limited'), (503, 'temporarily_unavailable'), (None, 'unverified')]:
     assert classification(public, status, public) == expected
     checks += 1
-private = 'https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/reading.pdf'
+private = 'https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/reading.pdf'
 assert classification(private, 404, private) == 'access_required'; checks += 1
 assert classification(public, 200, 'https://login.example.edu/signin') == 'access_required'; checks += 1
 assert classification('https://doi-org.proxy.wm.edu/10.1234/example', None, public) == 'access_required'; checks += 1

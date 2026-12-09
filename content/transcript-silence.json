@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "description": "Explicit silent slide holds in the current production manifests, source-checked on 9 December 2026. Display labels are separate from canonical narration.",
+  "sections": [
+    {
+      "lecture_id": "3",
+      "page": 20,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "3",
+      "page": 32,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "3",
+      "page": 44,
+      "narrated": false,
+      "silent_seconds": 2
+    },
+    {
+      "lecture_id": "7",
+      "page": 42,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "7",
+      "page": 46,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "8",
+      "page": 15,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "8",
+      "page": 24,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "8",
+      "page": 33,
+      "narrated": false,
+      "silent_seconds": 2
+    },
+    {
+      "lecture_id": "9",
+      "page": 15,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "10",
+      "page": 18,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "10",
+      "page": 22,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 15,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 25,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 29,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 42,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 45,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "12",
+      "page": 79,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "17B",
+      "page": 32,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "17B",
+      "page": 33,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "17B",
+      "page": 34,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "17B",
+      "page": 35,
+      "narrated": false,
+      "silent_seconds": 2
+    },
+    {
+      "lecture_id": "18",
+      "page": 25,
+      "narrated": false,
+      "silent_seconds": 1
+    },
+    {
+      "lecture_id": "21",
+      "page": 27,
+      "narrated": false,
+      "silent_seconds": 5
+    }
+  ]
+}

@@ -7,7 +7,7 @@
     "duration_seconds": 951.64,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3603087_1?view=content&state=view",
     "study_route": "/lectures/lecture-1/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture1-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture1-Slides.pdf",
     "slides_pages": 33
   },
   {
@@ -18,7 +18,7 @@
     "duration_seconds": 1178.47,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604681_1?view=content&state=view",
     "study_route": "/lectures/lecture-2/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture2-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture2-Slides.pdf",
     "slides_pages": 38
   },
   {
@@ -29,7 +29,7 @@
     "duration_seconds": 2375.9,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604814_1?view=content&state=view",
     "study_route": "/lectures/compartment-modeling/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture3-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture3-Slides.pdf",
     "slides_pages": 44
   },
   {
@@ -40,7 +40,7 @@
     "duration_seconds": 1506.25,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604816_1?view=content&state=view",
     "study_route": "/lectures/lecture-4/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture4-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture4-Slides.pdf",
     "slides_pages": 49
   },
   {
@@ -51,7 +51,7 @@
     "duration_seconds": 1212.45,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604897_1?view=content&state=view",
     "study_route": "/lectures/lecture-5/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture5-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture5-Slides.pdf",
     "slides_pages": 41
   },
   {
@@ -62,7 +62,7 @@
     "duration_seconds": 990.88,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604902_1?view=content&state=view",
     "study_route": "/lectures/lecture-6/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture6-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture6-Slides.pdf",
     "slides_pages": 31
   },
   {
@@ -73,7 +73,7 @@
     "duration_seconds": 1356.3,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604904_1?view=content&state=view",
     "study_route": "/lectures/lecture-7/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture7-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture7-Slides.pdf",
     "slides_pages": 53
   },
   {
@@ -84,7 +84,7 @@
     "duration_seconds": 998.84,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604906_1?view=content&state=view",
     "study_route": "/lectures/lecture-8/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture8-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture8-Slides.pdf",
     "slides_pages": 33
   },
   {
@@ -95,7 +95,7 @@
     "duration_seconds": 1989.13,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3604908_1?view=content&state=view",
     "study_route": "/lectures/lecture-9/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture9-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture9-Slides.pdf",
     "slides_pages": 47
   },
   {
@@ -106,7 +106,7 @@
     "duration_seconds": 1300.48,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605003_1?view=content&state=view",
     "study_route": "/lectures/lecture-10/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture10-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture10-Slides.pdf",
     "slides_pages": 34
   },
   {
@@ -117,7 +117,7 @@
     "duration_seconds": 1131.16,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605040_1?view=content&state=view",
     "study_route": "/lectures/lecture-11/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture11-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture11-Slides.pdf",
     "slides_pages": 31
   },
   {
@@ -128,7 +128,7 @@
     "duration_seconds": 979.75,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605116_1?view=content&state=view",
     "study_route": "/lectures/lecture-12/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture12-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture12-Slides.pdf",
     "slides_pages": 80
   },
   {
@@ -139,7 +139,7 @@
     "duration_seconds": 1740.79,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605142_1?view=content&state=view",
     "study_route": "/lectures/lecture-13/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture13-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture13-Slides.pdf",
     "slides_pages": 73
   },
   {
@@ -150,7 +150,7 @@
     "duration_seconds": 1319.94,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605167_1?view=content&state=view",
     "study_route": "/lectures/lecture-14/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture14-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture14-Slides.pdf",
     "slides_pages": 50
   },
   {
@@ -161,7 +161,7 @@
     "duration_seconds": 1653.29,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605185_1?view=content&state=view",
     "study_route": "/lectures/lecture-15/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture15-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture15-Slides.pdf",
     "slides_pages": 63
   },
   {
@@ -172,7 +172,7 @@
     "duration_seconds": 1296.92,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605259_1?view=content&state=view",
     "study_route": "/lectures/lecture-16/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture16-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture16-Slides.pdf",
     "slides_pages": 50
   },
   {
@@ -183,7 +183,7 @@
     "duration_seconds": 777.63,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3707285_1?view=content&state=view",
     "study_route": "/lectures/lecture-17a/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture17A-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture17A-Slides.pdf",
     "slides_pages": 26
   },
   {
@@ -194,7 +194,7 @@
     "duration_seconds": 860.03,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605261_1?view=content&state=view",
     "study_route": "/lectures/lecture-17b/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture17B-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture17B-Slides.pdf",
     "slides_pages": 35
   },
   {
@@ -205,7 +205,7 @@
     "duration_seconds": 1299.05,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605266_1?view=content&state=view",
     "study_route": "/lectures/lecture-18/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture18-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture18-Slides.pdf",
     "slides_pages": 38
   },
   {
@@ -216,7 +216,7 @@
     "duration_seconds": 902.79,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605387_1?view=content&state=view",
     "study_route": "/lectures/lecture-19a/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture19A-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture19A-Slides.pdf",
     "slides_pages": 23
   },
   {
@@ -227,7 +227,7 @@
     "duration_seconds": 1087.73,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3725594_1?view=content&state=view",
     "study_route": "/lectures/lecture-19b/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture19B-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture19B-Slides.pdf",
     "slides_pages": 30
   },
   {
@@ -238,7 +238,7 @@
     "duration_seconds": 1246.39,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605405_1?view=content&state=view",
     "study_route": "/lectures/lecture-20a/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture20A-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture20A-Slides.pdf",
     "slides_pages": 22
   },
   {
@@ -249,7 +249,7 @@
     "duration_seconds": 1517.48,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605405_1?view=content&state=view",
     "study_route": "/lectures/lecture-20b/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture20B-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture20B-Slides.pdf",
     "slides_pages": 21
   },
   {
@@ -260,7 +260,7 @@
     "duration_seconds": 1406.0,
     "blackboard_url": "https://blackboard.wm.edu/ultra/courses/_40085_1/document/_3605424_1?view=content&state=view",
     "study_route": "/lectures/lecture-21/",
-    "slides_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture21-Slides.pdf",
+    "slides_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/Lecture21-Slides.pdf",
     "slides_pages": 29
   }
 ]

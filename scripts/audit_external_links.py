@@ -43,7 +43,7 @@ def access_requirement(url):
     host = (parts.hostname or '').lower()
     if host == 'blackboard.wm.edu':
         return 'Institutional Blackboard course access is required; not checked anonymously.'
-    if host == 'github.com' and parts.path.split('/')[1:3] == ['gregconradismith', 'cellular-biophysics-and-modeling-private']:
+    if host == 'github.com' and parts.path.split('/')[1:3] == ['gregconradismith', 'nsci-apsc351-cellular-biophysics-and-modeling-private']:
         return 'Private GitHub companion access is required; anonymous 404 is not a missing-file test.'
     if host.endswith('.proxy.wm.edu') or host == 'proxy.wm.edu':
         return 'W&M proxy sign-in is required; the institutional route is preserved.'

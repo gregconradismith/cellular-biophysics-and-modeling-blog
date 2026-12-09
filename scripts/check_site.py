@@ -21,18 +21,25 @@ for lecture in lectures:
     course_sequence.append(lecture)
     if lecture['id']=='19B':course_sequence.append(assigned)
 bibliography=load_bibliography(ROOT)
+silent_rows=json.loads((ROOT/'content/transcript-silence.json').read_text())['sections']
+silent_sections={(row['lecture_id'],row['page']):row for row in silent_rows}
+assert len(silent_rows)==len(silent_sections)==23
+assert all(row['narrated'] is False and row['page']>0 and row['silent_seconds']>0 for row in silent_rows)
+silent_labels_checked=set()
+blackboard_first_reading_pairs=0
 expected_readings=[(l,r) for l in course_sequence for group in ('core_readings','optional_resources','recommended_readings','additional_originals') for r in resources[l['id']].get(group,[])]
 assert len(expected_readings)==160 and len(bibliography)==120
 assert len(course_sequence)==25 and len(lectures)==24
 assert len({l['youtube_id'] for l in lectures})==24
 
 class Page(HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.ids=set();self.headings=0;self.meta={};self.title=[];self.in_title=False;self.anchors=[];self.canonicals=[]
+    def __init__(self):super().__init__();self.links=[];self.ids=set();self.headings=0;self.meta={};self.title=[];self.in_title=False;self.anchors=[];self.canonicals=[];self.submenus=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='title':self.in_title=True
         if tag=='meta':self.meta.setdefault(a.get('name') or a.get('property'),[]).append(a.get('content'))
         if tag=='a':self.anchors.append(a)
+        if tag=='ul' and 'sub-menu' in a.get('class','').split():self.submenus.append(a)
         if tag=='link' and a.get('rel')=='canonical':self.canonicals.append(a.get('href'))
         if 'id' in a:self.ids.add(a['id'])
         if tag=='h1':self.headings+=1
@@ -46,6 +53,10 @@ parsers={}
 for path in OUT.rglob('*.html'):
     p=Page();p.feed(path.read_text());parsers[path]=p
     if p.headings!=1:failures.append(f'{path}: expected one h1, got {p.headings}')
+# All submenu targets have stable, unique IDs for runtime expansion controls.
+expected_submenu_ids={'submenu-home','submenu-unit-1','submenu-unit-2','submenu-unit-3','submenu-resources'}
+for path,parser in parsers.items():
+    assert Counter(menu.get('id') for menu in parser.submenus)==Counter(expected_submenu_ids),path
 # Published previews use per-page source metadata and permanent absolute URLs.
 descriptions=[]
 for path,parser in parsers.items():
@@ -154,6 +165,12 @@ for lecture,record in zip(lectures,imports):
         paragraphs=[p.strip() for p in re.split(r'\n\s*\n',manuscript.read_text()[heading.end():end].strip()) if p.strip()]
         assert section['page']==int(heading[2] or 0) and section['title']==heading[3]
         assert section['paragraphs']==paragraphs
+        fragment=re.search(r'<details\b[^>]*id="section-'+str(section['page'])+r'".*?</details>',text,re.S)
+        assert fragment, (identifier,section['page'])
+        is_silent=(identifier,section['page']) in silent_sections
+        assert is_silent == (not paragraphs), (identifier,section['page'])
+        assert fragment[0].count('<p class="transcript-silence">No spoken narration</p>')==int(is_silent)
+        if is_silent:silent_labels_checked.add((identifier,section['page']))
         assert all('<p>'+escape(p)+'</p>' in text for p in paragraphs)
         assert f'&amp;t={section["start_seconds"]}s' in text
         assert f'data-start-seconds="{section["start_seconds"]}"' in text
@@ -181,7 +198,7 @@ for lecture,record in zip(lectures,imports):
             assert f'href="{escape(reading["public_full_text_url"])}"' in entry
             assert '[Full text]' in entry and 'aria-label="'+escape('Public full text (unannotated) — '+reading['citation'])+'"' in entry
         if not reading.get('pdf_url'):continue
-        assert reading['pdf_url'].startswith('https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/')
+        assert reading['pdf_url'].startswith('https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/')
         assert escape(reading['pdf_url']) in text
         if reading.get('doi_url') and not reading['doi_url'].startswith('https://doi.org/'+primer['doi']):assert escape(reading['doi_url']) in text
     assert 'aria-label="On this lecture page"' in text
@@ -212,6 +229,8 @@ assert 'id="reading-filters" hidden' in reading_html
 assert 'id="required-readings-only" type="checkbox"' in reading_html
 assert 'id="reading-unit"' in reading_html
 assert reading_html.count('class="reading-lecture"')==len(course_sequence)
+assert silent_labels_checked==set(silent_sections)
+assert sum(path.read_text().count('<p class="transcript-silence">No spoken narration</p>') for path in parsers)==23
 for lecture in course_sequence:
     assert f'class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"' in reading_html
 assert 'class="reading-lecture" data-reading-unit="3" id="lecture-19c"' in reading_html
@@ -251,6 +270,10 @@ for lecture,reading in expected_readings:
             if reading.get(key):
                 assert reading[key].startswith('https://blackboard.wm.edu/bbcswebdav/'),reading
                 assert re.search(r'<a href="'+re.escape(escape(reading[key]))+r'"[^>]*>\['+re.escape(label)+r'\]</a>',entry),reading
+        for course_key,private_key in [('blackboard_pdf_url','pdf_url'),('blackboard_summary_pdf_url','summary_pdf_url')]:
+            if reading.get(course_key) and reading.get(private_key):
+                assert entry.index('href="'+escape(reading[course_key])+'"') < entry.index('href="'+escape(reading[private_key])+'"'),identifier
+                blackboard_first_reading_pairs+=1
         for key in ('pdf_url','summary_pdf_url','source_url','publisher_url','public_full_text_url'):
             if reading.get(key):assert f'href="{escape(reading[key])}"' in entry,(identifier,key)
         if reading.get('doi_url') and not reading['doi_url'].startswith('https://doi.org/'+primer['doi']):
@@ -346,6 +369,8 @@ for talk in assigned['talks']:
     if talk.get('blackboard_notes_url'):
         assert talk['blackboard_notes_url'].startswith('https://blackboard.wm.edu/bbcswebdav/')
         assert f'href="{escape(talk["blackboard_notes_url"])}"' in correct and '[Bb PDF]' in correct
+        note_entry=re.search(r'<section id="'+re.escape(talk['id'])+r'".*?</section>',correct,re.S)[0]
+        assert note_entry.index('href="'+escape(talk['blackboard_notes_url'])+'"') < note_entry.index('href="'+escape(talk['notes_pdf_url'])+'"')
 assert assigned_html.count('youtube-nocookie.com/embed/')==sum(bool(t.get('youtube_id')) for t in assigned['talks'])==3
 assigned_rows=[row for row in search_index if row.get('lecture_id')==assigned['id']]
 assert Counter(row['kind'] for row in assigned_rows)==Counter({'lecture':1,'reading':2})
@@ -373,6 +398,7 @@ for lecture in lectures:
         text=path.read_text()
         assert f'href="{escape(url)}"' in text and 'Slides PDF · Blackboard' in text
         assert escape(lecture['slides_url']) in text and escape(lecture['blackboard_url']) in text
+        assert text.index('href="'+escape(url)+'"') < text.index('href="'+escape(lecture['slides_url'])+'"'),(lecture['id'],path)
         slide_links_checked+=1
 # Primer citation text is stored only in current reading records; the author
 # view resolves explicit references instead of keeping a second editable copy.
@@ -401,5 +427,5 @@ for path in parsers:
     assert escape(primer['catalog_url']) in s, f'Missing textbook library route: {path}'
     assert not re.search(r'href="https://doi.org/10.1017/9780511793905',s), f'Unproxied primer link: {path}'
     if any(word in s for word in ('@@BASE@@','wp-login.php','api_key','wp-admin/','password-protected')):failures.append(f'Unresolved or prohibited markup: {path}')
-report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(course_sequence),'narrated_study_pages_verified':len(lectures),'direct_blackboard_slide_links_verified':slide_links_checked,'assigned_source_talks_verified':len(assigned['talks']),'canonical_transcript_sections_verified':section_count,'search_passage_destinations_verified':len(passage_routes),'canonical_download_bytes_exact':True,'page_metadata_verified':len(parsers),'reading_link_names_verified':reading_name_checks,'print_actions_verified':2,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
+report={'status':'passed' if not failures else 'failed','html_routes':len(parsers),'local_html_references_checked':references,'lecture_video_ids_verified':24,'complete_study_pages_verified':len(course_sequence),'narrated_study_pages_verified':len(lectures),'direct_blackboard_slide_links_verified':slide_links_checked,'assigned_source_talks_verified':len(assigned['talks']),'canonical_transcript_sections_verified':section_count,'search_passage_destinations_verified':len(passage_routes),'canonical_download_bytes_exact':True,'page_metadata_verified':len(parsers),'reading_link_names_verified':reading_name_checks,'blackboard_first_reading_pair_occurrences_verified':blackboard_first_reading_pairs,'source_declared_silent_labels_verified':len(silent_labels_checked),'unique_submenu_targets_verified':len(expected_submenu_ids)*len(parsers),'print_actions_verified':2,'public_reading_pdfs':0,'all_manifest_asset_hashes_match':True,'failures':failures}
 (ROOT/'docs/validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2));raise SystemExit(bool(failures))

@@ -51,7 +51,7 @@ for lecture in lectures:
                     'source_timeline_sha256':hashlib.sha256(timeline_path.read_bytes()).hexdigest(),
                     'youtube_id':lecture['youtube_id'],'duration_seconds':publication['duration_seconds']})
 (root/'content/lectures.json').write_text(json.dumps(lectures,ensure_ascii=False,indent=2)+'\n')
-(root/'docs/transcript-import.json').write_text(json.dumps({'source_repository':'cbm-nsci351',
+(root/'docs/transcript-import.json').write_text(json.dumps({'source_repository':'nsci-apsc351-cellular-biophysics-and-modeling-instructor',
     'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=source,text=True).strip(),
     'selection':'Published with-opening canonical manuscripts and sanitized section timings only.',
     'lectures':records},ensure_ascii=False,indent=2)+'\n')

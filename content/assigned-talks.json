@@ -18,7 +18,7 @@
       "event_label": "Simons Institute, UC Berkeley · February 13, 2018",
       "notes_title": "Thalamic Relays and Cortical Communication",
       "notes_pages": 3,
-      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman-ViewOfCortexFromThalamus-Summary.pdf",
+      "notes_pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman-ViewOfCortexFromThalamus-Summary.pdf",
       "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963380_1/xid-51963380_1"
     },
     {
@@ -31,7 +31,7 @@
       "event_label": "Georgia Tech · October 17, 2016",
       "notes_title": "Corticothalamic Circuits and Activity Dependent Gating",
       "notes_pages": 3,
-      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Connors-CortexRegulatesThalamus-Summary.pdf",
+      "notes_pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Connors-CortexRegulatesThalamus-Summary.pdf",
       "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963378_1/xid-51963378_1"
     },
     {
@@ -45,7 +45,7 @@
       "event_label": "2013 ISB Symposium, Systems Biology & the Brain",
       "notes_title": "Basal Ganglia and Habit Control",
       "notes_pages": 3,
-      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Graybiel-BasalGangliaAndHabits-Summary.pdf",
+      "notes_pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Graybiel-BasalGangliaAndHabits-Summary.pdf",
       "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963374_1/xid-51963374_1"
     },
     {
@@ -59,7 +59,7 @@
       "event_label": "Johns Hopkins cerebellum seminars · Shadmehr Lab",
       "notes_title": "Inhibitory Circuits of the Cerebellar Cortex",
       "notes_pages": 3,
-      "notes_pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Augustine-InhibitoryCerebellarNetworks-Summary.pdf",
+      "notes_pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Augustine-InhibitoryCerebellarNetworks-Summary.pdf",
       "blackboard_notes_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51963354_1/xid-51963354_1"
     }
   ],
@@ -69,7 +69,7 @@
       "citation": "Crandall, S. R., Cruikshank, S. J. & Connors, B. W. (2015). A corticothalamic switch: controlling the thalamus with dynamic synapses. Neuron 86(3), 768–782.",
       "doi_url": "https://doi.org/10.1016/j.neuron.2015.03.040",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/25913856/",
-      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/CrandallCruikshankConnors2015-ACorticothalamicSwitch.pdf",
+      "pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/CrandallCruikshankConnors2015-ACorticothalamicSwitch.pdf",
       "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965230_1/xid-51965230_1",
       "related_talk_id": "talk-19c-connors"
     },
@@ -78,7 +78,7 @@
       "citation": "Sherman, S. M. (2016). Thalamus plays a central role in ongoing cortical functioning. Nature Neuroscience 19(4), 533–541.",
       "doi_url": "https://doi.org/10.1038/nn.4269",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/27021938/",
-      "pdf_url": "https://github.com/gregconradismith/cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman2016-ThalamusPlaysACentralRoleInOngoingCorticalFunctioning.pdf",
+      "pdf_url": "https://github.com/gregconradismith/nsci-apsc351-cellular-biophysics-and-modeling-private/blob/main/docs/wp-content/uploads/2026/12/readings/lecture-19c/Sherman2016-ThalamusPlaysACentralRoleInOngoingCorticalFunctioning.pdf",
       "blackboard_pdf_url": "https://blackboard.wm.edu/bbcswebdav/pid-3726501-dt-content-rid-51965228_1/xid-51965228_1",
       "related_talk_id": "talk-19c-sherman"
     }

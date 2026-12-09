@@ -2,6 +2,16 @@
 
 Updated 9 December 2026.
 
+## Approved four improvements and canonical repository names — 9 December 2026
+
+Greg approved all four changes after the deeper review. Public lecture/readings pages now put existing Blackboard PDF/summary links before their matching private copies; lecture/unit/video slide pairs and assigned-talk notes follow the same order. The 23 explicitly source-declared silent slide holds display “No spoken narration.” The source-derived public silence metadata contains only lecture/page/hold information. All canonical manuscripts, section JSON and SRT sources/downloads are preserved byte for byte; no audio/video or scientific narration was regenerated.
+
+Menu parent anchors retain their normal destinations and now expose synchronized aria-controls/aria-expanded state. Five stable submenu IDs per page match actual desktop hover/focus and mobile explicit open/closed behavior, including sibling closing, Escape, top-menu collapse and responsive changes. Without JavaScript, the existing navigable anchors remain free of stale static disclosure state. The new 31-case navigation check runs in the Pages workflow.
+
+The authoritative final prefix is `nsci-apsc351-` for all three repositories: `nsci-apsc351-cellular-biophysics-and-modeling-blog` (public), `nsci-apsc351-cellular-biophysics-and-modeling-private` (restricted readings) and `nsci-apsc351-cellular-biophysics-and-modeling-instructor` (private editable production archive). The public Pages base is now `https://gregconradismith.github.io/nsci-apsc351-cellular-biophysics-and-modeling-blog/`. Active catalogs, canonical/share/feed/sitemap routes, README, future import identity and access classifiers use final names; dated provenance and the local checkout folder names remain intact. Both private repository identities and privacy settings are preserved.
+
+Combined checks pass: 38 routes, 4,636 references, 25 study pages, 998 canonical sections, 310 reading-pair orders, 72 slide pairs, 23 silent labels, 190 submenu targets, 493 search cases, 31 navigation cases and 14 external-audit cases. All 38 canonical/OG routes, 37 sitemap locations and RSS/robots endpoints use the final public base, with no obsolete prefixes in 72 rendered text files. Native Chrome preview passed at desktop and 390px: keyboard/hover announcements match existing visibility; Units 1, 2 and 3 each open alone on mobile; Escape collapses Menu; SWEM/Chapter/Bb PDF/private PDF order is correct; Lecture 21 has its source-declared silent cue; no horizontal overflow was observed. The viewport is reset and preview tab closed. Live verification and final publication receipts are being completed in the instructor repository under docs/course-maintenance-2026-12-09/approved-four/. Blackboard Start Here has the two saved quick links; migration of those and per-lecture links to the final public base is part of this same approved work. The academic site’s current course entry is being updated too. Harris public full text remains unapproved and unapplied.
+
 ## Current editorial and navigation review — 9 December 2026
 
 Harris (2018) is now correctly titled “Electrical coupling and its channels” in the reading catalog and author bibliography. The assigned PDF first page, Crossref and PubMed agree; the DOI, reading ID, classifications, original filenames and all destinations are preserved. The private index and Bb display label receive the matching correction. No public full-text alternative has been added yet.
@@ -10,7 +20,7 @@ About and the five Resources child pages now pass their current route to the exi
 
 Combined build/site checks pass: 38 routes, 4,636 references, 25 study pages, 998 canonical passages and exact downloads, 493 search checks and 14 external-audit checks. Native Chrome verified About/Readings keyboard navigation, the phone current-page marker and corrected citation. Preview/task tabs are closed and viewport reset. The instructor maintenance records at docs/course-maintenance-2026-12-09/ retain Bb identity/label edits, source evidence and publication verification.
 
-Greg chose “Keep reviewing first” for the proposed Start Here blog links, Bb-first PDF order, submenu expansion announcements and Harris public full text. These remain unapproved and unapplied. Deeper source-identity and student-journey reviews continue; dated records below are historical.
+At that earlier review Greg chose “Keep reviewing first.” He subsequently approved Start Here blog links, Bb-first PDF order, submenu expansion announcements and the new silent-section cue; see the current section above. Harris public full text remains deferred. Dated records below are historical.
 
 
 
