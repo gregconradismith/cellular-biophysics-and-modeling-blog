@@ -93,6 +93,22 @@ def duration(seconds):
     return f'{seconds // 60}:{seconds % 60:02d}'
 
 
+def assigned_viewing_seconds(requirement):
+    return sum(talk['duration_seconds'] for talk in ASSIGNED['talks']
+               if talk['requirement'] == requirement)
+
+
+def viewing_duration(seconds):
+    hours, remainder = divmod(int(seconds), 3600)
+    minutes, seconds = divmod(remainder, 60)
+    return (f'{hours} h ' if hours else '') + f'{minutes} min {seconds} s'
+
+
+def assigned_viewing_summary():
+    return ('Required viewing: ' + viewing_duration(assigned_viewing_seconds('required'))
+            + ' · Optional viewing: ' + viewing_duration(assigned_viewing_seconds('optional')))
+
+
 def unit_summary(unit_id):
     """Compute workload from narrated videos only, rounded to the nearest minute."""
     lectures = [lecture for lecture in LECTURES if lecture['unit'] == unit_id]
@@ -101,7 +117,7 @@ def unit_summary(unit_id):
     time = f'{hours} h {minutes} min' if hours else f'{minutes} min'
     summary = f'{len(lectures)} narrated videos · about {time}'
     if unit_id == ASSIGNED['unit']:
-        summary += ' · plus assigned Lecture 19C talks'
+        summary += ' · Lecture 19C: ' + assigned_viewing_summary()
     return escape(summary)
 
 
@@ -152,7 +168,7 @@ def listing(lectures):
         name = f'Lecture {lecture["id"]}: {lecture["title"]}'
         result += f'<li><a class="lecture-name" href="{local(lecture["study_route"])}">{escape(name)}</a><span class="lecture-duration">{duration(lecture["duration_seconds"])} · narrated slides</span><div class="lecture-links"><a href="{escape(watch(lecture))}">YouTube video</a><a href="{local(lecture["study_route"])}">Study page &amp; transcript</a><a href="{escape(lecture["slides_url"])}">Slides PDF · private GitHub</a>{direct_slide_link(lecture)}<a href="{escape(lecture["blackboard_url"])}">Student PDFs · Blackboard</a></div></li>'
         if lecture['id'] == '19B':
-            result += f'<li id="lecture-19c"><a class="lecture-name" href="{local(ASSIGNED["study_route"])}">Lecture 19C: Assigned Sherman and Connors talks</a><p>{escape(ASSIGNED["title"])}</p><div class="lecture-links"><a href="{local(ASSIGNED["study_route"])}">Talks, notes and readings</a><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></div></li>'
+            result += f'<li id="lecture-19c"><a class="lecture-name" href="{local(ASSIGNED["study_route"])}">Lecture 19C: Assigned Sherman and Connors talks</a><p>{escape(ASSIGNED["title"])}</p><p class="lecture-duration">{assigned_viewing_summary()}</p><div class="lecture-links"><a href="{local(ASSIGNED["study_route"])}">Talks, notes and readings</a><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks and notes · Blackboard</a></div></li>'
     return result + '</ul>'
 
 
@@ -218,6 +234,14 @@ def reading_groups(identifier):
 def reading_sections(identifier, level=2, filterable=False):
     resource = RESOURCES[identifier]
     result = '<p>No required reading is assigned for this lecture.</p>' if resource.get('no_required_reading') else ''
+    if filterable and identifier == ASSIGNED['id']:
+        # A viewing resource stays distinct from scholarly reading records and
+        # uses the same required-group filter as the assigned core readings.
+        result += (f'<section class="reading-group" data-reading-required="true">'
+                   f'<h{level}>Required viewing</h{level}><ul><li id="required-viewing-{identifier.lower()}">'
+                   f'<a href="{local(ASSIGNED["study_route"] + "#required-talks")}">Sherman and Connors talks</a>'
+                   f' · {viewing_duration(assigned_viewing_seconds("required"))} total required viewing'
+                   '</li></ul></section>')
     for group_index, (label, records) in enumerate(reading_groups(identifier)):
         if records:
             group = f'<h{level}>{escape(label)}</h{level}>' + reading_list(records)
@@ -276,8 +300,9 @@ page('/videos/', 'Lecture video library', article('Lecture video library', '<p>T
 reading_intro = '<p>Reading citations and DOI links are public. Use [Bb PDF] and [Bb Summary] for course files. [PDF] and [Summary] open the <a href="https://github.com/gregconradismith/cellular-biophysics-and-modeling-private">private GitHub companion</a>. Each lecture also links to its Blackboard assignment instructions. Blackboard requires course access; GitHub requires separate repository access.</p>'
 reading_unit_options = '<option value="">All units</option>' + ''.join(f'<option value="{unit["id"]}">Unit {unit["id"]}</option>' for unit in SITE['units'])
 print_actions = '<div class="reading-print-actions"><button type="button" class="reading-print-button" data-print-list>Print / Save PDF</button><span>Prints the current selection. Choose Save as PDF in the print dialog.</span></div>'
-reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required readings only</label><p id="reading-filter-status" role="status"></p>' + print_actions + '</div>'
-reading_total = sum(len(records) for lecture in COURSE_SEQUENCE for _, records in reading_groups(lecture['id']))
+reading_filter = '<div class="reading-filters" id="reading-filters" hidden><label class="reading-unit-filter" for="reading-unit">Unit <select id="reading-unit">' + reading_unit_options + '</select></label><label for="required-readings-only"><input id="required-readings-only" type="checkbox"> Required only</label><p id="reading-filter-status" role="status"></p>' + print_actions + '</div>'
+# The separate required-viewing link is a resource entry, not a paper citation.
+reading_total = 1 + sum(len(records) for lecture in COURSE_SEQUENCE for _, records in reading_groups(lecture['id']))
 reading_print = f'<p class="reading-print-summary print-only" id="reading-print-summary">Reading list: All units · All readings and resources · {reading_total} entries.</p>'
 reading_body = reading_print + reading_intro + '<p class="reading-view-links">View by lecture · <a href="@@BASE@@bibliography/">View by author</a></p>' + reading_filter + reading_jump_links()
 reading_return = '<p class="readings-return"><a href="#reading-index">Back to lecture index</a></p>'
@@ -363,11 +388,13 @@ def assigned_talk(talk):
 
 assigned_title = f'Lecture {ASSIGNED["id"]}: {ASSIGNED["title"]}'
 assigned_body = f'<p class="entry-meta">Unit {ASSIGNED["unit"]} · Lecture {ASSIGNED["id"]} · Assigned talks</p><p>{escape(ASSIGNED["intro"])}</p>'
+assigned_body += f'<p class="lecture-duration assigned-viewing-summary">{assigned_viewing_summary()}</p>'
 assigned_body += '<nav class="lecture-quick-links" aria-label="On this lecture page"><a href="#required-talks">Required watching</a><a href="#optional-talks">Optional watching</a><a href="#lecture-readings">Readings</a></nav>'
 assigned_body += f'<p><a href="{escape(ASSIGNED["blackboard_url"])}">Assigned talks, notes and instructions · Blackboard</a></p>'
 assigned_body += lecture_navigation_for(ASSIGNED, 'near viewing')
 for requirement, label in [('required', 'Required Watching'), ('optional', 'Optional Watching')]:
     assigned_body += f'<section id="{requirement}-talks" tabindex="-1"><h2>{label}</h2>'
+    assigned_body += f'<p class="lecture-duration">{viewing_duration(assigned_viewing_seconds(requirement))} total {requirement} viewing</p>'
     assigned_body += ''.join(assigned_talk(talk) for talk in ASSIGNED['talks'] if talk['requirement'] == requirement) + '</section>'
 # Keep paper citations in their dedicated reading search rows rather than
 # indexing them again as a whole lecture-page match.

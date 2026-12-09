@@ -79,7 +79,7 @@ for path in parsers:
     assert f'<body class="{expected}"' in path.read_text(), path
 reading_html=(OUT/'readings/index.html').read_text()
 bibliography_html=(OUT/'bibliography/index.html').read_text()
-assert f'Reading list: All units · All readings and resources · {len(expected_readings)} entries.' in reading_html
+assert f'Reading list: All units · All readings and resources · {len(expected_readings)+1} entries.' in reading_html
 assert f'Bibliography: All authors and titles · {len(bibliography)} of {len(bibliography)} works and resources.' in bibliography_html
 assert 'id="reading-print-summary"' in reading_html and 'id="bibliography-print-summary"' in bibliography_html
 for path,p in parsers.items():
@@ -201,6 +201,14 @@ assert reading_html.count('class="reading-lecture"')==len(course_sequence)
 for lecture in course_sequence:
     assert f'class="reading-lecture" data-reading-unit="{lecture["unit"]}" id="lecture-{lecture["id"].lower()}"' in reading_html
 assert 'class="reading-lecture" data-reading-unit="3" id="lecture-19c"' in reading_html
+# Required viewing is one separate resource entry, preserving the existing
+# reading/resource catalog and search denominator and the existing required-only mechanism.
+viewing_id = 'required-viewing-' + assigned['id'].lower()
+viewing_group = next(group for group in re.findall(r'<section class="reading-group"[^>]*>.*?</section>', reading_html, re.S) if f'id="{viewing_id}"' in group)
+assert 'data-reading-required="true"' in viewing_group and '<h3>Required viewing</h3>' in viewing_group
+assert viewing_group.count('<li ')==1 and 'Sherman and Connors talks' in viewing_group
+assert any(urlsplit(anchor['href']).path.endswith(assigned['study_route']) and urlsplit(anchor['href']).fragment=='required-talks' for anchor in parsers[OUT/'readings/index.html'].anchors)
+assert 'id="required-readings-only" type="checkbox"> Required only</label>' in reading_html
 for lecture,reading in expected_readings:
     required = reading in resources[lecture['id']]['core_readings']
     value = 'true' if required else 'false'
@@ -284,6 +292,31 @@ assert not (OUT/'downloads'/f'lecture{assigned["id"]}-narration.txt').exists()
 assert not (OUT/'downloads'/f'lecture{assigned["id"]}.srt').exists()
 assert len(assigned['talks'])==4
 assert Counter(talk['requirement'] for talk in assigned['talks'])==Counter({'required':2,'optional':2})
+# Expected totals are independently derived from the source classifications;
+# narrated workload is not combined with assigned-talk time.
+viewing_seconds={requirement:sum(t['duration_seconds'] for t in assigned['talks'] if t['requirement']==requirement) for requirement in ('required','optional')}
+summary_match=re.search(r'<p class="lecture-duration assigned-viewing-summary">Required viewing: ([^<]+) · Optional viewing: ([^<]+)</p>',assigned_html)
+assert summary_match
+viewing_times=dict(zip(('required','optional'),summary_match.groups()))
+# Parse the human labels back into seconds instead of duplicating the formatter.
+for requirement,label in viewing_times.items():
+    values=re.fullmatch(r'(?:(\d+) h )?(\d+) min (\d+) s',label)
+    assert values,label
+    hours,minutes,seconds=(int(value or 0) for value in values.groups())
+    assert minutes<60 and seconds<60
+    assert hours*3600+minutes*60+seconds==viewing_seconds[requirement]
+expected_viewing_summary=f'Required viewing: {viewing_times["required"]} · Optional viewing: {viewing_times["optional"]}'
+assert f'{viewing_times["required"]} total required viewing' in viewing_group
+for requirement in ('required','optional'):
+    assert f'{viewing_times[requirement]} total {requirement} viewing' in assigned_html
+for path in (OUT/'index.html',OUT/'units/3/index.html',OUT/'videos/index.html'):
+    text=path.read_text()
+    assert expected_viewing_summary in text
+    narrated=[l for l in lectures if l['unit']==assigned['unit']]
+    rounded_minutes=int(sum(l['duration_seconds'] for l in narrated)/60+0.5)
+    hours,minutes=divmod(rounded_minutes,60)
+    narrated_time=f'{hours} h {minutes} min' if hours else f'{minutes} min'
+    assert f'{len(narrated)} narrated videos · about {narrated_time}' in text
 required_block=assigned_html.split('id="required-talks"',1)[1].split('id="optional-talks"',1)[0]
 optional_block=assigned_html.split('id="optional-talks"',1)[1].split('id="lecture-readings"',1)[0]
 for talk in assigned['talks']:

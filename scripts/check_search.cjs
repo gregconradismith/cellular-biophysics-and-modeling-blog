@@ -145,11 +145,12 @@ const resourceIds=['reading-2-3','reading-2-4','reading-2-5','reading-3-5','read
 for(const id of resourceIds){assert(byId(id).title.includes(' · Resource: '),id);checks++;}
 assert.equal(readingRows.filter(row=>row.title.includes(' · Resource: ')).length,10);checks++;
 for(const id of ['reading-5-3','reading-8-2','reading-11-3','reading-20a-7','reading-20b-6']){assert(byId(id).title.includes(' · Reading: '),id);checks++;}
-// Print summaries must name the actual filtered scope, including empty matches.
+// Print summaries name the filtered scope; the separate viewing resource adds
+// one UI entry while the existing reading/resource catalog and search remain unchanged.
 for(const [unit,required,count,expected] of [
- ['2',true,16,'Reading list: Unit 2 · Required readings only · 16 entries.'],
- ['',false,readingCount,`Reading list: All units · All readings and resources · ${readingCount} entries.`],
- ['3',false,readingRows.filter(row=>row.unit===3).length,'Reading list: Unit 3 · All readings and resources · 60 entries.'],
+ ['2',true,16,'Reading list: Unit 2 · Required only · 16 entries.'],
+ ['',false,readingCount+1,`Reading list: All units · All readings and resources · ${readingCount+1} entries.`],
+ ['3',false,readingRows.filter(row=>row.unit===3).length+1,'Reading list: Unit 3 · All readings and resources · 61 entries.'],
 ]){assert.equal(context.readingPrintSummary(unit,required,count),expected);checks++;}
 for(const [query,count,total,expected] of [
  ['Hille',3,bibliography.length,`Bibliography: Author/title filter “Hille” · 3 of ${bibliography.length} works and resources.`],

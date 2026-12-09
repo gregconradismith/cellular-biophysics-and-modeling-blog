@@ -147,7 +147,7 @@ function bibliographyMatches(text,query){
 }
 // Printed lists retain the current selection and explicitly identify its scope.
 function readingPrintSummary(unit,required,count){
- return 'Reading list: '+(unit?'Unit '+unit:'All units')+' · '+(required?'Required readings only':'All readings and resources')+' · '+count+' entries.';
+ return 'Reading list: '+(unit?'Unit '+unit:'All units')+' · '+(required?'Required only':'All readings and resources')+' · '+count+' entries.';
 }
 function bibliographyPrintSummary(query,count,total){
  return 'Bibliography: '+(query.trim()?'Author/title filter “'+query.trim()+'”':'All authors and titles')+' · '+count+' of '+total+' works and resources.';

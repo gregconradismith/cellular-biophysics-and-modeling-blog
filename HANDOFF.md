@@ -2,6 +2,16 @@
 
 Updated 8 December 2026.
 
+
+## Approved Lecture 19C viewing clarity — 8 December 2026
+
+The readings index now includes a distinct Required viewing group with one link to the required Sherman/Connors talks on the existing Lecture 19C page. It remains visible in the Required only filter and follows the Unit filter. This is one viewing-resource entry, not a new paper citation: the visible list has 161 total entries (61 in Unit 3), while the existing reading/resource catalog and search remain 160 records, including 62 core readings. Existing reading IDs, categories, citations and all source/PDF/Bb routes are unchanged. The filter's visible label and printed required scope now say Required only.
+
+Required viewing totals 1 h 39 min 38 s; optional viewing totals 1 h 43 min 25 s. Both are derived from content/assigned-talks.json and displayed separately at the top of Lecture 19C, beside each required/optional section, in its unit/video listing, and beside the Unit 3 narrated workload. The narrated workload still counts only the eight narrated videos (about 2 h 32 min). Individual talk durations, order, notes, embeds, source URLs and classifications remain intact.
+
+Build and local checks pass: 38 routes, 4,636 internal references, 25 study pages, all 998 canonical transcript passages and exact downloads, 493 search checks, 14 external-audit checks, JavaScript syntax and diff checks. New rendered invariants preserve the required-viewing resource/filter flag and independently check source-derived viewing totals. Desktop and 390px browser checks passed: required-only + Unit 3 keeps 19C (25 entries), all of Unit 3 has 61 entries, all-units has 161/63 entries, deep links and Back preserve the required filter, optional-paper fragments reveal their entries, and printed scope/count text matches the current selection. Phone layouts wrap both totals without horizontal overflow. Preview tabs/server are closed and the viewport is reset. Final publication and exact live-byte evidence are retained in the instructor repository docs/course-maintenance-2026-12-08/approved-three/. The separately approved Lecture 21 source binding is maintained in the instructor repository; this public change does not alter media, narration, captions, PDFs or access permissions.
+
+
 ## Navigation and keyboard-focus repairs — 8 December 2026
 
 Two functional CSS repairs restore existing navigation and focus behavior. At phone widths, the existing primary menu links remain visible without JavaScript and the inert toggle stays hidden; the JavaScript-enabled collapsed menu, dropdown behavior, labels and destinations are preserved. The bibliography author/title field now uses the same 3px blue keyboard-focus outline as the main and sidebar search fields, overriding the imported theme's outline suppression.
